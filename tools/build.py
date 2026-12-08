@@ -71,6 +71,8 @@ def main():
             e.setdefault("model_notes", {}); e.setdefault("origin", "new")
             e["user_notes"] = list(dict.fromkeys(e["user_notes"] + notes.get(i, [])))
             e["src_file"] = f.name
+            # Sora 2 的 API 调研时查到已于 2026-09-24 关停（见 data/models.json），条目上不再列它
+            e["models"] = [m for m in e.get("models") or [] if m != "sora"]
             items.append(e)
     ids = {e["id"] for e in items}
     by = {e["id"]: e for e in items}
@@ -81,6 +83,17 @@ def main():
         for x in subs:
             by[x]["related"] = list(dict.fromkeys([head] + by[x]["related"] + [y for y in subs if y != x][:2]))
             by[x]["user_notes"] = list(dict.fromkeys(by[x]["user_notes"] + [f"（记在「{by[head]['name_cn']}」上的）" + n for n in notes.get(head, [])]))
+    twins = load("twins.json", {})
+    for head, mp in load("model_map.json", {}).items():
+        if head.startswith("_"): continue
+        for i in [head] + twins.get(head, []):
+            e = by.get(i)
+            if not e or (e["models"] == ["seedance"] and i != head) or e["models"] == ["code"]: continue  # 只认参考视频的多段调度、纯代码条目不加
+            for k, v in mp.items():
+                if k not in e["models"]: e["models"].append(k)
+                old = e["model_notes"].get(k)
+                if not old: e["model_notes"][k] = v
+                elif v not in old: e["model_notes"][k] = v + "；" + old
     for e in items:
         e["related"] = [r for r in e["related"] if r in ids and r != e["id"]]
     (ROOT / "library.json").write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
