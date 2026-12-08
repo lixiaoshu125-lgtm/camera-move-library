@@ -14,6 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BOARD = "http://127.0.0.1:8771/site/index.html"
+ONLINE = "https://lixiaoshu125-lgtm.github.io/camera-move-library/"  # 在线版，没开本机看板时发这个
 _lib = _models = None
 LV = {"基础": 0, "进阶": 1, "组合": 2, "转场": 3, "角度景别": 4}
 
@@ -47,7 +48,7 @@ def brief(e):
             "适配模型": e.get("models"), "示例": {"video": "有示例片", "link": "外链示例"}.get(ex.get("kind"), "只有示意动画"),
             **({"广告里出现次数": e["ad_count"]} if e.get("ad_count") is not None else {}),
             **({"有用户意见": len(e["user_notes"])} if e.get("user_notes") else {}),
-            "看板": f"{BOARD}#{e['id']}"}
+            "看板": f"{BOARD}#{e['id']}", "在线看": f"{ONLINE}#{e['id']}"}
 
 
 def search(query="", type="", level="", content="", genre="", model="", mood="", has_video=None, limit=20):
@@ -90,6 +91,7 @@ def get(id):
     by = {x["id"]: x for x in lib()}
     out["related"] = [f"{r} {by[r]['name_cn']}" for r in e.get("related") or [] if r in by]
     out["看板"] = f"{BOARD}#{e['id']}"
+    out["在线看"] = f"{ONLINE}#{e['id']}"
     out["用的规矩"] = ("1) 一个镜头只写一种主运镜，运镜单独一句，写明起止景别 / 幅度 / 速度和停在哪；"
                     "2) 先按这一刻的情绪选运镜，全片要有变化；3) 生成任何视频前先报哪几段、怎么做、多少钱，等用户明确同意；"
                     "4) 示例片只用来看镜头怎么动，不照搬画面内容。")

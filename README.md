@@ -1,6 +1,8 @@
 # 运镜库（camera-move-library）
 
-把「镜头怎么动」收全、讲清、配上示例和提示词写法：写镜头表、写 AI 视频提示词时直接查。只在本机，没有推到 GitHub，也没有在线版。
+**在线看：https://lixiaoshu125-lgtm.github.io/camera-move-library/**（公开版，推送到 main 后由 `.github/workflows/pages.yml` 自动发布，约 1 分钟生效）
+
+把「镜头怎么动」收全、讲清、配上示例和提示词写法：写镜头表、写 AI 视频提示词时直接查。主要给 AI 用：任何账号的 AI 直接抓 `https://lixiaoshu125-lgtm.github.io/camera-move-library/llms.txt` 和 `library.json` 就能用（见 [给AI用.md](给AI用.md)）；人看就开在线版。
 
 - **272 条**（2026-12-07）：风格图鉴原有的 157 条整条搬来，新补 115 条。
 - 每条有：中文名、英文名、别名、镜头怎么动、观众什么感觉、适合拍什么和什么片种、常见搭配、容易翻车的地方、怎么认、容易和什么混、中英提示词、适配的模型和各模型的专门写法、示例（示例片 / 外链 / 程序画的示意动画）、来源；用户提过意见的条目挂着原话和日期。
@@ -52,7 +54,7 @@ python -I -X utf8 C:\Users\langh\repos\camera-move-library\tools\serve.py
 
 浏览器开 `http://127.0.0.1:8771/site/index.html`。左栏按运动类型、级别、适合拍什么、片种、适配模型、情绪、有没有示例片筛；顶上搜索（按 `/` 聚焦）；点卡片看详情，← → 翻卡；右上「各模型怎么写运镜」看 16 家模型。
 
-给 AI 用，三选一（详见 [给AI用.md](给AI用.md)）：
+给 AI 用（详见 [给AI用.md](给AI用.md)）：最省事是让 AI 直接抓在线的 `llms.txt` / `library.json`；本机还可以用命令行检索，或者装成 MCP 插件（可选）：
 
 ```powershell
 claude mcp add --scope user camera-move-library -- python -I -X utf8 C:\Users\langh\repos\camera-move-library\mcp\server.py
@@ -71,7 +73,7 @@ python -I -X utf8 C:\Users\langh\repos\camera-move-library\tools\search.py 推�
 | 全部条目（合好的，AI 和看板都读它） | `library.json`（`tools/build.py` 生成，不要手改） |
 | 条目源文件（要改改这里） | `data/entries/*.json`，格式见 `data/SCHEMA.md` |
 | 各模型运镜写法 | `data/models.json` |
-| 用户意见（按卡号挂） | `data/user_notes.json`；出处全文 `research/ai-film-运镜叫法和用户意见.md` |
+| 用户意见（按卡号挂） | `data/user_notes.json`；出处全文在本机 `research/内部/ai-film-运镜叫法和用户意见.md`（内部资料，不进仓库） |
 | 同一种运镜的总条目和细分条目对照 | `data/twins.json`（互挂「相近的运镜」，用户意见从总条目带到细分条目） |
 | 模型指令 / 预设对到条目 | `data/model_map.json` |
 | 不收的卡号（重复的） | `data/skip.json` |
@@ -79,15 +81,16 @@ python -I -X utf8 C:\Users\langh\repos\camera-move-library\tools\search.py 推�
 | 命令行检索 / MCP 插件 | `tools/search.py`、`mcp/server.py` |
 | 缺示例片的清单和报价 | `缺示例清单.md`（`tools/missing_examples.py` 生成） |
 | 自做示例片（代码示意动画） | `tools/own_previews/demos.html`（每个卡号一段动画）、`tools/render_own_previews.py`（要 playwright + ffmpeg；渲染到 `site/media/`，build 自动挂上） |
-| 调研原件 | `research/`（风格图鉴 157 条原样、公司运镜库数据、模型调研两份） |
+| 调研原件 | `research/`（风格图鉴 157 条原样、模型调研两份）；`research/内部/` 是公司运镜库原始数据和用户原话全文，只在本机、不进仓库 |
+| 在线版给 AI 读的文件 | `site/llms.txt`、`site/library.json`、`site/models.json`（build 生成） |
 | 做到哪了 | `进度.md` |
 
 ## 继续加条目
 
 1. 在 `data/entries/` 里加一个 JSON 文件（或往现有文件里加），照 `data/SCHEMA.md` 写；卡号用 `cm-` 开头。可以派子代理联网整理，把 SCHEMA.md 和 `research/已有条目名单.txt` 给它查重。
 2. 没有示例片的写 `rig`（示意动画，预设见 `site/rig.js` 开头）；有示例片的放 `site/media/<卡号>.mp4` 和 `.jpg`，`example.kind` 写 `video`。
-3. `python -I -X utf8 tools/build.py`，看输出的「问题 0 条」（明细在 `data/build-problems.txt`）；刷新看板看一眼；`python -I -X utf8 tools/missing_examples.py` 更新缺示例清单；提交。
-4. 公司运镜库更新了：把新的 `data.json` 存进 `research/`，改 `tools/convert_adcam.py` 里的文件名重跑。
+3. `python -I -X utf8 tools/build.py`，看输出的「问题 0 条」（明细在 `data/build-problems.txt`）；刷新看板看一眼；`python -I -X utf8 tools/missing_examples.py` 更新缺示例清单；提交并推送（推到 main 后在线版自动更新）。
+4. 公司运镜库更新了：把新的 `data.json` 存进 `research/内部/`，改 `tools/convert_adcam.py` 里的文件名重跑。
 5. 用户对某种运镜提了意见：写进 `data/user_notes.json` 对应卡号下（带日期、原话、哪条片子；只针对一条结果的照原样记，不写成规则），重跑 build。
 6. 模型出了新版本或换了写法：改 `data/models.json`（带出处和日期）和 `data/model_map.json`。
 
@@ -95,8 +98,9 @@ python -I -X utf8 C:\Users\langh\repos\camera-move-library\tools\search.py 推�
 
 - 生成任何视频前（包括补示例片的小样）先报哪几段、怎么做、多少钱，等用户明确同意。这个库到现在没有生成过任何视频。
 - 示例片是三维预演片或借用的同类示例，只看镜头怎么动，不是成片样子。
-- 公司运镜库是内部资料，Seedance 运镜库 MIT、HyperFrames Apache-2.0；要公开发布前先把公司内部那 19 条和广告片段出处的处理方式问清。
+- 仓库和在线版是公开的（用户 2026-12-08 定：主要给 AI 用，为方便看做成 GitHub Pages，是不是插件不重要）。公司运镜库那 19 条的词条、提示词和广告片段的出处链接在里面（和风格图鉴公开版一样的处理）；品牌广告片段的视频不收，公司运镜库的原始数据和用户原话全文只留本机 `research/内部/`。
+- 示例片的许可：Seedance 运镜库的三维预演片 MIT（sirioberati），HyperFrames 预览 Apache-2.0（HeyGen），标「代码示意」的是我们自己做的。
 
 ## 当初的任务（2026-12-07）
 
-照「视频风格图鉴」的做法做一个独立的运镜库资源站：157 条搬来再查缺补漏；补影视标准术语、各模型官方运镜写法、公开教程里的条目；每条有中英名、别名、说明、适用、搭配和翻车点、中英提示词、适配模型、示例、来源；本地看板能按运动类型、适用内容、适配模型筛选和搜索；有给 AI 用的检索工具；没有示例视频的不自己生成，列清单报价交用户决定；不推 GitHub、不发在线版，本地做完再问。
+照「视频风格图鉴」的做法做一个独立的运镜库资源站：157 条搬来再查缺补漏；补影视标准术语、各模型官方运镜写法、公开教程里的条目；每条有中英名、别名、说明、适用、搭配和翻车点、中英提示词、适配模型、示例、来源；本地看板能按运动类型、适用内容、适配模型筛选和搜索；有给 AI 用的检索工具；没有示例视频的不自己生成，列清单报价交用户决定；本地做完再问要不要公开（2026-12-08 用户定了公开，见上面「规矩」）。

@@ -7,6 +7,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+ONLINE = "https://lixiaoshu125-lgtm.github.io/camera-move-library/"  # 在线版（GitHub Pages）
 TYPES = ["固定", "推拉", "摇（横摇、俯仰）", "横移", "跟拍", "升降", "环绕", "变焦", "滑动变焦", "旋转翻滚", "甩与急动",
          "手持与稳定器", "航拍与FPV", "穿越", "主体转动", "焦点与景深", "速度与时间", "第一人称与装机", "组合与一镜到底",
          "转场式运镜", "界面与代码运镜", "景别", "角度机位", "镜头焦段与构图"]
@@ -107,6 +108,18 @@ def main():
     (ROOT / "site" / "library.js").write_text(
         "window.LIB=" + json.dumps(items, ensure_ascii=False) + ";\nwindow.MODELS=" + json.dumps(models, ensure_ascii=False)
         + ";\nwindow.META=" + json.dumps(meta, ensure_ascii=False) + ";\n", encoding="utf-8")
+    # 在线版给 AI 读的文件：整库 JSON、模型写法 JSON、llms.txt（说明怎么读）
+    (ROOT / "site" / "library.json").write_text(json.dumps(items, ensure_ascii=False), encoding="utf-8")
+    (ROOT / "site" / "models.json").write_text(json.dumps(models, ensure_ascii=False), encoding="utf-8")
+    (ROOT / "site" / ".nojekyll").write_text("", encoding="utf-8")
+    guide = (ROOT / "给AI用.md").read_text(encoding="utf-8")
+    index = "\n".join(f"- {e['id']}｜{e['name_cn']}｜{e['name_en']}｜{e['type']}｜{e['summary']}" for e in items)
+    (ROOT / "site" / "llms.txt").write_text(
+        f"# 运镜库（camera-move-library）\n\n{len(items)} 种运镜（镜头怎么动）：每条有中英名、别名、怎么动、观众感觉、适用内容和片种、搭配、容易翻车的地方、"
+        f"中英提示词、适配的视频模型和各模型的专门写法、示例、来源。给写镜头表和写 AI 视频提示词用。更新于 {meta['built']}。\n\n"
+        f"## 怎么读（AI 直接抓下面的地址）\n- 全部条目（JSON 数组，约 1 MB）：{ONLINE}library.json\n- 各视频模型官方怎么控制运镜（JSON）：{ONLINE}models.json\n"
+        f"- 某一条的网页：{ONLINE}#卡号\n- 示例片：{ONLINE} 加条目里 example.video 的路径\n- 字段说明：https://github.com/lixiaoshu125-lgtm/camera-move-library/blob/main/data/SCHEMA.md\n\n"
+        f"## 用法\n\n{guide}\n\n## 条目索引（卡号｜中文名｜英文名｜类型｜怎么动）\n\n{index}\n", encoding="utf-8")
     print(f"共 {len(items)} 条")
     print("按来源：", dict(Counter(e["origin"] for e in items)))
     print("按类型：", dict(Counter(e["type"] for e in items).most_common()))

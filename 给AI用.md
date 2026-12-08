@@ -1,10 +1,11 @@
 # 给 AI 用：运镜库
 
-写给 Claude（或别的 AI 助手）。本机仓库 `C:\Users\langh\repos\camera-move-library`。有三种读法，哪种能用就用哪种，结果一样：
+写给 Claude（或别的 AI 助手）。在线版 https://lixiaoshu125-lgtm.github.io/camera-move-library/ ，仓库 https://github.com/lixiaoshu125-lgtm/camera-move-library （本机 `C:\Users\langh\repos\camera-move-library`）。下面几种读法结果一样，哪种能用就用哪种：
 
-1. **MCP 插件** `camera-move-library`（工具：`search_moves`、`get_move`、`list_facets`、`model_camera_guide`）。
-2. **命令行**：`python -I -X utf8 C:\Users\langh\repos\camera-move-library\tools\search.py 关键词 [--type 环绕] [--model kling] [--content 产品特写] [--genre 发布片]`；`--get 卡号` 取全文；`--facets` 看分类；`--model-info hailuo` 看某个模型官方怎么控运镜。
-3. **直接读文件**：`library.json`（全部条目）、`data/models.json`（各模型运镜写法）。字段含义见 `data/SCHEMA.md`。
+1. **直接抓在线文件**（任何能联网的 AI、任何账号都行）：`https://lixiaoshu125-lgtm.github.io/camera-move-library/llms.txt`（说明 + 全部条目的索引）、`https://lixiaoshu125-lgtm.github.io/camera-move-library/library.json`（全部条目）、`https://lixiaoshu125-lgtm.github.io/camera-move-library/models.json`（各模型运镜写法）。
+2. **本机有仓库时读文件**：`library.json`、`data/models.json`；字段含义见 `data/SCHEMA.md`。
+3. **命令行**：`python -I -X utf8 tools/search.py 关键词 [--type 环绕] [--model kling] [--content 产品特写] [--genre 发布片]`；`--get 卡号` 取全文；`--facets` 看分类；`--model-info hailuo` 看某个模型官方怎么控运镜。
+4. **MCP 插件**（可选，`mcp/server.py`，工具 `search_moves`、`get_move`、`list_facets`、`model_camera_guide`）：不装也不影响上面几种。
 
 ## 什么时候用
 - 写镜头表 / 镜头卡的「运镜」「机位和构图」「和上一镜的关系」栏（ai-film-shotlist 技能）。
@@ -15,7 +16,7 @@
 ## 怎么挑
 1. 先定这一刻要什么情绪（稳定克制 / 高级舒缓 / 沉浸代入 / 紧张冲击 / 真实随性 / 炫技眩晕），再按内容（产品特写、口播真人…）和片种搜：`search_moves(mood=…, content=…, genre=…)`。不给关键词时，基础的、广告里最常用的排前面。
 2. 一条片子的运镜要有变化：不是每条都固定，也不是同一种用到底；固定镜头也要写明是有意固定。希区柯克变焦这类抓眼的只放在「意识到了什么」的那一下。
-3. 给用户挑时发看板链接（`http://127.0.0.1:8771/site/index.html#卡号`，先 `python -I -X utf8 tools/serve.py` 开看板），让用户看示例片，不要只给文字描述。
+3. 给用户挑时发在线链接（`https://lixiaoshu125-lgtm.github.io/camera-move-library/#卡号`；本机看板是 `http://127.0.0.1:8771/site/index.html#卡号`，要先 `python -I -X utf8 tools/serve.py`），让用户看示例片，不要只给文字描述。
 
 ## 怎么写进提示词
 - 取 `get_move(id)` 的 `prompt_cn` / `prompt_en`，把【主体】/ [subject] 换成画面主体；有 `prompt_line`（套用句）的更短，可直接拼。

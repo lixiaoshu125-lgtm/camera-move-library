@@ -1,10 +1,10 @@
 """把公司广告运镜库（data.json，19 种）和风格图鉴里 HyperFrames 那 1 条运镜转成本库格式 → data/entries/adcam.json
-用法：python -I -X utf8 tools/convert_adcam.py   （公司站更新后：先把新的 data.json 存到 research/，改下面 SRC 再跑）
+用法：python -I -X utf8 tools/convert_adcam.py   （公司站更新后：先把新的 data.json 存到 research/内部/，改下面 SRC 再跑）
 手写的补充（类型、适用内容、片种、翻车点、示意动画）在 EXTRA 里。"""
 import json
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
-SRC = ROOT / "research" / "vivago-data-2026-12-07.json"
+SRC = ROOT / "research" / "内部" / "vivago-data-2026-12-07.json"  # 公司内部原始数据只留本机，不进仓库；没有就从公司运镜库 /data.json 再取一份
 ATLAS = ROOT / "research" / "atlas-157-原样.json"
 URL = "https://vivago-camera-moves.vercel.app/"
 ALL = ["seedance", "kling", "veo", "runway", "hailuo", "wan", "sora", "luma", "higgsfield"]
