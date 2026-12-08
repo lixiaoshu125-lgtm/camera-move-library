@@ -21,7 +21,7 @@
 | 组合运镜、影视标准术语查漏 | — | 推升、拉升、摇推、环绕加推、对冲运动、跟车臂、索道、机械臂、主观镜头变体等约 30 条 |
 | 模型写法 | 没有 | 16 家，带出处和日期 |
 | 用户意见 | 散在 ai-film 技能里 | 按运镜挂到条目上（推镜头、希区柯克变焦、手持、甩镜、固定、跟拍等 11 类，连带细分条目共 42 张卡上能看到） |
-| 示意 | 只有示例片 | 没示例片的 115 条有程序画的线框示意动画（机位怎么走 + 俯视路线） |
+| 示意 | 只有示例片 | 界面 / 代码 / 口播后期等 19 条有我们用代码做的示例片（2026-12-08，不花钱，`tools/render_own_previews.py`）；还没示例片的 96 条有程序画的线框示意动画（机位怎么走 + 俯视路线） |
 
 和公司广告运镜库（https://vivago-camera-moves.vercel.app/ ，2026-12-07 取数据核对）对过：它的 19 种运镜、78 个广告片段出处、46 个 Higgsfield 预设对照都在库里（19 种是 `adcam-*`，片段出处在详情页，预设在「各模型写法」里）；它有、我们没收的只有品牌广告片段的视频本身（版权归各品牌，只记了出处链接）和「怎么自动识别运镜」那一页。我们有、它没有的是其余 253 条。
 
@@ -78,6 +78,7 @@ python -I -X utf8 C:\Users\langh\repos\camera-move-library\tools\search.py 推�
 | 看板 | `site/index.html`、`site/rig.js`（示意动画）、`site/media/`（示例片，约 7 MB） |
 | 命令行检索 / MCP 插件 | `tools/search.py`、`mcp/server.py` |
 | 缺示例片的清单和报价 | `缺示例清单.md`（`tools/missing_examples.py` 生成） |
+| 自做示例片（代码示意动画） | `tools/own_previews/demos.html`（每个卡号一段动画）、`tools/render_own_previews.py`（要 playwright + ffmpeg；渲染到 `site/media/`，build 自动挂上） |
 | 调研原件 | `research/`（风格图鉴 157 条原样、公司运镜库数据、模型调研两份） |
 | 做到哪了 | `进度.md` |
 

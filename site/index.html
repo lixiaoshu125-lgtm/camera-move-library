@@ -130,7 +130,7 @@ function renderSide() {
 }
 function preview(e, big) {
   const ex = e.example || {};
-  if (ex.kind === 'video') return `<div class="pv"><video muted loop playsinline preload="none" poster="${esc(ex.poster)}" data-src="${esc(ex.video)}" ${big ? 'controls' : ''}></video><span class="badge">${e.origin === 'adcam' && !/示意/.test(ex.note || '') ? '借用同类示例' : '示例片'}</span></div>`;
+  if (ex.kind === 'video') return `<div class="pv"><video muted loop playsinline preload="none" poster="${esc(ex.poster)}" data-src="${esc(ex.video)}" ${big ? 'controls' : ''}></video><span class="badge">${ex.badge || (e.origin === 'adcam' && !/示意/.test(ex.note || '') ? '借用同类示例' : '示例片')}</span></div>`;
   return `<div class="pv"><canvas width="${big ? 640 : 400}" height="${big ? 360 : 225}" data-rig="${esc(e.id)}"></canvas><span class="badge d">示意动画</span></div>`;
 }
 function card(e) {

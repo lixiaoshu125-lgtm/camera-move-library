@@ -61,6 +61,11 @@ def main():
                     problems.append(f"{i}: models 里有不认识的键 {bad}（已去掉）")
                     e["models"] = [x for x in e["models"] if x in mkeys]
             ex = e.get("example") or {}
+            # 自做示例：tools/render_own_previews.py 渲染过的卡号，site/media/ 里有同名片子，就当示例片挂上
+            if ex.get("kind") != "video" and (ROOT / "site" / "media" / f"{i}.mp4").is_file():
+                ex = e["example"] = {"kind": "video", "video": f"media/{i}.mp4", "poster": f"media/{i}.jpg", "badge": "代码示意",
+                                     "note": "我们用代码做的示意动画（虚构的人物和界面，只看画面怎么动，不是成片）。源文件 tools/own_previews/demos.html",
+                                     "url": ex.get("url", "")}
             if ex.get("kind") == "video":
                 for k in ("video", "poster"):
                     if not (ROOT / "site" / ex.get(k, "")).is_file():

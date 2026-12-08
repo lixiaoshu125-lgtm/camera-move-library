@@ -4347,8 +4347,11 @@
    "code": "用小行星（stereographic）投影的全景拼接，后期或 DJI Fly 里做；不是视频模型能直接出的"
   },
   "example": {
-   "kind": "diagram",
-   "note": "程序画的示意动画",
+   "kind": "video",
+   "video": "media/cm-dji-asteroid.mp4",
+   "poster": "media/cm-dji-asteroid.jpg",
+   "badge": "代码示意",
+   "note": "我们用代码做的示意动画（虚构的人物和界面，只看画面怎么动，不是成片）。源文件 tools/own_previews/demos.html",
    "url": ""
   },
   "rig": {
@@ -5591,8 +5594,11 @@
    "code": "CSS transform: scale + translate，或 After Effects / 剪映 关键帧缩放"
   },
   "example": {
-   "kind": "diagram",
-   "note": "程序画的示意动画",
+   "kind": "video",
+   "video": "media/cm-ken-burns.mp4",
+   "poster": "media/cm-ken-burns.jpg",
+   "badge": "代码示意",
+   "note": "我们用代码做的示意动画（虚构的人物和界面，只看画面怎么动，不是成片）。源文件 tools/own_previews/demos.html",
    "url": ""
   },
   "rig": {
@@ -5660,8 +5666,11 @@
    "code": "深度图分层 + 三维相机；AE、Blender 或 AI 深度生成工具"
   },
   "example": {
-   "kind": "diagram",
-   "note": "程序画的示意动画",
+   "kind": "video",
+   "video": "media/cm-parallax-25d.mp4",
+   "poster": "media/cm-parallax-25d.jpg",
+   "badge": "代码示意",
+   "note": "我们用代码做的示意动画（虚构的人物和界面，只看画面怎么动，不是成片）。源文件 tools/own_previews/demos.html",
    "url": ""
   },
   "rig": {
@@ -5727,8 +5736,11 @@
    "code": "CSS 3D transform 或 After Effects 3D 图层"
   },
   "example": {
-   "kind": "diagram",
-   "note": "程序画的示意动画",
+   "kind": "video",
+   "video": "media/cm-iso-tilt.mp4",
+   "poster": "media/cm-iso-tilt.jpg",
+   "badge": "代码示意",
+   "note": "我们用代码做的示意动画（虚构的人物和界面，只看画面怎么动，不是成片）。源文件 tools/own_previews/demos.html",
    "url": ""
   },
   "rig": {
@@ -5820,8 +5832,11 @@
    "code": "Screen Studio / Camtasia 的 auto-zoom，或自己写 spring 平滑"
   },
   "example": {
-   "kind": "diagram",
-   "note": "程序画的示意动画",
+   "kind": "video",
+   "video": "media/cm-cursor-follow-pan.mp4",
+   "poster": "media/cm-cursor-follow-pan.jpg",
+   "badge": "代码示意",
+   "note": "我们用代码做的示意动画（虚构的人物和界面，只看画面怎么动，不是成片）。源文件 tools/own_previews/demos.html",
    "url": ""
   },
   "rig": {
@@ -5886,8 +5901,11 @@
    "code": "CSS translateY 关键帧，或 AE 位置关键帧"
   },
   "example": {
-   "kind": "diagram",
-   "note": "程序画的示意动画",
+   "kind": "video",
+   "video": "media/cm-scroll-through.mp4",
+   "poster": "media/cm-scroll-through.jpg",
+   "badge": "代码示意",
+   "note": "我们用代码做的示意动画（虚构的人物和界面，只看画面怎么动，不是成片）。源文件 tools/own_previews/demos.html",
    "url": ""
   },
   "rig": {
@@ -5953,8 +5971,11 @@
    "code": "CSS scale 动画 + 布局网格；AE 的空对象摄像机"
   },
   "example": {
-   "kind": "diagram",
-   "note": "程序画的示意动画",
+   "kind": "video",
+   "video": "media/cm-zoom-out-grid.mp4",
+   "poster": "media/cm-zoom-out-grid.jpg",
+   "badge": "代码示意",
+   "note": "我们用代码做的示意动画（虚构的人物和界面，只看画面怎么动，不是成片）。源文件 tools/own_previews/demos.html",
    "url": ""
   },
   "rig": {
@@ -6022,8 +6043,11 @@
    "code": "每层图片缩放 + 遮罩，AE 或 CSS"
   },
   "example": {
-   "kind": "diagram",
-   "note": "程序画的示意动画",
+   "kind": "video",
+   "video": "media/cm-infinite-zoom.mp4",
+   "poster": "media/cm-infinite-zoom.jpg",
+   "badge": "代码示意",
+   "note": "我们用代码做的示意动画（虚构的人物和界面，只看画面怎么动，不是成片）。源文件 tools/own_previews/demos.html",
    "url": ""
   },
   "rig": {
@@ -6089,8 +6113,11 @@
    "code": "Three.js / Spline / Blender，屏幕贴视频纹理"
   },
   "example": {
-   "kind": "diagram",
-   "note": "程序画的示意动画",
+   "kind": "video",
+   "video": "media/cm-mockup-orbit.mp4",
+   "poster": "media/cm-mockup-orbit.jpg",
+   "badge": "代码示意",
+   "note": "我们用代码做的示意动画（虚构的人物和界面，只看画面怎么动，不是成片）。源文件 tools/own_previews/demos.html",
    "url": ""
   },
   "rig": {
@@ -6158,8 +6185,11 @@
    "code": "CSS 3D flip，或 AE 摄像机推入 + 遮罩对齐"
   },
   "example": {
-   "kind": "diagram",
-   "note": "程序画的示意动画",
+   "kind": "video",
+   "video": "media/cm-card-flip-enter.mp4",
+   "poster": "media/cm-card-flip-enter.jpg",
+   "badge": "代码示意",
+   "note": "我们用代码做的示意动画（虚构的人物和界面，只看画面怎么动，不是成片）。源文件 tools/own_previews/demos.html",
    "url": ""
   },
   "rig": {
@@ -6224,8 +6254,11 @@
    "code": "CSS transform 关键帧，或 Figma 原型的 smart animate"
   },
   "example": {
-   "kind": "diagram",
-   "note": "程序画的示意动画",
+   "kind": "video",
+   "video": "media/cm-canvas-pan.mp4",
+   "poster": "media/cm-canvas-pan.jpg",
+   "badge": "代码示意",
+   "note": "我们用代码做的示意动画（虚构的人物和界面，只看画面怎么动，不是成片）。源文件 tools/own_previews/demos.html",
    "url": ""
   },
   "rig": {
@@ -6329,8 +6362,11 @@
    "code": "Three.js / AE 3D 图层 + 相机"
   },
   "example": {
-   "kind": "diagram",
-   "note": "程序画的示意动画",
+   "kind": "video",
+   "video": "media/cm-text-fly-through.mp4",
+   "poster": "media/cm-text-fly-through.jpg",
+   "badge": "代码示意",
+   "note": "我们用代码做的示意动画（虚构的人物和界面，只看画面怎么动，不是成片）。源文件 tools/own_previews/demos.html",
    "url": ""
   },
   "rig": {
@@ -6397,8 +6433,11 @@
    "code": "AE Track + Stabilize，反向动画；Mocha"
   },
   "example": {
-   "kind": "diagram",
-   "note": "程序画的示意动画",
+   "kind": "video",
+   "video": "media/cm-locked-on.mp4",
+   "poster": "media/cm-locked-on.jpg",
+   "badge": "代码示意",
+   "note": "我们用代码做的示意动画（虚构的人物和界面，只看画面怎么动，不是成片）。源文件 tools/own_previews/demos.html",
    "url": ""
   },
   "rig": {
@@ -6464,8 +6503,11 @@
    "code": "剪映 / Premiere 关键帧缩放；每个片段设不同缩放"
   },
   "example": {
-   "kind": "diagram",
-   "note": "程序画的示意动画",
+   "kind": "video",
+   "video": "media/cm-jump-cut-punch.mp4",
+   "poster": "media/cm-jump-cut-punch.jpg",
+   "badge": "代码示意",
+   "note": "我们用代码做的示意动画（虚构的人物和界面，只看画面怎么动，不是成片）。源文件 tools/own_previews/demos.html",
    "url": ""
   },
   "rig": {
@@ -6530,8 +6572,11 @@
    "code": "剪映 / Premiere 关键帧缩放，线性"
   },
   "example": {
-   "kind": "diagram",
-   "note": "程序画的示意动画",
+   "kind": "video",
+   "video": "media/cm-slow-digital-push.mp4",
+   "poster": "media/cm-slow-digital-push.jpg",
+   "badge": "代码示意",
+   "note": "我们用代码做的示意动画（虚构的人物和界面，只看画面怎么动，不是成片）。源文件 tools/own_previews/demos.html",
    "url": ""
   },
   "rig": {
@@ -6596,8 +6641,11 @@
    "code": "关键帧缩放，曲线 ease-out；配音效"
   },
   "example": {
-   "kind": "diagram",
-   "note": "程序画的示意动画",
+   "kind": "video",
+   "video": "media/cm-keyword-snap-zoom.mp4",
+   "poster": "media/cm-keyword-snap-zoom.jpg",
+   "badge": "代码示意",
+   "note": "我们用代码做的示意动画（虚构的人物和界面，只看画面怎么动，不是成片）。源文件 tools/own_previews/demos.html",
    "url": ""
   },
   "rig": {
@@ -6783,8 +6831,11 @@
    "code": "剪映画中画关键帧；CSS transform + clip"
   },
   "example": {
-   "kind": "diagram",
-   "note": "程序画的示意动画",
+   "kind": "video",
+   "video": "media/cm-pip-zoom-switch.mp4",
+   "poster": "media/cm-pip-zoom-switch.jpg",
+   "badge": "代码示意",
+   "note": "我们用代码做的示意动画（虚构的人物和界面，只看画面怎么动，不是成片）。源文件 tools/own_previews/demos.html",
    "url": ""
   },
   "rig": {
@@ -6851,8 +6902,11 @@
    "code": "剪映 / Premiere 位置 + 蒙版关键帧；CSS translate"
   },
   "example": {
-   "kind": "diagram",
-   "note": "程序画的示意动画",
+   "kind": "video",
+   "video": "media/cm-split-slide-in.mp4",
+   "poster": "media/cm-split-slide-in.jpg",
+   "badge": "代码示意",
+   "note": "我们用代码做的示意动画（虚构的人物和界面，只看画面怎么动，不是成片）。源文件 tools/own_previews/demos.html",
    "url": ""
   },
   "rig": {
@@ -8393,8 +8447,11 @@
    "code": "取一帧延长；可加轻微放大、白闪或黑白滤镜"
   },
   "example": {
-   "kind": "diagram",
-   "note": "程序画的示意动画",
+   "kind": "video",
+   "video": "media/cm-freeze-frame.mp4",
+   "poster": "media/cm-freeze-frame.jpg",
+   "badge": "代码示意",
+   "note": "我们用代码做的示意动画（虚构的人物和界面，只看画面怎么动，不是成片）。源文件 tools/own_previews/demos.html",
    "url": ""
   },
   "rig": {
