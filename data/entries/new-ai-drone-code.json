@@ -1,0 +1,4575 @@
+[
+ {
+  "id": "cm-hf-super-dolly-in",
+  "name_cn": "超级推近",
+  "name_en": "Super Dolly In",
+  "aliases": [
+   "Super Dolly In",
+   "长推",
+   "大推进",
+   "一推到底",
+   "远景推到特写"
+  ],
+  "type": "推拉",
+  "level": "进阶",
+  "summary": "摄影机整个往前冲，起点是远景，一口气推到主体的近景或特写，比普通推镜头距离长、速度快。",
+  "feel": "被一股力量拽到主体面前：冲击、聚焦、‘就是它’。",
+  "content": [
+   "产品特写",
+   "人物/时尚",
+   "汽车交通"
+  ],
+  "genres": [
+   "产品广告",
+   "发布片",
+   "品牌片"
+  ],
+  "mood": [
+   "紧张冲击",
+   "沉浸代入"
+  ],
+  "pairs": "推到位后接产品 logo 或定帧；前面放一个远景交代环境，节奏更足。",
+  "pitfalls": "普通 dolly in 在模型里只推一小段；要写明‘从远景开始、推到特写、中间不停’。推得太快主体容易变形，结尾要写‘停住’。",
+  "spot": "起点能看见整个环境，终点占满画面，中间持续加速或匀速不停顿。",
+  "confuse": "Dolly In（慢、短）；急推变焦（画面等比放大，没有视差）。",
+  "prompt_cn": "镜头从远景快速、不停顿地向【主体】冲过去，最后停在近景特写，沿途背景快速掠过并有透视变化。",
+  "prompt_en": "Fast, long dolly in from a wide establishing shot all the way to a tight close-up of [subject], the camera physically travelling forward with strong parallax, then hold.",
+  "numbers": "远景到近景，2–4 秒，终点停住 0.5 秒。",
+  "models": [
+   "higgsfield",
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora"
+  ],
+  "model_notes": {
+   "higgsfield": "预设名 Super Dolly In"
+  },
+  "example": {
+   "kind": "link",
+   "note": "Higgsfield 官网预设列表（Super Dolly In）",
+   "url": "https://higgsfield.ai/camera-controls"
+  },
+  "rig": {
+   "preset": "dolly",
+   "from": 12,
+   "to": 2.2,
+   "dur": 3,
+   "ease": "in"
+  },
+  "sources": [
+   {
+    "name": "Higgsfield Camera Controls 官方预设列表",
+    "url": "https://higgsfield.ai/camera-controls",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "公司广告运镜库 · Higgsfield 预设对照",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-cam03-pushin",
+   "seedcam-cam38-pushtocloseup",
+   "adcam-crash-zoom"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-hf-super-dolly-out",
+  "name_cn": "超级拉远",
+  "name_en": "Super Dolly Out",
+  "aliases": [
+   "Super Dolly Out",
+   "长拉",
+   "大拉远",
+   "特写拉到远景"
+  ],
+  "type": "推拉",
+  "level": "进阶",
+  "summary": "摄影机从主体特写一路快速后退，退到能看见整个环境的远景。",
+  "feel": "先看到一个细节，突然发现它在一个更大的世界里：揭示感、渺小感。",
+  "content": [
+   "产品特写",
+   "风景城市",
+   "建筑空间"
+  ],
+  "genres": [
+   "发布片",
+   "品牌片",
+   "产品广告"
+  ],
+  "mood": [
+   "高级舒缓",
+   "紧张冲击"
+  ],
+  "pairs": "开头特写要有悬念（一个眼睛、一个按钮），拉出后落在场景全貌上。",
+  "pitfalls": "模型常把拉远写成慢慢退一点；要写‘从特写开始、退到远景’。后退时背景是模型凭空生成的，容易穿帮。",
+  "spot": "起点是占满画面的细节，终点能看到全貌。",
+  "confuse": "Dolly Out（短）；变焦拉出（没有视差）。",
+  "prompt_cn": "镜头从【主体】的特写开始快速向后拉远，一直拉到远景，逐步显露周围完整环境，最后停住。",
+  "prompt_en": "Fast, long dolly out starting from an extreme close-up of [subject], pulling back to a wide shot that reveals the whole surroundings, then hold.",
+  "numbers": "特写到远景，2–4 秒。",
+  "models": [
+   "higgsfield",
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora"
+  ],
+  "model_notes": {
+   "higgsfield": "预设名 Super Dolly Out"
+  },
+  "example": {
+   "kind": "link",
+   "note": "Higgsfield 官网预设列表（Super Dolly Out）",
+   "url": "https://higgsfield.ai/camera-controls"
+  },
+  "rig": {
+   "preset": "dolly",
+   "from": 2.2,
+   "to": 12,
+   "dur": 3,
+   "ease": "out"
+  },
+  "sources": [
+   {
+    "name": "Higgsfield Camera Controls 官方预设列表",
+    "url": "https://higgsfield.ai/camera-controls",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "公司广告运镜库 · Higgsfield 预设对照",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-cam04-pulloutreveal",
+   "adcam-pull-out"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-hf-double-dolly",
+  "name_cn": "两段式推进",
+  "name_en": "Double Dolly",
+  "aliases": [
+   "Double Dolly",
+   "二段推",
+   "推-停-再推",
+   "分两步推近"
+  ],
+  "type": "推拉",
+  "level": "进阶",
+  "summary": "先推一段，停一下，再往前推第二段，比一次推到底多一个节拍。",
+  "feel": "像目光先扫到、停一下、再凑近：有铺垫、有重音。",
+  "content": [
+   "人物/时尚",
+   "产品特写"
+  ],
+  "genres": [
+   "产品广告",
+   "品牌片",
+   "剧情短片"
+  ],
+  "mood": [
+   "沉浸代入",
+   "紧张冲击"
+  ],
+  "pairs": "停的那一拍配音效或台词，第二推落在最关键的细节上。",
+  "pitfalls": "模型容易把两段推成一段匀速推；要写‘中间停约一秒’。时长太短就没有停顿。",
+  "spot": "运动中间有明显停住的一拍。",
+  "confuse": "Dolly In（一次到位）；Super Dolly In（不停）。",
+  "prompt_cn": "镜头先向【主体】推进一小段，停住约一秒，再次向前推到近景，两次推进之间画面静止。",
+  "prompt_en": "Two-stage dolly in on [subject]: a first push forward, a one-second hold, then a second push to a close-up.",
+  "numbers": "5–6 秒，两段各约 2 秒，中间停 1 秒。",
+  "models": [
+   "higgsfield",
+   "seedance",
+   "kling",
+   "veo"
+  ],
+  "model_notes": {
+   "higgsfield": "预设名 Double Dolly"
+  },
+  "example": {
+   "kind": "link",
+   "note": "Higgsfield 官网预设列表（Double Dolly）",
+   "url": "https://higgsfield.ai/camera-controls"
+  },
+  "rig": {
+   "keys": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.5,
+      8
+     ],
+     "look": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    {
+     "t": 0.4,
+     "pos": [
+      0,
+      1.5,
+      5.5
+     ],
+     "look": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    {
+     "t": 0.6,
+     "pos": [
+      0,
+      1.5,
+      5.5
+     ],
+     "look": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "pos": [
+      0,
+      1.5,
+      2.8
+     ],
+     "look": [
+      0,
+      1.2,
+      0
+     ]
+    }
+   ],
+   "ease": "linear",
+   "dur": 5
+  },
+  "sources": [
+   {
+    "name": "Higgsfield Camera Controls 官方预设列表",
+    "url": "https://higgsfield.ai/camera-controls",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "公司广告运镜库 · Higgsfield 预设对照",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-cam03-pushin",
+   "cm-hf-super-dolly-in"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-hf-yoyo-zoom",
+  "name_cn": "悠悠球变焦",
+  "name_en": "YoYo Zoom",
+  "aliases": [
+   "YoYo Zoom",
+   "Yo-yo zoom",
+   "推进再弹回",
+   "快速推出再拉回"
+  ],
+  "type": "变焦",
+  "level": "进阶",
+  "summary": "画面快速放大到主体，立刻又退回原来的景别，像悠悠球一收一放。",
+  "feel": "一惊一乍、搞怪、‘咦？’的反应。",
+  "content": [
+   "人物/时尚",
+   "动画",
+   "口播真人"
+  ],
+  "genres": [
+   "科普短视频",
+   "剧情短片",
+   "品牌片"
+  ],
+  "mood": [
+   "炫技眩晕",
+   "紧张冲击"
+  ],
+  "pairs": "配一个‘叮’或‘咚’的音效；喜剧反应镜头里，主体表情要同步变。",
+  "pitfalls": "模型常只做推进不回弹；写清‘立刻退回原景别’。反复多次会变成抖动。",
+  "spot": "放大、缩小两个动作连在一起，总共不到两秒。",
+  "confuse": "Crash Zoom（只推不回）；Dolly Zoom（背景透视变）。",
+  "prompt_cn": "镜头快速变焦推近【主体】，到特写后立刻快速拉回原来的中景，一来一回约一秒半。",
+  "prompt_en": "A quick zoom in on [subject] and immediately back out to the original medium framing, like a yo-yo, about one and a half seconds in total.",
+  "numbers": "往返共 1–2 秒。",
+  "models": [
+   "higgsfield",
+   "seedance",
+   "kling"
+  ],
+  "model_notes": {
+   "higgsfield": "预设名 YoYo Zoom"
+  },
+  "example": {
+   "kind": "link",
+   "note": "Higgsfield 官网预设列表（YoYo Zoom）",
+   "url": "https://higgsfield.ai/camera-controls"
+  },
+  "rig": {
+   "keys": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.5,
+      6
+     ],
+     "look": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 45
+    },
+    {
+     "t": 0.4,
+     "pos": [
+      0,
+      1.5,
+      6
+     ],
+     "look": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 16
+    },
+    {
+     "t": 0.55,
+     "pos": [
+      0,
+      1.5,
+      6
+     ],
+     "look": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 16
+    },
+    {
+     "t": 1,
+     "pos": [
+      0,
+      1.5,
+      6
+     ],
+     "look": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 45
+    }
+   ],
+   "dur": 3,
+   "ease": "linear"
+  },
+  "sources": [
+   {
+    "name": "Higgsfield Camera Controls 官方预设列表",
+    "url": "https://higgsfield.ai/camera-controls",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "公司广告运镜库 · Higgsfield 预设对照",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "adcam-crash-zoom",
+   "adcam-zoom",
+   "seedcam-obj10-crashzoom"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-hf-crane-over-head",
+  "name_cn": "越过头顶的摇臂",
+  "name_en": "Crane Over The Head",
+  "aliases": [
+   "Crane Over The Head",
+   "过头摇臂",
+   "升起越过头顶",
+   "从背后升过头顶看前方"
+  ],
+  "type": "升降",
+  "level": "进阶",
+  "summary": "摄影机从人物身后升起，越过他的头顶往前，最后看到他正在看的东西。",
+  "feel": "跟着他的视线‘飞’出去：揭晓、壮观。",
+  "content": [
+   "人物/时尚",
+   "风景城市",
+   "奇幻科幻"
+  ],
+  "genres": [
+   "品牌片",
+   "发布片",
+   "剧情短片"
+  ],
+  "mood": [
+   "高级舒缓",
+   "沉浸代入"
+  ],
+  "pairs": "先给背影，再给他看到的景象；适合城市、舞台、发布会场馆揭晓。",
+  "pitfalls": "模型容易把人物弄丢或头发变形；写‘人物留在画面下方’。",
+  "spot": "人物的头从画面中间滑到画面下方，前方景象出现。",
+  "confuse": "Crane Up（不越过头）；过肩推进。",
+  "prompt_cn": "镜头从【主体】背后升起，越过其头顶向前延伸，揭示他面前的壮观景象，人物始终留在画面下方。",
+  "prompt_en": "Crane shot rising from behind [subject], moving up and over their head to reveal the vista they are looking at; the subject stays at the bottom of the frame.",
+  "numbers": "4–6 秒，升高 2–3 米。",
+  "models": [
+   "higgsfield",
+   "seedance",
+   "kling",
+   "veo"
+  ],
+  "model_notes": {
+   "higgsfield": "预设名 Crane Over The Head"
+  },
+  "example": {
+   "kind": "link",
+   "note": "Higgsfield 官网预设列表（Crane Over The Head）",
+   "url": "https://higgsfield.ai/camera-controls"
+  },
+  "rig": {
+   "keys": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.6,
+      -3
+     ],
+     "look": [
+      0,
+      1.6,
+      3
+     ]
+    },
+    {
+     "t": 1,
+     "pos": [
+      0,
+      3.8,
+      -0.5
+     ],
+     "look": [
+      0,
+      0.5,
+      4
+     ]
+    }
+   ],
+   "ease": "inout",
+   "dur": 4
+  },
+  "sources": [
+   {
+    "name": "Higgsfield Camera Controls 官方预设列表",
+    "url": "https://higgsfield.ai/camera-controls",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "公司广告运镜库 · Higgsfield 预设对照",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-cam07-craneup",
+   "seedcam-cam31-overheadrise"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-hf-lazy-susan",
+  "name_cn": "懒人转盘（主体自转）",
+  "name_en": "Lazy Susan / 3D Rotation",
+  "aliases": [
+   "Lazy Susan",
+   "3D Rotation",
+   "主体自转",
+   "转盘展示"
+  ],
+  "type": "主体转动",
+  "level": "基础",
+  "summary": "机位不动，主体自己慢慢转一圈，像放在转盘上展示。",
+  "feel": "展示感：看得全、看得久，像橱窗里的东西。",
+  "content": [
+   "产品特写",
+   "人物/时尚",
+   "美食饮品"
+  ],
+  "genres": [
+   "产品广告",
+   "发布片",
+   "品牌片"
+  ],
+  "mood": [
+   "高级舒缓",
+   "稳定克制"
+  ],
+  "pairs": "背景用纯色或渐变；转完一圈停在正面，接 logo。",
+  "pitfalls": "模型会让背景一起转或让主体变形；要写‘背景不动、主体匀速转’。侧面和背面常是模型脑补的，细节不可靠。",
+  "spot": "背景纹丝不动，只有主体在转。",
+  "confuse": "产品转台（库里已有）；环绕（机位在转）。",
+  "prompt_cn": "镜头固定不动，【主体】在原地像放在转盘上一样匀速缓慢自转一圈，背景保持不动，光线均匀。",
+  "prompt_en": "Locked-off camera; [subject] rotates slowly and evenly in place like on a turntable, one full turn, the background stays still, soft even lighting.",
+  "numbers": "一圈 4–8 秒，匀速。",
+  "models": [
+   "higgsfield",
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora"
+  ],
+  "model_notes": {
+   "higgsfield": "预设名 Lazy Susan / 3D Rotation"
+  },
+  "example": {
+   "kind": "link",
+   "note": "Higgsfield 官网预设列表（Lazy Susan）",
+   "url": "https://higgsfield.ai/camera-controls"
+  },
+  "rig": {
+   "preset": "turntable",
+   "dist": 4.5,
+   "dur": 5,
+   "ease": "linear"
+  },
+  "sources": [
+   {
+    "name": "Higgsfield Camera Controls 官方预设列表",
+    "url": "https://higgsfield.ai/camera-controls",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "公司广告运镜库 · Higgsfield 预设对照",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "adcam-turntable",
+   "seedcam-obj16-productspin"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-hf-wiggle",
+  "name_cn": "轻晃",
+  "name_en": "Wiggle",
+  "aliases": [
+   "Wiggle",
+   "小幅摇晃",
+   "俏皮晃动",
+   "轻微抖动"
+  ],
+  "type": "手持与稳定器",
+  "level": "基础",
+  "summary": "摄影机围着主体做很小的、俏皮的左右晃动，不是手持那种杂乱抖，更有节奏。",
+  "feel": "活泼、轻松、有点调皮。",
+  "content": [
+   "人物/时尚",
+   "动画",
+   "美食饮品"
+  ],
+  "genres": [
+   "科普短视频",
+   "品牌片",
+   "MV与时尚片"
+  ],
+  "mood": [
+   "真实随性",
+   "炫技眩晕"
+  ],
+  "pairs": "配轻快节拍；适合表情包式反应镜头。",
+  "pitfalls": "幅度写太大变成晕车；要写‘小幅、有节奏’。",
+  "spot": "画面规律地左右小摆，主体基本不出框。",
+  "confuse": "手持（杂乱随机）；鼓点抖动。",
+  "prompt_cn": "镜头围绕【主体】做小幅、有节奏的左右晃动，像随音乐轻轻摇摆，主体始终在画面中央。",
+  "prompt_en": "Small, playful rhythmic wiggle of the camera around [subject], gentle left-right sway, subject stays centered.",
+  "numbers": "幅度 2–5 度，节奏约每秒一次。",
+  "models": [
+   "higgsfield",
+   "seedance",
+   "kling"
+  ],
+  "model_notes": {
+   "higgsfield": "预设名 Wiggle"
+  },
+  "example": {
+   "kind": "link",
+   "note": "Higgsfield 官网预设列表（Wiggle）",
+   "url": "https://higgsfield.ai/camera-controls"
+  },
+  "rig": {
+   "preset": "handheld",
+   "dist": 4,
+   "shake": 1.6,
+   "dur": 3
+  },
+  "sources": [
+   {
+    "name": "Higgsfield Camera Controls 官方预设列表",
+    "url": "https://higgsfield.ai/camera-controls",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "公司广告运镜库 · Higgsfield 预设对照",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "adcam-handheld",
+   "seedcam-cam14-handheld"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-hf-through-object-in",
+  "name_cn": "穿过物体推进",
+  "name_en": "Through Object In",
+  "aliases": [
+   "Through Object In",
+   "穿过前景推进",
+   "钻进去",
+   "穿洞推近"
+  ],
+  "type": "穿越",
+  "level": "进阶",
+  "summary": "摄影机向前飞，穿过前景物体上的洞或缝隙，把后面的主体显出来。",
+  "feel": "钻进去的探索感、被带入另一个空间。",
+  "content": [
+   "产品特写",
+   "奇幻科幻",
+   "汽车交通"
+  ],
+  "genres": [
+   "产品广告",
+   "发布片",
+   "MV与时尚片"
+  ],
+  "mood": [
+   "沉浸代入",
+   "炫技眩晕"
+  ],
+  "pairs": "穿过的那一刻可以接场景切换或产品内部镜头。",
+  "pitfalls": "模型常撞上物体或穿不过去；要写清‘从哪个洞穿过’，洞要大。",
+  "spot": "前景物体从画面边缘向外扩张直到消失。",
+  "confuse": "穿窗而入（库里已有，偏建筑场景）。",
+  "prompt_cn": "镜头向前飞行，穿过【前景物体】中间的空隙，继续向前直到【主体】出现在画面中央。",
+  "prompt_en": "The camera flies forward through the gap in the foreground [object] and keeps moving until [subject] fills the center of the frame.",
+  "numbers": "2–4 秒，穿过时最快。",
+  "models": [
+   "higgsfield",
+   "seedance",
+   "kling",
+   "veo"
+  ],
+  "model_notes": {
+   "higgsfield": "预设名 Through Object In"
+  },
+  "example": {
+   "kind": "link",
+   "note": "Higgsfield 官网预设列表（Through Object In）",
+   "url": "https://higgsfield.ai/camera-controls"
+  },
+  "rig": {
+   "preset": "flythrough",
+   "from": 12,
+   "to": 1.5,
+   "wobble": 0.4,
+   "dur": 3.5
+  },
+  "sources": [
+   {
+    "name": "Higgsfield Camera Controls 官方预设列表",
+    "url": "https://higgsfield.ai/camera-controls",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "公司广告运镜库 · Higgsfield 预设对照",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-obj14-flythroughwindow",
+   "seedcam-obj09-throughdoorway",
+   "adcam-fpv"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-hf-through-object-out",
+  "name_cn": "穿过物体退出",
+  "name_en": "Through Object Out",
+  "aliases": [
+   "Through Object Out",
+   "从里往外穿出",
+   "倒着钻出来",
+   "穿洞拉远"
+  ],
+  "type": "穿越",
+  "level": "进阶",
+  "summary": "摄影机倒着飞，从主体身边退出，穿过前景物体的洞，露出更大的场景。",
+  "feel": "从内部被‘吐’出来：揭示、收尾。",
+  "content": [
+   "产品特写",
+   "奇幻科幻",
+   "建筑空间"
+  ],
+  "genres": [
+   "发布片",
+   "产品广告",
+   "品牌片"
+  ],
+  "mood": [
+   "沉浸代入",
+   "高级舒缓"
+  ],
+  "pairs": "适合当片尾收束，穿出后出标题。",
+  "pitfalls": "倒飞时模型常让主体消失；要写主体留在画面里并越来越小。",
+  "spot": "前景洞口由大变小，露出外面。",
+  "confuse": "Through Object In（方向相反）；拉远揭示。",
+  "prompt_cn": "镜头从【主体】向后倒飞，穿过【前景物体】的空隙退到外面，画面逐渐露出完整环境。",
+  "prompt_en": "The camera flies backward away from [subject], exiting through the gap in the foreground [object] to reveal the wider scene.",
+  "numbers": "2–4 秒。",
+  "models": [
+   "higgsfield",
+   "seedance",
+   "kling",
+   "veo"
+  ],
+  "model_notes": {
+   "higgsfield": "预设名 Through Object Out"
+  },
+  "example": {
+   "kind": "link",
+   "note": "Higgsfield 官网预设列表（Through Object Out）",
+   "url": "https://higgsfield.ai/camera-controls"
+  },
+  "rig": {
+   "preset": "flythrough",
+   "from": 1.5,
+   "to": 10,
+   "wobble": 0.3,
+   "dur": 3.5,
+   "ease": "out"
+  },
+  "sources": [
+   {
+    "name": "Higgsfield Camera Controls 官方预设列表",
+    "url": "https://higgsfield.ai/camera-controls",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "公司广告运镜库 · Higgsfield 预设对照",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-cam04-pulloutreveal",
+   "cm-hf-through-object-in"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-hf-car-grip",
+  "name_cn": "车身固定机位",
+  "name_en": "Car Grip",
+  "aliases": [
+   "Car Grip",
+   "车身吸盘机位",
+   "车边固定镜头",
+   "车载侧位"
+  ],
+  "type": "跟拍",
+  "level": "进阶",
+  "summary": "摄影机牢牢固定在车的侧面，车在画面里不动，地面和背景向后飞速掠过。",
+  "feel": "速度感特别强：车像钉在原地，世界在跑。",
+  "content": [
+   "汽车交通",
+   "动作运动"
+  ],
+  "genres": [
+   "产品广告",
+   "品牌片"
+  ],
+  "mood": [
+   "紧张冲击",
+   "沉浸代入"
+  ],
+  "pairs": "和 Road Rush（低位贴地）切着用；配引擎声。",
+  "pitfalls": "模型容易让车自己也动、背景不模糊；要写‘车在画面里位置不变、背景拖影’。",
+  "spot": "车身清晰不动，轮子在转，背景拖线。",
+  "confuse": "车辆低位跟拍；追车（从后面追）。",
+  "prompt_cn": "摄影机像用吸盘固定在【汽车】侧面，车在画面中位置不变，路面和背景向后高速掠过并带有动态模糊。",
+  "prompt_en": "Camera rigidly mounted to the side of the [car] so the car stays fixed in frame while the road and scenery streak past with motion blur.",
+  "numbers": "车速 60–120 km/h 的观感，快门略慢。",
+  "models": [
+   "higgsfield",
+   "seedance",
+   "kling",
+   "veo",
+   "wan"
+  ],
+  "model_notes": {
+   "higgsfield": "预设名 Car Grip"
+  },
+  "example": {
+   "kind": "link",
+   "note": "Higgsfield 官网预设列表（Car Grip）",
+   "url": "https://higgsfield.ai/camera-controls"
+  },
+  "rig": {
+   "preset": "follow",
+   "side": "side",
+   "dist": 4,
+   "subject": "car",
+   "dur": 4
+  },
+  "sources": [
+   {
+    "name": "Higgsfield Camera Controls 官方预设列表",
+    "url": "https://higgsfield.ai/camera-controls",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "公司广告运镜库 · Higgsfield 预设对照",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-obj05-trackingcarlow",
+   "seedcam-fam03-trunkshot",
+   "adcam-follow"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-hf-road-rush",
+  "name_cn": "路面飞驰",
+  "name_en": "Road Rush",
+  "aliases": [
+   "Road Rush",
+   "贴地飞驰",
+   "低位路面跟拍",
+   "公路急速"
+  ],
+  "type": "跟拍",
+  "level": "进阶",
+  "summary": "摄影机贴着路面高度，和车一起往前冲，路面和线条飞快后退。",
+  "feel": "飙车的速度、危险感、爽。",
+  "content": [
+   "汽车交通",
+   "动作运动"
+  ],
+  "genres": [
+   "产品广告",
+   "品牌片",
+   "MV与时尚片"
+  ],
+  "mood": [
+   "紧张冲击",
+   "炫技眩晕"
+  ],
+  "pairs": "接车头特写或仪表盘；夜景加霓虹。",
+  "pitfalls": "贴地时模型会让路面纹理乱跳；写清‘路面连续、车道线向后拉长’。",
+  "spot": "路面线条被拉成线，视角很低。",
+  "confuse": "Car Grip（侧面固定）；车辆低位跟拍。",
+  "prompt_cn": "摄影机贴近路面高度，与【汽车】一起高速向前飞驰，路面标线向镜头后方飞快掠过，轻微抖动。",
+  "prompt_en": "Low tracking shot racing just above the road alongside [car], lane markings rushing past, slight vibration, high speed.",
+  "numbers": "机位离地 0.3–0.6 米。",
+  "models": [
+   "higgsfield",
+   "seedance",
+   "kling",
+   "veo",
+   "wan"
+  ],
+  "model_notes": {
+   "higgsfield": "预设名 Road Rush"
+  },
+  "example": {
+   "kind": "link",
+   "note": "Higgsfield 官网预设列表（Road Rush）",
+   "url": "https://higgsfield.ai/camera-controls"
+  },
+  "rig": {
+   "preset": "follow",
+   "side": "back",
+   "dist": 3,
+   "height": 0.4,
+   "subject": "car",
+   "shake": 0.5,
+   "dur": 4
+  },
+  "sources": [
+   {
+    "name": "Higgsfield Camera Controls 官方预设列表",
+    "url": "https://higgsfield.ai/camera-controls",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "公司广告运镜库 · Higgsfield 预设对照",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-cam45-lowfollow",
+   "seedcam-obj05-trackingcarlow"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-hf-head-tracking",
+  "name_cn": "头部锁定跟拍",
+  "name_en": "Head Tracking",
+  "aliases": [
+   "Head Tracking",
+   "头部跟踪",
+   "脸锁定跟拍",
+   "人脸固定在画面同一位置"
+  ],
+  "type": "跟拍",
+  "level": "进阶",
+  "summary": "摄影机一直盯着人的脸，不管他怎么走怎么转，脸在画面里的位置和大小基本不变。",
+  "feel": "人在走，世界在晃，只有脸稳稳的：强烈的人物聚焦。",
+  "content": [
+   "人物/时尚",
+   "口播真人",
+   "动作运动"
+  ],
+  "genres": [
+   "品牌片",
+   "MV与时尚片",
+   "剧情短片"
+  ],
+  "mood": [
+   "沉浸代入",
+   "紧张冲击"
+  ],
+  "pairs": "边走边讲的口播；背景变化大时更出效果。",
+  "pitfalls": "脸被锁定后背景容易糊成一团或变形；步子别太大。",
+  "spot": "脸不动，背景在脸后面不停变。",
+  "confuse": "胸挂镜头（机位绑身体）；稳定器倒拍迎面。",
+  "prompt_cn": "摄影机紧紧锁定【主体】的头部，无论其走动或转身，脸在画面中的位置和大小保持不变，背景随之流动。",
+  "prompt_en": "Camera locks onto [subject]'s head, keeping the face at the same position and size in frame while they move; the background flows behind.",
+  "numbers": "近景到特写，脸占画面 1/3–1/2。",
+  "models": [
+   "higgsfield",
+   "seedance",
+   "kling",
+   "veo"
+  ],
+  "model_notes": {
+   "higgsfield": "预设名 Head Tracking"
+  },
+  "example": {
+   "kind": "link",
+   "note": "Higgsfield 官网预设列表（Head Tracking）",
+   "url": "https://higgsfield.ai/camera-controls"
+  },
+  "rig": {
+   "preset": "follow",
+   "side": "front",
+   "dist": 2.5,
+   "subject": "walk",
+   "shake": 0.2,
+   "dur": 4
+  },
+  "sources": [
+   {
+    "name": "Higgsfield Camera Controls 官方预设列表",
+    "url": "https://higgsfield.ai/camera-controls",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "公司广告运镜库 · Higgsfield 预设对照",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-act02-snorricam",
+   "seedcam-cam10-steadicamlead",
+   "seedcam-cam09-steadicamfollow"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-hf-aerial-pullback",
+  "name_cn": "航拍后拉升起",
+  "name_en": "Aerial Pullback",
+  "aliases": [
+   "Aerial Pullback",
+   "航拍拉升",
+   "后退升高揭示",
+   "drone pull back and up"
+  ],
+  "type": "航拍与FPV",
+  "level": "进阶",
+  "summary": "无人机从主体上方后退并升高，把周围地貌一点点展开。",
+  "feel": "由近到远：渺小、辽阔、故事收尾。",
+  "content": [
+   "风景城市",
+   "建筑空间",
+   "汽车交通"
+  ],
+  "genres": [
+   "旅拍纪录",
+   "品牌片",
+   "发布片"
+  ],
+  "mood": [
+   "高级舒缓",
+   "沉浸代入"
+  ],
+  "pairs": "常用作片尾；起点放个人或车，终点是壮阔全景。",
+  "pitfalls": "模型常只升不退；要写‘后退+升高同时’。后退时远处地形是编出来的，细节会糊。",
+  "spot": "主体越来越小，地平线上升。",
+  "confuse": "DJI 渐远 Dronie（同样后退上升，镜头始终看着人）；航拍垂直升起。",
+  "prompt_cn": "无人机从【主体】上方缓缓向后拉升，高度逐渐升高，画面展开成周围山川或城市的全景。",
+  "prompt_en": "Aerial shot pulling back and rising from [subject], steadily revealing the surrounding landscape in a wide establishing view.",
+  "numbers": "后退 30–100 米、升高 20–60 米，6–10 秒。",
+  "models": [
+   "higgsfield",
+   "seedance",
+   "kling",
+   "veo",
+   "hailuo",
+   "wan",
+   "sora"
+  ],
+  "model_notes": {
+   "higgsfield": "预设名 Aerial Pullback"
+  },
+  "example": {
+   "kind": "link",
+   "note": "Higgsfield 官网预设列表（Aerial Pullback）",
+   "url": "https://higgsfield.ai/camera-controls"
+  },
+  "rig": {
+   "preset": "drone",
+   "from": 4,
+   "to": 14,
+   "height": 1.6,
+   "height_to": 9,
+   "dur": 5
+  },
+  "sources": [
+   {
+    "name": "Higgsfield Camera Controls 官方预设列表",
+    "url": "https://higgsfield.ai/camera-controls",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "公司广告运镜库 · Higgsfield 预设对照",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "adcam-drone",
+   "seedcam-cam44-droneriseup",
+   "cm-dji-dronie"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-hf-eyes-in",
+  "name_cn": "推进眼睛",
+  "name_en": "Eyes In",
+  "aliases": [
+   "Eyes In",
+   "推到眼睛",
+   "眼部特写推进"
+  ],
+  "type": "推拉",
+  "level": "进阶",
+  "summary": "镜头向人脸推进，最后停在眼睛的极近特写上。",
+  "feel": "一下子凑进内心：情绪、紧张、‘他看见了什么’。",
+  "content": [
+   "人物/时尚",
+   "口播真人",
+   "对话剧情"
+  ],
+  "genres": [
+   "剧情短片",
+   "品牌片",
+   "产品广告"
+  ],
+  "mood": [
+   "沉浸代入",
+   "紧张冲击"
+  ],
+  "pairs": "接眼里的倒影或下一场景（眼睛转场）；美妆广告常用。",
+  "pitfalls": "眼睛细节容易崩：瞳孔、睫毛、反光。推到极近前要先有清晰的正脸。官网只列了名字，没有官方说明；写法按名字和常规拍法推，上线前请在 Higgsfield 里实测一遍。",
+  "spot": "最后只剩眼睛占满画面。",
+  "confuse": "推近物体；极近特写（景别条目）。",
+  "prompt_cn": "镜头从【人物】的脸部中近景缓慢推进，最终停在一只眼睛的极近特写上，瞳孔清晰有反光。",
+  "prompt_en": "Slow push-in from a medium close-up of [subject]'s face to an extreme close-up of the eye, sharp iris with a catchlight, then hold.",
+  "numbers": "2–4 秒，最终眼睛占画面宽度 60% 以上。",
+  "models": [
+   "higgsfield",
+   "seedance",
+   "kling",
+   "veo"
+  ],
+  "model_notes": {
+   "higgsfield": "预设名 Eyes In（官网只给了名字）"
+  },
+  "example": {
+   "kind": "link",
+   "note": "Higgsfield 官网预设列表（Eyes In）",
+   "url": "https://higgsfield.ai/camera-controls"
+  },
+  "rig": {
+   "preset": "dolly",
+   "from": 4,
+   "to": 1.2,
+   "height": 1.65,
+   "dur": 3.5
+  },
+  "sources": [
+   {
+    "name": "Higgsfield Camera Controls 官方预设列表",
+    "url": "https://higgsfield.ai/camera-controls",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-ang08-extremecloseup",
+   "seedcam-cam38-pushtocloseup"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-hf-mouth-in",
+  "name_cn": "推进嘴部",
+  "name_en": "Mouth In",
+  "aliases": [
+   "Mouth In",
+   "推到嘴",
+   "嘴部特写推进"
+  ],
+  "type": "推拉",
+  "level": "进阶",
+  "summary": "镜头向人脸推进，停在嘴部特写：说话、咬东西、涂口红。",
+  "feel": "强调‘说’或‘吃’这个动作。",
+  "content": [
+   "人物/时尚",
+   "美食饮品",
+   "口播真人"
+  ],
+  "genres": [
+   "产品广告",
+   "品牌片"
+  ],
+  "mood": [
+   "沉浸代入",
+   "紧张冲击"
+  ],
+  "pairs": "口红、饮品、食物广告；接咬下去的动作。",
+  "pitfalls": "嘴型和牙齿容易变形；口播要对口型时不要用。官网只列了名字，没有官方说明；写法按名字和常规拍法推，上线前请在 Higgsfield 里实测一遍。",
+  "spot": "画面里只有嘴。",
+  "confuse": "Eyes In。",
+  "prompt_cn": "镜头从【人物】的脸缓缓推到嘴部特写，嘴唇清晰，动作自然，然后停住。",
+  "prompt_en": "Slow push-in from [subject]'s face down to a close-up of the mouth, lips sharp and natural, then hold.",
+  "numbers": "2–4 秒。",
+  "models": [
+   "higgsfield",
+   "seedance",
+   "kling",
+   "veo"
+  ],
+  "model_notes": {
+   "higgsfield": "预设名 Mouth In（官网只给了名字）"
+  },
+  "example": {
+   "kind": "link",
+   "note": "Higgsfield 官网预设列表（Mouth In）",
+   "url": "https://higgsfield.ai/camera-controls"
+  },
+  "rig": {
+   "preset": "dolly",
+   "from": 4,
+   "to": 1.2,
+   "height": 1.5,
+   "dur": 3.5
+  },
+  "sources": [
+   {
+    "name": "Higgsfield Camera Controls 官方预设列表",
+    "url": "https://higgsfield.ai/camera-controls",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "cm-hf-eyes-in",
+   "seedcam-ang08-extremecloseup"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-hf-robo-arm",
+  "name_cn": "机械臂运镜",
+  "name_en": "Robo Arm",
+  "aliases": [
+   "Robo Arm",
+   "Robot Arm",
+   "机械臂镜头",
+   "Motion control"
+  ],
+  "type": "组合与一镜到底",
+  "level": "进阶",
+  "summary": "像机械臂拖着摄影机，沿一条精确、流畅、略带夸张的曲线绕着主体快速移动。",
+  "feel": "精密、科技、‘产品大片’的质感。",
+  "content": [
+   "产品特写",
+   "汽车交通",
+   "人物/时尚"
+  ],
+  "genres": [
+   "产品广告",
+   "发布片"
+  ],
+  "mood": [
+   "炫技眩晕",
+   "高级舒缓"
+  ],
+  "pairs": "配节奏鼓点；产品周围有光效、反射时最好看。",
+  "pitfalls": "路径越复杂模型越容易漂；写‘一条连续的弧线’，别写太多动作。（Higgsfield 指南里的说法是围绕主体快速精确的移动。）",
+  "spot": "运动路径又顺又准，速度有变化。",
+  "confuse": "机械臂三连拍（库里已有，偏多机位）；红毯机械臂 Glambot。",
+  "prompt_cn": "摄影机像装在机械臂上，围绕【主体】沿一条流畅精确的弧线快速移动，速度先快后缓，主体始终居中。",
+  "prompt_en": "Motion-control robot-arm move: the camera sweeps around [subject] along one smooth, precise curve, fast then easing out, subject always centered.",
+  "numbers": "3–5 秒，弧线 90–150 度。",
+  "models": [
+   "higgsfield",
+   "seedance",
+   "kling",
+   "veo"
+  ],
+  "model_notes": {
+   "higgsfield": "预设名 Robo Arm（Cinema Studio 里叫 Robot Arm）"
+  },
+  "example": {
+   "kind": "link",
+   "note": "Higgsfield 官网预设列表（Robo Arm）",
+   "url": "https://higgsfield.ai/camera-controls"
+  },
+  "rig": {
+   "preset": "orbit",
+   "from": -70,
+   "to": 40,
+   "dist": 4,
+   "dist_to": 2.8,
+   "height": 1.2,
+   "height_to": 2,
+   "dur": 3.5,
+   "ease": "inout"
+  },
+  "sources": [
+   {
+    "name": "Higgsfield Camera Controls 官方预设列表",
+    "url": "https://higgsfield.ai/camera-controls",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "Higgsfield Cinema Studio 指南（Robot Arm 说明）",
+    "url": "https://higgsfield.ai/blog/cinema-studio-4-0-complete-guide",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-prd02-robotarmsnap",
+   "seedcam-prd06-glambot",
+   "adcam-orbit"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-hf-object-pov",
+  "name_cn": "物体第一视角",
+  "name_en": "Object POV",
+  "aliases": [
+   "Object POV",
+   "物体视角",
+   "东西的视角",
+   "POV 镜头"
+  ],
+  "type": "第一人称与装机",
+  "level": "进阶",
+  "summary": "镜头当成某个东西的‘眼睛’，从它的位置看出去，像球、杯子、车轮在看世界。",
+  "feel": "新奇、有趣、被物品带着走。",
+  "content": [
+   "产品特写",
+   "动作运动",
+   "奇幻科幻"
+  ],
+  "genres": [
+   "产品广告",
+   "品牌片",
+   "科普短视频"
+  ],
+  "mood": [
+   "炫技眩晕",
+   "沉浸代入"
+  ],
+  "pairs": "球飞出去、食物被送进嘴里这类镜头；和主体视角交替。",
+  "pitfalls": "模型不一定能懂‘物体视角’，要写出这个东西在做什么动作。官网只列了名字，没有官方说明；写法按名字和常规拍法推，上线前请在 Higgsfield 里实测一遍。",
+  "spot": "画面边缘可能看到物体自身的一角。",
+  "confuse": "第一人称行走（人的视角）；装机镜头。",
+  "prompt_cn": "镜头就是【物体】的第一视角：随它的运动一起飞出、翻滚或移动，画面边缘可见它的一角。",
+  "prompt_en": "First-person view from the point of view of [object]: the camera moves, spins and flies exactly as the object does.",
+  "numbers": "2–5 秒。",
+  "models": [
+   "higgsfield",
+   "seedance",
+   "kling",
+   "veo"
+  ],
+  "model_notes": {
+   "higgsfield": "预设名 Object POV（官网只给了名字）"
+  },
+  "example": {
+   "kind": "link",
+   "note": "Higgsfield 官网预设列表（Object POV）",
+   "url": "https://higgsfield.ai/camera-controls"
+  },
+  "rig": {
+   "preset": "flythrough",
+   "from": 10,
+   "to": 2,
+   "wobble": 1.2,
+   "dur": 3
+  },
+  "sources": [
+   {
+    "name": "Higgsfield Camera Controls 官方预设列表",
+    "url": "https://higgsfield.ai/camera-controls",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-cam33-povwalk",
+   "adcam-fpv"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-hf-focus-change",
+  "name_cn": "焦点切换",
+  "name_en": "Focus Change",
+  "aliases": [
+   "Focus Change",
+   "换焦",
+   "前后景切焦",
+   "Rack focus"
+  ],
+  "type": "焦点与景深",
+  "level": "进阶",
+  "summary": "镜头位置不动，焦点从前景清晰变到后景清晰（或反过来），引导观众换看另一个东西。",
+  "feel": "视线被牵着走：发现、转折、‘原来后面还有人’。",
+  "content": [
+   "人物/时尚",
+   "对话剧情",
+   "产品特写"
+  ],
+  "genres": [
+   "剧情短片",
+   "品牌片",
+   "产品广告"
+  ],
+  "mood": [
+   "稳定克制",
+   "沉浸代入"
+  ],
+  "pairs": "两个对象要有前后距离；换焦时配音效或台词。",
+  "pitfalls": "模型常把前后一起变糊或一起变清；写‘前景先清晰，再变虚，后景同时变清晰’。官网只列了名字，没有官方说明；写法按名字和常规拍法推，上线前请在 Higgsfield 里实测一遍。",
+  "spot": "清晰的东西换了，机位没动。",
+  "confuse": "移焦（库里已有，同一类动作；这条是 Higgsfield 预设入口）。",
+  "prompt_cn": "镜头固定，焦点从前景的【物体A】平滑转移到后景的【主体】，前景逐渐虚化，后景变清晰。",
+  "prompt_en": "Locked camera, rack focus from the foreground [object A] to the background [subject]; the foreground softens as the background sharpens.",
+  "numbers": "1–2 秒完成换焦，大光圈。",
+  "models": [
+   "higgsfield",
+   "seedance",
+   "kling",
+   "veo",
+   "runway"
+  ],
+  "model_notes": {
+   "higgsfield": "预设名 Focus Change（官网只给了名字）"
+  },
+  "example": {
+   "kind": "link",
+   "note": "Higgsfield 官网预设列表（Focus Change）",
+   "url": "https://higgsfield.ai/camera-controls"
+  },
+  "rig": {
+   "preset": "static",
+   "dist": 4,
+   "height": 1.5,
+   "dur": 3
+  },
+  "sources": [
+   {
+    "name": "Higgsfield Camera Controls 官方预设列表",
+    "url": "https://higgsfield.ai/camera-controls",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-obj07-rackfocus",
+   "seedcam-cam46-rackbetweenpeople"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-hf-low-shutter",
+  "name_cn": "慢快门拖影",
+  "name_en": "Low Shutter",
+  "aliases": [
+   "Low Shutter",
+   "低快门",
+   "慢快门",
+   "拖影效果",
+   "motion blur look"
+  ],
+  "type": "速度与时间",
+  "level": "基础",
+  "summary": "用慢快门的观感：动的东西拖出长长的残影，静的东西清晰。",
+  "feel": "速度、动感、夜景光轨的味道。",
+  "content": [
+   "动作运动",
+   "汽车交通",
+   "人物/时尚"
+  ],
+  "genres": [
+   "MV与时尚片",
+   "品牌片"
+  ],
+  "mood": [
+   "炫技眩晕",
+   "紧张冲击"
+  ],
+  "pairs": "城市夜景、舞蹈、车流；主体静止，周围拖影最好看。",
+  "pitfalls": "模型常把整个画面都糊掉；写清谁清晰、谁拖影。官网只列了名字，没有官方说明；写法按名字和常规拍法推，上线前请在 Higgsfield 里实测一遍。",
+  "spot": "动的地方有残影，不是镜头对不准。",
+  "confuse": "甩镜（运动造成的糊）。",
+  "prompt_cn": "慢快门拍摄效果：【主体】清晰，周围移动的灯光和人流拖出长长的运动残影。",
+  "prompt_en": "Slow shutter look: [subject] stays sharp while surrounding lights and moving people trail into long motion streaks.",
+  "numbers": "快门约 1/4–1/15 秒的观感。",
+  "models": [
+   "higgsfield",
+   "seedance",
+   "kling",
+   "veo"
+  ],
+  "model_notes": {
+   "higgsfield": "预设名 Low Shutter（官网只给了名字）"
+  },
+  "example": {
+   "kind": "link",
+   "note": "Higgsfield 官网预设列表（Low Shutter）",
+   "url": "https://higgsfield.ai/camera-controls"
+  },
+  "rig": {
+   "preset": "static",
+   "dist": 5,
+   "dur": 3,
+   "shake": 0.3
+  },
+  "sources": [
+   {
+    "name": "Higgsfield Camera Controls 官方预设列表",
+    "url": "https://higgsfield.ai/camera-controls",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "adcam-whip-pan",
+   "adcam-handheld"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-hf-hyperlapse",
+  "name_cn": "移动延时",
+  "name_en": "Hyperlapse",
+  "aliases": [
+   "Hyperlapse",
+   "Higgsfield Hyperlapse",
+   "移动延时",
+   "超延时"
+  ],
+  "type": "速度与时间",
+  "level": "进阶",
+  "summary": "摄影机一边向前移动一边做延时，画面里人和车快进，镜头一路滑过去。",
+  "feel": "时间在飞、城市在呼吸；快节奏的探索。",
+  "content": [
+   "风景城市",
+   "建筑空间",
+   "汽车交通"
+  ],
+  "genres": [
+   "旅拍纪录",
+   "品牌片",
+   "发布片"
+  ],
+  "mood": [
+   "炫技眩晕",
+   "沉浸代入"
+  ],
+  "pairs": "城市介绍、旅游、地产；配快节奏音乐。",
+  "pitfalls": "模型做出来常是普通快放，不是机位在移动；要写‘镜头沿路线匀速前进、人车快速掠过’。",
+  "spot": "机位在走，人车是快进。",
+  "confuse": "慢速延时（机位不动）；FPV。",
+  "prompt_cn": "移动延时：镜头沿街道缓慢匀速向前推进，路上的人和车被加速成流动的光影，天空云层快速移动。",
+  "prompt_en": "Hyperlapse: the camera glides steadily forward along the street while people and cars blur past in sped-up motion and clouds race across the sky.",
+  "numbers": "快放 10–30 倍的观感。",
+  "models": [
+   "higgsfield",
+   "seedance",
+   "kling",
+   "veo",
+   "luma"
+  ],
+  "model_notes": {
+   "higgsfield": "预设名 Hyperlapse（官网列表里有，官网只给了名字）"
+  },
+  "example": {
+   "kind": "link",
+   "note": "Higgsfield 官网预设列表（Hyperlapse）",
+   "url": "https://higgsfield.ai/camera-controls"
+  },
+  "rig": {
+   "preset": "dolly",
+   "from": 14,
+   "to": 2,
+   "height": 1.6,
+   "dur": 3.5,
+   "ease": "linear"
+  },
+  "sources": [
+   {
+    "name": "Higgsfield Camera Controls 官方预设列表",
+    "url": "https://higgsfield.ai/camera-controls",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "adcam-follow",
+   "cm-dji-motionlapse"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-dji-dronie",
+  "name_cn": "渐远（Dronie）",
+  "name_en": "DJI QuickShots Dronie",
+  "aliases": [
+   "Dronie",
+   "渐远",
+   "无人机自拍",
+   "后退上升",
+   "一键短片 渐远"
+  ],
+  "type": "航拍与FPV",
+  "level": "基础",
+  "summary": "无人机锁定人物，先倒着飞、同时升高，镜头一直看着他，最后人越来越小、环境越来越大。",
+  "feel": "轻松的‘自拍式’告别：从个人扩到整个环境。",
+  "content": [
+   "人物/时尚",
+   "风景城市",
+   "动作运动"
+  ],
+  "genres": [
+   "旅拍纪录",
+   "品牌片",
+   "科普短视频"
+  ],
+  "mood": [
+   "高级舒缓",
+   "真实随性"
+  ],
+  "pairs": "开头先近景人物，结尾用风景全景当落点；社媒短片开头或收尾常用。",
+  "pitfalls": "模型容易只升不退，或人物跑出画面；要写‘镜头始终对着人’。",
+  "spot": "后退斜向上，人始终居中，越来越小。",
+  "confuse": "Aerial Pullback（Higgsfield，不强调锁定人物）；航拍垂直升起。",
+  "prompt_cn": "无人机锁定【主体】，向后斜上方飞行，镜头始终对着主体，主体逐渐变小，周围环境逐渐展开。",
+  "prompt_en": "Dronie: the drone flies backward and upward away from [subject], camera locked on them, the subject shrinking while the surroundings open up.",
+  "numbers": "距离约 30–100 米，10–30 秒（拍摄），成片常加速。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {
+   "kling": "文字写 Dronie / drone pulling back and up，看着主体"
+  },
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "drone",
+   "from": 3,
+   "to": 16,
+   "height": 1.6,
+   "height_to": 8,
+   "dur": 5
+  },
+  "sources": [
+   {
+    "name": "Digital Camera World：DJI QuickShot 模式说明（第三方）",
+    "url": "https://www.digitalcameraworld.com/tutorials/dji-quickshot-modes-explained",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "Heliguy：DJI Mini 4 Pro 的 QuickShots 用法",
+    "url": "https://heliguy.com/blogs/knowledge-base/how-to-use-quickshots-on-dji-mini-4-pro",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "cm-hf-aerial-pullback",
+   "adcam-drone",
+   "seedcam-cam44-droneriseup"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-dji-rocket",
+  "name_cn": "冲天（Rocket）",
+  "name_en": "DJI QuickShots Rocket",
+  "aliases": [
+   "Rocket",
+   "冲天",
+   "火箭",
+   "垂直升空",
+   "镜头朝下升空"
+  ],
+  "type": "航拍与FPV",
+  "level": "基础",
+  "summary": "无人机直上直下往天上冲，摄像头朝下，主体在画面中央越变越小。",
+  "feel": "离地飞起的轻盈、‘上帝视角’的壮观。",
+  "content": [
+   "风景城市",
+   "建筑空间",
+   "动作运动"
+  ],
+  "genres": [
+   "旅拍纪录",
+   "品牌片",
+   "发布片"
+  ],
+  "mood": [
+   "高级舒缓",
+   "沉浸代入"
+  ],
+  "pairs": "接俯拍全景；场馆、广场、山顶适合。",
+  "pitfalls": "模型常把‘垂直升起’做成斜向；要写‘镜头朝下’。上升越高，纹理越糊。",
+  "spot": "俯拍，人缩成小点，周围图案出现。",
+  "confuse": "航拍垂直升起（库里已有，镜头平视）；头顶升起。",
+  "prompt_cn": "无人机带着朝下的镜头从【主体】正上方笔直升起，主体在画面中心越来越小，地面图案逐渐显现。",
+  "prompt_en": "Rocket: the drone rises straight up with the camera pointing down at [subject], who shrinks in the centre of the frame as the ground pattern emerges.",
+  "numbers": "升高 30–100 米，镜头垂直向下。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "topdown",
+   "from": 3,
+   "to": 16,
+   "dur": 5
+  },
+  "sources": [
+   {
+    "name": "Digital Camera World：DJI QuickShot 模式说明（第三方）",
+    "url": "https://www.digitalcameraworld.com/tutorials/dji-quickshot-modes-explained",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "Heliguy：DJI Mini 4 Pro 的 QuickShots 用法",
+    "url": "https://heliguy.com/blogs/knowledge-base/how-to-use-quickshots-on-dji-mini-4-pro",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-cam44-droneriseup",
+   "seedcam-cam31-overheadrise",
+   "seedcam-ang11-birdseye"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-dji-circle",
+  "name_cn": "环绕（Circle）",
+  "name_en": "DJI QuickShots Circle",
+  "aliases": [
+   "Circle",
+   "环绕",
+   "绕圈",
+   "无人机绕拍",
+   "一键短片 环绕"
+  ],
+  "type": "环绕",
+  "level": "基础",
+  "summary": "无人机以主体为圆心，保持同样高度和距离，绕一圈（或一大段），镜头始终对着主体。",
+  "feel": "把主体放在世界中心：‘这就是重点’。",
+  "content": [
+   "人物/时尚",
+   "风景城市",
+   "建筑空间"
+  ],
+  "genres": [
+   "旅拍纪录",
+   "品牌片",
+   "发布片"
+  ],
+  "mood": [
+   "高级舒缓",
+   "沉浸代入"
+  ],
+  "pairs": "建筑、雕塑、人站在高处。",
+  "pitfalls": "模型常让主体偏出中心，或半圈后背景变形；写‘半径不变、主体居中’。",
+  "spot": "高度和半径不变，背景绕着主体转。",
+  "confuse": "环绕（库里已有，通用写法）；高空航拍环绕。",
+  "prompt_cn": "无人机以固定高度和距离绕着【主体】环绕飞行，镜头始终对准主体，背景平稳旋转。",
+  "prompt_en": "Circle: the drone orbits [subject] at a constant altitude and radius, camera locked on the subject, background sweeping smoothly.",
+  "numbers": "半径 10–40 米，绕一圈 15–30 秒。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "orbit",
+   "from": -90,
+   "to": 90,
+   "dist": 7,
+   "height": 3,
+   "dur": 5,
+   "ease": "linear"
+  },
+  "sources": [
+   {
+    "name": "Digital Camera World：DJI QuickShot 模式说明（第三方）",
+    "url": "https://www.digitalcameraworld.com/tutorials/dji-quickshot-modes-explained",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "Heliguy：DJI Mini 4 Pro 的 QuickShots 用法",
+    "url": "https://heliguy.com/blogs/knowledge-base/how-to-use-quickshots-on-dji-mini-4-pro",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "adcam-orbit",
+   "seedcam-cam41-droneorbithigh",
+   "seedcam-cam06-orbit"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-dji-helix",
+  "name_cn": "螺旋上升（Helix）",
+  "name_en": "DJI QuickShots Helix",
+  "aliases": [
+   "Helix",
+   "螺旋",
+   "螺旋上升",
+   "绕圈同时升高",
+   "一键短片 螺旋"
+  ],
+  "type": "环绕",
+  "level": "进阶",
+  "summary": "边绕主体转，边往上爬，轨迹是一条螺旋线，半径逐步变大。",
+  "feel": "越转越高，视野越来越大：揭晓、升华。",
+  "content": [
+   "风景城市",
+   "建筑空间",
+   "人物/时尚"
+  ],
+  "genres": [
+   "旅拍纪录",
+   "品牌片",
+   "发布片"
+  ],
+  "mood": [
+   "高级舒缓",
+   "炫技眩晕"
+  ],
+  "pairs": "起点贴近主体，终点拿到全景；适合收尾。",
+  "pitfalls": "模型常只转不升，或升得歪；要写‘每转一圈高度明显增加’。",
+  "spot": "转圈同时地平线下降、视野扩大。",
+  "confuse": "环绕（高度不变）；弧线升起。",
+  "prompt_cn": "无人机绕着【主体】螺旋飞行，一边环绕一边持续升高并略微拉远，镜头始终对着主体。",
+  "prompt_en": "Helix: the drone spirals around [subject], climbing and widening the radius as it circles, camera locked on the subject.",
+  "numbers": "升高 20–60 米，转 1–2 圈。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "orbit",
+   "from": -60,
+   "to": 220,
+   "dist": 4,
+   "dist_to": 9,
+   "height": 1.5,
+   "height_to": 8,
+   "dur": 6,
+   "ease": "linear"
+  },
+  "sources": [
+   {
+    "name": "Digital Camera World：DJI QuickShot 模式说明（第三方）",
+    "url": "https://www.digitalcameraworld.com/tutorials/dji-quickshot-modes-explained",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "Heliguy：DJI Mini 4 Pro 的 QuickShots 用法",
+    "url": "https://heliguy.com/blogs/knowledge-base/how-to-use-quickshots-on-dji-mini-4-pro",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-cam25-arcandrise",
+   "seedcam-cam41-droneorbithigh",
+   "cm-dji-circle"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-dji-boomerang",
+  "name_cn": "回旋镖（Boomerang）",
+  "name_en": "DJI QuickShots Boomerang",
+  "aliases": [
+   "Boomerang",
+   "回旋镖",
+   "彗星",
+   "椭圆轨迹",
+   "一键短片 彗星"
+  ],
+  "type": "环绕",
+  "level": "进阶",
+  "summary": "无人机绕主体飞一个椭圆，远端升高、近端降下，最后回到起点，像回旋镖。",
+  "feel": "大气、有来有回的收束感。",
+  "content": [
+   "风景城市",
+   "建筑空间",
+   "动作运动"
+  ],
+  "genres": [
+   "旅拍纪录",
+   "品牌片"
+  ],
+  "mood": [
+   "高级舒缓",
+   "炫技眩晕"
+  ],
+  "pairs": "需要空旷场地；成片常拿一段加速。",
+  "pitfalls": "AI 模型很难做出‘回到起点’，通常写成半圈环绕加升高；要写清楚两端的高低。",
+  "spot": "轨迹是椭圆，近处低、远处高。",
+  "confuse": "环绕；Helix。",
+  "prompt_cn": "无人机沿椭圆轨迹绕着【主体】飞行，远端升高、近端降低，镜头始终盯住主体。",
+  "prompt_en": "Boomerang: the drone flies an oval path around [subject], rising on the far side and dropping on the near side, camera locked on the subject.",
+  "numbers": "椭圆长轴 50–100 米，约 30 秒。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "orbit",
+   "from": -80,
+   "to": 120,
+   "dist": 8,
+   "dist_to": 5,
+   "height": 2,
+   "height_to": 6,
+   "dur": 6
+  },
+  "sources": [
+   {
+    "name": "Digital Camera World：DJI QuickShot 模式说明（第三方）",
+    "url": "https://www.digitalcameraworld.com/tutorials/dji-quickshot-modes-explained",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "Heliguy：DJI Mini 4 Pro 的 QuickShots 用法",
+    "url": "https://heliguy.com/blogs/knowledge-base/how-to-use-quickshots-on-dji-mini-4-pro",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "cm-dji-circle",
+   "cm-dji-helix"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-dji-asteroid",
+  "name_cn": "小行星（Asteroid）",
+  "name_en": "DJI QuickShots Asteroid",
+  "aliases": [
+   "Asteroid",
+   "小行星",
+   "小星球",
+   "全景拉升",
+   "一键短片 小行星"
+  ],
+  "type": "航拍与FPV",
+  "level": "进阶",
+  "summary": "无人机倒飞升高到设定位置，拍一张全景，之后画面从地面特写‘翻’成一个小星球，再降回主体。",
+  "feel": "地球变成小球的奇幻感，社媒上很吸睛。",
+  "content": [
+   "风景城市",
+   "建筑空间",
+   "奇幻科幻"
+  ],
+  "genres": [
+   "旅拍纪录",
+   "品牌片"
+  ],
+  "mood": [
+   "炫技眩晕",
+   "沉浸代入"
+  ],
+  "pairs": "成片多靠后期拼接；开头先给主体，翻成小星球，再回到主体。",
+  "pitfalls": "这是机内拼接出来的，不是一镜到底；文字做不出来，用后期做‘小行星投影’。",
+  "spot": "地面变成圆球，天空绕在外面。",
+  "confuse": "滑动变焦；Rocket。",
+  "prompt_cn": "画面从【主体】的地面视角开始，向后升高拉远，过渡成球形的‘小行星’全景，再回到主体。",
+  "prompt_en": "Asteroid: starting at [subject] on the ground, pull back and up, morph into a spherical 'little planet' panorama, then return to the subject.",
+  "numbers": "机内先拍一组照片再拼接全景，耗时约一分钟。",
+  "models": [
+   "code"
+  ],
+  "model_notes": {
+   "code": "用小行星（stereographic）投影的全景拼接，后期或 DJI Fly 里做；不是视频模型能直接出的"
+  },
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "drone",
+   "from": 3,
+   "to": 16,
+   "height": 1.6,
+   "height_to": 11,
+   "dur": 6
+  },
+  "sources": [
+   {
+    "name": "Digital Camera World：DJI QuickShot 模式说明（第三方）",
+    "url": "https://www.digitalcameraworld.com/tutorials/dji-quickshot-modes-explained",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "Heliguy：DJI Mini 4 Pro 的 QuickShots 用法",
+    "url": "https://heliguy.com/blogs/knowledge-base/how-to-use-quickshots-on-dji-mini-4-pro",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "cm-dji-dronie",
+   "cm-dji-rocket"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-dji-mastershots",
+  "name_cn": "大师镜头（MasterShots）",
+  "name_en": "DJI MasterShots",
+  "aliases": [
+   "MasterShots",
+   "大师镜头",
+   "自动运镜成片",
+   "一键大片"
+  ],
+  "type": "组合与一镜到底",
+  "level": "组合",
+  "summary": "选中主体后，无人机自动飞一连串预设的运镜（拉远、环绕、俯冲等），再自动剪成一条带音乐的成片。",
+  "feel": "像请了个摄影师给你拍：丰富、有节奏。",
+  "content": [
+   "风景城市",
+   "人物/时尚",
+   "动作运动"
+  ],
+  "genres": [
+   "旅拍纪录",
+   "品牌片"
+  ],
+  "mood": [
+   "真实随性",
+   "高级舒缓"
+  ],
+  "pairs": "当素材库用：拿一段里的分镜借给 AI 参考。",
+  "pitfalls": "是机器自动飞的，不能指定每一步；文字模型做不了整套，写提示词时拆成 3–4 个小镜头最稳。",
+  "spot": "同一次拍摄里景别和方向连续变化。",
+  "confuse": "一键短片（单一运镜）；FocusTrack。",
+  "prompt_cn": "把一个拍摄分成几个镜头：先远景拉近，再绕【主体】环绕，最后升高拉远，每个镜头 3–4 秒。",
+  "prompt_en": "MasterShots-style sequence: a wide establishing push toward [subject], then an orbit, then a rising pull-back, each beat about 3 to 4 seconds.",
+  "numbers": "总长约 20–30 秒，自动剪成成片。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo"
+  ],
+  "model_notes": {
+   "seedance": "没有对应预设，按分镜拆成多段写"
+  },
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "keys": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      3,
+      12
+     ],
+     "look": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    {
+     "t": 0.3,
+     "pos": [
+      0,
+      2.5,
+      5
+     ],
+     "look": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    {
+     "t": 0.7,
+     "pos": [
+      5,
+      2.5,
+      0
+     ],
+     "look": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "pos": [
+      0,
+      8,
+      10
+     ],
+     "look": [
+      0,
+      1.2,
+      0
+     ]
+    }
+   ],
+   "dur": 7
+  },
+  "sources": [
+   {
+    "name": "Heliguy：DJI Mini 4 Pro 的 QuickShots 用法",
+    "url": "https://heliguy.com/blogs/knowledge-base/how-to-use-quickshots-on-dji-mini-4-pro",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "DroneXL：DJI Mini 5 Pro FocusTrack 指南（POI / Spotlight / ActiveTrack）",
+    "url": "https://dronexl.co/2025/10/17/dji-mini-5-pro-focus-track-user-guide",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "cm-dji-circle",
+   "cm-dji-dronie"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-dji-spotlight",
+  "name_cn": "聚焦（Spotlight）",
+  "name_en": "DJI FocusTrack Spotlight",
+  "aliases": [
+   "Spotlight",
+   "聚焦",
+   "FocusTrack Spotlight",
+   "机身不动盯着拍"
+  ],
+  "type": "摇（横摇、俯仰）",
+  "level": "基础",
+  "summary": "人手动控制无人机飞，云台自动转动锁住主体，不论怎么飞主体始终在画面里。",
+  "feel": "像‘镜头盯着人’：稳、跟得上。",
+  "content": [
+   "人物/时尚",
+   "动作运动",
+   "汽车交通"
+  ],
+  "genres": [
+   "旅拍纪录",
+   "品牌片"
+  ],
+  "mood": [
+   "稳定克制",
+   "真实随性"
+  ],
+  "pairs": "常和手动横移、升降一起用；适合运动场景。",
+  "pitfalls": "文字写成‘跟摇’或‘镜头锁定主体’即可。机身位置自己决定，所以与 ActiveTrack 不同。",
+  "spot": "机身在移动或不动，云台一直转向主体。",
+  "confuse": "ActiveTrack（机身也追）；跟摇。",
+  "prompt_cn": "无人机缓慢横移，但镜头始终转向并锁定【主体】，主体保持在画面中央偏上。",
+  "prompt_en": "Drone drifts sideways while the gimbal keeps [subject] locked at the centre of the frame.",
+  "numbers": "",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "truck",
+   "from": -2,
+   "to": 2,
+   "dist": 6,
+   "dur": 4
+  },
+  "sources": [
+   {
+    "name": "DroneXL：DJI Mini 5 Pro FocusTrack 指南（POI / Spotlight / ActiveTrack）",
+    "url": "https://dronexl.co/2025/10/17/dji-mini-5-pro-focus-track-user-guide",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "Heliguy：DJI Mini 4 Pro 的 QuickShots 用法",
+    "url": "https://heliguy.com/blogs/knowledge-base/how-to-use-quickshots-on-dji-mini-4-pro",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-cam02-panwith",
+   "cm-dji-activetrack"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-dji-poi",
+  "name_cn": "兴趣点环绕（POI）",
+  "name_en": "DJI FocusTrack Point of Interest",
+  "aliases": [
+   "POI",
+   "兴趣点环绕",
+   "Point of Interest",
+   "画圈锁定",
+   "环绕主体 POI"
+  ],
+  "type": "环绕",
+  "level": "基础",
+  "summary": "选定一个主体，无人机自动按设定半径和速度绕着它转，镜头一直对着它。",
+  "feel": "稳稳地围着一个中心：简洁、专业。",
+  "content": [
+   "风景城市",
+   "建筑空间",
+   "汽车交通"
+  ],
+  "genres": [
+   "旅拍纪录",
+   "品牌片"
+  ],
+  "mood": [
+   "稳定克制",
+   "高级舒缓"
+  ],
+  "pairs": "拍建筑、车、人在场地中央；第三方指南提到 POI 没有避障，要在开阔场地用。",
+  "pitfalls": "与 Circle 的区别：POI 可调半径和速度，且可以围着移动的东西转。",
+  "spot": "圆心和速度可改，主体居中。",
+  "confuse": "Circle（一键短片）；环绕。",
+  "prompt_cn": "镜头以固定半径围绕【主体】匀速环绕，始终对准主体，速度平稳。",
+  "prompt_en": "Point of Interest orbit: the camera circles [subject] at a fixed radius and constant speed, always aimed at the subject.",
+  "numbers": "半径 5–50 米，速度可调。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "orbit",
+   "from": -60,
+   "to": 120,
+   "dist": 6,
+   "height": 2,
+   "dur": 5,
+   "ease": "linear"
+  },
+  "sources": [
+   {
+    "name": "DroneXL：DJI Mini 5 Pro FocusTrack 指南（POI / Spotlight / ActiveTrack）",
+    "url": "https://dronexl.co/2025/10/17/dji-mini-5-pro-focus-track-user-guide",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "cm-dji-circle",
+   "adcam-orbit"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-dji-activetrack",
+  "name_cn": "智能跟随（ActiveTrack）",
+  "name_en": "DJI FocusTrack ActiveTrack",
+  "aliases": [
+   "ActiveTrack",
+   "智能跟随",
+   "自动跟拍",
+   "航拍跟随",
+   "FocusTrack ActiveTrack"
+  ],
+  "type": "跟拍",
+  "level": "基础",
+  "summary": "无人机自己追着人、车、船飞，保持固定的距离和高度，可从后面、前面或侧面跟。",
+  "feel": "主体在动，镜头像长了眼睛一样跟着：稳、专业。",
+  "content": [
+   "动作运动",
+   "汽车交通",
+   "人物/时尚"
+  ],
+  "genres": [
+   "旅拍纪录",
+   "品牌片",
+   "MV与时尚片"
+  ],
+  "mood": [
+   "稳定克制",
+   "真实随性"
+  ],
+  "pairs": "骑行、跑步、车辆；与 Spotlight 交替用。",
+  "pitfalls": "文字模型常把距离写丢；要写‘从后方、距离 5 米、高度 2 米’。",
+  "spot": "主体在画面里位置固定，背景在动。",
+  "confuse": "跟拍（通用）；Spotlight（机身不追）。",
+  "prompt_cn": "无人机从【主体】后方斜上方保持固定距离跟随，镜头平稳锁定主体，背景随之流动。",
+  "prompt_en": "ActiveTrack-style follow: the drone trails [subject] from behind and slightly above at a fixed distance, steady, with the background flowing past.",
+  "numbers": "距离 5–10 米。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "follow",
+   "side": "back",
+   "dist": 5,
+   "height": 2.5,
+   "subject": "run",
+   "dur": 5
+  },
+  "sources": [
+   {
+    "name": "DroneXL：DJI Mini 5 Pro FocusTrack 指南（POI / Spotlight / ActiveTrack）",
+    "url": "https://dronexl.co/2025/10/17/dji-mini-5-pro-focus-track-user-guide",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "Heliguy：DJI Mini 4 Pro 的 QuickShots 用法",
+    "url": "https://heliguy.com/blogs/knowledge-base/how-to-use-quickshots-on-dji-mini-4-pro",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "adcam-follow",
+   "seedcam-cam15-chasedrone"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-osmo-spinshot",
+  "name_cn": "旋转拍摄（SpinShot / Inception）",
+  "name_en": "DJI Osmo SpinShot / Inception",
+  "aliases": [
+   "SpinShot",
+   "旋转拍摄",
+   "Inception",
+   "盗梦空间",
+   "盗梦空间模式",
+   "画面旋转"
+  ],
+  "type": "旋转翻滚",
+  "level": "进阶",
+  "summary": "稳定器的一种模式：推摇杆时，手机绕镜头光轴自己转，画面整体滚转。",
+  "feel": "旋转眩晕、梦境、‘盗梦空间’里翻转城市的感觉。",
+  "content": [
+   "风景城市",
+   "人物/时尚",
+   "奇幻科幻"
+  ],
+  "genres": [
+   "MV与时尚片",
+   "品牌片",
+   "科普短视频"
+  ],
+  "mood": [
+   "炫技眩晕",
+   "紧张冲击"
+  ],
+  "pairs": "配合走路或前推；常和节拍一起转。",
+  "pitfalls": "‘Vortex’这个叫法我没查到官方出处，没收进别名。模型里写 roll / barrel roll；转太快会让画面里的人变形。",
+  "spot": "地平线倾斜并持续转，主体居中。",
+  "confuse": "桶滚（库里已有）；旋转。",
+  "prompt_cn": "镜头围绕光轴匀速滚转 360 度，地平线不断翻转，【主体】位置保持不变。",
+  "prompt_en": "Rotate the camera continuously around its lens axis, one full 360-degree roll over about 3 seconds, [subject] stays centered while the horizon spins.",
+  "numbers": "每圈 2–6 秒。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "roll",
+   "from": 0,
+   "to": 360,
+   "dist": 5,
+   "dur": 4,
+   "ease": "linear"
+  },
+  "sources": [
+   {
+    "name": "DJI Osmo Mobile 6 官方 FAQ（SpinShot / FPV 模式）",
+    "url": "https://www.dji.com/osmo-mobile-6/faq",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-cam28-barrelroll",
+   "adcam-roll"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-osmo-fpv",
+  "name_cn": "稳定器 FPV 模式",
+  "name_en": "DJI Osmo FPV mode",
+  "aliases": [
+   "FPV 模式",
+   "FPV mode",
+   "手机稳定器 FPV",
+   "三轴跟随"
+  ],
+  "type": "手持与稳定器",
+  "level": "进阶",
+  "summary": "稳定器三个轴都跟着手的动作转，手一斜画面就一斜，拍出像穿越机的飞行感。",
+  "feel": "身体和镜头连在一起：动感、冲、有点失控。",
+  "content": [
+   "风景城市",
+   "建筑空间",
+   "动作运动"
+  ],
+  "genres": [
+   "旅拍纪录",
+   "MV与时尚片"
+  ],
+  "mood": [
+   "紧张冲击",
+   "真实随性"
+  ],
+  "pairs": "走过建筑、雕像、街道；配快速音乐。",
+  "pitfalls": "模型用 FPV drone 描述；要写‘像手持在空中滑行、地平线跟着倾斜’。官方说法是三个轴都跟随机身。",
+  "spot": "画面会倾斜、起伏，节奏比普通跟随更活。",
+  "confuse": "FPV 穿越机（库里已有，真无人机）；手持。",
+  "prompt_cn": "镜头像 FPV 一样在【主体】周围倾斜滑行，地平线随运动轻微倾斜，速度流畅。",
+  "prompt_en": "FPV-style gimbal move: the camera glides and banks around [subject], horizon tilting with the motion, smooth and fast.",
+  "numbers": "一般 3–6 秒一个动作。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "wan"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "flythrough",
+   "from": 10,
+   "to": 2,
+   "wobble": 0.8,
+   "dur": 3.5
+  },
+  "sources": [
+   {
+    "name": "DJI Osmo Mobile 6 官方 FAQ（SpinShot / FPV 模式）",
+    "url": "https://www.dji.com/osmo-mobile-6/faq",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-cam16-fpv",
+   "adcam-handheld"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-osmo-panorama",
+  "name_cn": "全景拍摄",
+  "name_en": "DJI Osmo Panorama",
+  "aliases": [
+   "全景",
+   "Panorama",
+   "全景拍摄",
+   "180° 全景"
+  ],
+  "type": "摇（横摇、俯仰）",
+  "level": "基础",
+  "summary": "镜头缓慢地水平摇过一个大场景，常拼成一张很宽的画面。",
+  "feel": "展开：从左看到右，场景好大。",
+  "content": [
+   "风景城市",
+   "建筑空间"
+  ],
+  "genres": [
+   "旅拍纪录",
+   "发布片"
+  ],
+  "mood": [
+   "高级舒缓",
+   "稳定克制"
+  ],
+  "pairs": "场馆、风景介绍；用作开场。",
+  "pitfalls": "全景是静态拼接；视频里就写‘缓慢水平摇’。",
+  "spot": "画面横向展开，没有主体运动。",
+  "confuse": "横摇（基础）。",
+  "prompt_cn": "镜头保持水平，用 10 秒从左向右匀速平摇过整个场景，地平线保持水平。",
+  "prompt_en": "Slow level pan from left to right across the whole scene over ten seconds, horizon kept flat.",
+  "numbers": "10–20 秒摇完。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "pan",
+   "from": -50,
+   "to": 50,
+   "dist": 6,
+   "dur": 6,
+   "ease": "linear"
+  },
+  "sources": [
+   {
+    "name": "通用做法（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "adcam-pan",
+   "seedcam-cam21-panreveal"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-dji-motionlapse",
+  "name_cn": "运动延时（Motionlapse）",
+  "name_en": "DJI Motionlapse",
+  "aliases": [
+   "Motionlapse",
+   "运动延时",
+   "移动延时摄影",
+   "稳定器运动延时"
+  ],
+  "type": "速度与时间",
+  "level": "进阶",
+  "summary": "定好起点和终点，稳定器自己慢慢转或移，同时延时拍摄，成片里云、人、光快进，镜头缓缓转动。",
+  "feel": "时间飞快流逝而画面稳稳地转。",
+  "content": [
+   "风景城市",
+   "建筑空间"
+  ],
+  "genres": [
+   "旅拍纪录",
+   "品牌片",
+   "发布片"
+  ],
+  "mood": [
+   "高级舒缓",
+   "炫技眩晕"
+  ],
+  "pairs": "日落、城市夜景、会场；开场和转场都好用。",
+  "pitfalls": "在视频模型里写‘延时摄影 + 缓慢横摇’；机位是否真移动不一定。",
+  "spot": "云流动、人影成线，机位稳定。",
+  "confuse": "Hyperlapse（Higgsfield）。",
+  "prompt_cn": "延时摄影：镜头在三脚架上缓慢水平摇动，云层快速流动，天色变化，人群变成流动的光影。",
+  "prompt_en": "Time-lapse with a slow pan: clouds race by, the sky changes colour and crowds blur into streams of light while the camera rotates slowly.",
+  "numbers": "间隔 1–3 秒一张。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "pan",
+   "from": -30,
+   "to": 30,
+   "dur": 5,
+   "dist": 6,
+   "ease": "linear"
+  },
+  "sources": [
+   {
+    "name": "通用做法（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "cm-hf-hyperlapse",
+   "adcam-pan"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-low-angle-push",
+  "name_cn": "低角度前推",
+  "name_en": "Low-angle push-in",
+  "aliases": [
+   "低角度前推",
+   "贴地前推",
+   "低位推近",
+   "地面推进"
+  ],
+  "type": "推拉",
+  "level": "基础",
+  "summary": "手机或相机贴近地面，向前推近主体，镜头略微仰起。",
+  "feel": "主体变高大、有气场；脚步和地面质感很强。",
+  "content": [
+   "人物/时尚",
+   "汽车交通",
+   "产品特写"
+  ],
+  "genres": [
+   "品牌片",
+   "MV与时尚片",
+   "产品广告"
+  ],
+  "mood": [
+   "紧张冲击",
+   "沉浸代入"
+  ],
+  "pairs": "配英雄出场的背影或脚步；接中近景。",
+  "pitfalls": "模型会把‘低角度’弄成视角不变；要写‘镜头离地 20 厘米’。",
+  "spot": "地面占画面下半，主体是仰视。",
+  "confuse": "低角度英雄镜头（库里已有，不强调推）；贴地仰拍。",
+  "prompt_cn": "镜头离地 20 厘米，轻微仰起，缓慢向【主体】前推，地面纹理从镜头下掠过。",
+  "prompt_en": "Camera 20 cm above the ground, tilted slightly up, slowly pushing toward [subject] with the ground texture sliding past below.",
+  "numbers": "机位 0.2–0.4 米，3–5 秒。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "dolly",
+   "from": 6,
+   "to": 2.5,
+   "height": 0.3,
+   "look_y": 1.2,
+   "dur": 4
+  },
+  "sources": [
+   {
+    "name": "通用做法（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-cam29-lowanglehero",
+   "seedcam-ang12-wormseye",
+   "seedcam-cam03-pushin"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-ground-glide",
+  "name_cn": "贴地滑行",
+  "name_en": "Ground glide",
+  "aliases": [
+   "贴地滑行",
+   "地面滑行",
+   "低位滑动",
+   "贴地横移",
+   "手机贴地"
+  ],
+  "type": "横移",
+  "level": "进阶",
+  "summary": "镜头贴地、侧着滑过，前景的地面纹理飞快掠过，主体在后。",
+  "feel": "有速度、有层次，像在地上‘飘’。",
+  "content": [
+   "人物/时尚",
+   "汽车交通",
+   "美食饮品"
+  ],
+  "genres": [
+   "品牌片",
+   "MV与时尚片",
+   "旅拍纪录"
+  ],
+  "mood": [
+   "真实随性",
+   "高级舒缓"
+  ],
+  "pairs": "配步行或脚步；前景可放草、碎石。",
+  "pitfalls": "模型会让前景和主体一起动；要写‘前景掠过更快、主体较稳’。",
+  "spot": "前景速度明显比背景快。",
+  "confuse": "视差平移（库里已有）；横移。",
+  "prompt_cn": "镜头贴近地面，向侧面平稳滑行，前景地面和杂物快速掠过，【主体】在中景位置。",
+  "prompt_en": "Camera hugs the ground and glides sideways, foreground ground and debris racing past, [subject] steady in the midground.",
+  "numbers": "离地 0.1–0.3 米。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "truck",
+   "from": -3,
+   "to": 3,
+   "dist": 4,
+   "height": 0.3,
+   "dur": 4
+  },
+  "sources": [
+   {
+    "name": "通用做法（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-obj04-truckpastparallax",
+   "adcam-truck"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-orbit-pullback",
+  "name_cn": "环绕拉远",
+  "name_en": "Orbit and pull back",
+  "aliases": [
+   "环绕拉远",
+   "绕圈后退",
+   "边绕边拉",
+   "手持绕拍拉远"
+  ],
+  "type": "组合与一镜到底",
+  "level": "进阶",
+  "summary": "镜头一边绕着主体转一小段，一边向后拉开，终点是更大的景别。",
+  "feel": "由聚焦到展开；既有运动又有揭晓。",
+  "content": [
+   "人物/时尚",
+   "产品特写",
+   "建筑空间"
+  ],
+  "genres": [
+   "品牌片",
+   "发布片",
+   "产品广告"
+  ],
+  "mood": [
+   "高级舒缓",
+   "沉浸代入"
+  ],
+  "pairs": "起点贴近、终点交代环境；常在介绍段落结尾。",
+  "pitfalls": "模型常把两个动作做成先后；要写‘同时’。",
+  "spot": "半径逐渐变大。",
+  "confuse": "环绕；拉远揭示。",
+  "prompt_cn": "镜头绕【主体】顺时针环绕约 90 度，同时向后拉远，从近景变成中全景，主体始终居中。",
+  "prompt_en": "Camera orbits [subject] about 90 degrees while pulling back at the same time, going from a close-up to a medium-wide shot, subject kept centered.",
+  "numbers": "90–120 度，4–6 秒。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "orbit",
+   "from": -20,
+   "to": 70,
+   "dist": 2.5,
+   "dist_to": 6,
+   "height": 1.5,
+   "dur": 4.5
+  },
+  "sources": [
+   {
+    "name": "通用做法（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "adcam-orbit",
+   "seedcam-cam04-pulloutreveal",
+   "seedcam-cam24-shortarc"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-overhead-spin-rise",
+  "name_cn": "俯视旋转上升",
+  "name_en": "Overhead spin-rise",
+  "aliases": [
+   "俯视旋转上升",
+   "垂直俯拍转着升",
+   "螺旋升高俯拍",
+   "顶视旋转"
+  ],
+  "type": "旋转翻滚",
+  "level": "进阶",
+  "summary": "镜头垂直向下看，一边升高一边绕光轴转，主体变小，地面图案转成几何画面。",
+  "feel": "像万花筒；晕但很好看。",
+  "content": [
+   "风景城市",
+   "建筑空间",
+   "产品特写"
+  ],
+  "genres": [
+   "品牌片",
+   "MV与时尚片",
+   "发布片"
+  ],
+  "mood": [
+   "炫技眩晕",
+   "高级舒缓"
+  ],
+  "pairs": "舞蹈、人群、地面图案、桌面产品的俯拍。",
+  "pitfalls": "旋转速度别超过每秒 30 度；模型会让主体在图中漂移。",
+  "spot": "镜头方向不变，地面在转。",
+  "confuse": "头顶升起（库里已有，不转）；俯拍螺旋下降。",
+  "prompt_cn": "镜头垂直向下俯拍【主体】，同时缓慢升高并绕光轴旋转，画面形成旋转的几何图案。",
+  "prompt_en": "Straight top-down view of [subject], slowly rising while rotating around the lens axis, creating a spinning geometric pattern.",
+  "numbers": "升高 3–6 米，转 90–180 度。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "topdown",
+   "from": 3,
+   "to": 9,
+   "spin": 120,
+   "dur": 5
+  },
+  "sources": [
+   {
+    "name": "通用做法（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-cam31-overheadrise",
+   "seedcam-obj15-topdownspiral",
+   "seedcam-ang11-birdseye"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-foreground-pass",
+  "name_cn": "穿越前景",
+  "name_en": "Foreground pass-through",
+  "aliases": [
+   "穿越前景",
+   "前景遮挡划过",
+   "穿过树叶",
+   "穿过前景再对主体",
+   "前景穿梭"
+  ],
+  "type": "穿越",
+  "level": "进阶",
+  "summary": "镜头从一片前景（树叶、栏杆、人群）背后向前或侧向穿过去，主体随后清晰出现。",
+  "feel": "偷看、探进去的感觉，有层次。",
+  "content": [
+   "人物/时尚",
+   "风景城市",
+   "对话剧情"
+  ],
+  "genres": [
+   "剧情短片",
+   "品牌片",
+   "旅拍纪录"
+  ],
+  "mood": [
+   "沉浸代入",
+   "真实随性"
+  ],
+  "pairs": "做转场也好用：用前景遮满画面再切下一段。",
+  "pitfalls": "模型容易把前景变成画面主体；写‘前景虚化、掠过画面边缘’。",
+  "spot": "前景虚、掠过很快。",
+  "confuse": "遮挡划开揭示（库里已有，前景是大面积遮挡）；穿过门口。",
+  "prompt_cn": "镜头缓慢推进并从虚化的前景树叶间穿过，画面逐渐露出清晰的【主体】。",
+  "prompt_en": "The camera pushes forward through blurred foreground leaves, which slide off frame to reveal a sharp [subject].",
+  "numbers": "3–5 秒。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "keys": [
+    {
+     "t": 0,
+     "pos": [
+      1.5,
+      1.5,
+      6
+     ],
+     "look": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "pos": [
+      0,
+      1.5,
+      3
+     ],
+     "look": [
+      0,
+      1.2,
+      0
+     ]
+    }
+   ],
+   "dur": 4
+  },
+  "sources": [
+   {
+    "name": "通用做法（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-obj08-wipereveal",
+   "seedcam-obj09-throughdoorway",
+   "seedcam-cam03-pushin"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-reflection-flip",
+  "name_cn": "倒影翻转",
+  "name_en": "Reflection flip",
+  "aliases": [
+   "镜面翻转",
+   "水面倒影翻转",
+   "倒影转场",
+   "倒影翻转"
+  ],
+  "type": "旋转翻滚",
+  "level": "进阶",
+  "summary": "镜头先拍到水面或镜子里的倒影，再随着旋转翻转 180 度，倒影变成现实。",
+  "feel": "梦境、颠倒、‘另一个世界’。",
+  "content": [
+   "风景城市",
+   "人物/时尚",
+   "奇幻科幻"
+  ],
+  "genres": [
+   "MV与时尚片",
+   "品牌片",
+   "剧情短片"
+  ],
+  "mood": [
+   "炫技眩晕",
+   "沉浸代入"
+  ],
+  "pairs": "雨后地面、湖面、手机屏幕；翻转后接真正场景。",
+  "pitfalls": "AI 常把倒影做成独立的一幅画；写‘镜头绕光轴翻转 180 度，倒影与现实互换’。",
+  "spot": "地平线上下对调。",
+  "confuse": "旋转；倒置镜头（库里已有）。",
+  "prompt_cn": "镜头对着水面倒影中的【主体】，随后绕光轴翻转 180 度，倒影变成正向现实场景。",
+  "prompt_en": "The camera looks at the reflection of [subject] in the water, then rolls 180 degrees so the reflection becomes the real, upright scene.",
+  "numbers": "翻转 1–2 秒。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "roll",
+   "from": 180,
+   "to": 0,
+   "dist": 5,
+   "dur": 4
+  },
+  "sources": [
+   {
+    "name": "通用做法（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-ang17-upsidedown",
+   "seedcam-cam28-barrelroll"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-low-angle-spin",
+  "name_cn": "仰拍转圈",
+  "name_en": "Low-angle spin",
+  "aliases": [
+   "仰拍转圈",
+   "低角度环绕",
+   "仰视绕拍",
+   "低位环绕"
+  ],
+  "type": "环绕",
+  "level": "进阶",
+  "summary": "镜头放得很低、向上看，围着主体绕一圈，天空和建筑在背景里转。",
+  "feel": "英雄感、气势、有点膜拜感。",
+  "content": [
+   "人物/时尚",
+   "汽车交通",
+   "动作运动"
+  ],
+  "genres": [
+   "品牌片",
+   "MV与时尚片"
+  ],
+  "mood": [
+   "紧张冲击",
+   "沉浸代入"
+  ],
+  "pairs": "舞者、运动员、车；天空背景要干净。",
+  "pitfalls": "仰角下脸容易变形；转太快背景糊。",
+  "spot": "天空或天花板在转。",
+  "confuse": "环绕；子弹时间环绕。",
+  "prompt_cn": "镜头贴近地面、向上仰拍，围绕【主体】绕半圈到一圈，背景天空旋转。",
+  "prompt_en": "Low camera looking up at [subject], orbiting around them half to a full circle while the sky rotates behind.",
+  "numbers": "离地 0.3 米，半圈 3–5 秒。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "orbit",
+   "from": -90,
+   "to": 150,
+   "dist": 3,
+   "height": 0.4,
+   "look_y": 1.7,
+   "dur": 5
+  },
+  "sources": [
+   {
+    "name": "通用做法（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "adcam-orbit",
+   "seedcam-cam29-lowanglehero",
+   "seedcam-act01-bullettimeorbit"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-ken-burns",
+  "name_cn": "Ken Burns 推移",
+  "name_en": "Ken Burns effect",
+  "aliases": [
+   "Ken Burns",
+   "静图推移",
+   "照片慢推",
+   "图片缩放平移",
+   "Pan & Zoom"
+  ],
+  "type": "界面与代码运镜",
+  "level": "基础",
+  "summary": "把一张静图在画面里缓慢放大并轻微平移，让图片看起来在动。",
+  "feel": "纪录片的怀旧感、庄重、‘在讲故事’。",
+  "content": [
+   "人物/时尚",
+   "风景城市",
+   "建筑空间"
+  ],
+  "genres": [
+   "科普短视频",
+   "品牌片",
+   "旅拍纪录"
+  ],
+  "mood": [
+   "高级舒缓",
+   "稳定克制"
+  ],
+  "pairs": "配旁白；每张图 3–6 秒，方向交替。",
+  "pitfalls": "一直朝同一个方向缓推很快腻；图像分辨率要比画面大 20% 以上，否则糊。",
+  "spot": "图没有视差，整张一起动。",
+  "confuse": "缓慢数字推近；2.5D 视差。",
+  "prompt_cn": "用图片在 5 秒内从 100% 缓慢放大到 115%，中心略偏向主体，ease-in-out；相邻两张换方向。",
+  "prompt_en": "Scale the still from 100% to 115% over 5 seconds, slightly offset toward the subject, ease-in-out; alternate direction between consecutive images.",
+  "numbers": "5 秒，缩放 100%→110–120%。",
+  "models": [
+   "code"
+  ],
+  "model_notes": {
+   "code": "CSS transform: scale + translate，或 After Effects / 剪映 关键帧缩放"
+  },
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "zoom",
+   "fov_from": 42,
+   "fov_to": 34,
+   "dur": 5,
+   "ease": "linear"
+  },
+  "sources": [
+   {
+    "name": "通用做法（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-cam17-slowzoomin",
+   "adcam-screen-zoom"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-parallax-25d",
+  "name_cn": "2.5D 视差分层",
+  "name_en": "2.5D parallax",
+  "aliases": [
+   "2.5D 视差",
+   "视差分层",
+   "景深图运镜",
+   "Depth parallax",
+   "照片微动"
+  ],
+  "type": "界面与代码运镜",
+  "level": "进阶",
+  "summary": "把一张图拆成前、中、后几层，镜头移动时每层速度不同，让平面图出现立体感。",
+  "feel": "照片活过来了：立体、有空间。",
+  "content": [
+   "人物/时尚",
+   "风景城市",
+   "奇幻科幻"
+  ],
+  "genres": [
+   "科普短视频",
+   "品牌片",
+   "发布片"
+  ],
+  "mood": [
+   "沉浸代入",
+   "高级舒缓"
+  ],
+  "pairs": "封面、海报、静态图做开场；缓推 + 轻微左右。",
+  "pitfalls": "分层边缘出现空洞和拉丝；位移不要超过画面宽度的 4%。",
+  "spot": "前景移动比背景明显。",
+  "confuse": "Ken Burns（整张一起动）；视差平移。",
+  "prompt_cn": "把图拆成前景、主体、背景三层，5 秒内让镜头缓慢向右平移并推进，前景位移最大，背景最小，补全层边缘。",
+  "prompt_en": "Split the image into foreground, subject and background layers; over 5 seconds, move the virtual camera slowly right and push in, with foreground shifting most and background least; fill layer edges.",
+  "numbers": "位移 2–4%。",
+  "models": [
+   "code"
+  ],
+  "model_notes": {
+   "code": "深度图分层 + 三维相机；AE、Blender 或 AI 深度生成工具"
+  },
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "truck",
+   "from": -1,
+   "to": 1,
+   "dist": 6,
+   "dur": 5
+  },
+  "sources": [
+   {
+    "name": "通用做法（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-obj04-truckpastparallax",
+   "cm-ken-burns"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-iso-tilt",
+  "name_cn": "界面三维倾斜悬浮",
+  "name_en": "Isometric UI tilt",
+  "aliases": [
+   "界面等距倾斜",
+   "isometric tilt",
+   "UI 倾斜悬浮",
+   "3D 界面卡片",
+   "透视倾斜"
+  ],
+  "type": "界面与代码运镜",
+  "level": "进阶",
+  "summary": "平整的界面截图被轻轻倾成 3D 角度，像悬浮在背景上，镜头缓缓平移或轻微旋转。",
+  "feel": "科技、有层次、发布会的高级感。",
+  "content": [
+   "界面录屏",
+   "产品特写"
+  ],
+  "genres": [
+   "发布片",
+   "产品广告"
+  ],
+  "mood": [
+   "高级舒缓",
+   "沉浸代入"
+  ],
+  "pairs": "每个功能点单独一张倾斜卡片，依次浮出。",
+  "pitfalls": "倾角太大文字看不清；字小于 14 px 时会糊。",
+  "spot": "界面边缘有透视，带阴影。",
+  "confuse": "设备样机环绕；界面放大。",
+  "prompt_cn": "把界面截图用 3D 变换倾斜 25–40 度（rotateX 与 rotateZ 组合），加软阴影，3 秒内缓慢平移并轻微放大。",
+  "prompt_en": "Apply a 3D transform tilting the UI screenshot 25 to 40 degrees (rotateX and rotateZ), add a soft shadow, then slowly pan and scale up slightly over 3 seconds.",
+  "numbers": "倾角 25–40 度，3–4 秒。",
+  "models": [
+   "code"
+  ],
+  "model_notes": {
+   "code": "CSS 3D transform 或 After Effects 3D 图层"
+  },
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "keys": [
+    {
+     "t": 0,
+     "pos": [
+      3,
+      3,
+      6
+     ],
+     "look": [
+      0,
+      1,
+      0
+     ],
+     "fov": 40
+    },
+    {
+     "t": 1,
+     "pos": [
+      1,
+      2,
+      5
+     ],
+     "look": [
+      0,
+      1,
+      0
+     ],
+     "fov": 38
+    }
+   ],
+   "dur": 4
+  },
+  "sources": [
+   {
+    "name": "通用做法（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "adcam-screen-zoom",
+   "cm-mockup-orbit"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-cursor-follow-pan",
+  "name_cn": "跟随光标平移",
+  "name_en": "Cursor-follow pan",
+  "aliases": [
+   "跟随光标",
+   "光标跟拍",
+   "Auto zoom follow cursor",
+   "录屏跟随",
+   "鼠标跟随"
+  ],
+  "type": "界面与代码运镜",
+  "level": "基础",
+  "summary": "录屏画面始终放大着，并跟着鼠标移动，指到哪画面就移到哪。",
+  "feel": "清楚、引导视线：‘看这里’。",
+  "content": [
+   "界面录屏"
+  ],
+  "genres": [
+   "发布片",
+   "科普短视频",
+   "产品广告"
+  ],
+  "mood": [
+   "稳定克制",
+   "真实随性"
+  ],
+  "pairs": "教程、功能演示；放大 120–160%。",
+  "pitfalls": "镜头移动要延迟一点（缓动），否则会抖；光标停住时画面也要停。",
+  "spot": "放大画面，光标始终在画面中央偏一点。",
+  "confuse": "界面放大；滚动穿行。",
+  "prompt_cn": "把录屏放大到 140%，镜头缓动跟随光标位置，延迟约 0.3 秒，光标停下时画面平稳停住。",
+  "prompt_en": "Zoom the screen recording to 140% and smoothly follow the cursor with a 0.3 second lag; the view settles when the cursor stops.",
+  "numbers": "放大 120–160%，缓动 0.2–0.4 秒。",
+  "models": [
+   "code"
+  ],
+  "model_notes": {
+   "code": "Screen Studio / Camtasia 的 auto-zoom，或自己写 spring 平滑"
+  },
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "truck",
+   "from": -2,
+   "to": 2,
+   "dist": 5,
+   "dur": 4
+  },
+  "sources": [
+   {
+    "name": "通用做法（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "adcam-screen-zoom",
+   "cm-scroll-through"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-scroll-through",
+  "name_cn": "滚动穿行",
+  "name_en": "Scroll-through",
+  "aliases": [
+   "滚动穿行",
+   "页面滚动",
+   "scroll through",
+   "长页面滚动",
+   "纵向滚动"
+  ],
+  "type": "界面与代码运镜",
+  "level": "基础",
+  "summary": "镜头顺着页面往下走，像滚动条在被拉，把长页面一个个模块展示出来。",
+  "feel": "连续、信息量大。",
+  "content": [
+   "界面录屏"
+  ],
+  "genres": [
+   "发布片",
+   "产品广告"
+  ],
+  "mood": [
+   "稳定克制",
+   "真实随性"
+  ],
+  "pairs": "用在网站、App 演示；每个模块停一拍。",
+  "pitfalls": "速度匀速容易枯燥；到关键处放慢或停。",
+  "spot": "整个画面向上平移。",
+  "confuse": "跟随光标平移。",
+  "prompt_cn": "把长页面的截图在 6 秒内由上到下匀速滚过，每个重点模块停留 0.8 秒，ease-out 收尾。",
+  "prompt_en": "Scroll a tall page screenshot from top to bottom over six seconds, pausing 0.8 seconds at each key section, ease-out at the end.",
+  "numbers": "6–10 秒。",
+  "models": [
+   "code"
+  ],
+  "model_notes": {
+   "code": "CSS translateY 关键帧，或 AE 位置关键帧"
+  },
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "pedestal",
+   "from": 2.5,
+   "to": 0.4,
+   "dist": 5,
+   "dur": 4
+  },
+  "sources": [
+   {
+    "name": "通用做法（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "cm-cursor-follow-pan",
+   "seedcam-cam23-pedestaldown"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-zoom-out-grid",
+  "name_cn": "拉远揭示便当格",
+  "name_en": "Zoom-out grid reveal",
+  "aliases": [
+   "拉远多屏",
+   "便当格揭示",
+   "bento reveal",
+   "zoom out grid",
+   "拉远成宫格"
+  ],
+  "type": "界面与代码运镜",
+  "level": "进阶",
+  "summary": "从一个界面特写拉远，发现它只是很多格子之一，最后展示整面多屏或便当格。",
+  "feel": "‘原来还有这么多’：丰富、规模。",
+  "content": [
+   "界面录屏",
+   "产品特写"
+  ],
+  "genres": [
+   "发布片",
+   "产品广告"
+  ],
+  "mood": [
+   "紧张冲击",
+   "高级舒缓"
+  ],
+  "pairs": "放在片尾或功能总结；之后接 slogan。",
+  "pitfalls": "格子之间的间距要一致；拉远时模糊过多会看不清。",
+  "spot": "最后能看到整面墙。",
+  "confuse": "拉远揭示；无限缩放。",
+  "prompt_cn": "先放大展示单个界面特写，再用 1.2 秒 ease-out 把画面拉远到整个便当格布局，每个格子内容不同。",
+  "prompt_en": "Start on a close-up of one screen, then zoom out over 1.2 seconds with ease-out to reveal the full bento grid, each cell showing different content.",
+  "numbers": "总缩放 5–8 倍，1–2 秒。",
+  "models": [
+   "code"
+  ],
+  "model_notes": {
+   "code": "CSS scale 动画 + 布局网格；AE 的空对象摄像机"
+  },
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "dolly",
+   "from": 1.5,
+   "to": 10,
+   "dur": 3,
+   "ease": "out"
+  },
+  "sources": [
+   {
+    "name": "通用做法（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-cam04-pulloutreveal",
+   "adcam-pull-out"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-infinite-zoom",
+  "name_cn": "无限缩放",
+  "name_en": "Infinite zoom",
+  "aliases": [
+   "无限缩放",
+   "infinite zoom",
+   "层层放大",
+   "Droste 缩放",
+   "缩放转场"
+  ],
+  "type": "界面与代码运镜",
+  "level": "进阶",
+  "summary": "镜头不停往画面里的一个点钻进去，每次钻进去后出现新的场景，又接着钻。",
+  "feel": "停不下来、神奇、进入梦境。",
+  "content": [
+   "奇幻科幻",
+   "界面录屏",
+   "风景城市"
+  ],
+  "genres": [
+   "科普短视频",
+   "MV与时尚片",
+   "品牌片"
+  ],
+  "mood": [
+   "炫技眩晕",
+   "沉浸代入"
+  ],
+  "pairs": "用来串联章节；每层有一个明确的入口。",
+  "pitfalls": "每层的比例要对准；入口处不对齐会跳。",
+  "spot": "放大点始终在画面中心。",
+  "confuse": "穿过门口；拉远揭示（反方向）。",
+  "prompt_cn": "镜头持续向画面中心的入口放大，每 2 秒一层，穿过入口后出现新场景，并继续放大，共三层。",
+  "prompt_en": "Keep zooming toward the portal at the centre of the frame; every two seconds a new scene appears inside it and the zoom continues, three layers in total.",
+  "numbers": "每层放大 8–10 倍。",
+  "models": [
+   "code"
+  ],
+  "model_notes": {
+   "code": "每层图片缩放 + 遮罩，AE 或 CSS"
+  },
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "dolly",
+   "from": 9,
+   "to": 1,
+   "dur": 5,
+   "ease": "in"
+  },
+  "sources": [
+   {
+    "name": "通用做法（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-obj09-throughdoorway",
+   "cm-zoom-out-grid"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-mockup-orbit",
+  "name_cn": "设备样机环绕",
+  "name_en": "3D mockup orbit",
+  "aliases": [
+   "设备样机环绕",
+   "手机 3D 环绕",
+   "mockup orbit",
+   "3D 样机旋转",
+   "手机展示旋转"
+  ],
+  "type": "界面与代码运镜",
+  "level": "进阶",
+  "summary": "手机、笔记本的 3D 模型固定不动，镜头围着它转，屏幕里是界面。",
+  "feel": "产品感、精致、可信。",
+  "content": [
+   "产品特写",
+   "界面录屏"
+  ],
+  "genres": [
+   "发布片",
+   "产品广告"
+  ],
+  "mood": [
+   "高级舒缓",
+   "稳定克制"
+  ],
+  "pairs": "每转到一个角度换一屏内容。",
+  "pitfalls": "模型的反光和屏幕内容要对；转速过快看不清屏幕。",
+  "spot": "屏幕是真实界面，不是视频生成。",
+  "confuse": "产品转台；环绕。",
+  "prompt_cn": "把手机 3D 模型放在中央，镜头在 5 秒内绕它旋转 90 度，屏幕内容在转到正面时播放界面录屏。",
+  "prompt_en": "Place a 3D phone model at the center and orbit the camera 90 degrees around it over 5 seconds, playing the UI recording on the screen once it faces the camera.",
+  "numbers": "90–180 度，4–6 秒。",
+  "models": [
+   "code"
+  ],
+  "model_notes": {
+   "code": "Three.js / Spline / Blender，屏幕贴视频纹理"
+  },
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "orbit",
+   "from": -45,
+   "to": 45,
+   "dist": 4,
+   "height": 1.4,
+   "dur": 5
+  },
+  "sources": [
+   {
+    "name": "通用做法（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "adcam-turntable",
+   "adcam-orbit",
+   "seedcam-obj02-orbithero"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-card-flip-enter",
+  "name_cn": "卡片翻转·穿入屏幕",
+  "name_en": "Card flip / enter the screen",
+  "aliases": [
+   "卡片翻转",
+   "穿入屏幕",
+   "钻进屏幕",
+   "镜头进入界面",
+   "zoom into screen"
+  ],
+  "type": "界面与代码运镜",
+  "level": "进阶",
+  "summary": "一张卡片翻过去露出背面，或镜头径直推进屏幕里，进入下一个界面。",
+  "feel": "把‘进入产品’演出来：自然的转场。",
+  "content": [
+   "界面录屏",
+   "产品特写"
+  ],
+  "genres": [
+   "发布片",
+   "产品广告"
+  ],
+  "mood": [
+   "沉浸代入",
+   "炫技眩晕"
+  ],
+  "pairs": "屏幕前一个设备镜头，再推进屏幕，切到全屏界面。",
+  "pitfalls": "穿入的瞬间要无缝对齐屏幕边框。",
+  "spot": "画面边框变成屏幕边缘。",
+  "confuse": "推近物体；界面三维倾斜。",
+  "prompt_cn": "镜头向手机屏幕推近，屏幕边框扩大到铺满画面时无缝切换成全屏界面，随后界面继续放大。",
+  "prompt_en": "Push toward the phone screen until its bezels fill the frame, then seamlessly cut to the full-screen interface which keeps scaling up.",
+  "numbers": "1–2 秒推进。",
+  "models": [
+   "code"
+  ],
+  "model_notes": {
+   "code": "CSS 3D flip，或 AE 摄像机推入 + 遮罩对齐"
+  },
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "dolly",
+   "from": 6,
+   "to": 1.2,
+   "dur": 3,
+   "ease": "in"
+  },
+  "sources": [
+   {
+    "name": "通用做法（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-obj01-pushinobject",
+   "seedcam-obj09-throughdoorway"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-canvas-pan",
+  "name_cn": "画布平移跳转",
+  "name_en": "Canvas pan (Figma style)",
+  "aliases": [
+   "画布平移",
+   "canvas pan",
+   "Figma 式平移",
+   "无限画布",
+   "平移缩放到某个区域"
+  ],
+  "type": "界面与代码运镜",
+  "level": "进阶",
+  "summary": "整个内容摆在一张大画布上，镜头先缩小再平移到目标区域，再放大定位，像在 Figma 里移动视图。",
+  "feel": "有条理、可预期。",
+  "content": [
+   "界面录屏"
+  ],
+  "genres": [
+   "发布片",
+   "科普短视频"
+  ],
+  "mood": [
+   "稳定克制",
+   "高级舒缓"
+  ],
+  "pairs": "做路线图、系统架构、产品地图。",
+  "pitfalls": "画布上要留出足够大的间隙；缩小的那一步不要省。",
+  "spot": "放大—缩小—放大的节奏。",
+  "confuse": "拉远揭示；便当格。",
+  "prompt_cn": "先在 0.6 秒内缩小画面到 50%，平移到目标区域，再 0.6 秒放大到 100%，全程 ease-in-out。",
+  "prompt_en": "Zoom out to 50% in 0.6 seconds, pan to the target area, then zoom back to 100% in 0.6 seconds, all with ease-in-out.",
+  "numbers": "1.2–2 秒一次。",
+  "models": [
+   "code"
+  ],
+  "model_notes": {
+   "code": "CSS transform 关键帧，或 Figma 原型的 smart animate"
+  },
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "keys": [
+    {
+     "t": 0,
+     "pos": [
+      -2,
+      1.5,
+      4
+     ],
+     "look": [
+      -2,
+      1.2,
+      0
+     ]
+    },
+    {
+     "t": 0.4,
+     "pos": [
+      0,
+      2,
+      9
+     ],
+     "look": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "pos": [
+      3,
+      1.5,
+      4
+     ],
+     "look": [
+      3,
+      1.2,
+      0
+     ]
+    }
+   ],
+   "dur": 4
+  },
+  "sources": [
+   {
+    "name": "通用做法（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "cm-zoom-out-grid",
+   "adcam-screen-zoom"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-text-fly-through",
+  "name_cn": "文字穿越",
+  "name_en": "Fly through text",
+  "aliases": [
+   "文字穿越",
+   "3D 文字穿梭",
+   "fly through text",
+   "穿过大字",
+   "标题穿越"
+  ],
+  "type": "界面与代码运镜",
+  "level": "进阶",
+  "summary": "镜头向前飞，从巨大的 3D 文字中间穿过去，文字从两边飞过。",
+  "feel": "气势大、片头感。",
+  "content": [
+   "奇幻科幻",
+   "界面录屏"
+  ],
+  "genres": [
+   "发布片",
+   "品牌片",
+   "科普短视频"
+  ],
+  "mood": [
+   "紧张冲击",
+   "炫技眩晕"
+  ],
+  "pairs": "标题片头、章节切换；常配 whoosh 音效。",
+  "pitfalls": "文字太细会糊；字体越粗越稳。",
+  "spot": "文字在空间里有前后。",
+  "confuse": "穿过门口；穿越前景。",
+  "prompt_cn": "镜头从深处向前飞行 1.5 秒，穿过一排三维粗体大字，字依次从镜头两侧掠过，最后停在最后一个词前。",
+  "prompt_en": "Fly the camera forward for 1.5 seconds through rows of large 3D bold text, letters whipping past on both sides, stopping in front of the final word.",
+  "numbers": "1–2 秒，最后一拍定住。",
+  "models": [
+   "code"
+  ],
+  "model_notes": {
+   "code": "Three.js / AE 3D 图层 + 相机"
+  },
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "flythrough",
+   "from": 14,
+   "to": 1.5,
+   "wobble": 0.2,
+   "dur": 3
+  },
+  "sources": [
+   {
+    "name": "通用做法（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-obj09-throughdoorway",
+   "adcam-fpv"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-locked-on",
+  "name_cn": "对象跟踪锁定",
+  "name_en": "Locked-on stabilization",
+  "aliases": [
+   "对象跟踪",
+   "locked-on",
+   "跟踪稳定",
+   "锁定主体",
+   "Tracking lock"
+  ],
+  "type": "界面与代码运镜",
+  "level": "进阶",
+  "summary": "后期跟踪主体，让它在画面里保持固定位置，背景反而被甩着走。",
+  "feel": "主体稳、世界在动：强烈的聚焦、有点梦幻。",
+  "content": [
+   "人物/时尚",
+   "动作运动",
+   "口播真人"
+  ],
+  "genres": [
+   "MV与时尚片",
+   "品牌片"
+  ],
+  "mood": [
+   "炫技眩晕",
+   "沉浸代入"
+  ],
+  "pairs": "跳舞、跑步、转场；配快节奏。",
+  "pitfalls": "边缘拉伸，被拖走的背景会出现空洞；要放大 10–20% 留边。",
+  "spot": "主体不动，背景在晃。",
+  "confuse": "头部锁定（Higgsfield）；胸挂镜头。",
+  "prompt_cn": "对【主体】做运动跟踪，让它固定在画面中央，背景随之晃动，整体放大 115% 避免边缘露出。",
+  "prompt_en": "Motion-track [subject] and pin it to the center of the frame so the background swings around them; scale up 115% to hide the edges.",
+  "numbers": "放大 110–120% 留边。",
+  "models": [
+   "code"
+  ],
+  "model_notes": {
+   "code": "AE Track + Stabilize，反向动画；Mocha"
+  },
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "follow",
+   "side": "front",
+   "dist": 2.5,
+   "subject": "walk",
+   "shake": 0.2,
+   "dur": 4
+  },
+  "sources": [
+   {
+    "name": "通用做法（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "cm-hf-head-tracking",
+   "seedcam-act02-snorricam"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-jump-cut-punch",
+  "name_cn": "跳切放大",
+  "name_en": "Jump-cut punch-in",
+  "aliases": [
+   "跳切放大",
+   "punch-in",
+   "Jump cut zoom",
+   "口播跳切放大",
+   "交替放大"
+  ],
+  "type": "界面与代码运镜",
+  "level": "基础",
+  "summary": "口播中在切点处把画面放大一点（常 110–125%），下一个切点又回到原大，节奏被切碎，不显单调。",
+  "feel": "口播有节奏、像剪过的 vlog；不死板。",
+  "content": [
+   "口播真人"
+  ],
+  "genres": [
+   "数字人口播",
+   "科普短视频"
+  ],
+  "mood": [
+   "真实随性",
+   "紧张冲击"
+  ],
+  "pairs": "每句或每个观点切一次，放大与不放大交替。",
+  "pitfalls": "每次放大比例要一致；缩放中心对准人脸，不要把头顶切掉。",
+  "spot": "切点处画面突然变大或变小，没有过渡。",
+  "confuse": "缓慢数字推近；关键词急推。",
+  "prompt_cn": "在每个切点把画面直接放大到 115%（中心对准人脸），下一切点回到 100%，交替进行，不加过渡动画。",
+  "prompt_en": "At each jump cut, scale the frame straight to 115% centered on the face, then back to 100% at the next cut, alternating with no transition animation.",
+  "numbers": "110–125%，每 3–6 秒一次。",
+  "models": [
+   "code"
+  ],
+  "model_notes": {
+   "code": "剪映 / Premiere 关键帧缩放；每个片段设不同缩放"
+  },
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "zoom",
+   "fov_from": 42,
+   "fov_to": 34,
+   "dur": 1.5,
+   "ease": "snap"
+  },
+  "sources": [
+   {
+    "name": "通用做法（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "adcam-screen-zoom",
+   "seedcam-cam17-slowzoomin"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-slow-digital-push",
+  "name_cn": "缓慢数字推近",
+  "name_en": "Slow digital push-in",
+  "aliases": [
+   "缓慢数字推近",
+   "慢推",
+   "口播慢推",
+   "digital zoom push",
+   "慢速放大"
+  ],
+  "type": "变焦",
+  "level": "基础",
+  "summary": "整段口播画面从 100% 慢慢放大到约 110%，几乎察觉不到，让画面‘活’。",
+  "feel": "越讲越投入、越来越近。",
+  "content": [
+   "口播真人"
+  ],
+  "genres": [
+   "数字人口播",
+   "科普短视频"
+  ],
+  "mood": [
+   "高级舒缓",
+   "沉浸代入"
+  ],
+  "pairs": "和跳切放大叠用；段落结束回正。",
+  "pitfalls": "数字放大会损失清晰度，源视频至少 1080p；推完要在切点复位。",
+  "spot": "放大很慢，不仔细看看不出来。",
+  "confuse": "跳切放大；Ken Burns。",
+  "prompt_cn": "在整段口播中，把画面从 100% 缓慢匀速放大到 108%，中心保持在人脸上，到切点复位。",
+  "prompt_en": "Over the whole talking segment, slowly and evenly scale the frame from 100% to 108%, kept centered on the face, resetting at the next cut.",
+  "numbers": "100%→105–112%，10–30 秒。",
+  "models": [
+   "code"
+  ],
+  "model_notes": {
+   "code": "剪映 / Premiere 关键帧缩放，线性"
+  },
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "zoom",
+   "fov_from": 42,
+   "fov_to": 37,
+   "dur": 6,
+   "ease": "linear"
+  },
+  "sources": [
+   {
+    "name": "通用做法（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-cam17-slowzoomin",
+   "cm-jump-cut-punch"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-keyword-snap-zoom",
+  "name_cn": "关键词急推",
+  "name_en": "Keyword snap zoom",
+  "aliases": [
+   "关键词急推",
+   "重点词放大",
+   "snap zoom on word",
+   "强调放大",
+   "口播强调推近"
+  ],
+  "type": "变焦",
+  "level": "基础",
+  "summary": "说到重点词的瞬间画面快速放大 10–20%，保持或缓缓回落，强调这个词。",
+  "feel": "‘这句很重要’：重音、冲击。",
+  "content": [
+   "口播真人"
+  ],
+  "genres": [
+   "数字人口播",
+   "科普短视频"
+  ],
+  "mood": [
+   "紧张冲击",
+   "真实随性"
+  ],
+  "pairs": "配音效‘咚’；和字幕突出同步；一段口播最多 2–3 次。",
+  "pitfalls": "每个词都推就失效；速度要比跳切放大更快。",
+  "spot": "放大动作在 0.15 秒内完成。",
+  "confuse": "急推变焦（库里已有，是镜头里变焦）。",
+  "prompt_cn": "在关键词出口时，0.15 秒内把画面从 100% 放大到 120%，ease-out，保持 1 秒后缓慢回到 100%，同时字幕高亮。",
+  "prompt_en": "On the keyword, scale from 100% to 120% in 0.15 seconds with ease-out, hold for a second, then ease back to 100% while the caption highlights.",
+  "numbers": "放大 115–125%，0.15 秒。",
+  "models": [
+   "code"
+  ],
+  "model_notes": {
+   "code": "关键帧缩放，曲线 ease-out；配音效"
+  },
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "zoom",
+   "fov_from": 42,
+   "fov_to": 28,
+   "dur": 1.2,
+   "ease": "snap"
+  },
+  "sources": [
+   {
+    "name": "通用做法（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "adcam-crash-zoom",
+   "seedcam-obj10-crashzoom"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-two-cam-switch",
+  "name_cn": "双机位切换",
+  "name_en": "Two-camera switch (front / side)",
+  "aliases": [
+   "双机位切换",
+   "正侧面切换",
+   "multi-cam talking head",
+   "正面侧面切",
+   "双机位口播"
+  ],
+  "type": "组合与一镜到底",
+  "level": "基础",
+  "summary": "同一人口播，用正面和侧面（或 3/4）两个机位轮流切，每次换角度。",
+  "feel": "像专业访谈；画面更丰富、不累。",
+  "content": [
+   "口播真人"
+  ],
+  "genres": [
+   "数字人口播",
+   "科普短视频"
+  ],
+  "mood": [
+   "稳定克制",
+   "高级舒缓"
+  ],
+  "pairs": "每 6–10 秒切一次，切在句子的停顿。",
+  "pitfalls": "数字人要保证两个机位的脸、衣服一致；切点不要在嘴张开时。",
+  "spot": "背景和人的角度同时变。",
+  "confuse": "分屏滑入；画中画切换。",
+  "prompt_cn": "把口播分成两个机位：正面中景和 3/4 侧面近景，每 8 秒在句尾停顿处硬切一次，两个机位服装和光线一致。",
+  "prompt_en": "Split the talk into two angles: a frontal medium shot and a three-quarter close-up, hard cutting every 8 seconds at sentence pauses, with consistent clothing and lighting.",
+  "numbers": "6–10 秒一切。",
+  "models": [
+   "code",
+   "seedance",
+   "kling"
+  ],
+  "model_notes": {
+   "code": "剪辑里切；AI 数字人要分别生成两个机位，保证形象一致",
+   "seedance": "分别写正面中景、侧面近景两条，再剪"
+  },
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "keys": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.5,
+      4
+     ],
+     "look": [
+      0,
+      1.5,
+      0
+     ]
+    },
+    {
+     "t": 0.49,
+     "pos": [
+      0,
+      1.5,
+      4
+     ],
+     "look": [
+      0,
+      1.5,
+      0
+     ]
+    },
+    {
+     "t": 0.51,
+     "pos": [
+      3,
+      1.6,
+      3
+     ],
+     "look": [
+      0,
+      1.5,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "pos": [
+      3,
+      1.6,
+      3
+     ],
+     "look": [
+      0,
+      1.5,
+      0
+     ]
+    }
+   ],
+   "dur": 5,
+   "ease": "linear"
+  },
+  "sources": [
+   {
+    "name": "通用做法（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-cam12-otspair",
+   "seedcam-ang13-profile"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-pip-zoom-switch",
+  "name_cn": "画中画缩放切换",
+  "name_en": "Picture-in-picture zoom switch",
+  "aliases": [
+   "画中画切换",
+   "PiP 缩放",
+   "小窗放大",
+   "画中画放大成主画面"
+  ],
+  "type": "界面与代码运镜",
+  "level": "进阶",
+  "summary": "小窗里的画面放大成主画面，原来的主画面缩成小窗，两者互换。",
+  "feel": "在人与内容之间平滑切换：有层次。",
+  "content": [
+   "口播真人",
+   "界面录屏"
+  ],
+  "genres": [
+   "数字人口播",
+   "科普短视频",
+   "发布片"
+  ],
+  "mood": [
+   "稳定克制",
+   "高级舒缓"
+  ],
+  "pairs": "人口播时展示资料，再换回人；动画 0.5 秒。",
+  "pitfalls": "小窗放大时要保持比例；两路画面的边缘要圆角一致。",
+  "spot": "小窗变大和大窗变小同时发生。",
+  "confuse": "分屏滑入；缓慢数字推近。",
+  "prompt_cn": "在 0.5 秒内把右下角的资料小窗放大到铺满画面，同时把口播画面缩到右下角小窗，ease-in-out，圆角保持一致。",
+  "prompt_en": "In 0.5 seconds, scale the bottom-right inset up to full screen while shrinking the talking-head to the bottom-right inset, ease-in-out, consistent rounded corners.",
+  "numbers": "0.4–0.6 秒。",
+  "models": [
+   "code"
+  ],
+  "model_notes": {
+   "code": "剪映画中画关键帧；CSS transform + clip"
+  },
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "zoom",
+   "fov_from": 30,
+   "fov_to": 50,
+   "dur": 2,
+   "ease": "inout"
+  },
+  "sources": [
+   {
+    "name": "通用做法（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "adcam-screen-zoom",
+   "cm-split-slide-in"
+  ],
+  "origin": "new"
+ },
+ {
+  "id": "cm-split-slide-in",
+  "name_cn": "分屏滑入",
+  "name_en": "Split-screen slide-in",
+  "aliases": [
+   "分屏滑入",
+   "双屏滑入",
+   "split screen slide",
+   "左右分屏滑入",
+   "上下分屏"
+  ],
+  "type": "界面与代码运镜",
+  "level": "基础",
+  "summary": "画面分成两块，其中一块从边缘滑进来，同时另一块被挤到旁边，常用于上下对照、人加界面。",
+  "feel": "信息同时出现：对比、演示。",
+  "content": [
+   "口播真人",
+   "界面录屏"
+  ],
+  "genres": [
+   "数字人口播",
+   "科普短视频",
+   "发布片"
+  ],
+  "mood": [
+   "稳定克制",
+   "真实随性"
+  ],
+  "pairs": "上半数字人、下半界面演示（教程广告常用）；出现和退出各 0.4 秒。",
+  "pitfalls": "滑入太慢会拖节奏；两块的比例固定（如 5:5 或 4:6）。",
+  "spot": "新画面从屏幕外滑入。",
+  "confuse": "画中画缩放切换。",
+  "prompt_cn": "把口播画面从全屏用 0.4 秒挤成上半屏，下半屏从屏幕下方滑入界面录屏，ease-out，两块比例 5:5。",
+  "prompt_en": "In 0.4 seconds, compress the talking-head to the top half while the screen recording slides up into the bottom half, ease-out, 5:5 split.",
+  "numbers": "0.3–0.5 秒。",
+  "models": [
+   "code"
+  ],
+  "model_notes": {
+   "code": "剪映 / Premiere 位置 + 蒙版关键帧；CSS translate"
+  },
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "truck",
+   "from": -3,
+   "to": 0,
+   "dist": 5,
+   "dur": 2,
+   "ease": "out"
+  },
+  "sources": [
+   {
+    "name": "通用做法（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "cm-pip-zoom-switch",
+   "adcam-screen-zoom"
+  ],
+  "origin": "new"
+ }
+]
