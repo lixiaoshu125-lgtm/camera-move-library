@@ -1,0 +1,103 @@
+"""合库：data/entries/*.json → library.json + site/library.js，并检查字段。
+用法：python -I -X utf8 tools/build.py
+还会合进：data/user_notes.json（用户意见，按卡号挂）、data/overrides.json（对某条的手工修正）、data/models.json（各模型运镜写法）。
+"""
+import json, re, sys
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+TYPES = ["固定", "推拉", "摇（横摇、俯仰）", "横移", "跟拍", "升降", "环绕", "变焦", "滑动变焦", "旋转翻滚", "甩与急动",
+         "手持与稳定器", "航拍与FPV", "穿越", "主体转动", "焦点与景深", "速度与时间", "第一人称与装机", "组合与一镜到底",
+         "转场式运镜", "界面与代码运镜", "景别", "角度机位", "镜头焦段与构图"]
+TYPE_FIX = {"摇": "摇（横摇、俯仰）", "摇(横摇、俯仰)": "摇（横摇、俯仰）", "航拍与 FPV": "航拍与FPV", "航拍": "航拍与FPV"}
+LEVELS = ["基础", "进阶", "组合", "转场", "角度景别"]
+CONTENT = ["人物/时尚", "产品特写", "美食饮品", "汽车交通", "风景城市", "建筑空间", "奇幻科幻", "动作运动", "动画", "界面录屏", "口播真人", "对话剧情"]
+GENRES = ["产品广告", "发布片", "数字人口播", "科普短视频", "品牌片", "剧情短片", "MV与时尚片", "旅拍纪录"]
+MOODS = ["稳定克制", "高级舒缓", "沉浸代入", "紧张冲击", "真实随性", "炫技眩晕"]
+REQUIRED = ["id", "name_cn", "name_en", "aliases", "type", "level", "summary", "feel", "content", "genres", "pairs",
+            "pitfalls", "prompt_cn", "prompt_en", "models", "example", "sources"]
+
+
+def load(name, default):
+    p = ROOT / "data" / name
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else default
+
+
+def main():
+    models = load("models.json", [])
+    mkeys = {m["key"] for m in models} | {"code"}
+    notes = load("user_notes.json", {})
+    over = load("overrides.json", {})
+    skip = set(load("skip.json", []))
+    items, seen, problems = [], {}, []
+    for f in sorted((ROOT / "data" / "entries").glob("*.json")):
+        try:
+            arr = json.loads(f.read_text(encoding="utf-8"))
+        except Exception as e:
+            problems.append(f"{f.name}: 不是合法 JSON（{e}）"); continue
+        for e in arr:
+            i = e.get("id")
+            if not i or i in skip:
+                continue
+            if i in seen:
+                problems.append(f"{i}: 卡号重复（{seen[i]} 和 {f.name}），后一个没收"); continue
+            seen[i] = f.name
+            e.update(over.get(i, {}))
+            e["type"] = TYPE_FIX.get(e.get("type"), e.get("type"))
+            for k in REQUIRED:
+                if e.get(k) in (None, "", []) and k not in ("aliases",):
+                    problems.append(f"{i}: 缺 {k}")
+            if e.get("type") not in TYPES: problems.append(f"{i}: type 不在列表里：{e.get('type')}")
+            if e.get("level") not in LEVELS: problems.append(f"{i}: level 不在列表里：{e.get('level')}")
+            for k, allowed in (("content", CONTENT), ("genres", GENRES), ("mood", MOODS)):
+                bad = [x for x in e.get(k) or [] if x not in allowed]
+                if bad:
+                    problems.append(f"{i}: {k} 里有列表外的值 {bad}（已去掉）")
+                    e[k] = [x for x in e[k] if x in allowed]
+            if models:
+                bad = [x for x in e.get("models") or [] if x not in mkeys]
+                if bad:
+                    problems.append(f"{i}: models 里有不认识的键 {bad}（已去掉）")
+                    e["models"] = [x for x in e["models"] if x in mkeys]
+            ex = e.get("example") or {}
+            if ex.get("kind") == "video":
+                for k in ("video", "poster"):
+                    if not (ROOT / "site" / ex.get(k, "")).is_file():
+                        problems.append(f"{i}: 示例文件不存在 {ex.get(k)}")
+            if ex.get("kind") != "video" and not e.get("rig"):
+                problems.append(f"{i}: 没有示例视频也没有 rig（示意动画）")
+            e.setdefault("user_notes", []); e.setdefault("related", []); e.setdefault("mood", [])
+            e.setdefault("model_notes", {}); e.setdefault("origin", "new")
+            e["user_notes"] = list(dict.fromkeys(e["user_notes"] + notes.get(i, [])))
+            e["src_file"] = f.name
+            items.append(e)
+    ids = {e["id"] for e in items}
+    by = {e["id"]: e for e in items}
+    for head, subs in load("twins.json", {}).items():
+        if head.startswith("_") or head not in by: continue
+        subs = [x for x in subs if x in by]
+        by[head]["related"] = list(dict.fromkeys(by[head]["related"] + subs))
+        for x in subs:
+            by[x]["related"] = list(dict.fromkeys([head] + by[x]["related"] + [y for y in subs if y != x][:2]))
+            by[x]["user_notes"] = list(dict.fromkeys(by[x]["user_notes"] + [f"（记在「{by[head]['name_cn']}」上的）" + n for n in notes.get(head, [])]))
+    for e in items:
+        e["related"] = [r for r in e["related"] if r in ids and r != e["id"]]
+    (ROOT / "library.json").write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
+    meta = {"total": len(items), "types": TYPES, "content": CONTENT, "genres": GENRES, "moods": MOODS, "levels": LEVELS,
+            "built": __import__("datetime").date.today().isoformat()}
+    (ROOT / "site" / "library.js").write_text(
+        "window.LIB=" + json.dumps(items, ensure_ascii=False) + ";\nwindow.MODELS=" + json.dumps(models, ensure_ascii=False)
+        + ";\nwindow.META=" + json.dumps(meta, ensure_ascii=False) + ";\n", encoding="utf-8")
+    print(f"共 {len(items)} 条")
+    print("按来源：", dict(Counter(e["origin"] for e in items)))
+    print("按类型：", dict(Counter(e["type"] for e in items).most_common()))
+    print("示例：", dict(Counter((e.get('example') or {}).get('kind') for e in items)))
+    (ROOT / "data" / "build-problems.txt").write_text("\n".join(problems), encoding="utf-8")
+    print(f"问题 {len(problems)} 条（全文在 data/build-problems.txt）")
+    for p in problems[:25]: print("  -", p)
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    main()

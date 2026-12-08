@@ -1,0 +1,2136 @@
+[
+ {
+  "id": "adcam-static",
+  "name_cn": "固定镜头",
+  "name_en": "Static / Locked-off shot",
+  "aliases": [
+   "定镜",
+   "锁定机位",
+   "Static",
+   "Locked-off shot"
+  ],
+  "type": "固定",
+  "level": "基础",
+  "summary": "机位、角度、焦距全程不动，画面里只有人或物在动。",
+  "feel": "冷静、可信、「请看这里」。画面不动，观众的注意力全落在人和字上；广告里用来讲卖点、放价格和 CTA，也是快节奏段落之间的「喘口气」。",
+  "content": [
+   "口播真人",
+   "产品特写",
+   "界面录屏"
+  ],
+  "genres": [
+   "数字人口播",
+   "产品广告",
+   "发布片",
+   "科普短视频"
+  ],
+  "mood": [
+   "稳定克制"
+  ],
+  "pairs": "常和快切、字幕弹出、产品入画搭配；一条快节奏广告里的「停顿」镜头。",
+  "pitfalls": "不写「镜头完全不动」模型常自己加慢推或漂移；整条片全是固定会显得呆，要靠主体动作和剪辑给节奏。",
+  "spot": "背景的边角、地平线全程不动；人在动不算运镜。",
+  "confuse": "缓慢微推（看背景边缘是否在慢慢变大）、手持（看是否有轻微抖）。",
+  "prompt_cn": "固定机位，镜头完全不动，三脚架拍摄，画面里只有人物在动。",
+  "prompt_en": "Static locked-off shot on a tripod, the camera does not move at all; only the subject moves.",
+  "prompt_line": "locked-off static shot of [subject], camera completely still, only the subject moves",
+  "numbers": "",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma",
+   "higgsfield"
+  ],
+  "model_notes": {
+   "higgsfield": "预设：Static（static locked-off shot, the camera does not move, only [subject] moves）"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-cam01-lockedoff.mp4",
+   "poster": "media/seedcam-cam01-lockedoff.jpg",
+   "note": "预览借用 Seedance 运镜库里同一种运镜的示例片（seedcam-cam01-lockedoff，MIT）。公司运镜库里配的是品牌广告真片（库里出现 10 次），版权归品牌，没收进来，要看去原站。",
+   "url": "https://vivago-camera-moves.vercel.app/#/moves"
+  },
+  "rig": {
+   "preset": "static"
+  },
+  "ad_use": "口播、产品演示、前后对比、字幕卡；让观众只看内容本身，最常用来放卖点和 CTA。",
+  "ad_tip": "放卖点、价格、CTA 和口播段；快剪段落之间插一个固定镜头当「喘口气」。复刻 Higgsfield 式发布片时镜头别乱动。",
+  "avatar_how": "数字人口播的默认机位：固定中景，靠表情和字幕撑画面。",
+  "ad_count": 10,
+  "ad_clips": [
+   {
+    "subject": "人物/时尚",
+    "desc": "地铁站里的男人坐着戴上耳机，中景固定机位，背景人群走动",
+    "brand": "Runway",
+    "t": "10.9–13.9 秒",
+    "url": "https://www.facebook.com/ads/library/?id=1731601518068512"
+   },
+   {
+    "subject": "人物/时尚",
+    "desc": "戴耳机的男人站在林间光束里，镜头固定，只有他摘下耳机、放下手",
+    "brand": "Runway",
+    "t": "14.2–16.6 秒",
+    "url": "https://www.facebook.com/ads/library/?id=4468821466689331"
+   },
+   {
+    "subject": "产品特写",
+    "desc": "香水瓶立在窗帘前，镜头完全固定，只有瓶中液体里的光影和字幕出现",
+    "brand": "Runway",
+    "t": "21.9–24.0 秒",
+    "url": "https://www.facebook.com/ads/library/?id=1837458300584554"
+   },
+   {
+    "subject": "产品特写",
+    "desc": "木板上的一整块奶酪，固定机位，背景酒瓶和窗光不动",
+    "brand": "@higgsfield_ai",
+    "t": "0.0–1.0 秒",
+    "url": "https://x.com/higgsfield_ai/status/1964067621000925252"
+   },
+   {
+    "subject": "美食饮品",
+    "desc": "固定俯拍的面团，手拿刀在表面划出割痕，镜头不动",
+    "brand": "Runway",
+    "t": "10.9–13.5 秒",
+    "url": "https://www.facebook.com/ads/library/?id=1796371471644753"
+   },
+   {
+    "subject": "产品特写",
+    "desc": "窗边桌上的精华液，焦点从背景里的女人慢慢拉到瓶子上，机位不动",
+    "brand": "Runway",
+    "t": "14.0–17.5 秒",
+    "url": "https://www.facebook.com/ads/library/?id=1493780082570271"
+   },
+   {
+    "subject": "美食饮品",
+    "desc": "昏暗厨房里男人在烧水壶旁倒水，镜头固定，只有人和水壶在动",
+    "brand": "Runway",
+    "t": "19.0–22.6 秒",
+    "url": "https://www.facebook.com/ads/library/?id=1738079437277768"
+   },
+   {
+    "subject": "人物/时尚",
+    "desc": "紫色舞台前的女生做动作，机位全程不动",
+    "brand": "@higgsfield_ai",
+    "t": "8.83–13.0 秒",
+    "url": "https://x.com/higgsfield_ai/status/1966979952001343653"
+   },
+   {
+    "subject": "动画",
+    "desc": "固定俯拍的下水道格栅，卡通小兵从下方爬入画面，镜头不动",
+    "brand": "Runway",
+    "t": "12.5–16.8 秒",
+    "url": "https://www.facebook.com/ads/library/?id=1641716430701959"
+   },
+   {
+    "subject": "人物/时尚",
+    "desc": "小男孩坐在吐司机后面，窗边厨房，镜头固定不动，只有人物表情在变",
+    "brand": "Runway",
+    "t": "14.2–17.2 秒",
+    "url": "https://www.facebook.com/ads/library/?id=2835470966835798"
+   }
+  ],
+  "sources": [
+   {
+    "name": "公司广告运镜库（Vivago，内部）",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "adcam"
+ },
+ {
+  "id": "adcam-push-in",
+  "name_cn": "推镜头",
+  "name_en": "Push in / Dolly in",
+  "aliases": [
+   "推",
+   "前推",
+   "慢推",
+   "slow push",
+   "Push in",
+   "Dolly in"
+  ],
+  "type": "推拉",
+  "level": "基础",
+  "summary": "摄影机整体往前移动、靠近主体，景别从大变小。",
+  "feel": "专注、逐渐投入、情绪升温。镜头慢慢靠近 = 替观众「往前凑」，把注意力收到脸或产品上；慢推让静止画面有呼吸感，是「高级感」最便宜的来源。",
+  "content": [
+   "人物/时尚",
+   "产品特写",
+   "口播真人",
+   "美食饮品"
+  ],
+  "genres": [
+   "产品广告",
+   "发布片",
+   "数字人口播",
+   "品牌片"
+  ],
+  "mood": [
+   "高级舒缓",
+   "沉浸代入"
+  ],
+  "pairs": "常接特写或产品 logo；和浅景深、慢动作一起用显得高级。",
+  "pitfalls": "只写 push in 模型会一路推到头肩大特写，要写明推到什么景别为止；每个镜头都推就没重点；推到很近的脸，长相容易走样。",
+  "spot": "前景和背景放大的速度不一样（近的物体变大得更快），这是「推」和「变焦」的区别。",
+  "confuse": "变焦推（Zoom in：整张画面等比放大，没有视差）。",
+  "prompt_cn": "镜头缓慢向前推进，靠近主体，背景透视随之变化。",
+  "prompt_en": "Slow dolly in toward the subject, the camera physically moves forward, natural parallax in the background.",
+  "prompt_line": "slow dolly in toward [subject], camera physically moves closer, subtle parallax in the background",
+  "numbers": "",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma",
+   "higgsfield"
+  ],
+  "model_notes": {
+   "higgsfield": "预设：Dolly In（slow dolly in toward [subject]）；Super Dolly In（fast, long dolly in from a wide shot all the way to a close-up of [subject]）；Double Dolly（two-stage dolly in on [subject]: a push, a short hold, then a second push closer）"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-cam03-pushin.mp4",
+   "poster": "media/seedcam-cam03-pushin.jpg",
+   "note": "预览借用 Seedance 运镜库里同一种运镜的示例片（seedcam-cam03-pushin，MIT）。公司运镜库里配的是品牌广告真片（库里出现 10 次），版权归品牌，没收进来，要看去原站。",
+   "url": "https://vivago-camera-moves.vercel.app/#/moves"
+  },
+  "rig": {
+   "preset": "dolly",
+   "from": 7,
+   "to": 3.2
+  },
+  "ad_use": "把注意力引到产品或人脸上；开场「带人进场景」；情绪逐渐加强。广告里最常见的是很慢的微推，让静态画面「活」起来。",
+  "ad_tip": "开场带人进场景、把注意力收到产品或脸上；收尾推到 logo。写清推到什么景别为止，不然模型会一路推到大特写。",
+  "avatar_how": "口播里慢推到半身或头肩，写明推到哪个景别为止，嘴别出画。",
+  "ad_count": 10,
+  "ad_clips": [
+   {
+    "subject": "人物/时尚",
+    "desc": "舞台上的女模特，镜头从全身慢慢推到上半身",
+    "brand": "@higgsfield_ai",
+    "t": "0.0–2.25 秒",
+    "url": "https://x.com/higgsfield_ai/status/1966979952001343653"
+   },
+   {
+    "subject": "人物/时尚",
+    "desc": "昏暗教室里黑板前的老人从暗中渐显，镜头缓慢推到脸部近景",
+    "brand": "@runwayml",
+    "t": "76.4–81.9 秒",
+    "url": "https://x.com/runwayml/status/1995493445243461846"
+   },
+   {
+    "subject": "口播真人",
+    "desc": "穿宇航服的男人坐在地铁车厢里对镜头说话，镜头从中景缓缓推到脸部近景",
+    "brand": "InVideo",
+    "t": "1.2–3.3 秒",
+    "url": "https://www.facebook.com/ads/library/?id=1671748517653176"
+   },
+   {
+    "subject": "美食饮品",
+    "desc": "厨房台面上的黄油和一块切开的黄油，镜头缓慢推近，黄油包装占满画面",
+    "brand": "Runway",
+    "t": "21.5–25.5 秒",
+    "url": "https://www.facebook.com/ads/library/?id=1797585234763140"
+   },
+   {
+    "subject": "产品特写",
+    "desc": "俯拍平铺的格纹外套，镜头匀速向下推近，外套逐渐占满画面（俯拍下推和变焦难分）",
+    "brand": "Runway",
+    "t": "3.0–5.0 秒",
+    "url": "https://www.facebook.com/ads/library/?id=1615873477219513"
+   },
+   {
+    "subject": "人物/时尚",
+    "desc": "街头女生惊讶地看向镜头，镜头轻微前推到近景",
+    "brand": "@higgsfield_ai",
+    "t": "17.33–18.42 秒",
+    "url": "https://x.com/higgsfield_ai/status/1966181166681395275"
+   },
+   {
+    "subject": "产品特写",
+    "desc": "灶台上的摩卡壶，镜头从斜俯的中景慢慢推近到壶身",
+    "brand": "Runway",
+    "t": "10.8–14.8 秒",
+    "url": "https://www.facebook.com/ads/library/?id=1694566182259537"
+   },
+   {
+    "subject": "产品特写",
+    "desc": "饼干包装放在桌上，镜头缓慢前推，包装逐渐占满画面",
+    "brand": "@higgsfield_ai",
+    "t": "0.92–2.0 秒",
+    "url": "https://x.com/higgsfield_ai/status/1964067193894965552"
+   },
+   {
+    "subject": "动作运动",
+    "desc": "蓝色冰洞中一群舞者围成圈，镜头从高处向下向前推近，视角从俯拍渐变到斜俯拍",
+    "brand": "@higgsfield_ai",
+    "t": "99.1–100.5 秒",
+    "url": "https://x.com/higgsfield_ai/status/1968403653494194545"
+   },
+   {
+    "subject": "奇幻科幻",
+    "desc": "雾气中的草丛和石阶，镜头缓慢向前推进，近处草叶掠过，远处人影逐渐变大",
+    "brand": "Runway",
+    "t": "19.6–21.7 秒",
+    "url": "https://www.facebook.com/ads/library/?id=1136182705586618"
+   }
+  ],
+  "sources": [
+   {
+    "name": "公司广告运镜库（Vivago，内部）",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "adcam"
+ },
+ {
+  "id": "adcam-pull-out",
+  "name_cn": "拉镜头",
+  "name_en": "Pull out / Dolly out",
+  "aliases": [
+   "拉",
+   "后拉",
+   "拉开揭示",
+   "pull-back reveal",
+   "Pull out",
+   "Dolly out"
+  ],
+  "type": "推拉",
+  "level": "基础",
+  "summary": "摄影机整体往后退、远离主体，景别从小变大。",
+  "feel": "揭示、释然、收尾。先给细节再拉开交代环境，观众会有「原来如此」的一刻；结尾拉远留白，给 logo 和口号让位。",
+  "content": [
+   "风景城市",
+   "产品特写",
+   "人物/时尚"
+  ],
+  "genres": [
+   "产品广告",
+   "发布片",
+   "品牌片"
+  ],
+  "mood": [
+   "高级舒缓",
+   "稳定克制"
+  ],
+  "pairs": "常接 logo 定版、结尾字幕；也常和升降组合成「后拉上升」。",
+  "pitfalls": "拉出来露出的环境是模型现编的，首帧里没有的东西容易乱；要么给尾帧，要么在提示词里写清拉出来看到什么。",
+  "spot": "画面边缘不断有新东西进来，前景比背景缩小得快。",
+  "confuse": "变焦拉（Zoom out：无视差）。",
+  "prompt_cn": "镜头从主体特写缓慢向后拉开，逐渐揭示周围的环境。",
+  "prompt_en": "Slow dolly out (pull back) from a close-up of the subject, gradually revealing the surrounding environment.",
+  "prompt_line": "slow dolly out from a close-up of [subject], pulling back to reveal the surrounding scene",
+  "numbers": "",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma",
+   "higgsfield"
+  ],
+  "model_notes": {
+   "higgsfield": "预设：Dolly Out（slow dolly out from [subject], revealing the surroundings）；Super Dolly Out（fast, long dolly out from a close-up of [subject] to a wide shot）"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-cam04-pulloutreveal.mp4",
+   "poster": "media/seedcam-cam04-pulloutreveal.jpg",
+   "note": "预览借用 Seedance 运镜库里同一种运镜的示例片（seedcam-cam04-pulloutreveal，MIT）。公司运镜库里配的是品牌广告真片（库里出现 5 次），版权归品牌，没收进来，要看去原站。",
+   "url": "https://vivago-camera-moves.vercel.app/#/moves"
+  },
+  "rig": {
+   "preset": "dolly",
+   "from": 2.8,
+   "to": 8
+  },
+  "ad_use": "揭示：先给细节再交代环境（「原来在这里」）；结尾收束、留白给 logo 和口号。",
+  "ad_tip": "先给产品细节再拉出使用场景（「原来在这里」）；片尾拉远留出天空或留白放 logo 和口号。",
+  "avatar_how": "",
+  "ad_count": 5,
+  "ad_clips": [
+   {
+    "subject": "奇幻科幻",
+    "desc": "头盔里的女宇航员望向舷窗外的星球，镜头从脸部近景缓缓后退到半身，露出座舱和仪表",
+    "brand": "@hedra_labs",
+    "t": "5.4–7.1 秒",
+    "url": "https://x.com/hedra_labs/status/1912543873286508697"
+   },
+   {
+    "subject": "奇幻科幻",
+    "desc": "粉色灯光的温室走廊，尽头站着一个穿白衣的人，镜头缓缓后退，走廊两侧植物逐渐扩开",
+    "brand": "InVideo",
+    "t": "41.0–42.8 秒",
+    "url": "https://www.facebook.com/ads/library/?id=1671748517653176"
+   },
+   {
+    "subject": "动作运动",
+    "desc": "屋顶上三个人叉腿摆姿势跳舞，镜头缓慢后拉，地面和背景露出更多",
+    "brand": "InVideo",
+    "t": "53.2–55.9 秒",
+    "url": "https://www.facebook.com/ads/library/?id=1373169404671348"
+   },
+   {
+    "subject": "风景城市",
+    "desc": "灰雾中的老树和石墙旁的骑马人，镜头缓缓后退，树和人越来越小，露出更大空间",
+    "brand": "Runway",
+    "t": "0.0–2.5 秒",
+    "url": "https://www.facebook.com/ads/library/?id=1159302436768870"
+   },
+   {
+    "subject": "人物/时尚",
+    "desc": "竖版：戴墨镜的女生举着咖啡凑近镜头，镜头迅速后退到全身，她站在桥洞下",
+    "brand": "@higgsfield_ai",
+    "t": "0.1–3.0 秒",
+    "url": "https://x.com/higgsfield_ai/status/1955328612426727506"
+   }
+  ],
+  "sources": [
+   {
+    "name": "公司广告运镜库（Vivago，内部）",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "adcam"
+ },
+ {
+  "id": "adcam-pan",
+  "name_cn": "左右摇",
+  "name_en": "Pan",
+  "aliases": [
+   "横摇",
+   "摇镜",
+   "Pan"
+  ],
+  "type": "摇（横摇、俯仰）",
+  "level": "基础",
+  "summary": "机位不动，机身在水平方向左右转，像人站着转头看。",
+  "feel": "观察、交代、平静。像人转头看——带观众从一处看到另一处，建立两个东西的关系；节奏平，适合交代场景和多个产品。",
+  "content": [
+   "风景城市",
+   "建筑空间",
+   "人物/时尚"
+  ],
+  "genres": [
+   "品牌片",
+   "产品广告",
+   "旅拍纪录"
+  ],
+  "mood": [
+   "稳定克制",
+   "高级舒缓"
+  ],
+  "pairs": "常接定镜；快速的版本就是甩镜。",
+  "pitfalls": "模型容易把摇做成横移（机位跟着走）；要写「机位不动，只转机身」，并写清从哪摇到哪、停在什么上。",
+  "spot": "整张画面同方向平移，远近物体移动速度一样（没有视差）。",
+  "confuse": "横移（Truck：近处物体比远处移动得快）。",
+  "prompt_cn": "机位固定，镜头从左向右缓慢水平摇动，扫过整个场景。",
+  "prompt_en": "The camera stays in place and slowly pans from left to right across the scene.",
+  "prompt_line": "camera stays in place and slowly pans right across [subject]",
+  "numbers": "",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma",
+   "higgsfield"
+  ],
+  "model_notes": {
+   "higgsfield": "预设：Pan Left（camera stays in place and pans left across [subject]）；Pan Right（camera stays in place and pans right across [subject]）"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-cam21-panreveal.mp4",
+   "poster": "media/seedcam-cam21-panreveal.jpg",
+   "note": "预览借用 Seedance 运镜库里同一种运镜的示例片（seedcam-cam21-panreveal，MIT）。公司运镜库里配的是品牌广告真片（库里出现 4 次），版权归品牌，没收进来，要看去原站。",
+   "url": "https://vivago-camera-moves.vercel.app/#/moves"
+  },
+  "rig": {
+   "preset": "pan"
+  },
+  "ad_use": "扫过场景、跟着人物转、从一个物体摇到另一个物体（建立两者关系）；展示宽场景、货架、多个产品。",
+  "ad_tip": "展示货架、一排产品或宽场景；从产品摇到使用的人，交代两者关系。",
+  "avatar_how": "",
+  "ad_count": 4,
+  "ad_clips": [
+   {
+    "subject": "产品特写",
+    "desc": "虚焦的会场人群画面，镜头向右摇到 Kling AI 标识牌上并对焦",
+    "brand": "Kling AI",
+    "t": "57.8–62.8 秒",
+    "url": "https://x.com/i/status/2057733202119401764"
+   },
+   {
+    "subject": "风景城市",
+    "desc": "森林里一只猴子沿小路走，镜头不动机位向右摇着跟它",
+    "brand": "@higgsfield_ai",
+    "t": "2.7–4.95 秒",
+    "url": "https://x.com/higgsfield_ai/status/1955328745717518809"
+   },
+   {
+    "subject": "产品特写",
+    "desc": "深色跑鞋鞋舌和鞋带的微距，镜头缓慢向一侧移动",
+    "brand": "Runway",
+    "t": "10.9–13.1 秒",
+    "url": "https://www.facebook.com/ads/library/?id=4641012659509383"
+   },
+   {
+    "subject": "动作运动",
+    "desc": "太极服女子在山野草地上腾跃、劈叉，镜头水平摇动跟随",
+    "brand": "@Kling_ai",
+    "t": "28.6–31.3 秒",
+    "url": "https://x.com/Kling_ai/status/2013220084613804464"
+   }
+  ],
+  "sources": [
+   {
+    "name": "公司广告运镜库（Vivago，内部）",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "adcam"
+ },
+ {
+  "id": "adcam-tilt",
+  "name_cn": "上下摇",
+  "name_en": "Tilt",
+  "aliases": [
+   "俯仰摇",
+   "竖摇",
+   "Tilt"
+  ],
+  "type": "摇（横摇、俯仰）",
+  "level": "基础",
+  "summary": "机位不动，机身上下转，像人抬头或低头看。",
+  "feel": "打量、仰望、显得高大。从下往上抬 = 上下打量一个人或产品，带一点崇拜感；向上抬到天空 / 建筑会显得宏大。",
+  "content": [
+   "人物/时尚",
+   "建筑空间",
+   "产品特写"
+  ],
+  "genres": [
+   "产品广告",
+   "品牌片",
+   "MV与时尚片"
+  ],
+  "mood": [
+   "稳定克制",
+   "高级舒缓"
+  ],
+  "pairs": "常和人物出场、产品全身展示一起用。",
+  "pitfalls": "容易被做成升降（机位上下移）；上摇人物时脸和服装细节中途容易变，幅度别太大。",
+  "spot": "整张画面同方向上下平移，没有视差。",
+  "confuse": "升降（Pedestal / Crane：整台机器上下移动，有视差）。",
+  "prompt_cn": "机位固定，镜头从下往上缓慢上摇，从鞋子一路摇到人物的脸。",
+  "prompt_en": "The camera stays in place and slowly tilts up from the shoes to the face.",
+  "prompt_line": "camera stays in place and slowly tilts up from the feet to the face of [subject]",
+  "numbers": "",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma",
+   "higgsfield"
+  ],
+  "model_notes": {
+   "higgsfield": "预设：Tilt up（camera stays in place and tilts up from the feet to the face of [subject]）；Tilt Down（camera stays in place and tilts down from the sky to [subject]）"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-cam19-tiltup.mp4",
+   "poster": "media/seedcam-cam19-tiltup.jpg",
+   "note": "预览借用 Seedance 运镜库里同一种运镜的示例片（seedcam-cam19-tiltup，MIT）。公司运镜库里配的是品牌广告真片（库里出现 4 次），版权归品牌，没收进来，要看去原站。",
+   "url": "https://vivago-camera-moves.vercel.app/#/moves"
+  },
+  "rig": {
+   "preset": "tilt"
+  },
+  "ad_use": "从脚到头「打量」一个人或产品（时尚、汽车）；从地面抬到天空/建筑（显得宏大）；竖版广告里展示高的东西。",
+  "ad_tip": "时尚、汽车从下往上「打量」；竖屏广告展示高的东西（瓶子、楼、人）一镜看完。",
+  "avatar_how": "",
+  "ad_count": 4,
+  "ad_clips": [
+   {
+    "subject": "奇幻科幻",
+    "desc": "海盗船起火，海盗跃出船舷，镜头向下摇跟着他落入海面溅起水花",
+    "brand": "@hedra_labs",
+    "t": "29.4–32.0 秒",
+    "url": "https://x.com/hedra_labs/status/1991929148219293730"
+   },
+   {
+    "subject": "产品特写",
+    "desc": "黑色跑鞋网面微距，镜头向上移到鞋带和鞋舌",
+    "brand": "Runway",
+    "t": "22.7–26.2 秒",
+    "url": "https://www.facebook.com/ads/library/?id=1909374243368406"
+   },
+   {
+    "subject": "动画",
+    "desc": "动漫风一群孩子背影向前跑，镜头由下向上摇到蓝天",
+    "brand": "@hedra_labs",
+    "t": "6.15–8.25 秒",
+    "url": "https://x.com/hedra_labs/status/1917349259663265798"
+   },
+   {
+    "subject": "人物/时尚",
+    "desc": "竖版圣诞场景，镜头从地上的红高跟鞋向上摇到沙发上的女子脸部",
+    "brand": "Higgsfield",
+    "t": "3.8–6.6 秒",
+    "url": "https://www.instagram.com/reel/DfCMPkHMMFk/"
+   }
+  ],
+  "sources": [
+   {
+    "name": "公司广告运镜库（Vivago，内部）",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "adcam"
+ },
+ {
+  "id": "adcam-truck",
+  "name_cn": "横移",
+  "name_en": "Truck / Lateral tracking",
+  "aliases": [
+   "侧移",
+   "滑轨横移",
+   "slider",
+   "Truck",
+   "Lateral tracking"
+  ],
+  "type": "横移",
+  "level": "基础",
+  "summary": "摄影机整体平行地向左或向右移动，镜头朝向不变。",
+  "feel": "优雅、流动、有层次。横着滑过去，前景比背景走得快，画面立刻有纵深；拍产品陈列和走路的人，比摇镜头更贵气。",
+  "content": [
+   "产品特写",
+   "风景城市",
+   "人物/时尚",
+   "美食饮品"
+  ],
+  "genres": [
+   "产品广告",
+   "品牌片",
+   "发布片"
+  ],
+  "mood": [
+   "高级舒缓",
+   "沉浸代入"
+  ],
+  "pairs": "常配前景遮挡、浅景深；微距滑轨是产品片标配。",
+  "pitfalls": "容易被做成摇；要写「机位横向平移，前景比背景移得快」，画面里得有前景物才看得出视差。",
+  "spot": "近的东西移动得比远的快（视差）；镜头朝向不变。",
+  "confuse": "左右摇（没有视差）、环绕（镜头一直对着主体转）。",
+  "prompt_cn": "镜头在滑轨上向右平移，前景物体快速划过，背景缓慢移动，产生明显视差。",
+  "prompt_en": "Smooth lateral tracking shot on a slider moving right, foreground objects pass quickly while the background moves slowly, strong parallax.",
+  "prompt_line": "smooth lateral tracking shot sliding right past [subject], foreground passes faster than the background",
+  "numbers": "",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma",
+   "higgsfield"
+  ],
+  "model_notes": {
+   "higgsfield": "预设：Dolly Left（camera trucks left alongside [subject], foreground passing faster than the background）；Dolly Right（camera trucks right alongside [subject], foreground passing faster than the background）"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-obj04-truckpastparallax.mp4",
+   "poster": "media/seedcam-obj04-truckpastparallax.jpg",
+   "note": "预览借用 Seedance 运镜库里同一种运镜的示例片（seedcam-obj04-truckpastparallax，MIT）。公司运镜库里配的是品牌广告真片（库里出现 0 次），版权归品牌，没收进来，要看去原站。",
+   "url": "https://vivago-camera-moves.vercel.app/#/moves"
+  },
+  "rig": {
+   "preset": "truck"
+  },
+  "ad_use": "产品桌面「滑过」一排商品；和走路的人平行跟；前景有遮挡物时做出层次感（高级感的来源）。",
+  "ad_tip": "桌面上一排商品滑过去、和走路的人平行跟；前景加点遮挡就有高级感。",
+  "avatar_how": "",
+  "ad_count": 0,
+  "ad_clips": [],
+  "sources": [
+   {
+    "name": "公司广告运镜库（Vivago，内部）",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "adcam"
+ },
+ {
+  "id": "adcam-pedestal",
+  "name_cn": "升降",
+  "name_en": "Pedestal / Crane / Boom up-down",
+  "aliases": [
+   "摇臂",
+   "升降机",
+   "上升揭示",
+   "Pedestal",
+   "Crane",
+   "Boom up-down"
+  ],
+  "type": "升降",
+  "level": "基础",
+  "summary": "整台摄影机垂直上升或下降（摇臂、升降柱），常常同时调整俯仰角。",
+  "feel": "上升 = 宏大、升华；下降 = 落地、进入。升高把人放进更大的世界，适合结尾的「格局」；降下来像从天上落到主角身边，适合开场。",
+  "content": [
+   "建筑空间",
+   "风景城市",
+   "人物/时尚",
+   "产品特写"
+  ],
+  "genres": [
+   "品牌片",
+   "产品广告",
+   "发布片"
+  ],
+  "mood": [
+   "高级舒缓",
+   "稳定克制"
+  ],
+  "pairs": "常和拉镜头组合（后拉 + 上升）做结尾；和航拍衔接。",
+  "pitfalls": "容易和上下摇混；升起来以后露出的远处是模型现编的，大幅上升时主体容易变形或消失。",
+  "spot": "画面上下移动且有视差（前景遮挡物移动得快）。",
+  "confuse": "上下摇（没有视差）。",
+  "prompt_cn": "摇臂镜头从人物身后缓慢升起，越过人物头顶，揭示远处的城市全景。",
+  "prompt_en": "Crane shot rising slowly from behind the character, moving up over their head to reveal the city skyline.",
+  "prompt_line": "crane shot rising slowly from [subject] up to reveal the whole scene",
+  "numbers": "",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma",
+   "higgsfield"
+  ],
+  "model_notes": {
+   "higgsfield": "预设：Crane Up（crane shot rising up from [subject] to reveal the whole scene）；Crane Down（crane shot descending from above down to [subject]）；Crane Over The Head（crane shot rising from behind [subject] and moving over their head to reveal what they see）；Jib up（jib shot rising smoothly beside [subject]）；Jib down（jib shot lowering smoothly down to [subject]）"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-cam22-pedestalup.mp4",
+   "poster": "media/seedcam-cam22-pedestalup.jpg",
+   "note": "预览借用 Seedance 运镜库里同一种运镜的示例片（seedcam-cam22-pedestalup，MIT）。公司运镜库里配的是品牌广告真片（库里出现 1 次），版权归品牌，没收进来，要看去原站。",
+   "url": "https://vivago-camera-moves.vercel.app/#/moves"
+  },
+  "rig": {
+   "preset": "crane",
+   "from": 0.8,
+   "to": 5
+  },
+  "ad_use": "上升：从人物升到全景，交代规模、给结尾；下降：从天空降到主角，开场「落地」。",
+  "ad_tip": "开场从天空降到主角「落地」；结尾从人物升到全景交代规模，接 logo。",
+  "avatar_how": "",
+  "ad_count": 1,
+  "ad_clips": [
+   {
+    "subject": "风景城市",
+    "desc": "复古游乐场的爆米花摊和摩天轮，镜头向上升（画面角标写着 JIB UP），摩天轮顶部逐渐进入画面",
+    "brand": "@invideoOfficial",
+    "t": "22.9–25.2 秒",
+    "url": "https://x.com/invideoOfficial/status/2012203124383961391"
+   }
+  ],
+  "sources": [
+   {
+    "name": "公司广告运镜库（Vivago，内部）",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "adcam"
+ },
+ {
+  "id": "adcam-zoom",
+  "name_cn": "变焦推拉",
+  "name_en": "Zoom in / Zoom out",
+  "aliases": [
+   "光学变焦",
+   "数码放大",
+   "Zoom in",
+   "Zoom out"
+  ],
+  "type": "变焦",
+  "level": "基础",
+  "summary": "摄影机不动，只改变焦距，整张画面等比放大或缩小。",
+  "feel": "窥视、纪实、冷眼旁观。镜头不动只放大，像监控、新闻或真人秀——是「在看」而不是「在场」；比推镜头平、更随意。",
+  "content": [
+   "人物/时尚",
+   "产品特写",
+   "口播真人"
+  ],
+  "genres": [
+   "产品广告",
+   "数字人口播",
+   "科普短视频"
+  ],
+  "mood": [
+   "稳定克制",
+   "真实随性"
+  ],
+  "pairs": "常见于真人口播、直播切片、复古风格片。",
+  "pitfalls": "模型常把变焦做成推轨（带视差）；要「没有视差的等比放大」，后期在画面上直接缩放最稳。",
+  "spot": "远近物体放大比例一样，没有视差；背景虚化程度会跟着变。",
+  "confuse": "推镜头（有视差）。",
+  "prompt_cn": "机位不动，镜头缓慢变焦拉近到人物脸部，画面等比放大，没有透视变化。",
+  "prompt_en": "The camera stays still and slowly zooms in on the face, the whole frame magnifies evenly with no perspective change.",
+  "prompt_line": "camera stays still and slowly zooms in on [subject], the whole frame magnifies evenly",
+  "numbers": "",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma",
+   "higgsfield",
+   "code"
+  ],
+  "model_notes": {
+   "higgsfield": "预设：Zoom In（camera stays still and zooms in on [subject], the frame magnifies evenly）；Zoom Out（camera stays still and zooms out from [subject], the frame shrinks evenly）",
+   "code": "后期在成片画面上做缩放 / 旋转 / 模糊也能做出来，比让模型生成更可控。"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-cam17-slowzoomin.mp4",
+   "poster": "media/seedcam-cam17-slowzoomin.jpg",
+   "note": "预览借用 Seedance 运镜库里同一种运镜的示例片（seedcam-cam17-slowzoomin，MIT）。公司运镜库里配的是品牌广告真片（库里出现 2 次），版权归品牌，没收进来，要看去原站。",
+   "url": "https://vivago-camera-moves.vercel.app/#/moves"
+  },
+  "rig": {
+   "preset": "zoom"
+  },
+  "ad_use": "纪录、真人秀、UGC 风格里强调某个细节；比推镜头「平」、更像在看监控或新闻。",
+  "ad_tip": "纪录、真人测评、UGC 风格里强调一个细节；比推镜头「平」，更显真实不像广告。",
+  "avatar_how": "UGC 式口播里轻微变焦推近强调一句话。",
+  "ad_count": 2,
+  "ad_clips": [
+   {
+    "subject": "人物/时尚",
+    "desc": "昏暗教室里的老人，画面从暗处渐显并缓缓放大到脸部近景",
+    "brand": "@runwayml",
+    "t": "76.4–82.0 秒",
+    "url": "https://x.com/runwayml/status/1995493445243461846"
+   },
+   {
+    "subject": "人物/时尚",
+    "desc": "戴帽子的女发言人坐在话筒后面，画面由带记者的中景缓缓放大到她的中近景，两侧人物逐渐出框",
+    "brand": "@hedra_labs",
+    "t": "7.3–11.7 秒",
+    "url": "https://x.com/hedra_labs/status/2019871494722187466"
+   }
+  ],
+  "sources": [
+   {
+    "name": "公司广告运镜库（Vivago，内部）",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "adcam"
+ },
+ {
+  "id": "adcam-crash-zoom",
+  "name_cn": "急推变焦",
+  "name_en": "Crash zoom / Snap zoom",
+  "aliases": [
+   "快速变焦",
+   "冲击推",
+   "punch-in",
+   "Crash zoom",
+   "Snap zoom"
+  ],
+  "type": "变焦",
+  "level": "进阶",
+  "summary": "在很短的时间里（常常不到半秒）猛地推近或拉远，带运动模糊。",
+  "feel": "震惊、强调、搞笑。半秒内猛推到脸或产品上，等于给观众一个「重点来了」的感叹号；常卡在鼓点或反转上，也是 meme 的语言。",
+  "content": [
+   "人物/时尚",
+   "产品特写",
+   "口播真人"
+  ],
+  "genres": [
+   "产品广告",
+   "数字人口播",
+   "MV与时尚片"
+  ],
+  "mood": [
+   "紧张冲击"
+  ],
+  "pairs": "配音效（whoosh / 撞击声）、震屏、字幕放大。",
+  "pitfalls": "急推到很近的脸，长相容易走样；模型常做得不够快，后期在画面上做（0.2–0.3 秒放大加运动模糊）更准，要卡在鼓点上。",
+  "spot": "几帧之内画面急剧放大，前后基本不动。",
+  "confuse": "剪辑上的跳切放大（两帧之间直接切到更紧的景别，中间没有过渡）。",
+  "prompt_cn": "镜头突然快速冲向人物的脸，急推变焦，带运动模糊，制造冲击感。",
+  "prompt_en": "Sudden crash zoom rushing in on the face, very fast snap zoom with motion blur for dramatic impact.",
+  "prompt_line": "sudden crash zoom rushing in on [subject], very fast with motion blur, then holds",
+  "numbers": "",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma",
+   "higgsfield",
+   "code"
+  ],
+  "model_notes": {
+   "higgsfield": "预设：Crash Zoom In（sudden crash zoom in on [subject] with motion blur, then hold）；Crash Zoom Out（sudden crash zoom out from [subject] with motion blur, then hold）；Rapid Zoom In（rapid zoom in on [subject]）；Rapid Zoom Out（rapid zoom out from [subject]）；YoYo Zoom（quick zoom in on [subject] and immediately back out, like a yo-yo）",
+   "code": "后期在成片画面上做缩放 / 旋转 / 模糊也能做出来，比让模型生成更可控。"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-obj10-crashzoom.mp4",
+   "poster": "media/seedcam-obj10-crashzoom.jpg",
+   "note": "预览借用 Seedance 运镜库里同一种运镜的示例片（seedcam-obj10-crashzoom，MIT）。公司运镜库里配的是品牌广告真片（库里出现 5 次），版权归品牌，没收进来，要看去原站。",
+   "url": "https://vivago-camera-moves.vercel.app/#/moves"
+  },
+  "rig": {
+   "preset": "zoom",
+   "fov_from": 45,
+   "fov_to": 14,
+   "ease": "snap",
+   "dur": 1.2
+  },
+  "ad_use": "「重点来了」的强调：价格、表情、反转；短视频、meme、喜剧广告里的节奏点，常卡在鼓点上。",
+  "ad_tip": "「重点来了」的节奏点：价格、反转、表情；卡鼓点用，一条片子用一两次。",
+  "avatar_how": "口播里一句重话时急推到脸，卡在鼓点上，后期做也行。",
+  "ad_count": 5,
+  "ad_clips": [
+   {
+    "subject": "动作运动",
+    "desc": "雾中山亭前的灌木丛，忍者慢慢探出，镜头先静止后突然猛推（带模糊）到蒙面的眼睛特写",
+    "brand": "@Kling_ai",
+    "t": "26.8–28.3 秒",
+    "url": "https://x.com/Kling_ai/status/2013220084613804464"
+   },
+   {
+    "subject": "人物/时尚",
+    "desc": "从眼睛的极端特写猛地拉出，几乎一瞬间退到红发女模特捧着粉色瓶子的中景，之后稳住",
+    "brand": "@ideogram_ai",
+    "t": "3.85–5.2 秒",
+    "url": "https://x.com/ideogram_ai/status/1950255115753095307"
+   },
+   {
+    "subject": "口播真人",
+    "desc": "口播男子，开头画面从放大的模糊脸部快速拉到正常景别（后期猛拉，带运动模糊），之后固定",
+    "brand": "Higgsfield",
+    "t": "44.2–45.5 秒",
+    "url": "https://www.facebook.com/ads/library/?id=914732415035948"
+   },
+   {
+    "subject": "产品特写",
+    "desc": "灶台上的摩卡壶，停一瞬后镜头在约半秒内猛推到壶底和火圈的微距",
+    "brand": "Runway",
+    "t": "11.0–13.0 秒",
+    "url": "https://www.facebook.com/ads/library/?id=1651977863255333"
+   },
+   {
+    "subject": "人物/时尚",
+    "desc": "树下穿宫廷礼服的女子，全景中镜头在不到半秒内猛推到胸像近景，之后停住",
+    "brand": "Runway",
+    "t": "7.7–9.0 秒",
+    "url": "https://www.facebook.com/ads/library/?id=1159302436768870"
+   }
+  ],
+  "sources": [
+   {
+    "name": "公司广告运镜库（Vivago，内部）",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "adcam"
+ },
+ {
+  "id": "adcam-orbit",
+  "name_cn": "环绕",
+  "name_en": "Orbit / Arc shot",
+  "aliases": [
+   "绕拍",
+   "360 环绕",
+   "半环绕",
+   "Orbit",
+   "Arc shot"
+  ],
+  "type": "环绕",
+  "level": "基础",
+  "summary": "摄影机绕着主体画弧线移动，镜头一直对着主体。",
+  "feel": "英雄感、仪式感、炫技。绕着主体转，背景在身后流过，主体就成了世界的中心；出场、亮相、产品「全方位」都靠它。",
+  "content": [
+   "产品特写",
+   "人物/时尚",
+   "汽车交通"
+  ],
+  "genres": [
+   "产品广告",
+   "发布片",
+   "MV与时尚片"
+  ],
+  "mood": [
+   "高级舒缓",
+   "炫技眩晕"
+  ],
+  "pairs": "常配慢动作、逆光、粒子；和推镜头组合成「绕着推近」。",
+  "pitfalls": "绕到背面时模型要现编背面，人脸、产品 logo 容易变；写清绕多少度（四分之一圈、半圈），别默认一整圈。",
+  "spot": "主体基本在画面中间不动，背景往一个方向快速划过（前景和背景反向运动）。",
+  "confuse": "横移（主体也会移出画面）、产品转台（背景不动、是东西自己在转）。",
+  "prompt_cn": "镜头围绕人物做 180 度环绕运动，始终对准人物，背景在身后旋转掠过。",
+  "prompt_en": "The camera orbits 180 degrees around the character, always keeping them centered, the background sweeps behind them.",
+  "prompt_line": "camera orbits 180 degrees around [subject], keeping them centered while the background sweeps behind",
+  "numbers": "",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma",
+   "higgsfield"
+  ],
+  "model_notes": {
+   "higgsfield": "预设：Arc Left（camera arcs left around [subject], keeping them centered）；Arc Right（camera arcs right around [subject], keeping them centered）；360 Orbit（camera orbits a full 360 degrees around [subject], background sweeping behind）；Bullet Time（bullet time: action frozen in slow motion while the camera orbits around [subject]）"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-cam06-orbit.mp4",
+   "poster": "media/seedcam-cam06-orbit.jpg",
+   "note": "预览借用 Seedance 运镜库里同一种运镜的示例片（seedcam-cam06-orbit，MIT）。公司运镜库里配的是品牌广告真片（库里出现 3 次），版权归品牌，没收进来，要看去原站。",
+   "url": "https://vivago-camera-moves.vercel.app/#/moves"
+  },
+  "rig": {
+   "preset": "orbit"
+  },
+  "ad_use": "英雄出场、产品「全方位」展示（汽车、鞋、香水）；AI 视频广告里最常拿来炫技。",
+  "ad_tip": "英雄出场和产品全方位展示（车、鞋、香水）；AI 视频广告最爱拿来炫技，一条片子一次就够。",
+  "avatar_how": "",
+  "ad_count": 3,
+  "ad_clips": [
+   {
+    "subject": "动作运动",
+    "desc": "沙漠里一辆越野摩托在沙丘上行驶，高空镜头从摩托后上方绕到侧面，边绕边追",
+    "brand": "@hedra_labs",
+    "t": "15.3–18.2 秒",
+    "url": "https://x.com/hedra_labs/status/1912543873286508697"
+   },
+   {
+    "subject": "人物/时尚",
+    "desc": "仰拍女子站在废墟中，镜头绕着她转，由正面转到侧背面，背景云层和红色火光掠过",
+    "brand": "@higgsfield_ai",
+    "t": "25.6–27.0 秒",
+    "url": "https://x.com/higgsfield_ai/status/1968403653494194545"
+   },
+   {
+    "subject": "人物/时尚",
+    "desc": "男人背对镜头盯着电脑屏幕，镜头从他身后向侧面弧线移动，背景设备逐渐变化",
+    "brand": "Luma AI",
+    "t": "11.3–13.1 秒",
+    "url": "https://www.facebook.com/ads/library/?id=1107656872051635"
+   }
+  ],
+  "sources": [
+   {
+    "name": "公司广告运镜库（Vivago，内部）",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "adcam"
+ },
+ {
+  "id": "adcam-turntable",
+  "name_cn": "产品转台",
+  "name_en": "Turntable / Product spin",
+  "aliases": [
+   "转盘",
+   "360 产品展示",
+   "Turntable",
+   "Product spin"
+  ],
+  "type": "主体转动",
+  "level": "基础",
+  "summary": "摄影机不动，产品放在转台上自己旋转。",
+  "feel": "精致、可把玩、电商感。产品自己转一圈，一个镜头把每个面都看完，像在柜台上拿起来看；稳定、干净、不打扰。",
+  "content": [
+   "产品特写",
+   "美食饮品"
+  ],
+  "genres": [
+   "产品广告",
+   "发布片"
+  ],
+  "mood": [
+   "稳定克制",
+   "高级舒缓"
+  ],
+  "pairs": "纯色背景、轮廓光、字幕标注卖点。",
+  "pitfalls": "模型常做成镜头绕着转（背景也在动）；要写「镜头锁死，产品自己在转台上匀速转」。转到背面时 logo 和细节容易变，先出产品多角度图更稳。",
+  "spot": "背景和光影纹理不动，只有产品在转。",
+  "confuse": "环绕（背景在动）。",
+  "prompt_cn": "产品放在转台上缓慢旋转 360 度，镜头固定不动，纯色背景，柔和轮廓光。",
+  "prompt_en": "The product slowly rotates 360 degrees on a turntable, locked-off camera, seamless studio background, soft rim light.",
+  "prompt_line": "[subject] slowly rotates 360 degrees on a turntable, locked-off camera, seamless studio background",
+  "numbers": "",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma",
+   "higgsfield",
+   "code"
+  ],
+  "model_notes": {
+   "higgsfield": "预设：Lazy Susan（[subject] rotates slowly in place as on a turntable, camera locked off）；3D Rotation（[subject] rotates in 3D in front of a locked-off camera）",
+   "code": "后期在成片画面上做缩放 / 旋转 / 模糊也能做出来，比让模型生成更可控。"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-obj16-productspin.mp4",
+   "poster": "media/seedcam-obj16-productspin.jpg",
+   "note": "预览借用 Seedance 运镜库里同一种运镜的示例片（seedcam-obj16-productspin，MIT）。公司运镜库里配的是品牌广告真片（库里出现 0 次），版权归品牌，没收进来，要看去原站。",
+   "url": "https://vivago-camera-moves.vercel.app/#/moves"
+  },
+  "rig": {
+   "preset": "turntable"
+  },
+  "ad_use": "电商和 3C 产品广告的标配：一个镜头把产品各个面看完；看起来像环绕，但成本低得多。",
+  "ad_tip": "电商和 3C 广告的标配：比环绕便宜、稳定，适合干净底色加柔光。",
+  "avatar_how": "",
+  "ad_count": 0,
+  "ad_clips": [],
+  "sources": [
+   {
+    "name": "公司广告运镜库（Vivago，内部）",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "adcam"
+ },
+ {
+  "id": "adcam-follow",
+  "name_cn": "跟拍",
+  "name_en": "Tracking / Follow shot",
+  "aliases": [
+   "跟镜头",
+   "背跟",
+   "前跟",
+   "leading",
+   "Tracking",
+   "Follow shot"
+  ],
+  "type": "跟拍",
+  "level": "基础",
+  "summary": "摄影机跟着运动的主体一起走，主体在画面里位置大致不变，背景不断后退。",
+  "feel": "代入、陪伴、往前冲。镜头一直跟着人，观众就变成了「跟在他身后的人」；走、跑、开车的段落用它最有带入感。",
+  "content": [
+   "人物/时尚",
+   "动作运动",
+   "汽车交通"
+  ],
+  "genres": [
+   "产品广告",
+   "品牌片",
+   "MV与时尚片",
+   "旅拍纪录"
+  ],
+  "mood": [
+   "沉浸代入",
+   "紧张冲击"
+  ],
+  "pairs": "常配稳定器、手持；和 FPV、航拍衔接。",
+  "pitfalls": "主体走路时脚步容易滑、背景循环；写清跟在身后、身侧还是前面倒退着拍，以及保持什么景别。",
+  "spot": "主体大小和位置几乎不变，背景持续往后或往侧面流动。",
+  "confuse": "固定镜头里人在走（背景不动）、推镜头（主体越来越大）。",
+  "prompt_cn": "镜头从人物身后跟随她穿过拥挤的街道，人物始终在画面中央，背景向后掠过。",
+  "prompt_en": "Tracking shot following behind her as she walks through a crowded street, she stays centered while the background streams past.",
+  "prompt_line": "tracking shot following behind [subject] as they walk, subject stays centered while the background moves",
+  "numbers": "",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma",
+   "higgsfield"
+  ],
+  "model_notes": {
+   "higgsfield": "预设：Head Tracking（camera tracks [subject]'s head, keeping the face locked in the same spot of the frame as they move）；Car Chasing（camera chases the car from behind at speed, keeping [subject] centered）；Road Rush（low tracking shot racing along the road with [subject], ground rushing past）；Car Grip（camera rigidly mounted on the side of the car, [subject] fixed in frame while the world streaks past）；Snorricam（snorricam: camera rigged to [subject]'s body facing them, they stay fixed while the background swings around）"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-cam09-steadicamfollow.mp4",
+   "poster": "media/seedcam-cam09-steadicamfollow.jpg",
+   "note": "预览借用 Seedance 运镜库里同一种运镜的示例片（seedcam-cam09-steadicamfollow，MIT）。公司运镜库里配的是品牌广告真片（库里出现 15 次），版权归品牌，没收进来，要看去原站。",
+   "url": "https://vivago-camera-moves.vercel.app/#/moves"
+  },
+  "rig": {
+   "preset": "follow"
+  },
+  "ad_use": "人物走进场景、奔跑、开车；让观众「跟着他」进入故事；运动、汽车、旅行广告常用。",
+  "ad_tip": "人物走进场景、运动和汽车广告；库里出现最多的运镜，人物和时尚类片子四成是跟拍和手持。",
+  "avatar_how": "",
+  "ad_count": 15,
+  "ad_clips": [
+   {
+    "subject": "人物/时尚",
+    "desc": "高机位跟着一个穿格子外套的女人沿小路走，前景树干从镜头前掠过",
+    "brand": "@Kling_ai",
+    "t": "16.4–19.1 秒",
+    "url": "https://x.com/Kling_ai/status/2029210254702252331"
+   },
+   {
+    "subject": "汽车交通",
+    "desc": "镜头跟在越野车后面追拍，车扬起尘土沿林间土路开远，远处出现巨大怪物（画面叠有字幕）",
+    "brand": "@higgsfield_ai",
+    "t": "2.45–4.5 秒",
+    "url": "https://x.com/higgsfield_ai/status/1971182451943981246"
+   },
+   {
+    "subject": "动作运动",
+    "desc": "猎豹在草原上侧面奔跑，镜头平行跟随，猎豹在画面中位置大致不变、草地背景向后流动",
+    "brand": "@hedra_labs",
+    "t": "57.1–58.6 秒",
+    "url": "https://x.com/hedra_labs/status/1915813083571773578"
+   },
+   {
+    "subject": "人物/时尚",
+    "desc": "持枪的老人在林中奔跑，镜头在他前方后退跟拍，背景树木虚化拉丝",
+    "brand": "@Kling_ai",
+    "t": "64.0–65.7 秒",
+    "url": "https://x.com/Kling_ai/status/2029210254702252331"
+   },
+   {
+    "subject": "人物/时尚",
+    "desc": "三个人背对镜头走进昏暗室内，镜头在身后缓缓跟随前进",
+    "brand": "Runway",
+    "t": "17.6–19.9 秒",
+    "url": "https://www.facebook.com/ads/library/?id=28547786741583045"
+   },
+   {
+    "subject": "人物/时尚",
+    "desc": "机场通道里，镜头跟在拖行李箱的人身后往前走",
+    "brand": "@higgsfield_ai",
+    "t": "17.28–18.16 秒",
+    "url": "https://x.com/higgsfield_ai/status/1945936002083918050"
+   },
+   {
+    "subject": "人物/时尚",
+    "desc": "巴黎街头过斑马线的女生，镜头跟着她横向移动，人始终在画面中间",
+    "brand": "@higgsfield_ai",
+    "t": "1.75–3.33 秒",
+    "url": "https://x.com/higgsfield_ai/status/1955328406633189668"
+   },
+   {
+    "subject": "奇幻科幻",
+    "desc": "废弃长满苔藓的办公室里，一个女人背对镜头狂奔冲向结霜的落地窗，镜头从背后紧跟她向前推进",
+    "brand": "InVideo",
+    "t": "38.35–39.6 秒",
+    "url": "https://www.facebook.com/ads/library/?id=1373169404671348"
+   },
+   {
+    "subject": "奇幻科幻",
+    "desc": "沙漠里装满货的购物车朝镜头滚来，镜头后退跟拍，仙人掌背景有视差",
+    "brand": "@runwayml",
+    "t": "8.75–10.25 秒",
+    "url": "https://x.com/runwayml/status/1999481621326729530"
+   },
+   {
+    "subject": "动画",
+    "desc": "插画风外卖骑手骑车跃过吊桥，镜头侧向跟着他移动，骑手留在画面中，桥和天际线从旁掠过",
+    "brand": "Runway",
+    "t": "18.7–21.3 秒",
+    "url": "https://www.facebook.com/ads/library/?id=1658099869113556"
+   },
+   {
+    "subject": "动画",
+    "desc": "戴头带的仓鼠迎着镜头在跑道上奔跑，镜头在前面后退，仓鼠大小不变、背景虚化流动",
+    "brand": "@midjourney",
+    "t": "52.2–54.6 秒",
+    "url": "https://x.com/midjourney/status/1935377193733079452"
+   },
+   {
+    "subject": "人物/时尚",
+    "desc": "女孩穿花夹克踩滑板迎面滑来，镜头在她前方后退跟着，她在画面里位置基本不变，街道背景持续流动",
+    "brand": "Runway",
+    "t": "12.6–14.7 秒",
+    "url": "https://www.facebook.com/ads/library/?id=1615873477219513"
+   },
+   {
+    "subject": "动画",
+    "desc": "卡通小兵从背后爬上石坡，镜头紧跟在他身后随之抬升和前进，主体大小位置基本不变",
+    "brand": "Runway",
+    "t": "10.9–12.2 秒",
+    "url": "https://www.facebook.com/ads/library/?id=1086629720956019"
+   },
+   {
+    "subject": "奇幻科幻",
+    "desc": "飞行汽车在城市高速公路上空飞行，镜头在空中跟随并绕到其后方",
+    "brand": "@LumaLabsAI",
+    "t": "4.2–7.6 秒",
+    "url": "https://x.com/LumaLabsAI/status/2030667355727225280"
+   },
+   {
+    "subject": "人物/时尚",
+    "desc": "白衣女子在山水背景前奔跑，镜头在侧后方跟随",
+    "brand": "@Kling_ai",
+    "t": "56.9–58.1 秒",
+    "url": "https://x.com/Kling_ai/status/2013220084613804464"
+   }
+  ],
+  "sources": [
+   {
+    "name": "公司广告运镜库（Vivago，内部）",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "adcam"
+ },
+ {
+  "id": "adcam-handheld",
+  "name_cn": "手持晃动",
+  "name_en": "Handheld",
+  "aliases": [
+   "手持",
+   "呼吸感",
+   "shaky cam",
+   "Handheld"
+  ],
+  "type": "手持与稳定器",
+  "level": "基础",
+  "summary": "摄影机拿在手里，画面有不规则的小幅晃动。",
+  "feel": "真实、随性、紧张。轻微的晃动 = 「有个人拿着手机在拍」，广告感一下子降下来；UGC、测评、街采都靠这点不完美。",
+  "content": [
+   "口播真人",
+   "人物/时尚",
+   "美食饮品"
+  ],
+  "genres": [
+   "数字人口播",
+   "产品广告",
+   "剧情短片"
+  ],
+  "mood": [
+   "真实随性",
+   "紧张冲击"
+  ],
+  "pairs": "常配自然光、口播、竖屏、跳切。",
+  "pitfalls": "提示词写手持，模型往往只晃几个像素看不出来；口播片在后期加跟脸的轻微晃动更可控。晃太大又像地震。",
+  "spot": "画面方向不定地小幅抖动，没有一致的移动方向。",
+  "confuse": "固定镜头（完全不抖）、跟拍（有明确的移动方向）。",
+  "prompt_cn": "手持拍摄，镜头有轻微自然的晃动和呼吸感，像用手机随手拍的。",
+  "prompt_en": "Handheld camera with subtle natural shake and breathing movement, like a casual phone recording.",
+  "prompt_line": "handheld camera on [subject] with subtle natural shake, like a casual phone recording",
+  "numbers": "",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma",
+   "higgsfield"
+  ],
+  "model_notes": {
+   "higgsfield": "预设：Handheld（handheld camera on [subject] with natural shake, like a phone recording）；Wiggle（small playful wiggle of the camera around [subject]）"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-cam14-handheld.mp4",
+   "poster": "media/seedcam-cam14-handheld.jpg",
+   "note": "预览借用 Seedance 运镜库里同一种运镜的示例片（seedcam-cam14-handheld，MIT）。公司运镜库里配的是品牌广告真片（库里出现 9 次），版权归品牌，没收进来，要看去原站。",
+   "url": "https://vivago-camera-moves.vercel.app/#/moves"
+  },
+  "rig": {
+   "preset": "handheld"
+  },
+  "ad_use": "UGC、真人测评、街头采访——要「不像广告」的真实感；紧张、混乱的剧情场面。",
+  "ad_tip": "UGC、真人测评、街头采访要「不像广告」的真实感；Higgsfield 发布片里的自拍视角也是这个。",
+  "avatar_how": "自拍式、街采式数字人口播，加一点轻微晃动更像真人随手拍。",
+  "ad_count": 9,
+  "ad_clips": [
+   {
+    "subject": "动作运动",
+    "desc": "沙滩战壕里的机枪和弹壳，机位固定在这个构图附近，画面持续小幅抖动、来回晃",
+    "brand": "Runway",
+    "t": "10.9–13.3 秒",
+    "url": "https://www.facebook.com/ads/library/?id=1467919411850977"
+   },
+   {
+    "subject": "人物/时尚",
+    "desc": "拥挤的人群里，手持镜头不停抖动，字幕叠在画面上",
+    "brand": "—",
+    "t": "13.2–14.4 秒",
+    "url": "https://x.com/i/status/1989374627068756451"
+   },
+   {
+    "subject": "人物/时尚",
+    "desc": "战斗机驾驶舱里的自拍视角，画面轻微抖动",
+    "brand": "@higgsfield_ai",
+    "t": "1.17–3.33 秒",
+    "url": "https://x.com/higgsfield_ai/status/1958640985665413460"
+   },
+   {
+    "subject": "动作运动",
+    "desc": "游乐园过山车上两人惊叫变形，镜头像第一人称手持剧烈晃动",
+    "brand": "—",
+    "t": "22.0–23.25 秒",
+    "url": "https://www.instagram.com/reel/DQf3jULApNi/"
+   },
+   {
+    "subject": "人物/时尚",
+    "desc": "女孩的脸部特写，背后是海，镜头明显手持晃动、轻微前后飘，头发被风吹动",
+    "brand": "@runwayml",
+    "t": "0.0–1.4 秒",
+    "url": "https://x.com/runwayml/status/2014090404769976744"
+   },
+   {
+    "subject": "界面录屏",
+    "desc": "第一人称拿着手机刷游戏，画面随手的动作轻微晃动",
+    "brand": "@higgsfield",
+    "t": "11.7–15.3 秒",
+    "url": "https://x.com/higgsfield/status/2115528864340525176"
+   },
+   {
+    "subject": "人物/时尚",
+    "desc": "夜晚小巷里一个男人被摄像师围拍，朝镜头逼近，镜头像手持后退、不断抖动",
+    "brand": "@Kling_ai",
+    "t": "88.0–92.4 秒",
+    "url": "https://x.com/Kling_ai/status/2019385722462146975"
+   },
+   {
+    "subject": "人物/时尚",
+    "desc": "穿睡袍的胖男人在厨房里翻煎饼，镜头带轻微手持漂移",
+    "brand": "Runway",
+    "t": "10.9–13.2 秒",
+    "url": "https://www.facebook.com/ads/library/?id=1650199773559552"
+   },
+   {
+    "subject": "奇幻科幻",
+    "desc": "骑士骑马举枪，背景旗帜，画面有手持式晃动",
+    "brand": "Runway",
+    "t": "36.75–38.25 秒",
+    "url": "https://www.facebook.com/ads/library/?id=1385378850089358"
+   }
+  ],
+  "sources": [
+   {
+    "name": "公司广告运镜库（Vivago，内部）",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "adcam"
+ },
+ {
+  "id": "adcam-whip-pan",
+  "name_cn": "甩镜",
+  "name_en": "Whip pan / Swish pan",
+  "aliases": [
+   "甩",
+   "快摇",
+   "甩镜转场",
+   "Whip pan",
+   "Swish pan"
+  ],
+  "type": "甩与急动",
+  "level": "进阶",
+  "summary": "极快地左右（或上下）摇，中间几帧几乎全是运动模糊。",
+  "feel": "能量、速度、切换。猛地甩走，靠运动模糊把两个场景接起来；节奏一下子加快，常用来做转场。",
+  "content": [
+   "人物/时尚",
+   "动作运动",
+   "产品特写"
+  ],
+  "genres": [
+   "产品广告",
+   "MV与时尚片",
+   "发布片"
+  ],
+  "mood": [
+   "紧张冲击",
+   "炫技眩晕"
+  ],
+  "pairs": "配 whoosh 音效、卡点剪辑；常一段广告里连用几次。",
+  "pitfalls": "模型做的甩常不够快、没有拖影；当转场用时，两段各出一半甩动，再在剪辑里拿模糊帧接起来更稳。",
+  "spot": "中间有几帧整张横向（或竖向）拉丝模糊。",
+  "confuse": "普通的摇（看得清画面）、剪辑上的滑动转场（是后期做的平移）。",
+  "prompt_cn": "镜头快速向右甩动，画面出现强烈的横向运动模糊，然后停在新的画面上。",
+  "prompt_en": "Fast whip pan to the right with heavy horizontal motion blur, then settles on the new subject.",
+  "prompt_line": "fast whip pan to the right with heavy motion blur, landing on [subject]",
+  "numbers": "",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma",
+   "higgsfield",
+   "code"
+  ],
+  "model_notes": {
+   "higgsfield": "预设：Whip Pan（fast whip pan with heavy motion blur, landing on [subject]）",
+   "code": "后期在成片画面上做缩放 / 旋转 / 模糊也能做出来，比让模型生成更可控。"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-cam13-whippan.mp4",
+   "poster": "media/seedcam-cam13-whippan.jpg",
+   "note": "预览借用 Seedance 运镜库里同一种运镜的示例片（seedcam-cam13-whippan，MIT）。公司运镜库里配的是品牌广告真片（库里出现 1 次），版权归品牌，没收进来，要看去原站。",
+   "url": "https://vivago-camera-moves.vercel.app/#/moves"
+  },
+  "rig": {
+   "preset": "whip"
+  },
+  "ad_use": "转场：从一个场景甩到下一个场景（常常两头是两个镜头拼起来的）；制造节奏、能量感。",
+  "ad_tip": "做转场：前一镜甩出去、下一镜甩进来，两段分别生成再拼；制造节奏和能量感。",
+  "avatar_how": "",
+  "ad_count": 1,
+  "ad_clips": [
+   {
+    "subject": "奇幻科幻",
+    "desc": "车内粉色外星人侧脸，结尾镜头猛甩向窗外，带拉丝模糊",
+    "brand": "@pika_labs",
+    "t": "36.0–38.05 秒",
+    "url": "https://x.com/pika_labs/status/1897693664530341917"
+   }
+  ],
+  "sources": [
+   {
+    "name": "公司广告运镜库（Vivago，内部）",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "adcam"
+ },
+ {
+  "id": "adcam-roll",
+  "name_cn": "旋转",
+  "name_en": "Roll / Barrel roll",
+  "aliases": [
+   "滚转",
+   "荷兰角旋转",
+   "旋转转场",
+   "Roll",
+   "Barrel roll"
+  ],
+  "type": "旋转翻滚",
+  "level": "进阶",
+  "summary": "镜头绕着自己的光轴转，画面整体顺时针或逆时针旋转。",
+  "feel": "失控、眩晕、梦境。地平线一转，观众的「稳」就没了；表现兴奋、失重、梦境，或做旋转转场。",
+  "content": [
+   "动作运动",
+   "奇幻科幻",
+   "人物/时尚"
+  ],
+  "genres": [
+   "MV与时尚片",
+   "产品广告",
+   "发布片"
+  ],
+  "mood": [
+   "炫技眩晕",
+   "紧张冲击"
+  ],
+  "pairs": "常和推镜头组合成「旋转推进」，配 whoosh 音效。",
+  "pitfalls": "转太多观众会晕；模型容易把画面转动做成主体自己在转，要写「镜头绕镜头轴滚转，地平线跟着倾斜」。",
+  "spot": "地平线、竖直的线条在画面里转了角度。",
+  "confuse": "主体在转（转台）；静止的荷兰角（斜着拍但不转）。",
+  "prompt_cn": "镜头一边向前推进，一边顺时针缓慢旋转，地平线倾斜翻转。",
+  "prompt_en": "The camera pushes forward while slowly rolling clockwise, the horizon tilts and rotates.",
+  "prompt_line": "camera slowly rolls clockwise while moving toward [subject], the horizon tilts and rotates",
+  "numbers": "",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "higgsfield",
+   "code"
+  ],
+  "model_notes": {
+   "higgsfield": "预设：Dutch Angle（dutch angle on [subject], the horizon tilted）",
+   "code": "后期在成片画面上做缩放 / 旋转 / 模糊也能做出来，比让模型生成更可控。"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-cam28-barrelroll.mp4",
+   "poster": "media/seedcam-cam28-barrelroll.jpg",
+   "note": "预览借用 Seedance 运镜库里同一种运镜的示例片（seedcam-cam28-barrelroll，MIT）。公司运镜库里配的是品牌广告真片（库里出现 4 次），版权归品牌，没收进来，要看去原站。",
+   "url": "https://vivago-camera-moves.vercel.app/#/moves"
+  },
+  "rig": {
+   "preset": "roll",
+   "from": 0,
+   "to": 90
+  },
+  "ad_use": "眩晕、失控、梦境；旋转转场；和 FPV 一起用显得刺激。",
+  "ad_tip": "眩晕、失控、梦境感，或做旋转转场；和 FPV 连用最刺激，品牌广告慎用。",
+  "avatar_how": "",
+  "ad_count": 4,
+  "ad_clips": [
+   {
+    "subject": "动作运动",
+    "desc": "贴地低机位拍跑鞋鞋底和飞溅的红色颗粒，镜头一边倾斜一边旋转",
+    "brand": "Runway",
+    "t": "13.3–16.9 秒",
+    "url": "https://www.facebook.com/ads/library/?id=1144096224940294"
+   },
+   {
+    "subject": "人物/时尚",
+    "desc": "鱼眼镜头里穿西装的女孩在霓虹城市灯光中，画面绕光轴整整翻转半圈以上，最后她倒着看镜头",
+    "brand": "@higgsfield_ai",
+    "t": "9.9–12.3 秒",
+    "url": "https://x.com/higgsfield_ai/status/1968403653494194545"
+   },
+   {
+    "subject": "美食饮品",
+    "desc": "俯拍血橙堆中的易拉罐，画面快速旋转后摆正并稳住",
+    "brand": "Runway",
+    "t": "8.2–9.6 秒",
+    "url": "https://www.facebook.com/ads/library/?id=2173102446942493"
+   },
+   {
+    "subject": "人物/时尚",
+    "desc": "白色桌面上俯拍一件格纹夹克，画面绕中心缓慢旋转并同时略微推近",
+    "brand": "Runway",
+    "t": "3.1–4.9 秒",
+    "url": "https://www.facebook.com/ads/library/?id=1615873477219513"
+   }
+  ],
+  "sources": [
+   {
+    "name": "公司广告运镜库（Vivago，内部）",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "adcam"
+ },
+ {
+  "id": "adcam-drone",
+  "name_cn": "航拍",
+  "name_en": "Aerial / Drone shot",
+  "aliases": [
+   "无人机",
+   "鸟瞰",
+   "飞越",
+   "flyover",
+   "Aerial",
+   "Drone shot"
+  ],
+  "type": "航拍与FPV",
+  "level": "基础",
+  "summary": "从高空用无人机或直升机拍，常常同时在向前飞、上升或环绕。",
+  "feel": "辽阔、自由、规模感。从高处俯瞰，先把地点和尺度交代清楚；旅游、汽车、地产广告用它开场，一下子显得「大制作」。",
+  "content": [
+   "风景城市",
+   "建筑空间",
+   "汽车交通"
+  ],
+  "genres": [
+   "品牌片",
+   "旅拍纪录",
+   "发布片"
+  ],
+  "mood": [
+   "高级舒缓",
+   "沉浸代入"
+  ],
+  "pairs": "常接地面的跟拍或推镜头；配大气的音乐。",
+  "pitfalls": "容易飞成漫无目的的漂；写清高度、方向（前飞、后拉升起、俯视），以及画面里的主体是什么。",
+  "spot": "视角很高、看得见地平线或大面积地面，运动平稳。",
+  "confuse": "FPV（更低、更快、会翻转穿越）。",
+  "prompt_cn": "无人机航拍，从高空缓慢向前飞越海岸线，俯视蜿蜒的公路和一辆行驶的汽车。",
+  "prompt_en": "Aerial drone shot slowly flying forward over the coastline, looking down at a winding road and a moving car.",
+  "prompt_line": "aerial drone shot slowly flying forward over [subject], looking down at the landscape",
+  "numbers": "",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma",
+   "higgsfield"
+  ],
+  "model_notes": {
+   "higgsfield": "预设：Aerial Pullback（aerial shot pulling back and up from [subject] to reveal the landscape）；Overhead（top-down overhead shot looking straight down at [subject]）"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-cam41-droneorbithigh.mp4",
+   "poster": "media/seedcam-cam41-droneorbithigh.jpg",
+   "note": "预览借用 Seedance 运镜库里同一种运镜的示例片（seedcam-cam41-droneorbithigh，MIT）。公司运镜库里配的是品牌广告真片（库里出现 1 次），版权归品牌，没收进来，要看去原站。",
+   "url": "https://vivago-camera-moves.vercel.app/#/moves"
+  },
+  "rig": {
+   "preset": "drone"
+  },
+  "ad_use": "开场交代地点和规模（城市、海岸、汽车在山路上）；旅游、地产、汽车广告的标配。",
+  "ad_tip": "开场交代地点和规模；旅游、地产、汽车广告标配，接一个落到主角的镜头。",
+  "avatar_how": "",
+  "ad_count": 1,
+  "ad_clips": [
+   {
+    "subject": "风景城市",
+    "desc": "航拍视角俯冲追随山路上的摩托车，镜头从侧上方滑到车后方，背景高速掠过",
+    "brand": "@hedra_labs",
+    "t": "1.7–3.2 秒",
+    "url": "https://x.com/hedra_labs/status/1912543873286508697"
+   }
+  ],
+  "sources": [
+   {
+    "name": "公司广告运镜库（Vivago，内部）",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "adcam"
+ },
+ {
+  "id": "adcam-fpv",
+  "name_cn": "FPV 穿梭",
+  "name_en": "FPV drone / Fly-through",
+  "aliases": [
+   "穿越机",
+   "一镜到底穿梭",
+   "FPV drone",
+   "Fly-through"
+  ],
+  "type": "航拍与FPV",
+  "level": "进阶",
+  "summary": "穿越机贴着地面和物体高速飞行，可以俯冲、翻转、穿过门窗缝隙。",
+  "feel": "刺激、速度、一镜到底。穿越机贴着东西高速飞，观众像自己在飞；一镜到底穿过整个空间，最适合炫技和展示空间。",
+  "content": [
+   "风景城市",
+   "建筑空间",
+   "汽车交通",
+   "动作运动"
+  ],
+  "genres": [
+   "发布片",
+   "品牌片",
+   "旅拍纪录"
+  ],
+  "mood": [
+   "炫技眩晕",
+   "紧张冲击",
+   "沉浸代入"
+  ],
+  "pairs": "常和旋转、急停、变速一起用；穿过某个物体时做转场。",
+  "pitfalls": "高速穿越时画面细节容易糊、建筑会变形；路线要写清（从哪穿过什么、最后停在哪），不然模型乱飞。",
+  "spot": "速度快、离物体近、画面随转弯倾斜，前景大量高速掠过。",
+  "confuse": "航拍（高、慢、稳）、跟拍。",
+  "prompt_cn": "FPV 穿越机视角，高速俯冲穿过狭窄的峡谷，贴近岩壁飞行，镜头随转弯倾斜。",
+  "prompt_en": "FPV drone shot diving at high speed through a narrow canyon, flying close to the rock walls, banking into the turns.",
+  "prompt_line": "FPV drone shot diving fast toward [subject], flying close to surfaces and banking through gaps",
+  "numbers": "",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma",
+   "higgsfield"
+  ],
+  "model_notes": {
+   "higgsfield": "预设：FPV Drone（FPV drone diving fast toward [subject], flying close to surfaces）；Through Object In（camera flies forward through a gap in the foreground object toward [subject]）；Through Object Out（camera flies backward out through a gap in the foreground object, away from [subject]）"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-cam16-fpv.mp4",
+   "poster": "media/seedcam-cam16-fpv.jpg",
+   "note": "预览借用 Seedance 运镜库里同一种运镜的示例片（seedcam-cam16-fpv，MIT）。公司运镜库里配的是品牌广告真片（库里出现 1 次），版权归品牌，没收进来，要看去原站。",
+   "url": "https://vivago-camera-moves.vercel.app/#/moves"
+  },
+  "rig": {
+   "preset": "flythrough"
+  },
+  "ad_use": "一镜到底带观众穿过整个空间（门店、工厂、房子）；运动、游戏、AI 视频工具的炫技广告。",
+  "ad_tip": "带观众穿过门店、工厂、房子；运动、游戏、AI 视频工具的炫技广告，库里只在 AI 厂商发布片见到。",
+  "avatar_how": "",
+  "ad_count": 1,
+  "ad_clips": [
+   {
+    "subject": "奇幻科幻",
+    "desc": "第一人称骑红鹦鹉穿越雨林，镜头低空贴着枝叶快速穿行并倾斜，红鹦鹉头始终在画面下方",
+    "brand": "@runwayml",
+    "t": "45.7–47.9 秒",
+    "url": "https://x.com/runwayml/status/1807822396415467686"
+   }
+  ],
+  "sources": [
+   {
+    "name": "公司广告运镜库（Vivago，内部）",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "adcam"
+ },
+ {
+  "id": "adcam-dolly-zoom",
+  "name_cn": "希区柯克变焦",
+  "name_en": "Dolly zoom / Vertigo effect",
+  "aliases": [
+   "滑动变焦",
+   "眩晕镜头",
+   "Dolly zoom",
+   "Vertigo effect"
+  ],
+  "type": "滑动变焦",
+  "level": "进阶",
+  "summary": "一边推（或拉）机位，一边反向变焦，主体大小不变，背景却在拉伸或压缩。",
+  "feel": "震惊、顿悟、不安。人不变大小、背景却在伸缩，像世界突然变形；只在「意识到了什么」的那一下用。",
+  "content": [
+   "人物/时尚",
+   "奇幻科幻",
+   "对话剧情"
+  ],
+  "genres": [
+   "剧情短片",
+   "产品广告",
+   "发布片"
+  ],
+  "mood": [
+   "紧张冲击",
+   "炫技眩晕"
+  ],
+  "pairs": "常配主体静止、音效拉长。",
+  "pitfalls": "模型常只做成普通推近；变焦过程中色调、发色可能变。只在「意识到了什么」那一下用，一条片子一次。",
+  "spot": "主体大小不变，但背景明显在「变远」或「压过来」。",
+  "confuse": "推、拉（主体大小会变）。",
+  "prompt_cn": "希区柯克变焦：人物大小保持不变，背景却向后拉伸变远，营造眩晕感。",
+  "prompt_en": "Dolly zoom (vertigo effect): the subject stays the same size while the background stretches away behind them.",
+  "prompt_line": "dolly zoom on [subject]: the subject stays the same size while the background stretches away",
+  "numbers": "",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "higgsfield",
+   "code"
+  ],
+  "model_notes": {
+   "higgsfield": "预设：Dolly Zoom In（dolly zoom on [subject]: subject stays the same size while the background compresses toward them）；Dolly Zoom Out（dolly zoom on [subject]: subject stays the same size while the background stretches away）",
+   "code": "后期在成片画面上做缩放 / 旋转 / 模糊也能做出来，比让模型生成更可控。"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-cam05-dollyzoom.mp4",
+   "poster": "media/seedcam-cam05-dollyzoom.jpg",
+   "note": "预览借用 Seedance 运镜库里同一种运镜的示例片（seedcam-cam05-dollyzoom，MIT）。公司运镜库里配的是品牌广告真片（库里出现 0 次），版权归品牌，没收进来，要看去原站。",
+   "url": "https://vivago-camera-moves.vercel.app/#/moves"
+  },
+  "rig": {
+   "preset": "dollyzoom"
+  },
+  "ad_use": "「顿悟」「震惊」的瞬间；不安、眩晕的心理状态；炫技。广告里少见但一用就很抓眼。",
+  "ad_tip": "只放在「意识到了什么」的那一下：顿悟、震惊、反转；一条片子最多用一次。",
+  "avatar_how": "",
+  "ad_count": 0,
+  "ad_clips": [],
+  "sources": [
+   {
+    "name": "公司广告运镜库（Vivago，内部）",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "adcam"
+ },
+ {
+  "id": "adcam-screen-zoom",
+  "name_cn": "界面放大",
+  "name_en": "Screen zoom / Digital punch-in",
+  "aliases": [
+   "UI 放大",
+   "录屏推近",
+   "keyframe zoom",
+   "Screen zoom",
+   "Digital punch-in"
+  ],
+  "type": "界面与代码运镜",
+  "level": "基础",
+  "summary": "后期在录屏或界面截图上做缩放和平移，把观众视线带到某个按钮、某行字上。",
+  "feel": "清楚、聚焦、「就是这一步」。在界面上放大到正在操作的地方，观众不用找就知道看哪；AI 工具和 App 广告的主力镜头。",
+  "content": [
+   "界面录屏"
+  ],
+  "genres": [
+   "发布片",
+   "科普短视频",
+   "产品广告"
+  ],
+  "mood": [
+   "稳定克制"
+  ],
+  "pairs": "鼠标高亮、点击动效、字幕说明；常连着做「放大—平移—缩回」。",
+  "pitfalls": "不要用视频模型做，界面文字会糊；用代码或剪辑软件在录屏上做缩放平移。放大后文字要够大，停留够看清再移走。",
+  "spot": "画面是界面或屏幕，整张图等比放大、平移，没有任何透视变化。",
+  "confuse": "变焦（真实场景）。",
+  "prompt_cn": "软件界面录屏，画面平滑放大到输入框，再平移到生成按钮。",
+  "prompt_en": "Screen recording of the app interface, smooth digital zoom into the prompt box, then pan across to the generate button.",
+  "prompt_line": "screen recording of the app, smooth digital zoom into [subject] on the interface, then back to full screen",
+  "numbers": "",
+  "models": [
+   "code"
+  ],
+  "model_notes": {
+   "code": "用代码（网页逐帧渲染）或剪辑软件在录屏上做缩放平移，见 ai-film-compose 技能。"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/adcam-screen-zoom.mp4",
+   "poster": "media/adcam-screen-zoom.jpg",
+   "note": "预览是我们用网页代码自己做的示意动画（假界面，不是任何真实产品）。",
+   "url": "https://vivago-camera-moves.vercel.app/#/moves"
+  },
+  "rig": {
+   "keys": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.5,
+      7
+     ],
+     "look": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    {
+     "t": 0.5,
+     "pos": [
+      0.5,
+      1.5,
+      3
+     ],
+     "look": [
+      0.5,
+      1.4,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "pos": [
+      -0.4,
+      1.0,
+      3
+     ],
+     "look": [
+      -0.4,
+      1.0,
+      0
+     ]
+    }
+   ]
+  },
+  "ad_use": "SaaS、App、AI 工具广告的主力镜头：演示功能时放大到正在操作的地方，再缩回全屏。",
+  "ad_tip": "SaaS、App、AI 工具广告的主力镜头：放大到输入框、平移到生成按钮，配鼠标高亮和点击光晕。代码做就行，不用视频模型。",
+  "avatar_how": "分屏教程广告：数字人在一侧讲，另一侧界面放大到正在操作的按钮。",
+  "ad_count": 3,
+  "ad_clips": [
+   {
+    "subject": "界面录屏",
+    "desc": "视频编辑界面的录屏，先整体放大聚焦到播放器，再快速放大到下面的 Share 按钮",
+    "brand": "@openart_ai",
+    "t": "19.7–20.95 秒",
+    "url": "https://x.com/openart_ai/status/1945090984876106118"
+   },
+   {
+    "subject": "界面录屏",
+    "desc": "密密麻麻的照片墙，后期持续放大，最后停在几张人物照上",
+    "brand": "@omerbartal",
+    "t": "0.1–3.1 秒",
+    "url": "https://x.com/omerbartal/status/2115460068762058970"
+   },
+   {
+    "subject": "界面录屏",
+    "desc": "工作流画布的录屏，从整张节点图远景连续放大到节点和预览缩略图",
+    "brand": "@krea_ai",
+    "t": "8.6–11.9 秒",
+    "url": "https://x.com/krea_ai/status/2021249046049182024"
+   }
+  ],
+  "sources": [
+   {
+    "name": "公司广告运镜库（Vivago，内部）",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "adcam"
+ },
+ {
+  "id": "hf-camera-dolly-zoom",
+  "name_cn": "滑动变焦（代码版）",
+  "name_en": "Dolly Zoom (HyperFrames block)",
+  "aliases": [
+   "希区柯克变焦",
+   "眩晕镜头",
+   "vertigo shot",
+   "zolly",
+   "代码滑动变焦"
+  ],
+  "type": "界面与代码运镜",
+  "level": "进阶",
+  "summary": "镜头推近或拉远的同时反向变焦，主体不变、背景透视被拉伸。",
+  "feel": "眩晕、突然意识到什么。",
+  "content": [
+   "界面录屏",
+   "动画"
+  ],
+  "genres": [
+   "发布片",
+   "科普短视频"
+  ],
+  "mood": [
+   "炫技眩晕"
+  ],
+  "pairs": "放在发布片的转折点，前后接固定镜头。",
+  "pitfalls": "要有分层的前景和背景才看得出透视拉伸；平面界面上做出来只像普通缩放。",
+  "spot": "主体大小不变，背景在变大或变小。",
+  "confuse": "普通缩放。",
+  "prompt_cn": "主体层保持大小不变，背景层在 2 秒内从 100% 放大到 160%，同时加轻微透视拉伸，做出滑动变焦的感觉。",
+  "prompt_en": "Keep the subject layer at constant size while the background layer scales from 100% to 160% over 2s with slight perspective stretch, a dolly-zoom (vertigo) effect.",
+  "numbers": "",
+  "models": [
+   "code"
+  ],
+  "model_notes": {
+   "code": "HyperFrames 官方模板块 camera-dolly-zoom（HTML + GSAP），照模板改素材。"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/hf-camera-dolly-zoom.mp4",
+   "poster": "media/hf-camera-dolly-zoom.jpg",
+   "note": "HyperFrames 官方预览（Apache-2.0）",
+   "url": "https://github.com/heygen-com/hyperframes/tree/main/registry/blocks/camera-dolly-zoom"
+  },
+  "rig": {
+   "preset": "dollyzoom"
+  },
+  "ad_tip": "想要眩晕、惊觉的瞬间时参考；用在发布片转折点，强调一个重大发现。",
+  "sources": [
+   {
+    "name": "HyperFrames 官方模板库（HeyGen，Apache-2.0）",
+    "url": "https://github.com/heygen-com/hyperframes/tree/main/registry/blocks/camera-dolly-zoom",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "adcam-dolly-zoom",
+   "seedcam-cam05-dollyzoom"
+  ],
+  "origin": "hfreg"
+ }
+]

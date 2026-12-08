@@ -1,0 +1,2108 @@
+[
+ {
+  "id": "seedcam-obj08-wipereveal",
+  "name_cn": "遮挡转场（划开揭示）",
+  "name_en": "Wipe reveal",
+  "aliases": [
+   "wipe transition",
+   "物体遮挡转场",
+   "遮挡切",
+   "object wipe",
+   "foreground wipe",
+   "reveal wipe",
+   "划像"
+  ],
+  "type": "转场式运镜",
+  "level": "转场",
+  "summary": "镜头横向滑过，近处一个东西划过镜头、短暂铺满整个画面，再移开，主体换了个角度露出来。",
+  "feel": "像幕布拉开：先被挡住，再一下子看见。",
+  "content": [
+   "产品特写",
+   "建筑空间",
+   "风景城市"
+  ],
+  "genres": [
+   "产品广告",
+   "发布片",
+   "品牌片"
+  ],
+  "mood": [
+   "高级舒缓",
+   "沉浸代入"
+  ],
+  "pairs": "常和下一个镜头的起幅接上，用来做场景或时间的暗切；遮挡物一铺满就可以直接切镜头。",
+  "pitfalls": "遮挡物离镜头太远就盖不住画面，变成普通横移；模型常把遮挡物写成背景里的一块东西，要写明它紧贴镜头、会铺满画面；只写运镜、不写遮挡物，模型不会自己加。",
+  "spot": "近处物体铺满画面的那一瞬间，画面几乎全是它。",
+  "confuse": "普通横移（没有物体铺满画面）、划像剪辑（后期做的，不是实拍遮挡）。",
+  "prompt_cn": "镜头向右缓慢横移，一块离镜头很近的【遮挡物】从前景划过，短暂铺满整个画面后移开，露出【主体】的新角度。",
+  "prompt_en": "The camera slides laterally past [subject]; a foreground [object] very close to the lens sweeps across and fills the whole frame for a moment, then clears to reveal [subject] from a new angle.",
+  "numbers": "35mm，镜头横向移动，遮挡物在镜头前 1–2 米，需短暂铺满整个画面。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-obj08-wipereveal.mp4",
+   "poster": "media/seedcam-obj08-wipereveal.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ08-WipeReveal"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ08-WipeReveal",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "产品揭幕、转场进入下一镜。",
+  "avatar_how": "",
+  "look": "近处物体划过镜头，主体随即出现，像幕布拉开。"
+ },
+ {
+  "id": "seedcam-obj09-throughdoorway",
+  "name_cn": "穿过门口",
+  "name_en": "Through a doorway",
+  "aliases": [
+   "穿门",
+   "过门槛",
+   "穿越门框",
+   "through the door",
+   "doorway move",
+   "threshold crossing",
+   "door frame dolly",
+   "穿门镜头"
+  ],
+  "type": "穿越",
+  "level": "进阶",
+  "summary": "摄影机不停顿地向前穿过门框，门框从画面两边划过，进到室内，看到里面的人或空间。",
+  "feel": "跨过门槛，进入一个人的房间和他的故事。",
+  "content": [
+   "建筑空间",
+   "对话剧情",
+   "人物/时尚"
+  ],
+  "genres": [
+   "品牌片",
+   "剧情短片",
+   "产品广告"
+  ],
+  "mood": [
+   "沉浸代入",
+   "高级舒缓"
+  ],
+  "pairs": "常接室内全景或人物中景，作为从外到内的转场；门口外先给一个短的固定镜头，进入感更强。",
+  "pitfalls": "在门口停住就不成立，镜头要真的穿过去；门框要贴近画面边缘才有穿越感；模型容易把门做成虚的背景，要写清门框从两侧划过；穿过之后写明停在什么画面上。",
+  "spot": "门框从画面左右两边擦过，先暗后亮。",
+  "confuse": "推镜头（没有穿过任何东西）、穿窗飞入（那是航拍速度更快）。",
+  "prompt_cn": "镜头平稳向前推进，不停顿地穿过门框，门框边缘从画面两侧划过，进入室内后停在【人物】的中景上。",
+  "prompt_en": "The camera dollies forward without stopping through a doorway, the door frame wiping past both edges of the frame, and settles on a medium shot of [subject] inside the room.",
+  "numbers": "28mm，推轨穿过门框，约 5–7 秒；门框从画面边缘划过。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-obj09-throughdoorway.mp4",
+   "poster": "media/seedcam-obj09-throughdoorway.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ09-ThroughDoorway"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ09-ThroughDoorway",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "广告里进入场景或故事的转场。",
+  "avatar_how": "",
+  "look": "穿过门槛，进入一个人的房间与故事。"
+ },
+ {
+  "id": "seedcam-obj10-crashzoom",
+  "name_cn": "急推变焦",
+  "name_en": "Crash zoom",
+  "aliases": [
+   "急推",
+   "炸推",
+   "快速变焦",
+   "猛推",
+   "crash zoom",
+   "snap zoom",
+   "fast zoom in",
+   "punch in"
+  ],
+  "type": "变焦",
+  "level": "进阶",
+  "summary": "机位不动，焦距在不到半秒内从广角猛推到长焦，直接砸到关键物体上，然后定住。",
+  "feel": "惊吓或笑点：镜头一下子扑到那个最重要的东西上。",
+  "content": [
+   "人物/时尚",
+   "产品特写",
+   "动作运动"
+  ],
+  "genres": [
+   "产品广告",
+   "剧情短片",
+   "品牌片"
+  ],
+  "mood": [
+   "紧张冲击"
+  ],
+  "pairs": "前后各留一个定住的画面（先一个宽景，后一个定住的特写）；常配音效的重击或静音一拍。",
+  "pitfalls": "当推轨用就错了：变焦会压平空间，看起来是一种风格选择；前后不定住，观众来不及看；模型常慢吞吞地推，要写“瞬间”“不到半秒”；人脸在快速变焦时容易变形。",
+  "spot": "整张画面等比放大，前后景关系不变，没有视差。",
+  "confuse": "推镜头（机位真的移动，有视差）、滑动变焦（背景透视会变）。",
+  "prompt_cn": "镜头固定不动，先定住一个宽景，然后焦距在半秒内迅速推到【主体】的特写并定住，画面整体等比放大。",
+  "prompt_en": "A fixed camera holds a wide shot, then snaps the zoom in about half a second tight onto [subject] and holds there; the frame magnifies evenly with no camera movement.",
+  "numbers": "机位固定，焦距 24mm 推到 150mm，用时 0.3–0.4 秒，前后各定住一拍。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-obj10-crashzoom.mp4",
+   "poster": "media/seedcam-obj10-crashzoom.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ10-CrashZoom"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ10-CrashZoom",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "搞笑广告的包袱、卖点冲击。",
+  "avatar_how": "",
+  "look": "镜头猛地推到重点物体，惊吓或笑点。"
+ },
+ {
+  "id": "seedcam-obj11-tiltuptall",
+  "name_cn": "仰摇显高",
+  "name_en": "Tilt up (height reveal)",
+  "aliases": [
+   "仰摇",
+   "上摇",
+   "向上摇",
+   "摇上去",
+   "tilt up",
+   "tilt up reveal",
+   "vertical pan up",
+   "仰摇镜头"
+  ],
+  "type": "摇（横摇、俯仰）",
+  "level": "基础",
+  "summary": "机位在底部不动，镜头从物体根部一路向上摇，约 45 度，最后停在顶端，显出它有多高。",
+  "feel": "它有多高：从底下一路往上看，越看越大。",
+  "content": [
+   "建筑空间",
+   "产品特写",
+   "奇幻科幻"
+  ],
+  "genres": [
+   "品牌片",
+   "发布片",
+   "旅拍纪录"
+  ],
+  "mood": [
+   "沉浸代入",
+   "高级舒缓"
+  ],
+  "pairs": "起幅可以是底部近景，落幅是顶端，接一个全景或仰拍远景；广角、低机位效果更强。",
+  "pitfalls": "摇过了顶端，画面里只剩空天空，要写清落在顶端；速度太快会糊或抖，要慢而匀；模型常不知道摇多少，要写起止位置；每次只写一个运动。",
+  "spot": "机位位置不变，只有镜头角度往上抬。",
+  "confuse": "升降镜头（机位本身上升）、仰拍（固定角度）。",
+  "prompt_cn": "机位固定在【主体】底部附近，镜头缓慢匀速向上摇，从底部一路摇到顶端后停住，不摇出顶端进入空天空。",
+  "prompt_en": "A low static camera at the base of [subject] tilts up slowly and steadily from the bottom to the very top, then holds on the top without tilting into empty sky.",
+  "numbers": "18mm，低机位贴近底部，向上摇约 45 度，用时 8–9 秒，缓入缓出（24 帧下慢到不抖）。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-obj11-tiltuptall.mp4",
+   "poster": "media/seedcam-obj11-tiltuptall.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ11-TiltUpTall"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ11-TiltUpTall",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "大楼、设备、机器人等产品的体量展示。",
+  "avatar_how": "",
+  "look": "从底部一路向上看，显出高度。"
+ },
+ {
+  "id": "seedcam-obj12-flybypan",
+  "name_cn": "掠过摇镜",
+  "name_en": "Flyby pan",
+  "aliases": [
+   "飞掠摇镜",
+   "呼啸而过",
+   "摇跟",
+   "摇拍",
+   "flyby pan",
+   "fly-by pan",
+   "pass-by pan",
+   "whoosh pan"
+  ],
+  "type": "摇（横摇、俯仰）",
+  "level": "进阶",
+  "summary": "机位不动，镜头跟着一个高速掠过近处的物体横摇，物体从近到远冲过画面后飞走。",
+  "feel": "它呼啸而过：有速度，有体量，差一点撞上。",
+  "content": [
+   "汽车交通",
+   "奇幻科幻",
+   "动作运动"
+  ],
+  "genres": [
+   "产品广告",
+   "发布片",
+   "品牌片"
+  ],
+  "mood": [
+   "紧张冲击"
+  ],
+  "pairs": "前面常有一个等待的固定镜头，后面接物体飞远的远景；音效配一声呼啸会更好。",
+  "pitfalls": "摇得太用力，把物体带出画面，要让它从画面里穿过再飞出；模型常让物体停在画面中央，要写清它从一侧冲到另一侧；速度写得太保守就没有冲击。",
+  "spot": "背景快速模糊拉丝，主体相对清楚。",
+  "confuse": "跟拍（机位和主体一起走）、横移。",
+  "prompt_cn": "镜头固定在原地，跟着【飞行物】从近处高速掠过而横摇，让它穿过画面后飞向远方，背景拉出速度感。",
+  "prompt_en": "A static camera pans to follow [subject] as it roars past at high speed within a few meters, letting it cross the frame and fly off into the distance, with the background streaking.",
+  "numbers": "35mm，机位固定只摇，主体速度 20 米/秒以上，掠过距离 10–15 米。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-obj12-flybypan.mp4",
+   "poster": "media/seedcam-obj12-flybypan.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ12-FlybyPan"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ12-FlybyPan",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "汽车、飞行器广告。",
+  "avatar_how": "",
+  "look": "物体呼啸而过，镜头摇着跟，有速度和体量。"
+ },
+ {
+  "id": "seedcam-obj13-macroslider",
+  "name_cn": "微距滑轨",
+  "name_en": "Macro slider",
+  "aliases": [
+   "微距横移",
+   "滑轨特写",
+   "慢速滑轨",
+   "微距滑轨拍摄",
+   "macro slider",
+   "slider shot",
+   "macro slide",
+   "微距横移镜头"
+  ],
+  "type": "横移",
+  "level": "进阶",
+  "summary": "镜头贴近小物件，沿滑轨极慢地横向平移，物体在画面里缓缓滑过约三分之一。",
+  "feel": "仔细看：小东西因为拍得慢，显得特别珍贵。",
+  "content": [
+   "产品特写",
+   "美食饮品"
+  ],
+  "genres": [
+   "产品广告",
+   "发布片",
+   "MV与时尚片"
+  ],
+  "mood": [
+   "高级舒缓",
+   "稳定克制"
+  ],
+  "pairs": "常接人物伸手打开或拿起的镜头；前景、背景有虚化的东西，滑动才有层次。",
+  "pitfalls": "前后景都空着，滑轨就变成普通摇镜，要写清前景和背景有虚化物体；模型常拍得太快，要写“极慢”；微距景深很浅，焦点要写在物体上。",
+  "spot": "前景、背景的虚化物体划过画面的速度不同（有视差）。",
+  "confuse": "横摇（机位不动，只转角度，没有视差）。",
+  "prompt_cn": "镜头贴近【主体】，沿水平方向极缓慢地横向滑动，保持镜头朝向不变，【主体】在画面里缓缓移过三分之一，前景和背景有虚化的物体。",
+  "prompt_en": "A macro slider shot creeps very slowly sideways past [subject], with the lens aim held parallel, so it drifts across about a third of the frame; soft foreground and background objects slide past at different speeds.",
+  "numbers": "100mm 微距，光圈 T2，滑动 0.72 米用时 7 秒（约 0.08 米/秒），镜头离物体顶面 0.25 米、离物体 4.2 米。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-obj13-macroslider.mp4",
+   "poster": "media/seedcam-obj13-macroslider.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ13-MacroSlider"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ13-MacroSlider",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "珠宝、美妆、食品、手表的微距特写。",
+  "avatar_how": "",
+  "look": "对着小物件缓慢横移，时间让它变得珍贵。"
+ },
+ {
+  "id": "seedcam-obj14-flythroughwindow",
+  "name_cn": "穿窗飞入",
+  "name_en": "Fly through a window",
+  "aliases": [
+   "穿窗",
+   "飞进窗",
+   "无人机穿窗",
+   "穿越窗框",
+   "fly through window",
+   "window fly-in",
+   "drone through window",
+   "窗框穿越"
+  ],
+  "type": "穿越",
+  "level": "进阶",
+  "summary": "一条不切镜头的航拍路径，从户外下降着穿过窗框进到室内，最后稳稳停在室内的主体上。",
+  "feel": "不切镜头就从外面进到里面：跨过窗框的那一下就是看点。",
+  "content": [
+   "建筑空间",
+   "风景城市",
+   "产品特写"
+  ],
+  "genres": [
+   "品牌片",
+   "发布片",
+   "旅拍纪录"
+  ],
+  "mood": [
+   "沉浸代入",
+   "炫技眩晕"
+  ],
+  "pairs": "前面是建筑外景，后面是室内主体特写；开头可用空镜定住一拍。",
+  "pitfalls": "进窗时减速就不好看，窗框边缘要在最快时擦过镜头；模型常拒绝穿过窗框或穿到一半切镜头，要写“不切镜头”；落点要写清停在什么上。",
+  "spot": "窗框在最快的瞬间从画面边缘擦过。",
+  "confuse": "穿过门口（地面推轨，更慢更稳）。",
+  "prompt_cn": "一个不切镜头的航拍视角，从户外向窗口飞去，快速穿过窗框进入室内，窗框从画面边缘划过，随后缓下来停在【室内主体】上。",
+  "prompt_en": "One unbroken drone move flies from outdoors straight through an open window, the window frame whipping past the edges of the frame at speed, then settles smoothly on [subject] inside.",
+  "numbers": "24mm，一条约 13.6 米的航拍路径，用时 6 秒，下降 0.6 米；窗框（2×2 米）在最快处离镜头 0.9 米。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-obj14-flythroughwindow.mp4",
+   "poster": "media/seedcam-obj14-flythroughwindow.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ14-FlyThroughWindow"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ14-FlyThroughWindow",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "地产、餐厅、家居广告的进入店内一镜。",
+  "avatar_how": "",
+  "look": "不切镜头从户外飞进室内，门槛本身就是时刻。"
+ },
+ {
+  "id": "seedcam-obj15-topdownspiral",
+  "name_cn": "俯拍螺旋下降",
+  "name_en": "Top-down spiral",
+  "aliases": [
+   "螺旋下降",
+   "俯冲螺旋",
+   "俯拍环绕下降",
+   "top-down spiral",
+   "spiral descent",
+   "helix drop",
+   "corkscrew descent",
+   "螺旋俯冲"
+  ],
+  "type": "航拍与FPV",
+  "level": "进阶",
+  "summary": "从正上方俯视，一边绕着目标旋转约 270 度一边下降到贴近地面，镜头从朝下抬到仰视，最后从底部仰望目标。",
+  "feel": "从像地图一样的高空落下来，目标物升起来迎接你。",
+  "content": [
+   "建筑空间",
+   "奇幻科幻",
+   "风景城市"
+  ],
+  "genres": [
+   "品牌片",
+   "发布片",
+   "旅拍纪录"
+  ],
+  "mood": [
+   "沉浸代入",
+   "炫技眩晕"
+  ],
+  "pairs": "起点和终点各留约半秒定住；常接目标仰拍特写或 logo 落幅。",
+  "pitfalls": "转得太快地面会糊成一片，旋转要随下降逐渐变慢；起点没写正俯视，会变成普通环绕；多个动作写在一句里，模型只会做一个，建议分段写起止；落点没写清，可能一路降到地面。",
+  "spot": "画面从正俯视的平面图逐渐变成侧面仰视。",
+  "confuse": "环绕（高度不变）、航拍俯冲（不绕圈）。",
+  "prompt_cn": "镜头从【主体】正上方俯视开始，一边绕着它旋转约 270 度一边缓缓下降，旋转随下降逐渐放慢，最后停在底部仰望【主体】从底到顶。",
+  "prompt_en": "The camera starts straight down above [subject] and descends in a spiral of about 270 degrees around it, the rotation easing out as it falls, ending low at its base looking up from bottom to top.",
+  "numbers": "24mm 渐变到 20mm；从正上方 16 米螺旋下降到 0.3 米，半径扩到 4.6 米，用时 6.8 秒，S 形缓动；镜头从朝下 90 度抬到仰视约 17 度；首尾各定住 0.6 秒。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-obj15-topdownspiral.mp4",
+   "poster": "media/seedcam-obj15-topdownspiral.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ15-TopDownSpiral"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ15-TopDownSpiral",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "品牌 logo 或建筑的揭示。",
+  "avatar_how": "",
+  "look": "从地图般的高空螺旋落下，目标物升起迎接。"
+ },
+ {
+  "id": "seedcam-obj16-productspin",
+  "name_cn": "产品旋转展示",
+  "name_en": "Product spin",
+  "aliases": [
+   "产品转盘",
+   "转台展示",
+   "360度展示",
+   "环绕展示",
+   "product spin",
+   "turntable shot",
+   "360 product",
+   "turntable orbit"
+  ],
+  "type": "环绕",
+  "level": "进阶",
+  "summary": "产品在转台上高速旋转，快速展示各个侧面，然后刹停在最好看的角度，镜头同时缓缓靠近。",
+  "feel": "每个侧面都快速看一遍，然后定住：就是这一件。",
+  "content": [
+   "产品特写",
+   "汽车交通"
+  ],
+  "genres": [
+   "产品广告",
+   "发布片"
+  ],
+  "mood": [
+   "高级舒缓",
+   "炫技眩晕"
+  ],
+  "pairs": "常接 logo 或品牌落版；前面常是快剪的卖点镜头。",
+  "pitfalls": "停在侧面或背面就废了，要先定好最好看的角度（通常是前三分之四）作为落点；模型常转得不匀、停不住，要写“逐渐减速刹停”；转太快产品会变形。",
+  "spot": "产品旋转，背景不动。",
+  "confuse": "环绕（机位转，产品不转，背景会动）。",
+  "prompt_cn": "【产品】在转台上快速旋转，随后逐渐减速刹停，镜头低机位缓缓靠近，最后定在产品最好看的前三分之四角度上。",
+  "prompt_en": "[Product] spins quickly on a turntable, then brakes smoothly to a dead stop while the low camera creeps in, settling on its three-quarter front beauty angle and holding.",
+  "numbers": "40mm，低机位 0.9 米；转台起始 0.9 转/秒，在 4.7 秒按三次曲线减速到停，镜头缓推 1.2 米；停在前三分之四角度定住 1.8 秒。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-obj16-productspin.mp4",
+   "poster": "media/seedcam-obj16-productspin.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ16-ProductSpin"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ16-ProductSpin",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "产品发布 / 电商广告的标准展示。",
+  "avatar_how": "",
+  "look": "快速转遍各个侧面，再停定：就是这个。"
+ },
+ {
+  "id": "seedcam-one01-cranetofollowwhip",
+  "name_cn": "升降转跟拍甩镜",
+  "name_en": "Crane to follow, whip reveal",
+  "aliases": [
+   "升降接跟拍",
+   "摇臂下降接斯坦尼康",
+   "一镜到底开场",
+   "crane down to steadicam",
+   "crane to follow",
+   "whip pan reveal",
+   "甩镜揭示",
+   "摇臂转跟拍"
+  ],
+  "type": "组合与一镜到底",
+  "level": "组合",
+  "summary": "一镜到底：摇臂从高处落到人物前面，换成稳定器倒退着跟拍她走，最后猛地甩向她走向的目的地。",
+  "feel": "从高处来，跟着她走，一甩头看见她要去的地方。",
+  "content": [
+   "人物/时尚",
+   "建筑空间"
+  ],
+  "genres": [
+   "品牌片",
+   "剧情短片",
+   "MV与时尚片"
+  ],
+  "mood": [
+   "沉浸代入",
+   "炫技眩晕"
+  ],
+  "pairs": "接目的地的特写或人物走进画面的镜头；每一段落点都要是个可以切的好画面。",
+  "pitfalls": "甩镜甩到没构图的画面上，或者摇臂落到一片空地上，每一段都要停在一个可以切的画面；多段运镜写进一句话，模型只做一个，要分段写时间和位置；快速甩镜容易糊，且人脸变形。",
+  "spot": "",
+  "confuse": "手持跟拍（没有升降和甩镜的变化）。",
+  "prompt_cn": "一镜到底：镜头从高处缓缓降到视平线，在【人物】前方倒退着稳定跟拍她步行，随后突然快速甩向她走去的【目的地】并定住。",
+  "prompt_en": "One unbroken take: the camera cranes down from high above to eye level, leads [subject] with a smooth backing-up Steadicam follow, then whips quickly onto [destination] and holds.",
+  "numbers": "全程 32mm；摇臂 4.3 秒从 7 米高、7.6 米外降到前方 3.1 米视平线；稳定器跟拍，人物步速逐渐到 1.75 米/秒，镜头滞后 0.6 秒；然后甩 0.45 秒（约 140 度）到目的地，定住 4 秒。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-one01-cranetofollowwhip.mp4",
+   "poster": "media/seedcam-one01-cranetofollowwhip.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ONE01-CraneToFollowWhip"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ONE01-CraneToFollowWhip",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "一镜到底的品牌片开场，到进入场景并揭示目的地。",
+  "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+  "look": "从高处落下，跟着人走，一甩看到他走向的东西。"
+ },
+ {
+  "id": "seedcam-one02-dronedivechase",
+  "name_cn": "航拍俯冲追拍",
+  "name_en": "Drone dive into a chase",
+  "aliases": [
+   "航拍俯冲接追车",
+   "无人机俯冲追拍",
+   "drone dive chase",
+   "dive to chase",
+   "aerial dive follow",
+   "俯冲追车",
+   "一镜到底航拍",
+   "FPV俯冲"
+  ],
+  "type": "组合与一镜到底",
+  "level": "组合",
+  "summary": "一镜到底的航拍：先在高空看大地，然后俯冲下来贴在车后追着跑，最后拉高退远放它走。",
+  "feel": "先看到整个世界，再扎进去陪他们跑一段，最后放他们走。",
+  "content": [
+   "汽车交通",
+   "风景城市",
+   "动作运动"
+  ],
+  "genres": [
+   "产品广告",
+   "品牌片",
+   "发布片"
+  ],
+  "mood": [
+   "紧张冲击",
+   "炫技眩晕"
+  ],
+  "pairs": "常接车内或车头特写；开头的大远景要先定一拍，让观众看清大地。",
+  "pitfalls": "俯冲时有顿挫就很假，无人机必须在落下前就和车速对上，平滑落进追车；多个动作写在一句里，模型常只做一个，要分段写；速度太快时车体或路面容易变形。",
+  "spot": "",
+  "confuse": "航拍俯冲（没有追车和拉走的部分）。",
+  "prompt_cn": "一镜到底的航拍：镜头从高空远景开始，向下俯冲到【车辆】后方，平滑地贴近追拍一段，然后上升后退，拉成高远的全景。",
+  "prompt_en": "One unbroken aerial take: start high and wide over the road, dive down behind [vehicle], match its speed and chase closely for a few seconds, then climb and pull back to a high, wide shot.",
+  "numbers": "35mm；无人机起点在车后 56 米、高 30 米（车约占画面十分之一），5 秒俯冲（最高 16 米/秒），落到车后 9 米、高 2.2 米，车速 14 米/秒，追 3 秒，然后拉高后退，以 1.6 倍速播放。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-one02-dronedivechase.mp4",
+   "poster": "media/seedcam-one02-dronedivechase.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ONE02-DroneDiveChase"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ONE02-DroneDiveChase",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "户外、汽车广告的一镜到底。",
+  "avatar_how": "",
+  "look": "从高空俯冲下来，跟着人跑，再放他走。"
+ },
+ {
+  "id": "seedcam-one03-interioroner",
+  "name_cn": "室内一镜到底",
+  "name_en": "Interior oner",
+  "aliases": [
+   "室内长镜头",
+   "一镜到底跟拍",
+   "带路跟拍",
+   "interior oner",
+   "one-take interior",
+   "walk-through oner",
+   "长镜头走位",
+   "斯坦尼康长镜头"
+  ],
+  "type": "组合与一镜到底",
+  "level": "组合",
+  "summary": "不切镜头地走完一个空间：先在她前面引导，绕到她右侧转 180 度到她背后，再跟拍穿过门，最后停在过肩位上看着另一个人。",
+  "feel": "和她一起实时走完整个空间：不切镜头，没有东西被藏起来，谁也走不掉。",
+  "content": [
+   "建筑空间",
+   "对话剧情",
+   "人物/时尚"
+  ],
+  "genres": [
+   "品牌片",
+   "剧情短片",
+   "数字人口播"
+  ],
+  "mood": [
+   "沉浸代入",
+   "真实随性"
+  ],
+  "pairs": "常用于带路、导览、人物登场；最后的过肩位可以接对话的正反打。",
+  "pitfalls": "转身时把人跟丢，或者门窄到镜头过不去，路径要先想好；一镜里的多个运镜写在一句，模型只做一个；人物转身时脸和服装容易跳变。",
+  "spot": "",
+  "confuse": "普通跟拍（没有绕到背后的转身）。",
+  "prompt_cn": "一镜到底：镜头在【人物】前方倒退引导，随后绕到她右侧转 180 度到背后，稳定跟拍穿过门，最后停在过肩位上，对着房间里等待的人。",
+  "prompt_en": "One unbroken take: the camera leads [subject] walking backwards in front of her, swings 180 degrees round her right side to behind her, follows through a doorway, and settles in an over-the-shoulder shot on the person waiting inside.",
+  "numbers": "全程 35mm；前方 1.9 米引导，4.5 秒绕她右侧转 180 度（峰值 60 度/秒，眼睛始终在画面里），然后 1.9 米后稳定器跟拍穿过 1.7 米的门，最后停在过肩位；共 14 秒，走 11 米，步速 1.2 米/秒。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-one03-interioroner.mp4",
+   "poster": "media/seedcam-one03-interioroner.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ONE03-InteriorOner"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ONE03-InteriorOner",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "门店、办公室、展厅导览，数字人带路。",
+  "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+  "look": "不切镜地跟着人走完整个空间，没人能躲。"
+ },
+ {
+  "id": "seedcam-one04-orbitpushrack",
+  "name_cn": "环绕推近移焦",
+  "name_en": "Orbit, push, rack",
+  "aliases": [
+   "环绕接推近",
+   "对话长镜头",
+   "环绕推进移焦",
+   "orbit push rack focus",
+   "orbit to push to rack",
+   "一镜移焦对话",
+   "过肩推近转焦",
+   "dialogue oner"
+  ],
+  "type": "组合与一镜到底",
+  "level": "组合",
+  "summary": "一镜到底：先定一拍双人镜头，绕着两人转约 115 度，再从一人肩后推近到另一人，最后焦点从一人移到另一人。",
+  "feel": "绕着一场对话转，然后贴近她，等他低头的时候，焦点从她换到他身上。",
+  "content": [
+   "对话剧情",
+   "人物/时尚"
+  ],
+  "genres": [
+   "品牌片",
+   "剧情短片",
+   "数字人口播"
+  ],
+  "mood": [
+   "沉浸代入",
+   "紧张冲击"
+  ],
+  "pairs": "多用于对话的转折点（坦白、拒绝）；落幅常接单人特写。",
+  "pitfalls": "移焦时后面没人：第二张脸必须一开始就在画面里、是虚的，焦点才有地方去；多个运镜写进一句话，模型只会做一个，要分段写；环绕时人脸容易变形或身份互换。",
+  "spot": "",
+  "confuse": "普通环绕（没有推近和移焦）。",
+  "prompt_cn": "一镜到底：镜头先定住拍【两人】的双人镜头，然后环绕约 115 度，再从【A】的肩后推近到【B】的中近景，最后焦点从 A 转到 B 身上。",
+  "prompt_en": "One unbroken take: hold a two-shot of [A] and [B], orbit about 115 degrees around them, push in over A's shoulder to a medium close-up of B, then rack focus from A to B.",
+  "numbers": "40mm，光圈 T2；双人镜头定住 0.9 秒；环绕约 115 度用时 6 秒（略高于视线、已稳定）；4 秒推近 2 米到过肩中近景；1.2 秒从 3.1 米移焦到 1.8 米；定住 1.8 秒。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-one04-orbitpushrack.mp4",
+   "poster": "media/seedcam-one04-orbitpushrack.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ONE04-OrbitPushRack"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ONE04-OrbitPushRack",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "访谈、对话类品牌片。",
+  "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+  "look": "先绕着对话，再过肩推近，最后焦点转向另一人。"
+ },
+ {
+  "id": "seedcam-prd01-frozensplashorbit",
+  "name_cn": "水花冻结环绕",
+  "name_en": "Frozen splash orbit",
+  "aliases": [
+   "子弹时间环绕",
+   "水花定格",
+   "冻结水花",
+   "时间冻结环绕",
+   "bullet time splash",
+   "frozen splash orbit",
+   "freeze frame orbit",
+   "液体子弹时间"
+  ],
+  "type": "环绕",
+  "level": "进阶",
+  "summary": "瓶子或罐子砸向湿桌子，水花瞬间冻结，镜头以产品自己的高度绕它转 270 度，然后时间恢复，停在正面。",
+  "feel": "时间停在水花上，你可以绕着它走一圈。",
+  "content": [
+   "美食饮品",
+   "产品特写"
+  ],
+  "genres": [
+   "产品广告",
+   "发布片"
+  ],
+  "mood": [
+   "炫技眩晕",
+   "紧张冲击"
+  ],
+  "pairs": "多用于饮料、啤酒、护肤水的招牌镜头；前面是产品落下的慢镜头，后面接 logo。",
+  "pitfalls": "原库没有真正送给模型出过，第一次渲染时水花把产品挡住了，所以冻结那一帧必须检查产品是否被挡；多个运镜写在一句话里，模型只做一个；水花在冻结时模型容易让液体继续流动。",
+  "spot": "",
+  "confuse": "普通环绕（时间没停）、慢动作（时间没完全冻结）。",
+  "prompt_cn": "【产品】砸向湿润的桌面，水花在瞬间冻结，镜头在与【产品】同高的位置环绕约 270 度，随后时间恢复，镜头停在产品正面。",
+  "prompt_en": "[Product] drops onto a wet table, the splash freezes in mid-air, the camera orbits 270 degrees at the product's own height around the frozen splash, then time resumes as the camera ends on its front.",
+  "numbers": "在物体自己的高度环绕 270 度；水花冻结约 3.8 秒，约 0.6% 的实际速度；最后停在正面。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库这条没有真正送给模型出过片，冻结瞬间产品被水花挡住的问题要出图前先检查；原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-prd01-frozensplashorbit.mp4",
+   "poster": "media/seedcam-prd01-frozensplashorbit.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/PRD01-FrozenSplashOrbit"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/PRD01-FrozenSplashOrbit",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "饮料、啤酒、护肤水类广告的招牌镜头。",
+  "avatar_how": "",
+  "look": "瓶子砸向湿桌，水花定格，镜头绕 270 度再恢复时间。"
+ },
+ {
+  "id": "seedcam-prd02-robotarmsnap",
+  "name_cn": "机械臂三连拍",
+  "name_en": "Robot-arm snap",
+  "aliases": [
+   "机械臂镜头",
+   "运动控制机械臂",
+   "三连快切",
+   "机器人手臂产品镜头",
+   "robot arm snap",
+   "motion control arm",
+   "Bolt robot arm",
+   "卡点快节奏产品镜头"
+  ],
+  "type": "组合与一镜到底",
+  "level": "组合",
+  "summary": "镜头先定住一个宽景，一秒内横穿整个摄影棚，一下停在产品特写上，然后又两次快速换角度，每次都停死。",
+  "feel": "三拍三个角度：快，准，每次都刚好卡在点上。",
+  "content": [
+   "产品特写",
+   "汽车交通"
+  ],
+  "genres": [
+   "产品广告",
+   "发布片",
+   "MV与时尚片"
+  ],
+  "mood": [
+   "紧张冲击",
+   "炫技眩晕"
+  ],
+  "pairs": "卡点剪辑用，每次停在 2、4、6 秒，一首 120 bpm 的音乐刚好对上；常接 logo 落版。",
+  "pitfalls": "停下时不能有缓冲或“落地回弹”：落在拍点上的那一帧已经是静止的；三个停点要变化距离、高度和焦距，别看起来一样；模型很难做到瞬间急停，容易缓缓减速；快速运动时产品容易变形。",
+  "spot": "",
+  "confuse": "手持快推（没有精确急停）。",
+  "prompt_cn": "镜头先定住一个宽景，随后不到一秒横穿摄影棚，猛地停在【产品】的极近特写上；再快速绕升换到俯拍中景，再降到低角度仰拍，每次停下都完全静止。",
+  "prompt_en": "The camera holds a wide, then crosses the studio in under a second and stops dead on an extreme close-up of [product]; it then snaps twice more, to a high angle and a low angle, each stop completely still on the beat.",
+  "numbers": "起幅宽景定住 1.28 秒，24mm，离产品 6 米、高 2.4 米；第一次移动 0.7 秒、5.7 米，24 渐变到 50mm，1.98 秒起完全静止于微距；第二次 0.5 秒绕升 45 度到 35mm、1.25 米外俯 39 度；第三次 0.6 秒降到离底座 3 厘米、24mm、0.63 米外仰 11 度，定住 2 秒。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-prd02-robotarmsnap.mp4",
+   "poster": "media/seedcam-prd02-robotarmsnap.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/PRD02-RobotArmSnap"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/PRD02-RobotArmSnap",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "电子产品、美妆新品的快节奏展示。",
+  "avatar_how": "",
+  "look": "镜头一秒内横穿摄影棚，停在产品上，再两次变换角度。"
+ },
+ {
+  "id": "seedcam-prd03-explodedbuild",
+  "name_cn": "爆炸拆解组装",
+  "name_en": "Exploded build",
+  "aliases": [
+   "爆炸图运镜",
+   "拆解穿越",
+   "零件穿越",
+   "产品爆炸拆解",
+   "exploded view",
+   "exploded build",
+   "exploded view fly-through",
+   "产品结构展示"
+  ],
+  "type": "组合与一镜到底",
+  "level": "组合",
+  "summary": "产品被拆成五个零件悬在空中，探针镜头从零件中间的缝隙穿过，甩头回看，随后零件依次落下合成完整产品。",
+  "feel": "它由一件件零件组成，每件都有位置：镜头从中间穿过去，身后它合成了一个。",
+  "content": [
+   "产品特写",
+   "汽车交通"
+  ],
+  "genres": [
+   "产品广告",
+   "发布片"
+  ],
+  "mood": [
+   "炫技眩晕",
+   "高级舒缓"
+  ],
+  "pairs": "常放在卖点之后，落在产品静帧；零件落下的节拍可以配音乐。",
+  "pitfalls": "缝隙太窄或镜头太慢，穿越的感觉出不来：要两侧截面都从镜头擦过；不要停在产品正面没朝向镜头的那一侧；零件数量多时模型容易漏零件或变形；多个运镜写进一句，模型只做一个。",
+  "spot": "",
+  "confuse": "普通推镜头（没有穿过零件）。",
+  "prompt_cn": "【产品】被拆成几个零件悬在半空，镜头缓慢推近后加速穿过零件中间的缝隙，甩头回看，然后零件依次落下合拢成完整产品，镜头定住。",
+  "prompt_en": "[Product] hangs pulled apart into parts in mid-air; the probe lens pushes in, accelerates through the gap in the middle, whips round to look back, and as it pulls away the parts drop and lock together into the finished product, then holds.",
+  "numbers": "21mm 探针镜头，光圈 T8，实际尺寸的 5 倍场景以便穿过；开场 1.2 米外定住 0.6 秒，1.8 秒推 0.23 米，再加速到 1.2 米/秒，3.4 秒穿过 10.4 厘米缝隙；0.75 秒甩 180 度，再绕 67 度退到 0.6 米；五个零件间隔 0.18 秒依次落下；5.9 秒起静止，俯 12 度，定住 2.1 秒。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-prd03-explodedbuild.mp4",
+   "poster": "media/seedcam-prd03-explodedbuild.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/PRD03-ExplodedBuild"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/PRD03-ExplodedBuild",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "硬件产品发布，展示结构和内部做工。",
+  "avatar_how": "",
+  "look": "产品由零件组成，镜头穿过中间，零件合拢成一个。"
+ },
+ {
+  "id": "seedcam-prd04-probeflythrough",
+  "name_cn": "探针穿越原料",
+  "name_en": "Probe fly-through",
+  "aliases": [
+   "微距探针",
+   "探针镜头穿越",
+   "原料风景",
+   "产品原料穿越",
+   "probe lens fly-through",
+   "probe fly through",
+   "macro fly through",
+   "ingredient landscape"
+  ],
+  "type": "穿越",
+  "level": "进阶",
+  "summary": "探针镜头贴着桌面低飞，S 形穿过产品的原料，像穿过一片风景，从拱门下穿过后找到产品，绕到它正面后退并停住。",
+  "feel": "我们缩得很小，从它的原料里飞过去：原料是风景，产品是终点。",
+  "content": [
+   "美食饮品",
+   "产品特写"
+  ],
+  "genres": [
+   "产品广告",
+   "发布片"
+  ],
+  "mood": [
+   "沉浸代入",
+   "炫技眩晕"
+  ],
+  "pairs": "多用于食品、饮料、保健品、美妆；落幅是产品包装，后接 logo。",
+  "pitfalls": "飞过空桌面就等于低机位推轨：两边几厘米外必须有东西从镜头边擦过；产品要立在拱门的开口里，别被某条腿挡住；模型容易把原料放大成正常尺寸，没有微观感；多个运镜写一句，模型只做一个。",
+  "spot": "",
+  "confuse": "低机位推轨（两边没有近景物体）。",
+  "prompt_cn": "探针镜头贴着桌面，在【原料】组成的景观间 S 形缓缓低飞，穿过一个拱门，找到立在开口中的【产品】，再绕到它正面后退并定住。",
+  "prompt_en": "A probe lens skims just above the table in S-curves through a landscape of [ingredients], passes under an arch, finds [product] standing in its opening, then swings across its front, backs away and holds.",
+  "numbers": "按实物 5 倍场景拍摄（括号为实际尺寸）；16mm，光圈 T22，镜头离桌面 0.15 米（3 厘米）；先定住 0.6 秒，再 5.5 米（1.1 米）S 形，1.47 米/秒（0.29 米/秒），每个弯倾 11 度，最近擦过 0.14 米（2.8 厘米）；在拱门下加速到 2 米/秒；开阔处升到 0.38 米，横过产品前方 2.04 米，后退 1.06 米，焦距拉长到 24mm；7.4 秒起静止，3.1 米外，产品占画面高度 61%，定住 1.6 秒。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-prd04-probeflythrough.mp4",
+   "poster": "media/seedcam-prd04-probeflythrough.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/PRD04-ProbeFlyThrough"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/PRD04-ProbeFlyThrough",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "食品原料、芯片、化妆品成分展示。",
+  "avatar_how": "",
+  "look": "缩小到可以飞过产品的原料或内部，像一片风景。"
+ },
+ {
+  "id": "seedcam-prd05-skylinedive",
+  "name_cn": "天际线俯冲",
+  "name_en": "Skyline dive",
+  "aliases": [
+   "城市俯冲",
+   "FPV俯冲穿窗",
+   "FPV一镜到底",
+   "从城市到产品",
+   "skyline dive",
+   "FPV dive",
+   "city to product FPV",
+   "FPV穿越机"
+  ],
+  "type": "航拍与FPV",
+  "level": "组合",
+  "summary": "一条 FPV 穿越机的一镜到底：悬在高楼边缘俯视城市，沿楼面直扎下去，在街上拉平，拐弯飞进窗，在窗内急刹，停在桌上的产品前。",
+  "feel": "整座城市一口气收窄成桌上的一个东西：产品就是终点。",
+  "content": [
+   "风景城市",
+   "建筑空间",
+   "产品特写"
+  ],
+  "genres": [
+   "产品广告",
+   "发布片",
+   "品牌片"
+  ],
+  "mood": [
+   "炫技眩晕",
+   "紧张冲击"
+  ],
+  "pairs": "用于有地点的产品、门店、咖啡店发布；落点是产品静帧，常接 logo。",
+  "pitfalls": "穿窗时减速或中途切镜头就废了：窗框要在最快时擦过镜头，整条才算“一镜”；最后一帧不能漂；FPV 速度快，建筑和人脸容易变形；多个运镜写进一句，模型只做一个，要分段写。",
+  "spot": "",
+  "confuse": "航拍俯冲（没有拐弯穿窗）。",
+  "prompt_cn": "FPV 无人机一镜到底：从高楼边缘俯视城市开始，沿楼面直线俯冲，在街道上方拉平并高速飞行，拐弯后快速穿过一扇窗，在室内急刹停在【产品】前并定住。",
+  "prompt_en": "One unbroken FPV drone take: hang over a rooftop edge above a dense city, dive straight down the building face, level out over the street, bank through a corner, fly in through an open window at speed, brake hard and stop just in front of [product].",
+  "numbers": "一条 134 米 FPV 路径，11.7 秒，19mm 到室内收紧到 26mm；定住 0.7 秒，在 80 米屋顶边缘上方 3.5 米俯 62 度；离楼面 3.8 米俯冲 2.35 秒，最高 25 米/秒，机头向下 85 度；拉到街上 2.4 米，平飞 1 秒，倾 23 度转 90 度弯，7 米/秒穿过 2×2 米窗口，四周留 0.9 米；4.2 米刹停在离产品 0.62 米处（10.1 秒），静止 1.6 秒。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-prd05-skylinedive.mp4",
+   "poster": "media/seedcam-prd05-skylinedive.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/PRD05-SkylineDive"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/PRD05-SkylineDive",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "线下零售、本地服务广告：从城市到产品。",
+  "avatar_how": "",
+  "look": "从整座城市一口气收窄到桌上的一个产品。"
+ },
+ {
+  "id": "seedcam-prd06-glambot",
+  "name_cn": "红毯机械臂慢动作",
+  "name_en": "Glambot",
+  "aliases": [
+   "Glambot",
+   "红毯机械臂",
+   "机械臂慢动作",
+   "高速机械臂",
+   "glambot",
+   "red carpet robot arm",
+   "Bolt",
+   "Bolt机械臂"
+  ],
+  "type": "速度与时间",
+  "level": "组合",
+  "summary": "机械臂从高处俯冲到摆姿势的人面前，到位时画面变成极慢的慢动作，镜头继续缓缓绕着人转，不停。",
+  "feel": "红毯那种机器人镜头：一落到位，时间就慢下来，镜头却不停。",
+  "content": [
+   "人物/时尚",
+   "产品特写"
+  ],
+  "genres": [
+   "MV与时尚片",
+   "品牌片",
+   "数字人口播"
+  ],
+  "mood": [
+   "高级舒缓",
+   "炫技眩晕"
+  ],
+  "pairs": "闪光灯、水花、飘动的头发等用于慢动作；常接人物特写或产品。",
+  "pitfalls": "起点不是高处俯视就像普通推镜头；中途停下或写第二个动作就废了：机械臂不停，慢动作里只有一个身体动作的余地；慢动作要从正常速度渐变，别突变；人脸在快速俯冲时容易变形；多个运镜写一句，模型只做一个。",
+  "spot": "",
+  "confuse": "普通推镜头（没有高处俯冲和变速）、慢动作环绕。",
+  "prompt_cn": "镜头从【人物】前上方近乎俯视开始，高速俯冲下来拉到视平线，到位后画面变成极慢动作，镜头缓慢绕着【人物】转，不停，人物随镜头轻转，闪光灯闪烁。",
+  "prompt_en": "The camera starts almost overhead in front of [subject], dives and levels out at eye height at full speed, then the footage eases into extreme slow motion while the camera keeps creeping around [subject] without stopping, flashes popping.",
+  "numbers": "全程 20mm，15 秒；机械臂实际 2.8 秒走 5.5 米，峰值 3.8 米/秒；起点高 5.5 米、离人 2.8 米、俯 60 度；1.0 秒俯角 32 度，1.5 秒俯角 10 度，1.9 秒落到视平线 1.3 米处腰部以上景别；随后绕她转 47 度到胸口以上景别（1.05 米）；时间速度 1.3 秒前为正常，2.1 秒缓到 0.08 倍，之后约 0.084 米/秒蠕动，最后一帧仍在动；人物随镜头转 50 度。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-prd06-glambot.mp4",
+   "poster": "media/seedcam-prd06-glambot.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/PRD06-Glambot"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/PRD06-Glambot",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "人像、美妆、时尚类广告，也可用于数字人亮相。",
+  "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+  "look": "机械臂向着摆姿势的人切入，时间落入慢动作。"
+ },
+ {
+  "id": "seedcam-sc01-forestclearing",
+  "name_cn": "林间空地（五镜场景）",
+  "name_en": "Forest clearing",
+  "aliases": [
+   "发现场景",
+   "五镜场景",
+   "走进空地",
+   "forest clearing",
+   "discovery scene",
+   "walk-in discovery",
+   "摇臂下降接跟拍推近",
+   "登场发现"
+  ],
+  "type": "组合与一镜到底",
+  "level": "组合",
+  "summary": "五个镜头：摇臂向下拍人物走进空地，稳定器跟拍，推近到她停下的特写，反打拍她看到的东西，最后摇臂升起拉远。",
+  "feel": "一个人走到某个地方，发现了什么。",
+  "content": [
+   "人物/时尚",
+   "风景城市",
+   "奇幻科幻"
+  ],
+  "genres": [
+   "品牌片",
+   "剧情短片",
+   "旅拍纪录"
+  ],
+  "mood": [
+   "沉浸代入",
+   "高级舒缓"
+  ],
+  "pairs": "用于开场、发现、进入新场景；每个镜头硬切，最后的升起可以接大远景。",
+  "pitfalls": "先给发现物、后给反应，观众会失去情感：先给脸，再给她看到的东西；五个镜头写进一条提示词，模型常只做前两个，要分镜头写景别和运镜；人物脸和服装在切换镜头时容易变样。",
+  "spot": "",
+  "confuse": "一镜到底（这个是五个硬切镜头）。",
+  "prompt_cn": "五个镜头：摇臂向下拍【人物】走进空地，稳定器跟拍她，推近到她停下的中近景，再反打拍她看到的【物体】，最后摇臂升起拉远。",
+  "prompt_en": "Five shots: a crane down onto [subject] walking into a clearing, a Steadicam follow, a push-in to a close-up as she stops, a reverse over-the-shoulder on [object], then a crane up and away.",
+  "numbers": "摇臂下降 28mm，稳定器跟拍 32mm，推近 50mm 中近景到特写，反向过肩 50mm，摇臂上升 24mm。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-sc01-forestclearing.mp4",
+   "poster": "media/seedcam-sc01-forestclearing.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC01-ForestClearing"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC01-ForestClearing",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "品牌短片的发现与惊喜场景。",
+  "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+  "look": "一个人走到某处发现了什么。"
+ },
+ {
+  "id": "seedcam-sc02-interiordialogue",
+  "name_cn": "室内对话（五镜场景）",
+  "name_en": "Interior dialogue",
+  "aliases": [
+   "双人对话场景",
+   "正反打",
+   "对话五镜",
+   "interior dialogue",
+   "two-person dialogue",
+   "shot reverse shot",
+   "过肩对切",
+   "180度轴线对话"
+  ],
+  "type": "组合与一镜到底",
+  "level": "组合",
+  "summary": "两人室内对话，五个镜头：全景、两个过肩镜头、近景，在情绪转折时推近到其中一人。",
+  "feel": "两个人在说话，镜头告诉你现在该看谁。",
+  "content": [
+   "对话剧情",
+   "口播真人"
+  ],
+  "genres": [
+   "剧情短片",
+   "品牌片",
+   "数字人口播"
+  ],
+  "mood": [
+   "稳定克制",
+   "沉浸代入"
+  ],
+  "pairs": "常用于告白、争吵、访谈；全景起，转折前才推近，推近后接反应镜头。",
+  "pitfalls": "越轴：所有机位要留在两人连线的同一侧；在场景转折前就切近景太早；五个镜头写进一条提示词，模型常只做一两个；两个人脸在切镜头时容易互换或变样。",
+  "spot": "",
+  "confuse": "一镜到底对话（这个是多个硬切镜头）。",
+  "prompt_cn": "五个镜头的室内双人对话：先是全景，再切两个角度一致的过肩镜头，随后切近景，在【人物】情绪转折时推近，所有机位在两人连线同一侧。",
+  "prompt_en": "A five-shot two-person indoor dialogue scene: a master shot, two matched over-the-shoulder shots, a close-up, then a slow push-in on [character] at the turning point, all cameras on one side of the line between them.",
+  "numbers": "全景 28mm，过肩两个镜头 75mm（一致），近景 65mm，所有机位在两人连线同一侧。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-sc02-interiordialogue.mp4",
+   "poster": "media/seedcam-sc02-interiordialogue.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC02-InteriorDialogue"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC02-InteriorDialogue",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "对话式广告、数字人与顾客的双人场景。",
+  "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+  "look": "两人交谈，镜头告诉你该关注谁。"
+ },
+ {
+  "id": "seedcam-sc03-streetwalktalk",
+  "name_cn": "街头边走边聊（四镜场景）",
+  "name_en": "Street walk-and-talk",
+  "aliases": [
+   "边走边说",
+   "边走边聊",
+   "walk and talk",
+   "street walk-and-talk",
+   "行走对话",
+   "街头对话",
+   "走路聊天镜头",
+   "长焦街拍"
+  ],
+  "type": "组合与一镜到底",
+  "level": "组合",
+  "summary": "四个镜头拍两人并肩走在街边聊天：高处全景、前方引导、隔街长焦跟拍、低角度广角。",
+  "feel": "两个人在走、在聊，城市在身边照常运转。",
+  "content": [
+   "对话剧情",
+   "人物/时尚",
+   "风景城市"
+  ],
+  "genres": [
+   "品牌片",
+   "剧情短片",
+   "数字人口播"
+  ],
+  "mood": [
+   "真实随性",
+   "沉浸代入"
+  ],
+  "pairs": "多用于生活方式广告和街头口播；跟拍镜头之间用硬切，路上的行人和车保持流动。",
+  "pitfalls": "丢失屏幕方向：每个镜头里他们都要朝同一个方向走；四个镜头写进一条提示词，模型常只做一两个；长焦镜头隔着车拍，要写清前景遮挡；人物一边走一边说话，口型和脚步容易乱。",
+  "spot": "",
+  "confuse": "单镜头跟拍。",
+  "prompt_cn": "四个镜头：高处全景俯拍两人并肩走在街边，前方引导镜头，隔着街用长焦跟拍，最后低角度广角，两人始终朝同一个方向走。",
+  "prompt_en": "Four shots of two people walking and talking side by side on a city sidewalk: a high establishing shot, a lead shot in front of them, a long-lens track from across the road, and a low wide shot, always walking the same screen direction.",
+  "numbers": "全景 24mm，从路上 8 米高；引导 32mm；隔路长焦跟拍 85mm（越过停放的车）；低角度广角 20mm。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-sc03-streetwalktalk.mp4",
+   "poster": "media/seedcam-sc03-streetwalktalk.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC03-StreetWalkTalk"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC03-StreetWalkTalk",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "生活方式广告，数字人街头口播。",
+  "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+  "look": "两人边走边说，城市在周围继续运转。"
+ },
+ {
+  "id": "seedcam-sc04-carinterior",
+  "name_cn": "车内对话（四镜场景）",
+  "name_en": "Car interior",
+  "aliases": [
+   "车内场景",
+   "车内双人",
+   "car interior",
+   "car dialogue",
+   "in-car scene",
+   "挡风玻璃双人镜头",
+   "车内对话",
+   "驾驶位对话"
+  ],
+  "type": "组合与一镜到底",
+  "level": "组合",
+  "summary": "四个镜头拍两人在行驶的车里：挡风玻璃前的双人镜头、两个单人镜头、最后他们眼里的前方道路。",
+  "feel": "两个人在移动中被困在一起：亲密、紧张、坦白。",
+  "content": [
+   "汽车交通",
+   "对话剧情",
+   "人物/时尚"
+  ],
+  "genres": [
+   "品牌片",
+   "剧情短片",
+   "产品广告"
+  ],
+  "mood": [
+   "沉浸代入",
+   "紧张冲击"
+  ],
+  "pairs": "多用于汽车广告里的人物情绪；最后的前方道路镜头可接车外全景。",
+  "pitfalls": "窗外世界静止，车像停着：窗外的路要一直在动；两个单人镜头都要在挡风玻璃一侧，别越轴；四个镜头写进一条提示词，模型常只做一两个；两个人的脸和位置容易在镜头间互换。",
+  "spot": "",
+  "confuse": "车外跟拍。",
+  "prompt_cn": "四个镜头拍车里的两个人：挡风玻璃前的双人镜头，两个来自挡风玻璃角落的单人镜头，最后切到他们眼里的前方道路，窗外的路一直在动。",
+  "prompt_en": "A four-shot car scene: a two-shot through the windshield, two singles from the windshield corners, then a POV of the road ahead, with the road outside always moving.",
+  "numbers": "挡风玻璃双人镜头 28mm，单人镜头 32mm（从挡风玻璃两个角落拍，都在前面，同一侧），第一人称 24mm。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-sc04-carinterior.mp4",
+   "poster": "media/seedcam-sc04-carinterior.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC04-CarInterior"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC04-CarInterior",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "汽车广告的车内对话、人物情感。",
+  "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+  "look": "两人困在车里，亲密、紧张或坦白。"
+ },
+ {
+  "id": "seedcam-sc05-spaceflyby",
+  "name_cn": "太空飞掠（四镜场景）",
+  "name_en": "Space flyby",
+  "aliases": [
+   "太空场景",
+   "太空飞船",
+   "space flyby",
+   "spaceship flyby",
+   "space sequence",
+   "星球飞掠",
+   "科幻飞行镜头",
+   "飞船掠过小行星"
+  ],
+  "type": "组合与一镜到底",
+  "level": "组合",
+  "summary": "四个镜头拍一艘小飞船飞过小行星带，飞向巨大的带环行星：广角、追拍、掠过、远去。",
+  "feel": "体量和速度：小小的飞船，对着一个巨大的世界。",
+  "content": [
+   "奇幻科幻",
+   "动画"
+  ],
+  "genres": [
+   "品牌片",
+   "发布片",
+   "剧情短片"
+  ],
+  "mood": [
+   "沉浸代入",
+   "紧张冲击"
+  ],
+  "pairs": "用于游戏、科技预告和开场；每个镜头硬切，最后的长焦远去镜头收尾。",
+  "pitfalls": "丢掉尺度感：画面里要留行星或近处的石头来衡量飞船大小；四个镜头写进一条提示词，模型常只做一两个；飞船飞得太快会变形或融进背景。",
+  "spot": "",
+  "confuse": "航拍飞掠（没有尺度对比）。",
+  "prompt_cn": "四个镜头：广角拍小飞船飞过小行星带，追拍镜头跟在飞船后面，掠过镜头一闪而过，最后长焦拍飞船渺小地飞向巨大的带环【行星】。",
+  "prompt_en": "Four shots: a wide of a small ship past asteroids, a chase behind it, a flyby past the lens, and a long-lens recede as it shrinks toward an enormous ringed [planet].",
+  "numbers": "广角 35mm，追拍 28mm，飞掠 35mm，远去 85mm。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-sc05-spaceflyby.mp4",
+   "poster": "media/seedcam-sc05-spaceflyby.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC05-SpaceFlyby"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC05-SpaceFlyby",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "科技、游戏、科幻类预告与品牌片。",
+  "avatar_how": "",
+  "look": "小飞船对巨大世界，体量与速度。"
+ },
+ {
+  "id": "seedcam-sc06-rooftopchase",
+  "name_cn": "屋顶追逐（六镜场景）",
+  "name_en": "Rooftop chase",
+  "aliases": [
+   "追逐场景",
+   "屋顶追逐",
+   "rooftop chase",
+   "parkour chase",
+   "foot chase",
+   "跑酷追逐",
+   "Snorricam",
+   "动作追逐"
+  ],
+  "type": "组合与一镜到底",
+  "level": "组合",
+  "summary": "六个镜头拍屋顶追逐：无人机追拍、跟拍、人体固定镜头、跳过两屋之间的空隙（世界降到 0.22 倍速）、过肩、升起。",
+  "feel": "一个人逃脱，另一个被留在边缘，两屋之间的空隙就是整个故事。",
+  "content": [
+   "动作运动",
+   "人物/时尚"
+  ],
+  "genres": [
+   "剧情短片",
+   "品牌片",
+   "发布片"
+  ],
+  "mood": [
+   "紧张冲击",
+   "炫技眩晕"
+  ],
+  "pairs": "用于游戏预告和动作短片；跳跃处降到慢动作，落地后回到正常速度。",
+  "pitfalls": "翻转屏幕方向：所有机位都要在跑动的同一侧，让他们始终从左向右跑；六个镜头写进一条提示词，模型常只做前两个；快速跑动、跳跃时人体容易变形；慢动作要说清从什么速度变到什么速度。",
+  "spot": "",
+  "confuse": "单镜头追逐。",
+  "prompt_cn": "六个镜头：无人机追拍两人在屋顶奔跑，跟拍，人体固定镜头，跳过屋间空隙时画面变成慢动作，过肩镜头拍留在边缘的追赶者，最后升起拉远，所有机位在跑动同一侧。",
+  "prompt_en": "Six shots of a rooftop chase: a chase drone, a tracking shot, a body-mounted shot, the jump over the gap in slow motion, an over-the-shoulder on the pursuer stopping at the edge, and a rise away, all cameras on the same side of the run.",
+  "numbers": "追拍无人机 24mm，后 9 米、高 4.5 米；跟拍 40mm 全身 5.8 米；人体固定 27mm，臂长 2 米（追赶者在画面里 3.7 米后）；跳跃 24mm，无人机悬停在屋外，世界 0.22 倍速；过肩 50mm；上升 24mm 到 4 米。跑速 5 米/秒，跳 3.9 米远、落差 1 米，用时 0.75 秒，落地翻滚。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-sc06-rooftopchase.mp4",
+   "poster": "media/seedcam-sc06-rooftopchase.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC06-RooftopChase"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC06-RooftopChase",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "游戏预告、动作类短片。",
+  "avatar_how": "",
+  "look": "一人逃脱，一人被留在边缘，两屋之间的空隙是重点。"
+ },
+ {
+  "id": "seedcam-sc07-alleyfight",
+  "name_cn": "小巷打斗（六镜场景）",
+  "name_en": "Alley fight",
+  "aliases": [
+   "打斗场景",
+   "打斗",
+   "alley fight",
+   "fight scene",
+   "brawl",
+   "动作戏",
+   "拳脚打斗",
+   "小巷格斗"
+  ],
+  "type": "组合与一镜到底",
+  "level": "组合",
+  "summary": "六个镜头拍小巷里的两人打斗：全景、过肩、单人、急推、低角度手持广角、摇臂升起。",
+  "feel": "谁打谁、付出什么代价：他撞进木箱之前，木箱先让你看见。",
+  "content": [
+   "动作运动",
+   "对话剧情"
+  ],
+  "genres": [
+   "剧情短片",
+   "品牌片",
+   "发布片"
+  ],
+  "mood": [
+   "紧张冲击"
+  ],
+  "pairs": "用于游戏预告的战斗片段；打斗处用急推和低角度手持强调，最后升起拉远收尾。",
+  "pitfalls": "拳头还没打实就切走，观众看不出结果；越轴：所有机位要留在两个打手的同一侧；六个镜头写进一条提示词，模型常只做一两个；快速出拳时人体容易变形、拳头容易穿过身体。",
+  "spot": "",
+  "confuse": "单镜头打斗。",
+  "prompt_cn": "六个镜头拍小巷里的两个人打斗：高处全景，过肩，单人，打中时急推，低角度手持广角，最后升起拉远，所有机位在两人同一侧。",
+  "prompt_en": "Six shots of a fight in an alley: a high master, an over-the-shoulder, a single, a crash zoom at the hit, a low handheld wide, and a crane up, all cameras on one side of the fighters.",
+  "numbers": "全景 24mm，高 3 米；过肩 50mm，3 米后（肩占三分之一）；单人 35mm；急推 32mm 到 100mm，用时 0.24 秒，距 3 米；低角度广角 20mm 手持，距 0.45 米；摇臂升到 5.4 米，24mm。两人相距 0.95 米，拳头按实际臂长打到。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-sc07-alleyfight.mp4",
+   "poster": "media/seedcam-sc07-alleyfight.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC07-AlleyFight"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC07-AlleyFight",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "游戏预告的战斗片段。",
+  "avatar_how": "",
+  "look": "谁打谁、代价是什么，先展示后撞上。"
+ },
+ {
+  "id": "seedcam-sc08-heistapproach",
+  "name_cn": "潜入行动（六镜场景）",
+  "name_en": "Heist approach",
+  "aliases": [
+   "潜入场景",
+   "偷偷潜入",
+   "heist approach",
+   "stealth infiltration",
+   "infiltration scene",
+   "蹲行潜行",
+   "第一人称窥视",
+   "警戒场景"
+  ],
+  "type": "组合与一镜到底",
+  "level": "组合",
+  "summary": "六个镜头拍潜入：摇臂越过围墙、蹲行跟拍、门边固定、第一人称窥视（门框在画面里）、放风人的长焦、高处远景。",
+  "feel": "不被发现地进去：墙、走位、门，还有放风的那个人。",
+  "content": [
+   "动作运动",
+   "建筑空间",
+   "对话剧情"
+  ],
+  "genres": [
+   "剧情短片",
+   "品牌片",
+   "发布片"
+  ],
+  "mood": [
+   "紧张冲击",
+   "沉浸代入"
+  ],
+  "pairs": "用于游戏预告、悬疑短片；放风人的镜头和潜入人的第一人称窥视交替。",
+  "pitfalls": "先给守卫、后给第一人称窥视，就失去悬念：观众要在门口才发现他在；六个镜头写进一条提示词，模型常只做一两个；暗处和门框里的人脸容易变形。",
+  "spot": "",
+  "confuse": "单镜头潜行。",
+  "prompt_cn": "六个镜头拍两人黄昏潜入：摇臂越过围墙，蹲行跟拍，门边固定镜头，从门缝看到守卫的第一人称手持镜头，放风人的长焦，最后高处远景。",
+  "prompt_en": "Six shots of a dusk infiltration: a crane over the wall, a crouch-walk track, a locked shot at the door, a handheld POV through the doorway where the guard is spotted, a lookout close shot, and a high wide from over the wall.",
+  "numbers": "摇臂越墙 28mm，从墙外 5.3 米降到墙内 2.1 米；蹲行跟拍 40mm（0.72 米/秒）；门边固定 32mm；第一人称 32mm 手持，蹲姿视线高度，门框在画面里；放风人 85mm 定住；高处远景 40mm。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-sc08-heistapproach.mp4",
+   "poster": "media/seedcam-sc08-heistapproach.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC08-HeistApproach"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC08-HeistApproach",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "游戏预告、悬疑类社媒短片。",
+  "avatar_how": "",
+  "look": "无声潜入：墙、走位、门，和放风的人。"
+ },
+ {
+  "id": "seedcam-sc09-standoffdebris",
+  "name_cn": "对峙（六镜场景）",
+  "name_en": "Stand-off",
+  "aliases": [
+   "对决场景",
+   "西部对决",
+   "stand-off",
+   "standoff scene",
+   "duel",
+   "西部枪战",
+   "对峙场景",
+   "缓推对峙"
+  ],
+  "type": "组合与一镜到底",
+  "level": "组合",
+  "summary": "六个镜头拍街上两人对峙：低角度广角，匀速缓推到特写，极近特写，开枪，爆炸时世界慢到 0.2 倍速。",
+  "feel": "两个人，一条街，一场等待，最后一枪打中一开始就展示过的东西。",
+  "content": [
+   "动作运动",
+   "对话剧情"
+  ],
+  "genres": [
+   "剧情短片",
+   "品牌片",
+   "发布片"
+  ],
+  "mood": [
+   "紧张冲击",
+   "稳定克制"
+  ],
+  "pairs": "用于游戏预告的对决收尾；爆炸处用慢动作，第一镜里要先展示被打中的东西。",
+  "pitfalls": "推得比张力还快：推近本身就是表演，所以要慢慢地爬；第一个全景要先让观众看到火药桶；六个镜头写进一条提示词，模型常只做一两个；枪口火光和爆炸时画面容易乱。",
+  "spot": "",
+  "confuse": "单镜头对峙。",
+  "prompt_cn": "六个镜头拍对峙：低角度广角先展示地上的【物体】，两人各一个匀速缓推到特写，极近特写，开枪镜头，最后爆炸时世界慢到 0.2 倍速。",
+  "prompt_en": "Six shots of a stand-off: a low wide that first shows [object], two matched slow dolly pushes to close-ups, an extreme close-up, the shot, and the impact with the world at 0.2x speed.",
+  "numbers": "广角 24mm 低机位；缓推匹配 75mm 中景到特写，离轴线约 50 度；极近特写 135mm 从 2.2 米；开枪 50mm 中景；爆炸广角 24mm，世界 0.2 倍速，持续 3 秒。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-sc09-standoffdebris.mp4",
+   "poster": "media/seedcam-sc09-standoffdebris.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC09-StandoffDebris"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC09-StandoffDebris",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "游戏预告的对决收尾。",
+  "avatar_how": "",
+  "look": "两人一条街，一场等待，最终一击打中开头展示的东西。"
+ },
+ {
+  "id": "seedcam-sc10-carcrashbarrier",
+  "name_cn": "车冲破护栏（六镜场景）",
+  "name_en": "Car through the barrier",
+  "aliases": [
+   "撞车场景",
+   "车撞路障",
+   "car crash",
+   "crash scene",
+   "car through barrier",
+   "车辆冲击",
+   "冲破路障",
+   "撞击慢动作回放"
+  ],
+  "type": "组合与一镜到底",
+  "level": "组合",
+  "summary": "六个镜头拍一辆车冲破路障：广角、贴近路边的跟拍、中近景、撞击广角、慢动作回放、事后。",
+  "feel": "势不可挡的东西撞上挡路的东西，有人在远处看着。",
+  "content": [
+   "汽车交通",
+   "动作运动"
+  ],
+  "genres": [
+   "产品广告",
+   "剧情短片",
+   "发布片"
+  ],
+  "mood": [
+   "紧张冲击"
+  ],
+  "pairs": "用于汽车广告的安全或冲击场景、游戏预告；撞击后用慢动作回放。",
+  "pitfalls": "破坏车的屏幕方向：所有机位都要在旁观者那一侧的路边；六个镜头写进一条提示词，模型常只做一两个；撞击的碎片和车体容易变形；慢动作回放要说清起点（撞击前 0.25 秒）和速度。",
+  "spot": "",
+  "confuse": "单镜头撞车。",
+  "prompt_cn": "六个镜头拍车冲破路障：广角，贴近路边的低角度跟拍，中近景，撞击广角，慢动作回放，最后拍事后，所有机位在旁观者这一侧。",
+  "prompt_en": "Six shots of a car smashing through a roadblock: a wide, a close roadside track, a medium close-up, an impact wide, a slow-motion replay, and the aftermath, all cameras on the bystander's side of the road.",
+  "numbers": "广角 24mm；跟拍 20mm，离路 0.4 米，车速 16 米/秒；中近景 65mm；撞击广角 35mm，从路上 27 米；回放 24mm，离护栏 9 米，撞击前 0.25 秒起世界 0.2 倍速；事后 32mm。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-sc10-carcrashbarrier.mp4",
+   "poster": "media/seedcam-sc10-carcrashbarrier.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC10-CarCrashBarrier"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC10-CarCrashBarrier",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "汽车广告的安全或冲击场景，游戏预告。",
+  "avatar_how": "",
+  "look": "势不可挡的东西撞上挡路的东西，有人在远处看着。"
+ },
+ {
+  "id": "seedcam-show01-thehandoff",
+  "name_cn": "交接（成片范例）",
+  "name_en": "The Handoff",
+  "aliases": [
+   "完整短片范例",
+   "十镜短片",
+   "the handoff",
+   "showcase film",
+   "ten-shot film",
+   "预演到成片",
+   "30秒短片范例",
+   "分镜预演"
+  ],
+  "type": "组合与一镜到底",
+  "level": "组合",
+  "summary": "一部 30 秒十个镜头的完整短片：两个人、一个手提箱、一架无人机和一场追逐，用模板运镜拼成，先用预演片排好每次切点。",
+  "feel": "整个方法的完整样子：每个切点都在预演里定好，成片一个镜头一个镜头照着做。",
+  "content": [
+   "对话剧情",
+   "动作运动"
+  ],
+  "genres": [
+   "剧情短片",
+   "品牌片"
+  ],
+  "mood": [
+   "紧张冲击",
+   "沉浸代入"
+  ],
+  "pairs": "当范例看，学多个运镜怎么串成一条短片。",
+  "pitfalls": "每个镜头不到 2 秒就太碎；急推之后没有定住；十个镜头写进一条提示词，模型做不全；人物脸和衣服跨镜头容易变样；子弹时间处要写清速度从多少变到多少。",
+  "spot": "",
+  "confuse": "单个运镜条目（这是一整部短片范例）。",
+  "prompt_cn": "十个镜头的黄昏城市广场场景：两人对话，无人机从身后升起，【人物】奔跑，无人机追逐，跳跃处变成子弹时间，落地回头对视，每个镜头至少 2 秒。",
+  "prompt_en": "A ten-shot dusk plaza scene: two people talk, a drone rises behind one of them, [character] runs, the drone chases, the leap turns to bullet time, he lands and looks back, every shot held at least 2 seconds.",
+  "numbers": "10 个镜头，24 帧，2.39:1，每个镜头至少 2 秒；黄金时刻，一条 180 度轴线，跳跃时间降到 1/25 再恢复。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-show01-thehandoff.mp4",
+   "poster": "media/seedcam-show01-thehandoff.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SHOW01-TheHandoff"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SHOW01-TheHandoff",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "给团队当范例，看多个运镜怎么串成一条完整短片。",
+  "avatar_how": "",
+  "look": "30 秒十个镜头的完整短片，用模板运镜搭出：两人、手提箱、无人机和追逐。"
+ },
+ {
+  "id": "seedcam-story02-divetoshutter",
+  "name_cn": "俯冲到卷帘门（七镜叙事）",
+  "name_en": "Dive to the shutter",
+  "aliases": [
+   "俯冲叙事",
+   "七镜叙事",
+   "dive to the shutter",
+   "narrative dive",
+   "drone dive narrative",
+   "30秒叙事短片",
+   "叙事长镜头",
+   "风沙场景叙事"
+  ],
+  "type": "组合与一镜到底",
+  "level": "组合",
+  "summary": "七个镜头、30 秒：从空中俯冲到一个几乎走不动的男人身上，穿过荒地，在卷帘门前蹲下，转动钥匙。",
+  "feel": "从天空落到一个走不动的人身上，穿过荒地，在一个点转动钥匙。",
+  "content": [
+   "对话剧情",
+   "人物/时尚"
+  ],
+  "genres": [
+   "剧情短片",
+   "品牌片"
+  ],
+  "mood": [
+   "沉浸代入",
+   "紧张冲击"
+  ],
+  "pairs": "用于有“想要什么、被什么挡住、最后释放”的无声叙事；第四、五镜之间是一条不切的连续运镜。",
+  "pitfalls": "蹲下和开锁之后的安静别赶着切；七个镜头写进一条提示词，模型常只做前面几个；人在风沙里走时，衣服和脸容易变形；要写清哪里是硬切、哪里是连续运镜。",
+  "spot": "",
+  "confuse": "单镜头俯冲（这是一整套 7 镜叙事）。",
+  "prompt_cn": "七个镜头、30 秒：无人机从高空俯冲到风沙广场上【人物】身上，镜头引导他走近，拍靴子，绕升，跟拍，脸部特写，最后蹲在卷帘门前转动钥匙。",
+  "prompt_en": "Seven shots, 30 seconds: a drone dives from the sky onto [character] crossing a dust-storm plaza, a lead shot, boots, an arc and rise, a follow, a face close-up, ending as he kneels at the shutter and turns the key.",
+  "numbers": "7 个镜头，30 秒：无人机俯冲、引导 50mm、靴子 25mm、绕升、跟拍 28mm、脸部 35mm、钥匙 50mm。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-story02-divetoshutter.mp4",
+   "poster": "media/seedcam-story02-divetoshutter.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/STORY02-DiveToShutter"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/STORY02-DiveToShutter",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "叙事型品牌片：用一镜到底把观众带到故事核心。",
+  "avatar_how": "",
+  "look": "从天空俯冲到一个几乎走不动的人，穿过荒地，在一个点转动钥匙。"
+ },
+ {
+  "id": "seedcam-story03-thegap",
+  "name_cn": "空隙（俯冲叙事续）",
+  "name_en": "The Gap (dive narrative)",
+  "aliases": [
+   "俯冲叙事",
+   "the gap",
+   "narrative dive",
+   "续写叙事",
+   "30秒叙事短片",
+   "叙事运镜",
+   "一镜串场景"
+  ],
+  "type": "组合与一镜到底",
+  "level": "组合",
+  "summary": "和“俯冲到卷帘门”同一类叙事运镜：从天空落到人，再到一个关键点；这一条是接着上一段最后一帧续写的 30 秒一镜。",
+  "feel": "从天空落到一个走不动的人身上，穿过荒地，在一个点转动钥匙。",
+  "content": [
+   "对话剧情",
+   "人物/时尚"
+  ],
+  "genres": [
+   "剧情短片",
+   "品牌片"
+  ],
+  "mood": [
+   "沉浸代入",
+   "稳定克制"
+  ],
+  "pairs": "接在上一段的最后一帧后面，续写同一场景、同一光线；用于叙事型品牌片，用一镜串场景。",
+  "pitfalls": "续写要从上一段最后一帧接，不能换地点和光线；对话较多时口型和声音容易对不上；人物在 30 秒里脸和衣服容易漂；写进一条提示词的动作越多，模型越容易漏。",
+  "spot": "",
+  "confuse": "俯冲到卷帘门（同类，是前一段）。",
+  "prompt_cn": "接上一段的最后一帧，同一场景、同一光线，不切镜头拍 30 秒：【人物】开锁后卷帘门从里面升起，镜头平稳跟随他走进屋内。",
+  "prompt_en": "Continue from the last frame of the previous clip as one unbroken 30-second take in the same place and light: the shutter lifts from inside and the camera follows [character] steadily into the room.",
+  "numbers": "同俯冲到卷帘门：7 个镜头、30 秒，无人机俯冲，引导 50mm、靴子 25mm、绕升、跟拍 28mm、脸部 35mm、钥匙 50mm。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-story03-thegap.mp4",
+   "poster": "media/seedcam-story03-thegap.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/STORY03-TheGap"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/STORY03-TheGap",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "叙事型品牌片，一镜串起场景。",
+  "avatar_how": "",
+  "look": "与俯冲到卷帘门同一类叙事运镜，从天空落到人再到一个关键点。"
+ }
+]

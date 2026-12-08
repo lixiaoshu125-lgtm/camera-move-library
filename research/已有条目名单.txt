@@ -1,0 +1,157 @@
+hf-camera-dolly-zoom	滑动变焦镜头	Dolly Zoom (Vertigo Shot)
+seedcam-act01-bullettimeorbit	子弹时间环绕	Bullet-time orbit
+seedcam-act02-snorricam	胸挂镜头	Snorricam
+seedcam-act03-crashzoomfight	打斗急推甩镜	Crash zoom and whip (fight)
+seedcam-act04-sprintdollyzoom	冲刺滑动变焦	Sprint dolly zoom
+seedcam-act05-parkourtrack	跑酷跟拍	Parkour track
+seedcam-act06-herolowarc	英雄低位弧线	Hero low arc
+seedcam-act07-fightcoverage	打斗分镜覆盖	Fight coverage
+seedcam-act08-falldrop	坠落镜头	Fall drop
+seedcam-ang01-extremewide	极远景	Extreme wide shot
+seedcam-ang02-wide	远景	Wide shot
+seedcam-ang03-full	全身景	Full shot
+seedcam-ang04-cowboy	牛仔景（大腿以上）	Cowboy shot (medium wide)
+seedcam-ang05-medium	中景	Medium shot
+seedcam-ang06-mediumcloseup	中近景	Medium close-up
+seedcam-ang07-closeup	近景特写	Close-up
+seedcam-ang08-extremecloseup	极近特写	Extreme close-up
+seedcam-ang10-eyelevel	平视	Eye level
+seedcam-ang11-birdseye	垂直俯拍	Bird's-eye (straight down)
+seedcam-ang12-wormseye	贴地仰拍	Worm's-eye (ground level)
+seedcam-ang13-profile	侧面	Profile
+seedcam-ang14-threequarter	四分之三侧脸	Three-quarter
+seedcam-ang15-frombehind	背影	From behind
+seedcam-ang16-dutchlow	低位荷兰角	Dutch and low
+seedcam-ang17-upsidedown	倒置镜头	Upside-down
+seedcam-ang18-twothirdshigh	高机位俯视	High angle (looking down)
+seedcam-ang20-superwide	超广角 14mm	Super wide (14 mm)
+seedcam-ang21-ultrawidecloseup	超广角近脸	Ultra wide close-up (10 mm)
+seedcam-ang22-fisheye	鱼眼	Fisheye (8 mm)
+seedcam-ang23-fisheyelow	低位鱼眼滑板镜头	Fisheye low (skate-cam)
+seedcam-ang24-peephole	门镜视角	Peephole
+seedcam-ang25-securitycam	监控镜头	Security camera
+seedcam-ang26-longlens	长焦 135mm	Long lens (135 mm)
+seedcam-ang27-telephotocloseup	超长焦近景	Telephoto close-up (200 mm)
+seedcam-ang30-hiplevel	腰部机位	Hip level
+seedcam-ang31-kneelevel	膝盖机位	Knee level
+seedcam-ang32-groundlevelwalk	地面行走	Ground level walk
+seedcam-ang33-shoulderlevel	肩部机位	Shoulder level
+seedcam-ang34-highthreequarter	高位四分之三	High three-quarter
+seedcam-ang35-lowthreequarter	低位四分之三	Low three-quarter
+seedcam-ang36-overthehead	头顶视角	Over the head
+seedcam-ang37-symmetrical	对称构图	Symmetrical shot
+seedcam-ang38-framedshot	框中框	Frame within a frame
+seedcam-ang39-leadinglines	引导线构图	Leading lines
+seedcam-ang40-slightlowcloseup	轻微仰拍近景	Slight low-angle close-up
+seedcam-cam01-lockedoff	固定机位	Locked-off
+seedcam-cam02-panwith	跟摇	Pan with
+seedcam-cam03-pushin	缓推	Push in
+seedcam-cam04-pulloutreveal	拉远揭示	Pull out (reveal)
+seedcam-cam05-dollyzoom	滑动变焦（希区柯克）	Dolly zoom
+seedcam-cam06-orbit	环绕	Orbit
+seedcam-cam07-craneup	升降机上升	Crane up
+seedcam-cam08-cranedown	升降机下降（到达）	Crane down (arrival)
+seedcam-cam09-steadicamfollow	稳定器跟随	Steadicam follow
+seedcam-cam10-steadicamlead	稳定器倒拍迎面	Steadicam lead
+seedcam-cam11-trackingside	侧向跟拍	Tracking alongside
+seedcam-cam12-otspair	过肩对话	Over the shoulder (pair)
+seedcam-cam13-whippan	急速甩镜	Whip pan
+seedcam-cam14-handheld	手持	Handheld
+seedcam-cam15-chasedrone	追拍航拍	Chase drone
+seedcam-cam16-fpv	FPV 穿越机	FPV drone
+seedcam-cam17-slowzoomin	缓慢变焦推进	Slow zoom in
+seedcam-cam18-slowzoomout	缓慢变焦拉出	Slow zoom out
+seedcam-cam19-tiltup	上摇	Tilt up
+seedcam-cam20-tiltdown	下摇	Tilt down
+seedcam-cam21-panreveal	摇镜揭示	Pan reveal
+seedcam-cam22-pedestalup	垂直升起	Pedestal up
+seedcam-cam23-pedestaldown	垂直下降	Pedestal down
+seedcam-cam24-shortarc	短弧线	Short arc
+seedcam-cam25-arcandrise	弧线升起	Arc and rise
+seedcam-cam26-dutchangle	荷兰角倾斜	Dutch angle
+seedcam-cam27-dutchpush	倾斜推近	Dutch push-in
+seedcam-cam28-barrelroll	桶滚	Barrel roll
+seedcam-cam29-lowanglehero	低角度英雄镜头	Low angle (power shot)
+seedcam-cam30-highangle	高角度	High angle
+seedcam-cam31-overheadrise	头顶升起	Overhead rise
+seedcam-cam32-runandgun	边跑边拍	Run and gun
+seedcam-cam33-povwalk	第一人称行走	POV walk
+seedcam-cam34-povlookaround	第一人称环顾	POV look around
+seedcam-cam35-otspushin	过肩推近	Over the shoulder push-in
+seedcam-cam36-twoshottruck	双人平移	Two-shot truck
+seedcam-cam37-sliderportrait	滑轨脸部慢移	Slider on the face
+seedcam-cam38-pushtocloseup	推到特写	Push to the close-up
+seedcam-cam39-whiptilt	甩摇上拉	Whip tilt
+seedcam-cam40-reversedollyzoom	反向滑动变焦	Reverse dolly zoom
+seedcam-cam41-droneorbithigh	高空航拍环绕	Drone orbit (high)
+seedcam-cam42-dronedive	航拍俯冲	Drone dive
+seedcam-cam43-dronerevealoverterrace	航拍越崖揭示	Drone reveal
+seedcam-cam44-droneriseup	航拍垂直升起	Drone rise up
+seedcam-cam45-lowfollow	低位跟拍	Low follow
+seedcam-cam46-rackbetweenpeople	人物间移焦	Rack focus (people)
+seedcam-cam47-handheldpushin	手持推近	Handheld push-in
+seedcam-cam48-orbitwalk	绕行走路的人	Orbit a walker
+seedcam-fam01-booth360	360 派对旋转	360 booth spin
+seedcam-fam02-explosionwalk	背对爆炸走来	Walk away from the explosion
+seedcam-fam03-trunkshot	后备箱视角	Trunk shot
+seedcam-fam04-leapoffaith	信仰之跃	Leap of faith
+seedcam-fam05-bay360	贝氏环绕	Bay 360
+seedcam-fam06-peterpanflight	彼得潘飞行	Peter Pan flight
+seedcam-obj01-pushinobject	推近物体	Push in on an object
+seedcam-obj02-orbithero	物体英雄环绕	Hero orbit (object)
+seedcam-obj03-craneupstatue	纪念碑升降上升	Crane up a monument
+seedcam-obj04-truckpastparallax	视差平移	Truck past (parallax)
+seedcam-obj05-trackingcarlow	车辆低位跟拍	Low tracking (vehicle)
+seedcam-obj06-topdown	上帝视角俯拍	Top-down (god's eye)
+seedcam-obj07-rackfocus	移焦	Rack focus
+seedcam-obj08-wipereveal	遮挡划开揭示	Wipe reveal
+seedcam-obj09-throughdoorway	穿过门口	Through a doorway
+seedcam-obj10-crashzoom	急推	Crash zoom
+seedcam-obj11-tiltuptall	仰摇显高	Tilt up (height reveal)
+seedcam-obj12-flybypan	掠过摇镜	Flyby pan
+seedcam-obj13-macroslider	微距滑轨	Macro slider
+seedcam-obj14-flythroughwindow	穿窗而入	Fly through a window
+seedcam-obj15-topdownspiral	俯拍螺旋下降	Top-down spiral
+seedcam-obj16-productspin	产品旋转	Product spin
+seedcam-one01-cranetofollowwhip	升降转跟拍甩镜	Crane to follow, whip reveal
+seedcam-one02-dronedivechase	航拍俯冲追拍	Drone dive into a chase
+seedcam-one03-interioroner	室内一镜到底	Interior oner
+seedcam-one04-orbitpushrack	环绕推近移焦	Orbit, push, rack
+seedcam-prd01-frozensplashorbit	水花冻结环绕	Frozen splash orbit
+seedcam-prd02-robotarmsnap	机械臂三连拍	Robot-arm snap
+seedcam-prd03-explodedbuild	爆炸拆解组装	Exploded build
+seedcam-prd04-probeflythrough	探针穿越	Probe fly-through
+seedcam-prd05-skylinedive	天际线俯冲	Skyline dive
+seedcam-prd06-glambot	红毯机械臂	Glambot
+seedcam-sc01-forestclearing	林间空地	Forest clearing
+seedcam-sc02-interiordialogue	室内对话	Interior dialogue
+seedcam-sc03-streetwalktalk	街头边走边聊	Street walk-and-talk
+seedcam-sc04-carinterior	车内对话	Car interior
+seedcam-sc05-spaceflyby	太空飞掠	Space flyby
+seedcam-sc06-rooftopchase	屋顶追逐	Rooftop chase
+seedcam-sc07-alleyfight	小巷打斗	Alley fight
+seedcam-sc08-heistapproach	潜入行动	Heist approach
+seedcam-sc09-standoffdebris	对峙	Stand-off
+seedcam-sc10-carcrashbarrier	车冲破护栏	Car through the barrier
+seedcam-show01-thehandoff	交接（成片范例）	The Handoff
+seedcam-story02-divetoshutter	俯冲到卷帘门	Dive to the shutter
+seedcam-story03-thegap	空隙（俯冲叙事）	The Gap (dive narrative)
+adcam-crash-zoom	急推变焦	Crash zoom / Snap zoom
+adcam-dolly-zoom	希区柯克变焦	Dolly zoom / Vertigo effect
+adcam-drone	航拍	Aerial / Drone shot
+adcam-follow	跟拍	Tracking / Follow shot
+adcam-fpv	FPV 穿梭	FPV drone / Fly-through
+adcam-handheld	手持晃动	Handheld
+adcam-orbit	环绕	Orbit / Arc shot
+adcam-pan	左右摇	Pan
+adcam-pedestal	升降	Pedestal / Crane / Boom up-down
+adcam-pull-out	拉镜头	Pull out / Dolly out
+adcam-push-in	推镜头	Push in / Dolly in
+adcam-roll	旋转	Roll / Barrel roll
+adcam-screen-zoom	界面放大	Screen zoom / Digital punch-in
+adcam-static	固定镜头	Static / Locked-off shot
+adcam-tilt	上下摇	Tilt
+adcam-truck	横移	Truck / Lateral tracking
+adcam-turntable	产品转台	Turntable / Product spin
+adcam-whip-pan	甩镜	Whip pan / Swish pan
+adcam-zoom	变焦推拉	Zoom in / Zoom out

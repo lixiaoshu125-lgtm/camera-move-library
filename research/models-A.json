@@ -1,0 +1,251 @@
+[
+{"key":"kling","name":"可灵 Kling","vendor":"快手",
+ "latest_version":"Kling 4.0（官方 2026-09-30 博客：完整版 2026 年 10 月上线，抢先体验 9 月 28 日起）；此前为 Kling VIDEO 3.0 / 3.0 Omni。API 文档里的 model_name 以 kling-v1 / v1.6 / v2.x 命名，没查到 4.0 的 API 命名",
+ "control":["提示词","API参数 camera_control（旧版模型）","界面预设（6 种基础运镜 + 4 种大师运镜）","参考视频（Omni Reference：借用运镜路径/节奏）","首尾帧/多关键帧（锁镜头靠提示词）","视频编辑改机位"],
+ "params":[
+  {"name":"camera_control.type","values":"\"simple\" | \"down_back\" | \"forward_up\" | \"right_turn_forward\" | \"left_turn_forward\"","note":"simple 才用 config 自定义；其余 4 个是固定预设、无需 config。down_back=镜头下压并后退；forward_up=镜头前进并上仰；right_turn_forward / left_turn_forward=右/左转并前进。来自 Apifox 上的可灵 API 文档镜像（非 kling.ai 原站，第三方镜像，未能打开 kling.ai 官方 API 页，该页是 JS 渲染）","url":"https://s.apifox.cn/apidoc/docs-site/3868318/doc-5818889"},
+  {"name":"camera_control.config.horizontal","values":"[-10, 10]","note":"沿 x 轴平移；负=向左，正=向右","url":"https://s.apifox.cn/apidoc/docs-site/3868318/doc-5818889"},
+  {"name":"camera_control.config.vertical","values":"[-10, 10]","note":"沿 y 轴平移；负=向下，正=向上","url":"https://s.apifox.cn/apidoc/docs-site/3868318/doc-5818889"},
+  {"name":"camera_control.config.pan","values":"[-10, 10]","note":"绕 y 轴水平摇；负=左，正=右（ComfyUI 的节点文档写成负=下、正=上，与 tilt 对调，二者矛盾，以 Kling API 原文为准，但未在 kling.ai 核实）","url":"https://s.apifox.cn/apidoc/docs-site/3868318/doc-5818889"},
+  {"name":"camera_control.config.tilt","values":"[-10, 10]","note":"绕 x 轴垂直摇；负=下，正=上","url":"https://s.apifox.cn/apidoc/docs-site/3868318/doc-5818889"},
+  {"name":"camera_control.config.roll","values":"[-10, 10]","note":"绕 z 轴；负=逆时针，正=顺时针","url":"https://s.apifox.cn/apidoc/docs-site/3868318/doc-5818889"},
+  {"name":"camera_control.config.zoom","values":"[-10, 10]","note":"焦距；负=焦距变长、视野变窄，正=焦距变短、视野变宽","url":"https://s.apifox.cn/apidoc/docs-site/3868318/doc-5818889"},
+  {"name":"支持范围（旧文档）","values":"截止2024-11-15：仅 kling-v1、5s、std 模式支持镜头控制","note":"这是 2024 年的旧说明，现在新模型是否支持没查到官方说明；ComfyUI 文档也只说「并非所有模型和模式组合都支持」。是否「simple 下只能一个字段非零」没查到官方说明（第三方技能文档这么说，Apifox 文档未写）","url":"https://docs.comfy.org/built-in-nodes/partner-node/video/kwai_vgi/kling-camera-controls"}
+ ],
+ "presets":[
+  {"name_en":"Horizontal","name_cn":"水平运镜","note":"界面6种基础运镜之一，名称取自 kling.ai 官方运镜指南英文页；中文名为按 API 字段意译，未核对中文界面"},
+  {"name_en":"Vertical","name_cn":"垂直运镜","note":"同上"},
+  {"name_en":"Zoom","name_cn":"变焦","note":"同上"},
+  {"name_en":"Pan","name_cn":"摇镜（水平摇）","note":"同上"},
+  {"name_en":"Tilt","name_cn":"俯仰","note":"同上"},
+  {"name_en":"Roll","name_cn":"翻滚/旋转","note":"同上"},
+  {"name_en":"Master Shot: Move Left and Zoom In","name_cn":"大师运镜：左移并推近","note":"官方页原文英文；中文名为意译"},
+  {"name_en":"Master Shot: Move Right and Zoom In","name_cn":"大师运镜：右移并推近","note":""},
+  {"name_en":"Master Shot: Move Forward and Zoom Up","name_cn":"大师运镜：前进并上仰","note":"与 API type=forward_up 对应，推测，未证实"},
+  {"name_en":"Master Shot: Move Down and Zoom Out","name_cn":"大师运镜：下移并拉远","note":"与 API type=down_back 对应，推测，未证实"}
+ ],
+ "keywords":[
+  {"en":"push in / push-in / dolly-in","cn":"推近","quote":"Slow push-in shot toward a luxury skincare bottle on a marble table, morning sunlight（kling.ai 官方博客，Kling 3.0 指南）","url":"https://kling.ai/blog/kling-ai-camera-control-video-guide"},
+  {"en":"pull back / pull-out","cn":"拉远","quote":"Camera slowly pulls back from a close-up of a designer ring to reveal a full jewelry display on a clean white table","url":"https://kling.ai/blog/kling-ai-camera-control-video-guide"},
+  {"en":"pan left / pan right","cn":"左摇/右摇","quote":"Camera pans right to follow a cyclist moving through a quiet city street, natural speed, stable framing.","url":"https://kling.ai/blog/kling-ai-camera-control-video-guide"},
+  {"en":"tilt up / tilt down","cn":"上仰/下俯","quote":"Camera tilts up from a pair of running shoes to the athlete's face","url":"https://kling.ai/blog/kling-ai-camera-control-video-guide"},
+  {"en":"track forward / tracking shot","cn":"跟拍/前推跟随","quote":"Smooth subtle tracking shot following her gracefully from left to right.","url":"https://kling.ai/blog/kling-ai-camera-control-video-guide"},
+  {"en":"orbit slowly","cn":"缓慢环绕","quote":"（词表原文：Orbit slowly；官方 4.0 博客另写 sweeping camera movements such as orbiting）","url":"https://kling.ai/blog/kling-4-ai-video-model"},
+  {"en":"static camera","cn":"固定机位","quote":"Shot 1: Wide establishing shot, static camera.","url":"https://kling.ai/blog/kling-ai-camera-control-video-guide"},
+  {"en":"whip pans / handheld / shoulder-rig / gimbal-style","cn":"甩镜/手持/肩扛/稳定器","quote":"4.0 用户指南点名：push-ins, pull-outs, pans, tracking shots, orbit shots, whip pans, and tilts","url":"https://kling.ai/quickstart/kling-4-model-user-guide"}
+ ],
+ "prompt_pattern":"官方 3.0 指南：把镜头动作和主体动作一起写，比泛泛的 cinematic camera movement 清楚；一个镜头只写一个主运镜；模板「Camera slowly pushes in on [subject] to emphasize [detail or emotion].」「Slow, stable pan left across [scene], no sudden motion.」。4.0 指南公式：Subject + Action + Setting + Camera + Lighting + Pacing + Sound；分段写法「X–Y s: ___ (camera movement + additional details)」；参考视频写法「Reference the camera path and pacing of @Video1.」；改片写「Edit @Video1」；首尾帧锁镜头写「one continuous lateral tracking shot from the side, with no cuts, angle changes, or scene changes.」",
+ "limits":"官方 3.0 指南：只建议一个镜头一个主运镜，警告别写互相矛盾的指令（如静止机位+推近+环绕）；结果是概率性的需多试。Omni 参考视频最多 5 条，每条 3–30 秒，总计 30 秒，300MB/条；关键帧最多 10 张，只收图片；生成时长 3–30 秒。camera_control 参数在哪些模型/时长/模式有效：只查到 2024-11 的旧说明（仅 kling-v1+5s+std），现行情况没查到官方说明。界面预设的数值范围、是否能叠加，没查到官方说明。",
+ "sources":[
+  {"title":"Kling 4.0 Release Overview（用户指南）","url":"https://kling.ai/quickstart/kling-4-model-user-guide","official":true},
+  {"title":"Kling 4.0 官方博客","url":"https://kling.ai/blog/kling-4-ai-video-model","official":true},
+  {"title":"Kling AI Camera Control Video Guide（3.0）","url":"https://kling.ai/blog/kling-ai-camera-control-video-guide","official":true},
+  {"title":"AI Camera Control Guide（6 基础运镜 + 4 大师运镜）","url":"https://kling.ai/quickstart/ai-camera-control-guide","official":true},
+  {"title":"可灵 API 文档镜像（Apifox，camera_control 字段）","url":"https://s.apifox.cn/apidoc/docs-site/3868318/doc-5818889","official":false},
+  {"title":"ComfyUI Kling Camera Controls 节点文档","url":"https://docs.comfy.org/built-in-nodes/partner-node/video/kwai_vgi/kling-camera-controls","official":false},
+  {"title":"Kling API 官方页（JS 渲染，WebFetch 读不到内容）","url":"https://kling.ai/document-api/apiReference/model/textToVideo","official":true}
+ ],
+ "checked":"2026-12-07","confidence":"中。官方运镜词、预设名（英文）、4.0 参考视频运镜都查到；camera_control 参数取值来自 Apifox 镜像且是 2024 年旧版，现行哪些模型支持没查到；界面中文预设名没查到官方原文；Kling 4.0 的 API 命名没查到"},
+
+{"key":"seedance","name":"即梦 / Seedance","vendor":"字节跳动（火山引擎 / BytePlus）",
+ "latest_version":"Dreamina-Seedance-2.5（model ID dreamina-seedance-2-5-260628）与 Dreamina-Seedance-2.5-flash（dreamina-seedance-2-5-flash-261115）；上一代 Dreamina-Seedance-2.0（dreamina-seedance-2-0-260128）。来源 BytePlus ModelArk 官方文档",
+ "control":["提示词","参考视频（reference_video 角色，借运镜）","首帧/首尾帧","API参数 camera_fixed（仅 Seedance 1.0 pro 系，且不保证）"],
+ "params":[
+  {"name":"camera_fixed","values":"boolean，默认 false","note":"true 时 ModelArk 往提示词后追加「固定镜头」指令，「实际结果不保证」。文档的参数段只列 Seedance-1.0-pro / 1.0-pro-fast 支持，不支持参考图场景；2.0 / 2.5 系列未列入支持，也未明说不支持。文档里一处提示称所有模型都可传，与参数段自相矛盾","url":"https://docs.byteplus.com/docs/en/modelark/create-video-generation-task-api.md"},
+  {"name":"content.role = reference_video","values":"参考视频；2.5 最多 10 条，2.5-flash 最多 5 条，参考音视频总时长 ≤30 秒","note":"在提示词里点名「参考视频N的运镜」","url":"https://docs.byteplus.com/docs/en/modelark/seedance-2-5.md"},
+  {"name":"content.role = first_frame / last_frame","values":"首帧或首尾帧；ratio 须为 adaptive","note":"","url":"https://docs.byteplus.com/docs/en/modelark/seedance-2-5.md"},
+  {"name":"duration","values":"2.5 / 2.5-flash：4–30 秒或 -1（自动）；2.0 系列：4–15 秒","note":"","url":"https://docs.byteplus.com/docs/en/modelark/seedance-2-5.md"}
+ ],
+ "presets":[],
+ "keywords":[
+  {"en":"push in","cn":"推近","quote":"A low-angle medium close-up; the camera performs a restrained, steady, slow push-in","url":"https://docs.byteplus.com/docs/en/modelark/seedance-2-5-prompt-guide.md"},
+  {"en":"pull out / pull back","cn":"拉远","quote":"The camera pulls back to a medium shot","url":"https://docs.byteplus.com/docs/en/modelark/seedance-2-5-prompt-guide.md"},
+  {"en":"pan","cn":"摇镜","quote":"The camera pans to a close-up","url":"https://docs.byteplus.com/docs/en/modelark/seedance-2-5-prompt-guide.md"},
+  {"en":"track / follow","cn":"跟拍/跟随","quote":"Low camera position, slight handheld feel, subtly following the panda","url":"https://docs.byteplus.com/docs/en/modelark/seedance-2-5-prompt-guide.md"},
+  {"en":"orbit / wrap-around camera movement","cn":"环绕","quote":"（指南词表：orbit；示例：orbits to the back of the airplane / side-following and rotating）","url":"https://docs.byteplus.com/docs/en/modelark/seedance-2-5-prompt-guide.md"},
+  {"en":"dive / tilt up / handheld shake","cn":"俯冲/上仰/手持晃动","quote":"（2.5 指南运镜词表原文：push in, pull out, pan, track, follow, orbit, dive, pull back, tilt up, handheld shake）","url":"https://docs.byteplus.com/docs/en/modelark/seedance-2-5-prompt-guide.md"},
+  {"en":"Hitchcock zoom / dolly zoom, FPV, bullet time, speed ramp, one-shot/long take, rack focus, aerial perspective","cn":"希区柯克变焦、FPV、子弹时间、变速、一镜到底、移焦、航拍视角","quote":"指南「常用手法」原文；冷门术语建议写「术语+白话解释」，例如 Rack focus + 焦点从前景主体转到背景主体","url":"https://docs.byteplus.com/docs/en/modelark/seedance-2-5-prompt-guide.md"},
+  {"en":"locked-off camera / fixed shot","cn":"固定镜头","quote":"A low-angle, wide-angle static shot","url":"https://docs.byteplus.com/docs/en/modelark/seedance-2-5-prompt-guide.md"},
+  {"en":"dolly in/out, truck","cn":"推/拉、横移","quote":"2.0 指南示例用词 dolly in/out, slight pan, smooth lateral tracking, slow push-in","url":"https://docs.byteplus.com/docs/en/modelark/seedance-2-0-prompt-guide.md"}
+ ],
+ "prompt_pattern":"进阶公式（2.0 指南）：精准主体 + 动作细节 + 场景/环境 + 光线与色调 + 运镜 + 视觉风格 + 画质 + 约束；运镜排在第 5 位；分镜里每个镜头以运镜或转场方式开头。借运镜模板原文：「Refer to the [Camera Movement Description] from [Video N] to generate [Scene Description], keeping the scene consistent.」；转场要写触发点和方式、带时间，如「At the 5-second mark, the camera quickly transitions leftward using a left wipe combined with a natural dissolve.」；常用词直接写，冷门词写「术语+解释」",
+ "limits":"2.0 指南原文：「Try to specify only 1 type of camera movement in a single shot.」推+拉+摇+移叠加会让画面更不稳；精确到 0–3 秒这种分段时间不稳定，强行压短时长可能出异常。参考视频只借运镜和走位，不借画面内容；官方建议每个项目一条运镜参考视频。camera_fixed 仅 1.0 pro 系有记载。第三方说法（未在官方文档见到）：界面里相机设为 fixed 会让提示词运镜失效。没查到官方说明：即梦（Dreamina/Jimeng）网页界面的运镜预设列表、2.5 的 camera_fixed 是否有效。",
+ "sources":[
+  {"title":"Dreamina-Seedance-2.5 series prompt guide（BytePlus）","url":"https://docs.byteplus.com/docs/en/modelark/seedance-2-5-prompt-guide.md","official":true},
+  {"title":"Dreamina-Seedance-2.0 series prompt guide（BytePlus）","url":"https://docs.byteplus.com/docs/en/modelark/seedance-2-0-prompt-guide.md","official":true},
+  {"title":"Seedance 2.5 模型概览与限制（BytePlus）","url":"https://docs.byteplus.com/docs/en/modelark/seedance-2-5.md","official":true},
+  {"title":"Create video generation task API（camera_fixed）","url":"https://docs.byteplus.com/docs/en/modelark/create-video-generation-task-api.md","official":true},
+  {"title":"Seedance 1.0 pro 镜头语言指南（BytePlus 1587797，正文未能读取）","url":"https://docs.byteplus.com/docs/ModelArk/1587797","official":true}
+ ],
+ "checked":"2026-12-07","confidence":"中高。BytePlus 官方提示词指南和 API 文档查到；但火山引擎中文站（volcengine.com）与即梦网页界面的预设没查到，camera_fixed 在 2.5 的效果没查实"},
+
+{"key":"hailuo","name":"海螺 Hailuo","vendor":"MiniMax",
+ "latest_version":"MiniMax-H3（官方视频生成指南页目前只列这一款）；旧款 MiniMax-Hailuo-2.3、MiniMax-Hailuo-02、T2V-01-Director 仍支持方括号运镜指令",
+ "control":["提示词方括号指令（旧款完整15条）","自然语言运镜","首尾帧","参考视频（H3，最多3条）","prompt_optimizer 开关"],
+ "params":[
+  {"name":"prompt（方括号运镜）","values":"见 presets；一个括号内用逗号组合，如 [Pan left,Pedestal up]，最多3个；按顺序写表示先后","note":"支持 MiniMax-Hailuo-2.3、MiniMax-Hailuo-02、T2V-01-Director","url":"https://platform.minimax.io/docs/api-reference/video-generation-t2v"},
+  {"name":"prompt_optimizer","values":"boolean，默认 true","note":"优化可能改掉运镜指令，要精确控制时设 false","url":"https://platform.minimax.io/docs/api-reference/video-generation-t2v"},
+  {"name":"H3 指南","values":"prompt 最长 7000 字；768P / 2K；4–15 秒整数；首尾帧 0/1/2 张；参考图最多 9 张；参考视频最多 3 条（每条 2–15 秒，合计 ≤15 秒）；混合参考最多 12 个文件","note":"H3 页面只给出 [pan]、[zoom]、[static] 三个例子，写在关键描述之后；没有旧款那张 15 条完整表","url":"https://platform.minimax.io/docs/guides/video-generation"}
+ ],
+ "presets":[
+  {"name_en":"[Truck left]","name_cn":"左移（横移）","note":"官方指令原文"},
+  {"name_en":"[Truck right]","name_cn":"右移（横移）","note":""},
+  {"name_en":"[Pan left]","name_cn":"左摇","note":""},
+  {"name_en":"[Pan right]","name_cn":"右摇","note":""},
+  {"name_en":"[Push in]","name_cn":"推进","note":""},
+  {"name_en":"[Pull out]","name_cn":"拉远","note":""},
+  {"name_en":"[Pedestal up]","name_cn":"升（垂直上升）","note":""},
+  {"name_en":"[Pedestal down]","name_cn":"降（垂直下降）","note":""},
+  {"name_en":"[Tilt up]","name_cn":"上仰","note":""},
+  {"name_en":"[Tilt down]","name_cn":"下俯","note":""},
+  {"name_en":"[Zoom in]","name_cn":"变焦推近","note":""},
+  {"name_en":"[Zoom out]","name_cn":"变焦拉远","note":""},
+  {"name_en":"[Shake]","name_cn":"晃动","note":""},
+  {"name_en":"[Tracking shot]","name_cn":"跟拍","note":""},
+  {"name_en":"[Static shot]","name_cn":"固定镜头","note":"共15条，中文名为意译，官方英文文档未给中文"}
+ ],
+ "keywords":[
+  {"en":"[Push in]","cn":"推进","quote":"Combine movements in one bracket (e.g., [Pan left,Pedestal up])（官方 API 文档）","url":"https://platform.minimax.io/docs/api-reference/video-generation-t2v"},
+  {"en":"[pan] [zoom] [static]","cn":"摇/变焦/固定","quote":"H3 指南：写在 key descriptions 之后","url":"https://platform.minimax.io/docs/guides/video-generation"}
+ ],
+ "prompt_pattern":"把方括号指令直接放在 prompt 里，同一时刻要多个运镜就写在同一个括号里用逗号分隔（最多 3 个），先后顺序就按文字顺序依次写；官方说自然语言运镜也能用，但显式指令更准确。例：[Pan left,Pedestal up]。H3 的写法是把 [pan] / [zoom] / [static] 放在关键描述后面（官方页只给了这三个例子）",
+ "limits":"组合最多 3 个；prompt_optimizer 默认开会改写运镜，需要精确控制要关；方括号 15 条表只在 Hailuo 2.3 / 02 / T2V-01-Director 的 API 页明确；H3 页没列完整表，是否沿用没查到官方说明。第三方说法：「Director」旧模型叫 Director 导演模式，限制 3 个组合（fal.ai）。没查到官方说明：Hailuo 网页界面（hailuoai.video）里导演模式的运镜图标面板预设名。",
+ "sources":[
+  {"title":"MiniMax 文生视频 API（方括号运镜指令列表）","url":"https://platform.minimax.io/docs/api-reference/video-generation-t2v","official":true},
+  {"title":"MiniMax 视频生成指南（MiniMax-H3）","url":"https://platform.minimax.io/docs/guides/video-generation","official":true},
+  {"title":"GMI Cloud 的 Hailuo 02 文档（第三方）","url":"https://docs.gmicloud.ai/model-quickstarts/video/minimax-hailuo-02","official":false}
+ ],
+ "checked":"2026-12-07","confidence":"高（方括号 15 条指令、组合规则出自官方 API 文档）；H3 的运镜写法只有三个例子，网页界面预设没查到"},
+
+{"key":"wan","name":"通义万相 Wan","vendor":"阿里（阿里云百炼 Model Studio）",
+ "latest_version":"万相3.0（wan3.0，官方提示词指南 2026-09-24 更新）；此前 wan2.7、wan2.6、wan2.5",
+ "control":["提示词（唯一的运镜控制）","参考视频运镜迁移","首尾帧（与全能参考模式互斥）","参考图+红色路径线","多镜头时间戳写法"],
+ "params":[
+  {"name":"（无专门运镜参数）","values":"没查到官方说明有 camera 类参数","note":"官方文生/图生视频提示词指南原话意思：运镜完全靠提示词。相关参数只有 prompt_extend（自动改写提示词）；shot_type（单/多镜头）wan2.7 起不再支持，改由提示词控制","url":"https://help.aliyun.com/zh/model-studio/text-to-video-prompt"},
+  {"name":"视频延长","values":"输入视频时长 + 输出视频时长 ≤ 30 秒；duration 建议 -1","note":"","url":"https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide"}
+ ],
+ "presets":[],
+ "keywords":[
+  {"en":"push in","cn":"推近 / 缓慢推进 / 急速推近","quote":"镜头缓缓推进（官方词表原文：推近、缓慢推进、急速推近、摄影机极缓推进）","url":"https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide"},
+  {"en":"pull out","cn":"拉远 / 缓慢拉远 / 急速后拉","quote":"镜头拉远，这个房间是一个巨大的玉米筒仓","url":"https://help.aliyun.com/zh/model-studio/text-to-video-prompt"},
+  {"en":"pan left / right","cn":"左移/右移/平移","quote":"镜头向左移动，缓慢地扫过一个奢侈品店的橱窗","url":"https://help.aliyun.com/zh/model-studio/text-to-video-prompt"},
+  {"en":"tilt up / down","cn":"上摇 / 下摇（Tilt down）","quote":"词表：镜头上摇、镜头下摇、下摇（Tilt down）","url":"https://help.aliyun.com/zh/model-studio/text-to-video-prompt"},
+  {"en":"orbit","cn":"环绕 / 快速环绕 / 沿120度弧线环绕","quote":"镜头从他背后缓缓绕行至正面","url":"https://help.aliyun.com/zh/model-studio/text-to-video-prompt"},
+  {"en":"whip pan","cn":"甩镜 / 快速甩镜 / 甩摇 / whip pan","quote":"3.0 指南词表原文","url":"https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide"},
+  {"en":"static / locked","cn":"固定镜头 / 固定机位","quote":"固定镜头，摄影机静止，机位不变","url":"https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide"},
+  {"en":"handheld / crane / stedicam / drone","cn":"手持跟拍、摇臂俯拍缓缓下降、斯坦尼康侧向跟拍、航拍急速拉升、无人机大全景","quote":"3.0 指南词表原文","url":"https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide"},
+  {"en":"one take / snap zoom / speed","cn":"一镜到底、snap zoom、升格慢动作","quote":"首行写「生成单镜头」/「一镜到底」/「Generate single shot.」","url":"https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide"},
+  {"en":"cuts","cn":"硬切转场、叠化转场、Jump Cut","quote":"硬切转场，固定机位，聚焦于男孩的眼睛","url":"https://help.aliyun.com/zh/model-studio/text-to-video-prompt"}
+ ],
+ "prompt_pattern":"图生视频公式：提示词 = 运动 + 运镜（要固定就写「固定镜头」）；基础公式：主体 + 场景 + 运动，进阶加美学控制（光源、光线环境、景别、视角、镜头、运镜）；多镜头公式（wan3.0/2.7/2.6）：总体描述 + 镜头序号 + 时间戳 + 分镜内容，例「第1个镜头[0-3秒]」「分镜1（00:00-00:03）：大远景建立镜头，24mm 广角，极低角度仰拍，摄影机静止。」；借运镜例句：「参考视频的运镜方式，场景更改为一杯咖啡放在天台咖啡桌上。」",
+ "limits":"官方指南：每个分镜段建议 2–5 秒；避免模型控制不了的高频动作（如一秒摇头3次）；负向清单可写「不要大幅运镜」「不要夸张镜头旋转」「不要持续镜头抖动」「不要频繁切镜」；多镜头叙事 wan2.6 起支持；首尾帧模式与全能参考模式互斥。没查到官方说明：一个镜头能否叠加多个运镜（指南里有「复合运镜」一词但没规则）。",
+ "sources":[
+  {"title":"万相3.0视频生成Prompt指南","url":"https://help.aliyun.com/zh/model-studio/wan3-video-generation-prompt-guide","official":true},
+  {"title":"文生视频/图生视频Prompt指南","url":"https://help.aliyun.com/zh/model-studio/text-to-video-prompt","official":true},
+  {"title":"Wan 2.7 Text-to-video 指南","url":"https://help.aliyun.com/en/model-studio/text-to-video-guide","official":true}
+ ],
+ "checked":"2026-12-07","confidence":"高（运镜词表、公式、限制来自阿里云百炼官方文档；确认无专门运镜参数）"},
+
+{"key":"vidu","name":"Vidu","vendor":"生数科技 Shengshu",
+ "latest_version":"Vidu Q4 Preview（2026-10-07 发布，官方 API 平台导航里排第一；完整版 Q4 日期没查到）；此前 Vidu Q3（单次最长 16 秒）、Q2、Q1",
+ "control":["提示词（有一套官方运镜词）","movement_amplitude（运动幅度，非运镜方向）","首帧 / 首尾帧 / 参考生视频"],
+ "params":[
+  {"name":"movement_amplitude","values":"auto（默认）| small | medium | large","note":"控制运动幅度（含镜头运动、物体运动整体动态），不是运镜方向。来自第三方托管页（Atlas Cloud / fal / Runware），Vidu 官方 platform.vidu.com 文档页没能读到参数细节","url":"https://runware.ai/docs/providers/vidu"},
+  {"name":"（专门运镜参数）","values":"没查到官方说明","note":"platform.vidu.com 页面返回 Document not found，导航里只有模型名","url":"https://platform.vidu.com/docs/introduction"}
+ ],
+ "presets":[],
+ "keywords":[
+  {"en":"move left / track left","cn":"左移","quote":"左移：镜头向左移动、镜头move left、左移镜头、镜头track left等","url":"https://help.aliyun.com/zh/model-studio/vidu-video-generation-prompt-guide"},
+  {"en":"move right / track right","cn":"右移","quote":"右移：镜头向右移动、镜头move right、右移镜头、镜头track right等","url":"https://help.aliyun.com/zh/model-studio/vidu-video-generation-prompt-guide"},
+  {"en":"move up","cn":"升","quote":"升：镜头向上移动、镜头move up、升镜头等","url":"https://help.aliyun.com/zh/model-studio/vidu-video-generation-prompt-guide"},
+  {"en":"move down","cn":"降","quote":"降：镜头向下移动、镜头move down、降镜头等","url":"https://help.aliyun.com/zh/model-studio/vidu-video-generation-prompt-guide"},
+  {"en":"zoom in","cn":"推","quote":"推：镜头推进、镜头zoom in、推镜头等","url":"https://help.aliyun.com/zh/model-studio/vidu-video-generation-prompt-guide"},
+  {"en":"zoom out","cn":"拉","quote":"拉：镜头拉远、镜头zoom out、拉镜头等","url":"https://help.aliyun.com/zh/model-studio/vidu-video-generation-prompt-guide"},
+  {"en":"static shot","cn":"固定","quote":"固定：镜头固定、Static shot、固定镜头等","url":"https://help.aliyun.com/zh/model-studio/vidu-video-generation-prompt-guide"},
+  {"en":"Time Lapse / Macro / FPV / Aerial shot","cn":"延时 / 微距 / 第一人称 / 航拍","quote":"延时：延时摄影、Time Lapse shot；微距：微距镜头、Macro shot；第一人称：第一人称视角、FPV shot；航拍：航拍镜头、Aerial shot","url":"https://help.aliyun.com/zh/model-studio/vidu-video-generation-prompt-guide"},
+  {"en":"pan / orbit / rotate","cn":"摇镜、顺时针/逆时针环绕、旋转、左上/左下/右上/右下移动","quote":"运镜：固定、上/下/左/右移动、左上/左下/右上/右下移动、推进、摇镜、拉远、顺时针/逆时针环绕、旋转，可叠加组合（如「推进+顺时针旋转」）","url":"https://help.aliyun.com/zh/model-studio/vidu-video-generation-prompt-guide"}
+ ],
+ "prompt_pattern":"通用公式「主体/场景 + 场景描述 + 环境描述 + 艺术风格/媒介」；漫剧结构第一部分把风格、景别、机位、构图、运镜放在一起，运镜选填；示例「相机运动：向右跟随」「相机运动：镜头拉远」。说明：这份指南在阿里云百炼站上，是百炼接入 Vidu 的官方指南，不是 vidu.com 自己的文档",
+ "limits":"官方指南明说运镜可叠加组合（推进+顺时针旋转）；没写其它限制。官方 vidu.com 页只说 Q3「支持更细粒度的镜头语言与节奏控制」「单次生成最长 16 秒」，没有写具体运镜词表。Q4 Preview 的运镜改进只见于新闻稿（第三方转载）。没查到官方说明：Vidu 自家文档的运镜词表和参数（platform.vidu.com 的页面读不到）、网页端运镜预设。",
+ "sources":[
+  {"title":"Vidu视频生成Prompt指南（阿里云百炼）","url":"https://help.aliyun.com/zh/model-studio/vidu-video-generation-prompt-guide","official":true},
+  {"title":"Vidu Q3 官网页","url":"https://www.vidu.com/zh/vidu-q3","official":true},
+  {"title":"Vidu API 平台文档（模型列表：Q4 Preview / Q3 / Q2 / Q1）","url":"https://platform.vidu.com/docs/introduction","official":true},
+  {"title":"Shengshu 发布 Vidu Q4 Preview 新闻稿（转载）","url":"https://technologymagazine.com/globenewswire/3376813","official":false},
+  {"title":"Runware 的 Vidu 页（movement_amplitude）","url":"https://runware.ai/docs/providers/vidu","official":false}
+ ],
+ "checked":"2026-12-07","confidence":"中。运镜词来自阿里云百炼里的 Vidu 官方指南（词表完整）；vidu.com 自家文档读不到，参数 movement_amplitude 只有第三方出处"},
+
+{"key":"pixverse","name":"PixVerse","vendor":"爱诗科技 AIsphere",
+ "latest_version":"PixVerse V6（官方博客 2026-03-30 发布）；官网模型页列出 V6、R2、C1 等，没找到更新的 V6.x",
+ "control":["提示词","API参数 camera_movement（预设枚举）","界面 Camera 预设（20+ 个模板）","首尾帧（V6）","generate_multi_clip_switch 多镜头"],
+ "params":[
+  {"name":"camera_movement","values":"horizontal_left, horizontal_right, vertical_up, vertical_down, zoom_in, zoom_out, crane_up, quickly_zoom_in, quickly_zoom_out, smooth_zoom_in, camera_rotation, robo_arm, super_dolly_out, whip_pan, hitchcock, left_follow, right_follow, pan_left, pan_right, fix_bg","note":"这 20 个值出自 Magnific 对 PixVerse V6 API 的转载文档（第三方），PixVerse 自家 API 页（docs.platform.pixverse.ai）读取失败 404；Runware 记载 V4/V4.5 有 21 个（含 auto_camera），各版本不完全一样","url":"https://docs.magnific.com/api-reference/image-to-video/pixverse-v6/create.md"},
+  {"name":"generate_multi_clip_switch","values":"boolean，默认 false","note":"true 时一次生成含动态镜头切换的多镜头输出","url":"https://docs.magnific.com/api-reference/image-to-video/pixverse-v6/create.md"},
+  {"name":"last_frame_image","values":"URI，可选","note":"V6 支持首到尾帧过渡；V6 时长 1–15 秒","url":"https://docs.magnific.com/api-reference/image-to-video/pixverse-v6/create.md"},
+  {"name":"与 effect 互斥","values":"camera_movement 不能与 effect 参数同时用","note":"Runware 对 V4/V4.5 的说明，第三方","url":"https://runware.ai/docs/providers/pixverse"}
+ ],
+ "presets":[
+  {"name_en":"horizontal_left","name_cn":"水平左移","note":"API 枚举值；中文名为意译"},
+  {"name_en":"horizontal_right","name_cn":"水平右移","note":""},
+  {"name_en":"vertical_up","name_cn":"垂直上升","note":""},
+  {"name_en":"vertical_down","name_cn":"垂直下降","note":""},
+  {"name_en":"zoom_in","name_cn":"推近","note":""},
+  {"name_en":"zoom_out","name_cn":"拉远","note":""},
+  {"name_en":"crane_up","name_cn":"摇臂上升","note":"官方网页指南也点名 Crane Up"},
+  {"name_en":"quickly_zoom_in","name_cn":"快速推近","note":""},
+  {"name_en":"quickly_zoom_out","name_cn":"快速拉远","note":""},
+  {"name_en":"smooth_zoom_in","name_cn":"平滑推近","note":""},
+  {"name_en":"camera_rotation","name_cn":"镜头旋转","note":""},
+  {"name_en":"robo_arm","name_cn":"机械臂","note":""},
+  {"name_en":"super_dolly_out","name_cn":"超级后拉（dolly out）","note":""},
+  {"name_en":"whip_pan","name_cn":"甩镜","note":""},
+  {"name_en":"hitchcock","name_cn":"希区柯克变焦（Dolly Zoom）","note":""},
+  {"name_en":"left_follow","name_cn":"左跟随","note":""},
+  {"name_en":"right_follow","name_cn":"右跟随","note":""},
+  {"name_en":"pan_left","name_cn":"左摇","note":""},
+  {"name_en":"pan_right","name_cn":"右摇","note":""},
+  {"name_en":"fix_bg","name_cn":"固定背景","note":"在第三方文档里这是 20 个值之一，含义没查到官方说明"}
+ ],
+ "keywords":[
+  {"en":"slow push-in","cn":"缓慢推进","quote":"The camera slowly pushes in from the left.","url":"https://pixverse.ai/model/pixverse-v6"},
+  {"en":"handheld tracking shot / low-angle shot / aerial view / POV movement / pan / tilt / orbit / close-up","cn":"手持跟拍 / 低角度 / 航拍 / 第一人称运动 / 摇 / 俯仰 / 环绕 / 特写","quote":"官方模型页 FAQ：slow push-in, handheld tracking shot, low-angle shot, aerial view, POV movement, pan, tilt, orbit, and close-up.","url":"https://pixverse.ai/model/pixverse-v6"},
+  {"en":"CUT TO: / THEN:","cn":"切到 / 然后","quote":"第三方（ImagineArt 文档）称写 CUT TO: 或 THEN: 可触发多镜头","url":"https://docs.imagine.art/ai-models/video/pixverse-v6"}
+ ],
+ "prompt_pattern":"官方模型页：图生视频要写明镜头是推、摇、俯仰、跟还是环绕（State whether the camera pushes in, pans, tilts, tracks, or circles.）；例「The camera slowly pushes in from the left.」；提示词最多 5000 字符。API 里也可直接用 camera_movement 选预设",
+ "limits":"V6 时长 1–15 秒；分辨率 360P–1080P；camera_movement 不能和 effect 同用（第三方）；各版本预设数量不同（V4/4.5 21 个，V5.5 20 个，V6 20 个）。没查到官方说明：PixVerse 自家 API 页的 camera_movement 完整列表与对应模型版本、界面 Camera 预设的中英文名称（docs.pixverse.ai 的 Camera 用户指南页只返回 Notion 空壳）。",
+ "sources":[
+  {"title":"PixVerse V6 模型页（官方）","url":"https://pixverse.ai/model/pixverse-v6","official":true},
+  {"title":"PixVerse 发布 V6（官方博客）","url":"https://pixverse.ai/en/blog/pixverse-launches-v6-advancing-ai-video-generation","official":true},
+  {"title":"PixVerse Camera User Guide（官方，读不到正文）","url":"https://docs.pixverse.ai/Camera-User-Guide-1453e99bf35080a49ecac6cc67c55433","official":true},
+  {"title":"Magnific 的 PixVerse V6 API 文档（camera_movement 枚举）","url":"https://docs.magnific.com/api-reference/image-to-video/pixverse-v6/create.md","official":false},
+  {"title":"Runware 的 PixVerse 说明（V4/4.5 21 个预设）","url":"https://runware.ai/docs/providers/pixverse","official":false}
+ ],
+ "checked":"2026-12-07","confidence":"低到中。枚举值来自第三方转载（Magnific），PixVerse 官方 API 页和 Camera 指南页读不到；官方模型页只有运镜词汇和写法"},
+
+{"key":"hunyuan","name":"混元视频 Hunyuan","vendor":"腾讯",
+ "latest_version":"HunyuanVideo 1.5（2025-11 开源，8.3B 参数；2025-12-05 发布 480p I2V step-distilled）；没查到 2026 年更新的混元视频模型。腾讯云有「腾讯混元生视频」API，文档页内容没读到",
+ "control":["提示词（唯一控制方式）","首帧图生视频","提示词改写（官方 rewrite）"],
+ "params":[
+  {"name":"（无运镜参数）","values":"没查到官方说明有 camera 类参数","note":"HuggingFace 官方模型页的命令行参数表里没有运镜选项，运镜靠提示词描述","url":"https://huggingface.co/tencent/HunyuanVideo-1.5"}
+ ],
+ "presets":[],
+ "keywords":[
+  {"en":"dolly in / The camera moves forward","cn":"推进","quote":"Push/Pull：The camera moves forward ＝ Dolly in；The camera moves back ＝ Dolly out（官方 Prompt Handbook 运镜库）","url":"https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/assets/HunyuanVideo_1_5_Prompt_Handbook_EN.md"},
+  {"en":"The camera moves upward/downward ＝ Vertical crane/pedestal shot","cn":"升/降","quote":"The camera moves upward/downward","url":"https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/assets/HunyuanVideo_1_5_Prompt_Handbook_EN.md"},
+  {"en":"The camera moves to the left/right ＝ Horizontal truck/tracking shot","cn":"左移/右移","quote":"The camera moves to the left/right","url":"https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/assets/HunyuanVideo_1_5_Prompt_Handbook_EN.md"},
+  {"en":"The camera tilts up/down ＝ High angle or low angle adjustment","cn":"上仰/下俯","quote":"The camera tilts up/down","url":"https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/assets/HunyuanVideo_1_5_Prompt_Handbook_EN.md"},
+  {"en":"The camera pans to the left/right ＝ Horizontal rotation around the axis","cn":"左摇/右摇","quote":"A wide shot is used, with the camera panning right to follow her.","url":"https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/assets/HunyuanVideo_1_5_Prompt_Handbook_EN.md"},
+  {"en":"The camera circles around ＝ Shooting around the subject；The camera rotates 360 degrees ＝ Full 360-degree surround","cn":"环绕 / 360度环绕","quote":"A panoramic shot is used, with the camera slowly orbiting him 360 degrees…","url":"https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/assets/HunyuanVideo_1_5_Prompt_Handbook_EN.md"},
+  {"en":"The camera follows ＝ Lock on and move with subject；The camera remains static ＝ Fixed camera position","cn":"跟随 / 固定","quote":"The camera remains static.（官方模型页示例）","url":"https://huggingface.co/tencent/HunyuanVideo-1.5"}
+ ],
+ "prompt_pattern":"官方 Prompt Handbook：文生视频公式 Subject + Motion + Scene + [Shot Type] + [Camera Movement] + [Lighting] + [Style] + [Atmosphere]；图生视频公式 Subject Motion Dynamics + Scene Motion Dynamics + [Camera Movement]；运镜要用手册运镜库的标准说法。例：「The camera pushes forward, focusing on the golden retriever puppy…」「The camera orbits, capturing the overall environment and layout…」「The camera then tilts up, gradually moving away from Pikachu's figure…」。官方模型页示例还有「The camera circles around the subject to capture the spin from all angles.」「The camera zooms in slowly toward the sign.」",
+ "limits":"手册没写运镜限制；建议措辞简单直接，用方位词（左/右、前景/背景）。没查到官方说明：腾讯云混元生视频 API 的参数与运镜说明（文档页只读到目录）、元宝里的运镜选项、中文提示词手册（指向微信文档，未读）、一个镜头能否叠加多个运镜。",
+ "sources":[
+  {"title":"HunyuanVideo-1.5 Prompt Handbook（EN，官方 GitHub）","url":"https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/assets/HunyuanVideo_1_5_Prompt_Handbook_EN.md","official":true},
+  {"title":"HunyuanVideo-1.5 模型页（HuggingFace）","url":"https://huggingface.co/tencent/HunyuanVideo-1.5","official":true},
+  {"title":"腾讯云 腾讯混元生视频 产品文档（只读到目录）","url":"https://cloud.tencent.com/document/product/1616/79755","official":true},
+  {"title":"DoNews：腾讯混元发布 HunyuanVideo 1.5（新闻，第三方）","url":"https://www.donews.com/news/detail/1/6264717.html","official":false}
+ ],
+ "checked":"2026-12-07","confidence":"中。官方 Prompt Handbook 的运镜库和公式查到；腾讯云 API 与混元最新视频模型版本（是否有 2026 新版）没查实"}
+]

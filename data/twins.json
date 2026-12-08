@@ -1,0 +1,21 @@
+{
+ "_说明": "同一种运镜在不同来源里的条目（公司广告运镜库的总条目 ↔ Seedance 运镜库的细分条目）。build.py 用它互相挂「相近的运镜」，并把总条目上的用户意见带到细分条目上。",
+ "adcam-static": ["seedcam-cam01-lockedoff"],
+ "adcam-pan": ["seedcam-cam02-panwith", "seedcam-cam21-panreveal", "seedcam-obj12-flybypan"],
+ "adcam-tilt": ["seedcam-cam19-tiltup", "seedcam-cam20-tiltdown", "seedcam-obj11-tiltuptall"],
+ "adcam-push-in": ["seedcam-cam03-pushin", "seedcam-cam38-pushtocloseup", "seedcam-obj01-pushinobject", "seedcam-cam35-otspushin"],
+ "adcam-pull-out": ["seedcam-cam04-pulloutreveal"],
+ "adcam-truck": ["seedcam-obj04-truckpastparallax", "seedcam-cam36-twoshottruck", "seedcam-cam37-sliderportrait", "seedcam-obj13-macroslider"],
+ "adcam-pedestal": ["seedcam-cam22-pedestalup", "seedcam-cam23-pedestaldown", "seedcam-cam07-craneup", "seedcam-cam08-cranedown"],
+ "adcam-orbit": ["seedcam-cam06-orbit", "seedcam-obj02-orbithero", "seedcam-cam24-shortarc", "seedcam-cam48-orbitwalk"],
+ "adcam-follow": ["seedcam-cam09-steadicamfollow", "seedcam-cam10-steadicamlead", "seedcam-cam11-trackingside", "seedcam-cam45-lowfollow"],
+ "adcam-handheld": ["seedcam-cam14-handheld", "seedcam-cam47-handheldpushin", "seedcam-cam32-runandgun"],
+ "adcam-zoom": ["seedcam-cam17-slowzoomin", "seedcam-cam18-slowzoomout"],
+ "adcam-crash-zoom": ["seedcam-obj10-crashzoom", "seedcam-act03-crashzoomfight"],
+ "adcam-dolly-zoom": ["seedcam-cam05-dollyzoom", "seedcam-cam40-reversedollyzoom", "seedcam-act04-sprintdollyzoom", "hf-camera-dolly-zoom"],
+ "adcam-whip-pan": ["seedcam-cam13-whippan", "seedcam-cam39-whiptilt"],
+ "adcam-roll": ["seedcam-cam28-barrelroll", "seedcam-cam26-dutchangle"],
+ "adcam-fpv": ["seedcam-cam16-fpv", "seedcam-obj14-flythroughwindow"],
+ "adcam-drone": ["seedcam-cam15-chasedrone", "seedcam-cam41-droneorbithigh", "seedcam-cam42-dronedive", "seedcam-cam43-dronerevealoverterrace", "seedcam-cam44-droneriseup"],
+ "adcam-turntable": ["seedcam-obj16-productspin"]
+}

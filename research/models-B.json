@@ -1,0 +1,353 @@
+[
+{"key":"veo","name":"Google Veo","vendor":"Google","latest_version":"Veo 3.1（含 Lite / Fast / Quality 三档）。Flow 支持页（2026）列出 Omni Flash 1.2、Veo 3.1 Lite、Veo 3.1 Fast、Veo 3.1 Quality、Gemini Omni Flash 1.1；其中 Veo 3.1 Fast/Quality 和 Omni Flash 1.1 于 2026-12-05 在 Flow 退役，Veo Extend 于 2026-11-05 退役。Gemini API 的 veo-3.1-*-preview 已于 2026-10-22 关停，Google 建议迁移到 Gemini Omni Flash（gemini-omni-1.2-flash）或企业平台上的 GA Veo。没查到 Veo 4 的官方页面。",
+ "control":["提示词","首尾帧","首帧（Frames to Video）","参考图（Ingredients，Veo 3.1 Fast/Lite 仅 8 秒）","时间戳分段提示词"],
+ "params":[
+  {"name":"（无专门运镜参数）","values":"运镜只能写在提示词里","note":"官方提示词指南的 Camera-related 部分没有列任何运镜参数。","url":"https://docs.cloud.google.com/vertex-ai/generative-ai/docs/video/video-gen-prompt-guide"},
+  {"name":"First and Last Frame","values":"首图 + 尾图，生成中间过渡并带音频","note":"官方博客示例：用 'smooth 180-degree arc shot' 描述从正面转到背后的运镜。","url":"https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1"},
+  {"name":"Flow 模型支持表 Camera controls 列","values":"Omni Flash 1.2 / Veo 3.1 Lite / Fast / Quality / Omni Flash 1.1 全部为「Not mentioned」","note":"Flow 帮助中心 2026 年的支持表没有把 Camera controls 列为这些模型支持的功能。2025 年 5 月 Flow 发布时宣称有 Camera Controls（控制镜头运动、角度、视角），当时 Labs FAQ 称 Veo 3 不支持，会回退到 Veo 2（第三方说法：现在表里标不支持，官方原文只写 Not mentioned）。","url":"https://support.google.com/flow/answer/16352836"},
+  {"name":"视频时长/规格","values":"Veo 3.1：4/6/8 秒，720p 或 1080p，16:9 或 9:16","note":"来自官方博客页。","url":"https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1"}
+ ],
+ "presets":[],
+ "keywords":[
+  {"en":"static shot","cn":"固定镜头","quote":"static shot of a serene landscape.","url":"https://docs.cloud.google.com/vertex-ai/generative-ai/docs/video/video-gen-prompt-guide"},
+  {"en":"pan","cn":"摇镜（左右）","quote":"slow pan left across a city skyline at dusk.","url":"https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/video-gen-prompt-guide"},
+  {"en":"tilt","cn":"俯仰摇镜","quote":"tilt down from the character's shocked face to the revealing letter in their hands.","url":"https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/video-gen-prompt-guide"},
+  {"en":"dolly","cn":"推拉（dolly in/out）","quote":"dolly out from the character to emphasize their isolation.","url":"https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/video-gen-prompt-guide"},
+  {"en":"truck","cn":"横移","quote":"truck right, following a character as they walk along a busy sidewalk.","url":"https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/video-gen-prompt-guide"},
+  {"en":"pedestal","cn":"升降（镜头垂直升降）","quote":"pedestal up to reveal the full height of an ancient, towering tree.","url":"https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/video-gen-prompt-guide"},
+  {"en":"zoom","cn":"变焦","quote":"slow zoom in on a mysterious artifact on a table.","url":"https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/video-gen-prompt-guide"},
+  {"en":"crane shot","cn":"摇臂","quote":"Crane shot starting low on a lone hiker and ascending high above, revealing they are standing on the edge of a colossal, mist-filled canyon at sunrise","url":"https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1"},
+  {"en":"aerial/drone shot","cn":"航拍","quote":"Sweeping aerial drone shot flying over a tropical island chain","url":"https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/video-gen-prompt-guide"},
+  {"en":"handheld","cn":"手持","quote":"handheld camera shot during a chaotic marketplace chase.","url":"https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/video-gen-prompt-guide"},
+  {"en":"whip pan","cn":"甩镜","quote":"whip pan from one arguing character to another.","url":"https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/video-gen-prompt-guide"},
+  {"en":"arc shot","cn":"弧形环绕","quote":"arc shot around a couple embracing in the rain.","url":"https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/video-gen-prompt-guide"},
+  {"en":"tracking shot / POV shot / slow pan","cn":"跟拍 / 第一人称 / 慢摇","quote":"Camera movement: Dolly shot, tracking shot, crane shot, aerial view, slow pan, POV shot.","url":"https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1"},
+  {"en":"180-degree arc shot","cn":"180 度环绕","quote":"The camera performs a smooth 180-degree arc shot, starting with the front-facing view of the singer and circling around her to seamlessly end on the POV shot from behind her on stage.","url":"https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1"}
+ ],
+ "prompt_pattern":"官方把镜头（Cinematography）当成控制情绪最强的元素，写在提示词里：运镜词 + 起点 + 终点/揭示内容。还支持时间戳分段，每段一个镜头。例：Crane shot starting low on a lone hiker and ascending high above, revealing they are standing on the edge of a colossal, mist-filled canyon at sunrise。分段写法：[00:04-00:06] Tracking shot following the explorer as she steps into the clearing …；[00:06-00:08] Wide, high-angle crane shot, revealing the lone explorer standing small …",
+ "limits":"官方原文：'Some advanced camera angles are not officially supported.'，高级镜头（lens）同样不保证；'The results and reliability may vary'。没有运镜参数，也没有预设。Flow 里 Camera controls 在 2026 支持表里没有列出。",
+ "sources":[
+  {"title":"Veo on Vertex AI video generation prompt guide","url":"https://docs.cloud.google.com/vertex-ai/generative-ai/docs/video/video-gen-prompt-guide","official":true},
+  {"title":"Veo on Gemini Enterprise Agent Platform prompt guide（运镜词清单和例句来源）","url":"https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/video-gen-prompt-guide","official":true},
+  {"title":"Ultimate prompting guide for Veo 3.1（Google Cloud 官方博客）","url":"https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1","official":true},
+  {"title":"Learn about Google Flow models & supported features（Flow 帮助中心）","url":"https://support.google.com/flow/answer/16352836","official":true},
+  {"title":"5 tips for getting started with Flow（官方博客）","url":"https://blog.google/innovation-and-ai/products/flow-video-tips/","official":true},
+  {"title":"Gemini API 视频文档（Veo 3.1 preview 关停说明）","url":"https://aistudio.google.com/docs/video","official":true},
+  {"title":"Flow 发布博客（Camera Controls 的 2025 说法）","url":"https://blog.google/technology/ai/google-flow-veo-ai-filmmaking-tool/","official":true}
+ ],
+ "checked":"2026-12-07","confidence":"中高。运镜词和例句查实；最新版本以 Flow 支持页为准，没查到 Veo 4；Flow 的 Camera controls 现状只有「支持表里没写」的证据，没找到官方明说支持或不支持。"},
+
+{"key":"sora","name":"OpenAI Sora","vendor":"OpenAI","latest_version":"Sora 2（sora-2 / sora-2-pro）。官方文档开头写：Sora 2 模型和 Videos API 已于 2026-09-24 关停，没有一对一替代 API。没有查到比 Sora 2 更新的官方版本。",
+ "control":["提示词"],
+ "params":[
+  {"name":"（无运镜参数）","values":"只有 model、size、seconds 等通用参数","note":"官方 API 文档页没有运镜字段，运镜靠提示词（如 tracking shot、slow pan）。API 已关停，仅供参考。","url":"https://developers.openai.com/api/docs/guides/video-generation"},
+  {"name":"model","values":"sora-2 | sora-2-pro","note":"sora-2 偏快速迭代，sora-2-pro 偏高质量。","url":"https://developers.openai.com/api/docs/guides/video-generation"},
+  {"name":"size","values":"1280x720、1920x1080、1080x1920（1080p 需 sora-2-pro）","note":"","url":"https://developers.openai.com/api/docs/guides/video-generation"},
+  {"name":"seconds","values":"示例 8；文档称两个模型支持 16 和 20 秒；extend 每次最多加 20 秒、最多 6 次，总计 120 秒","note":"文档自己写的 extension 数字，已随 API 关停。","url":"https://developers.openai.com/api/docs/guides/video-generation"}
+ ],
+ "presets":[],
+ "keywords":[
+  {"en":"wide establishing shot, eye level","cn":"宽幅建立镜头，平视","quote":"wide establishing shot, eye level","url":"https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"},
+  {"en":"tracking","cn":"跟拍","quote":"wide shot, tracking left to right with the charge","url":"https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"},
+  {"en":"aerial wide shot","cn":"航拍广角","quote":"aerial wide shot, slight downward angle","url":"https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"},
+  {"en":"slow push-in","cn":"缓慢推进","quote":"Camera: medium close-up, slow push-in with gentle parallax from hanging tools","url":"https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"},
+  {"en":"slow dolly-in","cn":"缓慢推轨","quote":"Camera: medium-wide shot, slow dolly-in from eye level","url":"https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"},
+  {"en":"shoulder-mounted slow dolly left","cn":"肩扛慢速左横移","quote":"0.00–2.40 — \"Arrival Drift\" (32 mm, shoulder-mounted slow dolly left)","url":"https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"},
+  {"en":"slow arc in","cn":"缓慢弧形切入","quote":"2.40–4.00 — \"Turn and Pause\" (50 mm, slow arc in)","url":"https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"},
+  {"en":"slowly tilting camera / handheld eng camera","cn":"缓慢俯仰 / 手持新闻摄像机","quote":"slowly tilting camera；handheld eng camera","url":"https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide"}
+ ],
+ "prompt_pattern":"官方 Sora 2 提示词指南：每个镜头只写「一个清晰的运镜 + 一个清晰的主体动作」，格式如 'Camera shot: [framing and angle]'，并配镜头焦距与景深（如 35 mm、shallow focus）。可写成带时间码的镜头清单。例：Camera: medium-wide shot, slow dolly-in from eye level / Lens: 40 mm spherical; shallow focus to isolate the couple from skyline。弱写法 'Camera shot: cinematic look'，强写法 'Camera shot: wide shot, low angle'。",
+ "limits":"官方原文：'Each shot should have one clear camera move and one clear subject action.'，运动是最难写对的部分，建议保持简单。API 已于 2026-09-24 关停。没查到官方运镜预设。Sora 手机 App / 网页端当前状态没有查到官方说明。",
+ "sources":[
+  {"title":"Video generation with Sora（OpenAI API 文档，含关停通知）","url":"https://developers.openai.com/api/docs/guides/video-generation","official":true},
+  {"title":"Sora 2 Prompting Guide（OpenAI Cookbook）","url":"https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide","official":true}
+ ],
+ "checked":"2026-12-07","confidence":"中。提示词指南和关停通知都是官方页面直接读到；Sora App 端是否仍在、有无后继产品没查到。"},
+
+{"key":"runway","name":"Runway","vendor":"Runway","latest_version":"生成：Gen-4.5（API id gen4.5，2025-12-01 发布，最长 10 秒）；Gen-4 Turbo（gen4_turbo）；编辑：Aleph 2.0（aleph2，2026-05-21，Edit Studio，输入最长 30 秒 1080p）。没有查到 Gen-5。Runway 官方 API 模型页同时代理 Kling 4.0、Seedance 2.5、Veo 3.1、Grok Imagine 1.5 等第三方模型。",
+ "control":["提示词","Aleph 2.0 重新渲染新机位","Motion Sketch 画运镜箭头","Animate Keyframes 关键帧","References（新镜头角度提示）","Multi-Shot 多镜头"],
+ "params":[
+  {"name":"（Gen-4.5 无运镜参数）","values":"运镜只靠提示词","note":"官方：'Gen-4.5 takes camera direction through the prompt and generates clips up to 10 seconds.'；建议一个片段一个运镜，并写明速度或时长（模型没有默认运镜速度）。","url":"https://runway.com/articles/ai-camera-control"},
+  {"name":"Motion Sketch","values":"在静帧上画箭头、轮廓、标注、编号的运镜","note":"官方：'Motion Sketch lets you draw motion onto a still image.'","url":"https://runway.com/articles/ai-camera-control"},
+  {"name":"Aleph 2.0 新机位","values":"上传视频，描述角度，预览后生成（Edit Studio 或 Agent）","note":"官方：可 're-render the clip from a new angle'；可给一帧参考图作编辑目标。","url":"https://runway.com/articles/ai-camera-control"},
+  {"name":"Multi-Shot app","values":"一条提示词最多 5 个连续镜头","note":"","url":"https://runway.com/articles/ai-camera-control"},
+  {"name":"GWM Worlds 2","values":"带相机输入的可导航世界，720p 24fps","note":"研究预览，需申请。","url":"https://runway.com/articles/ai-camera-control"},
+  {"name":"早期 Gen-3 Camera Control 滑块（horizontal/vertical/pan/tilt/zoom/roll）","values":"没查到官方现行说明","note":"2026 年官方页面没提这些滑块，不能确认还在不在 Gen-4/4.5 里。","url":""}
+ ],
+ "presets":[],
+ "keywords":[
+  {"en":"dolly in / push-in","cn":"推近","quote":"Medium close-up, low angle, slow dolly push-in over 4 seconds, on a detective lighting a cigarette in the rain…","url":"https://runway.com/resources/ai-camera-prompts"},
+  {"en":"dolly out / pull-back","cn":"拉远","quote":"Camera leads the dancer, pulling back as she advances.","url":"https://runway.com/resources/ai-camera-prompts"},
+  {"en":"pan left/right","cn":"左右摇","quote":"slow 5-second pan right","url":"https://runway.com/resources/ai-camera-prompts"},
+  {"en":"whip pan","cn":"甩镜","quote":"（词表项）whip pan","url":"https://runway.com/resources/ai-camera-prompts"},
+  {"en":"tilt up/down","cn":"上下摇","quote":"Slow tilt up to reveal the skyline behind him.","url":"https://runway.com/resources/ai-camera-prompts"},
+  {"en":"truck left/right","cn":"横移","quote":"Camera trucks left, matching the runner's speed.","url":"https://runway.com/resources/ai-camera-prompts"},
+  {"en":"pedestal up/down","cn":"垂直升降","quote":"（词表项）pedestal up/down","url":"https://runway.com/resources/ai-camera-prompts"},
+  {"en":"orbit","cn":"环绕","quote":"Close-up of a luxury watch on black stone, slow clockwise orbit, macro lens…","url":"https://runway.com/resources/ai-camera-prompts"},
+  {"en":"arc","cn":"弧线","quote":"The camera arcs around the seated figure, then rises above the table to reveal the empty chairs surrounding her.","url":"https://runway.com/resources/ai-camera-prompts"},
+  {"en":"crane up / drone rise","cn":"摇臂上升/无人机上升","quote":"Wide aerial shot over a misty mountain village at sunrise, slow forward drone flight rising above the rooftops…","url":"https://runway.com/resources/ai-camera-prompts"},
+  {"en":"crash zoom","cn":"急推变焦","quote":"（词表项）crash zoom","url":"https://runway.com/resources/ai-camera-prompts"},
+  {"en":"handheld / steadicam / gimbal","cn":"手持 / 斯坦尼康 / 稳定器","quote":"handheld documentary camera with subtle natural shake…","url":"https://runway.com/resources/ai-camera-prompts"},
+  {"en":"locked-off static","cn":"固定机位","quote":"The camera is entirely motionless for the duration of the scene, with movement only occurring from the subject.","url":"https://runway.com/resources/ai-camera-prompts"},
+  {"en":"rack focus","cn":"移焦","quote":"Close-up of a glass of water in the foreground, rack focus slowly shifts to reveal a person sitting alone…","url":"https://runway.com/resources/ai-camera-prompts"},
+  {"en":"tracking shot","cn":"跟拍","quote":"Low-angle tracking shot of a cyclist riding through a futuristic city at dusk, camera trucks left matching the rider's speed…","url":"https://runway.com/resources/ai-camera-prompts"},
+  {"en":"POV / over the shoulder / bird's eye / worm's eye / Dutch angle","cn":"第一人称 / 过肩 / 鸟瞰 / 虫眼 / 荷兰角","quote":"（角度词表项）eye-level, low angle, high angle, over the shoulder (OTS), POV, top-down/aerial, bird's eye view, worm's eye view, Dutch angle","url":"https://runway.com/resources/ai-camera-prompts"}
+ ],
+ "prompt_pattern":"官方 Gen-4.5 文生视频指南：以运镜开头，再写主体和环境：'[Camera] shot of [a subject/object] [action] in [environment]'；运镜词后加速度或时长修饰，不要叠加多个动词。可靠：'The camera arcs around the seated figure, then rises above the table to reveal the empty chairs surrounding her.'（分阶段）；不可靠：'Orbit the subject and crane up and push in.'（叠加）。（运镜词清单页 runway.com/resources/ai-camera-prompts 属 Runway 官网文章；Runway 帮助中心的 Camera Terms 页本次 403 打不开，只靠搜索摘要。）",
+ "limits":"Gen-4.5 单片段最长 10 秒；官方建议一个片段一个运镜；叠加运镜动词不稳。Aleph 2.0 只在桌面网页版、付费计划，输入最长 30 秒，1080p。帮助中心 Camera Terms 页和 Gen-4.5 提示词指南本次无法直接打开（403），其内容来自搜索摘要，未逐字核对。",
+ "sources":[
+  {"title":"Runway: AI camera control（官网文章）","url":"https://runway.com/articles/ai-camera-control","official":true},
+  {"title":"Runway: AI camera prompts（官网文章，词表与例句，示例按 Gen-4.5 写）","url":"https://runway.com/resources/ai-camera-prompts","official":true},
+  {"title":"Runway 帮助中心：Camera Terms, Prompts, & Examples（403，仅见搜索摘要）","url":"https://help.runwayml.com/hc/en-us/articles/47313504791059-Camera-Terms-Prompts-Examples","official":true},
+  {"title":"Runway 帮助中心：Text to Video Prompting Guide（403，仅见搜索摘要）","url":"https://help.runwayml.com/hc/en-us/articles/42460036199443-Text-to-Video-Prompting-Guide","official":true},
+  {"title":"Introducing Aleph 2.0 and Edit Studio","url":"https://runway.com/news/introducing-aleph-2-and-edit-studio","official":true},
+  {"title":"Introducing Runway Gen-4.5","url":"https://runway.com/research/introducing-runway-gen-4.5","official":true},
+  {"title":"Runway API 模型列表","url":"https://docs.dev.runwayml.com/guides/models/","official":true}
+ ],
+ "checked":"2026-12-07","confidence":"中。官网文章能读到；帮助中心页 403，Gen-3 式 Camera Control 滑块现状没查到。"},
+
+{"key":"luma","name":"Luma（Ray / Dream Machine）","vendor":"Luma AI","latest_version":"Ray3.2（2026-06-09 发布，最长 20 秒 1080p，原生 HDR / EXR）；前一代 Ray3.14（2026-01）、Ray3 Modify（2025-12）、Ray3；Luma Agents API 文档列 Ray 3.2。旧 API（docs.lumalabs.ai）仍写 ray-2 / ray-flash-2。",
+ "control":["提示词（camera motion 关键词）","concepts 参数（旧 Ray2 API）","首尾关键帧","最多 16 个关键帧（Ray3.2）","视频到视频 Modify"],
+ "params":[
+  {"name":"concepts","values":"数组，每项带 key，例如 dolly_zoom；可用列表 GET /generations/concepts/list","note":"旧 Dream Machine API（ray-2 / ray-flash-2）。","url":"https://docs.lumalabs.ai/docs/video-generation"},
+  {"name":"camera motion 列表接口","values":"GET /generations/camera_motion/list","note":"文档说运镜靠提示词语言，不是单独参数；示例原文 'camera orbit left'；相近说法也能用，但可能不匹配。","url":"https://docs.lumalabs.ai/docs/video-generation"},
+  {"name":"keyframes","values":"frame0 起始帧 / frame1 结束帧；image(url) 或 generation(id)","note":"可 extend / reverse extend / 两段视频插值。","url":"https://docs.lumalabs.ai/docs/video-generation"},
+  {"name":"loop / resolution / duration / aspect_ratio","values":"loop 布尔；resolution 540p/720p/1080/4k；duration 如 \"5s\"","note":"旧 API 文档原文。","url":"https://docs.lumalabs.ai/docs/video-generation"},
+  {"name":"Ray3.2 frame-level keyframes","values":"一个片段最多 16 个关键帧","note":"官方发布页提到 'camera paths' 可通过逐帧关键帧编排，但没写专门运镜字段。","url":"https://lumalabs.ai/news/introducing-ray-3-2"}
+ ],
+ "presets":[
+  {"name_en":"Pull Out + Tilt Down","name_cn":"拉远 + 向下摇","note":"Camera Motion Concepts 发布页示例之一"},
+  {"name_en":"Orbit Right + Hand Held","name_cn":"右环绕 + 手持","note":"示例；可与其他概念叠加"},
+  {"name_en":"Elevator Doors + Dolly Zoom","name_cn":"电梯门 + 滑动变焦","note":"示例"},
+  {"name_en":"Aerial Drone","name_cn":"航拍","note":"示例"},
+  {"name_en":"Zoom In","name_cn":"推近变焦","note":"示例"},
+  {"name_en":"Tiny Planet","name_cn":"小星球","note":"示例"},
+  {"name_en":"Bolt Camera + Loop","name_cn":"螺栓相机 + 循环","note":"示例"},
+  {"name_en":"Pedestal Up","name_cn":"升降上升","note":"示例（Pedestal Up with Extend）"},
+  {"name_en":"Pan Left / Pan Right","name_cn":"左摇 / 右摇","note":"Luma 学习中心 camera motion 关键词"},
+  {"name_en":"Orbit Left / Orbit Right","name_cn":"左环绕 / 右环绕","note":"同上"},
+  {"name_en":"Crane Up / Crane Down","name_cn":"摇臂上 / 下","note":"同上"},
+  {"name_en":"Move Left / Right / Up / Down","name_cn":"左/右/上/下平移","note":"同上"},
+  {"name_en":"Push In / Pull Out","name_cn":"推进 / 拉出","note":"同上"},
+  {"name_en":"Camera angle concepts: Low Angle, High Angle, Ground Level, Eye Level, Aerial, Over the Shoulder, Overhead, Selfie, POV","name_cn":"低角度、高角度、地面、平视、航拍、过肩、俯拍、自拍、第一人称","note":"Camera Angle Concepts（2025-04，Ray2），官方发布页列出九个；Low Angle 传达权威感，Over the Shoulder 亲密感，POV 沉浸感。"}
+ ],
+ "keywords":[
+  {"en":"camera orbit left","cn":"相机左环绕","quote":"camera orbit left","url":"https://docs.lumalabs.ai/docs/video-generation"},
+  {"en":"still camera shot of...","cn":"固定镜头","quote":"still camera shot of...（用于让镜头不动，Ray2/Ray3 默认倾向电影化运镜）","url":"https://lumaai-help.freshdesk.com/support/solutions/articles/151000222547-how-do-i-create-static-camera-shots-in-dream-machine-"},
+  {"en":"Pan / Orbit / Crane / Move / Push-Pull","cn":"摇 / 环绕 / 摇臂 / 平移 / 推拉","quote":"Pan Left / Pan Right；Orbit Left / Orbit Right；Crane Up / Crane Down；Move Left / Right / Up / Down；Push In / Pull Out","url":"https://lumalabs.ai/learning-hub/how-to-use-camera-motion"}
+ ],
+ "prompt_pattern":"官方做法：直接在提示词里写运镜词，Dream Machine 会匹配 Camera Motion Concepts，多个概念可用自然语言组合（例如 Orbit Right + Hand Held）。API 里先查 /generations/camera_motion/list 取支持的说法，例如 'camera orbit left'。想要不动的镜头，开头写 'still camera shot of ...'。",
+ "limits":"Camera Motion Concepts 官方页只写 Ray2 / Dream Machine，没有完整目录；没查到 Ray3.2 专门的运镜预设清单或限制，上面预设名来自 Ray2 时期的官方页面，现在是否原样保留没确认。Ray3.2 发布页未列限制。",
+ "sources":[
+  {"title":"Camera Motion Concepts（Luma 官方）","url":"https://lumalabs.ai/news/camera-motion-concepts","official":true},
+  {"title":"Introducing Camera Angle Concepts","url":"https://lumalabs.ai/news/camera-angle-concepts","official":true},
+  {"title":"How to use camera motion（Luma 学习中心）","url":"https://lumalabs.ai/learning-hub/how-to-use-camera-motion","official":true},
+  {"title":"Luma API 文档 video generation（旧 Ray2 API）","url":"https://docs.lumalabs.ai/docs/video-generation","official":true},
+  {"title":"Introducing Ray3.2 Model & API","url":"https://lumalabs.ai/news/introducing-ray-3-2","official":true},
+  {"title":"Luma Agents API 文档首页","url":"https://docs.agents.lumalabs.ai","official":true},
+  {"title":"Luma 帮助中心：如何做固定镜头","url":"https://lumaai-help.freshdesk.com/support/solutions/articles/151000222547-how-do-i-create-static-camera-shots-in-dream-machine-","official":true}
+ ],
+ "checked":"2026-12-07","confidence":"中。预设名均为官方页面所列，但属 Ray2 时代，Ray3.2 的运镜现状没查到；Ray3.14 / Ray3.2 时间点来自 Luma 官方新闻页及媒体报道。"},
+
+{"key":"pika","name":"Pika","vendor":"Pika Labs","latest_version":"Pika H3 Flex（Pika 开发者站目录里唯一的 H3 代模型，目录未标「latest」）；另有 Pika 2.5、Pika 2.5 Keyframe（Pikaframes）、Pikaffects、Pikadditions、Pikaswaps。",
+ "control":["提示词","关键帧（Pikaframes，2–5 张）","Pikaffects 效果","（旧）-camera 参数，仅第三方 2023 年说法"],
+ "params":[
+  {"name":"Pika H3 Flex 文生视频","values":"prompt；duration 3–15 秒（默认 5）；aspect_ratio auto/21:9/16:9/3:2/4:3/5:4/1:1/4:5/3:4/2:3/9:16/9:21；resolution 480p/768p/1080p/2k/4k；seed；rewrite（默认 true）","note":"官方开发者页面没有运镜参数；运镜只出现在示例提示词里。","url":"https://dev.pika.art/llms/pika/pika-h3-flex/text-to-video"},
+  {"name":"Pikaframes","values":"2–5 张有序关键帧，相邻两张之间生成过渡，每段 1–5 秒（只有两张时可 10 秒）；可循环","note":"来自搜索摘要的开发者页面内容。","url":"https://dev.pika.art/models/pika/pikaframes/image-to-video"},
+  {"name":"-camera（第三方 / 旧 Discord 时代）","values":"zoom in | zoom out；pan up/down/left/right（可组合两个不冲突方向）；rotate cw/ccw/acw；zoom、pan、rotate 一次只能用一种","note":"第三方转述，official:false；-motion 1–4 控制运动强度。没查到 Pika 现行官网对 -camera 的说明，不确认在 2.5 / H3 里是否还有效。","url":"https://www.kombitz.com/2023/09/28/pika-labs-text-to-video-optional-parameters-with-examples/"},
+  {"name":"Pikaffects pikaffect 枚举","values":"见 presets","note":"字段：pikaffect（必填）、image、seed、prompt_override。","url":"https://dev.pika.art/llms/pika/pikaffects/image-to-video"}
+ ],
+ "presets":[
+  {"name_en":"Eyes Zoom in","name_cn":"眼睛推近","note":"Pikaffects 里唯一名字直接带镜头动作的效果：镜头推向眼睛（仅按名字推断，官方未给描述）"},
+  {"name_en":"CCTV Me","name_cn":"监控视角的我","note":"监控摄像头风格（按名字推断，非运镜）"},
+  {"name_en":"其余 Pikaffects","name_cn":"全是物体/人物特效，不是运镜","note":"官方 pikaffect 枚举：90s Me, Action Me, Arcade Winner, Baby Me, Bald Me, Balloonify it, CCTV Me, Cake-ify, Captain Me, Choco Me, Classy Me, Clown Fit, Crazy in Love, Crumble, Crush, Cupid Strike, Decapitate, Deflate, Dissolve, Doom Stroll, Eat a Rat, Epic Me, Everythings Bonsai, Explode, Eye-pop, Eyes Zoom in, Fairytale Me, Goth Dream, Hazmat Fit, Hearts Bouquet, Hero Me, Human Pet, Inflate, Jungle Me, Labubu Style, Leprechaun Me, Levitate, Lo-Fi Me, Looong Hair, Love Bomb, Magic Polaroid, Make it Real, Melt, Mona Me, Mrs Me, Museum Me, Peel, Pick Me, Poke, Princess Me, Proposal, Puppy Me, Rose, Royal Me, Squish, Ta-da, Tarot Transform, Tear, VIP Me, Warrior Me, Yarn Charm, Zen Me"}
+ ],
+ "keywords":[
+  {"en":"The camera launches forward and dollies fast and low straight down that row","cn":"镜头向前冲出，低位快速推轨","quote":"The camera launches forward and dollies fast and low straight down that row between the bamboo canes,","url":"https://dev.pika.art/llms/pika/pika-h3-flex/text-to-video"},
+  {"en":"The camera brakes hard and stops dead","cn":"镜头急刹","quote":"The camera brakes hard and stops dead, perfectly lined up looking straight down the length of one single row,","url":"https://dev.pika.art/llms/pika/pika-h3-flex/text-to-video"}
+ ],
+ "prompt_pattern":"没查到 Pika 官方的运镜提示词指南。官方 H3 Flex 开发者页只给了一段含运镜的示例提示词（'The camera launches forward and dollies fast and low straight down that row…'），说明用自然语言把镜头动作写进提示词；rewrite 默认开启会改写提示词。-camera 参数写法只有第三方转述。",
+ "limits":"没查到官方说明。Pika H3 Flex 文档：480p/768p 为原生，1080p/2k/4k 是 768p 放大；rewrite 开启时同 seed 也可能出不同结果。",
+ "sources":[
+  {"title":"Pika 开发者站：模型目录","url":"https://dev.pika.art/models","official":true},
+  {"title":"Pika H3 Flex text-to-video 规格","url":"https://dev.pika.art/llms/pika/pika-h3-flex/text-to-video","official":true},
+  {"title":"Pikaffects image-to-video 规格","url":"https://dev.pika.art/llms/pika/pikaffects/image-to-video","official":true},
+  {"title":"Pika 2.5 Keyframe（Pikaframes）","url":"https://dev.pika.art/models/pika/pikaframes/image-to-video","official":true},
+  {"title":"Kombitz：Pika Labs -camera 等参数（2023，第三方）","url":"https://www.kombitz.com/2023/09/28/pika-labs-text-to-video-optional-parameters-with-examples/","official":false},
+  {"title":"Pika Labs prompts 文档（Scribd 转载，第三方）","url":"https://www.scribd.com/document/686077587/PikaLabs-Prompts","official":false}
+ ],
+ "checked":"2026-12-07","confidence":"低。没找到 Pika 官方对 -camera 或运镜词的说明；运镜参数只有 2023 年第三方来源；版本以开发者站目录为准但未标注 latest。"},
+
+{"key":"higgsfield","name":"Higgsfield","vendor":"Higgsfield","latest_version":"Higgsfield 是聚合平台，自有产品为 Cinema Studio 4.0（2026，运镜预设 30+，单次最长 30 秒、最多 50 张参考图、最高 1080p；3.5 版只有 9 个预设）、Soul Cinema 模型、DoP；同时接入 Seedance 2.5 等第三方模型。Camera Controls 库独立于 Cinema Studio，官网页列出 65 个名字。",
+ "control":["界面运镜预设（Camera Controls 库）","Cinema Studio 里生成前选 camera / lens / aperture / movement","提示词里写预设名","首帧图（预设作用于图生视频）"],
+ "params":[
+  {"name":"Camera Controls 预设","values":"官网列出 65 个名字，见 presets","note":"在 higgsfield.ai/camera-controls 展示；运镜预设与提示词配合：官方博客说具体运镜由提示词给出，预设决定风格质感（'the preset sets the register it runs in'）。","url":"https://higgsfield.ai/camera-controls"},
+  {"name":"Cinema Studio 4.0 · Camera type","values":"Auto / Modern / 35mm Film / 8mm Film / DV Camcorder","note":"官方博客：相机、镜头、光圈、运动在生成前选，不写进提示词。","url":"https://higgsfield.ai/blog/cinema-studio-4-0"},
+  {"name":"Cinema Studio 4.0 · Lens","values":"Auto / Clean Sharp / Anamorphic / Vintage Anamorphic / Warm Vintage / Halation Vintage","note":"4.0 起镜头直接参与生成（3.5 是后期滤镜）。","url":"https://higgsfield.ai/blog/cinema-studio-4-0"},
+  {"name":"Cinema Studio 4.0 · Aperture","values":"Auto / f/1.4 Wide Open / f/4 Moderate / f/11 Deep Focus","note":"","url":"https://higgsfield.ai/blog/cinema-studio-4-0"},
+  {"name":"Cinema Studio · Tempo","values":"Auto / Chaotic / Dynamic / Calm / Single Shot","note":"控制剪辑节奏和切镜频率。","url":"https://higgsfield.ai/blog/ai-video-camera-control"},
+  {"name":"Cinema Studio 4.0 · 运镜预设","values":"30+，官方点名：POV、Robot Arm、Pan Left、Helicopter Shot、Dolly In、tracking、pedestal down","note":"官方没有公开完整清单。","url":"https://higgsfield.ai/blog/cinema-studio-4-0"}
+ ],
+ "presets":[
+  {"name_en":"General","name_cn":"通用","note":"通用运镜，官方无描述"},
+  {"name_en":"Static","name_cn":"固定","note":"镜头完全不动，只有主体动"},
+  {"name_en":"Dolly In","name_cn":"推近","note":"镜头平滑推向主体，增强聚焦或情绪"},
+  {"name_en":"Dolly Out","name_cn":"拉远","note":"镜头平滑后退，露出更多场景"},
+  {"name_en":"Super Dolly In","name_cn":"超级推近","note":"更直、更强的推向主体"},
+  {"name_en":"Super Dolly Out","name_cn":"超级拉远","note":"更直、更强的远离主体"},
+  {"name_en":"Double Dolly","name_cn":"双重推轨","note":"镜头与主体一起移动，主体居中、背景流动"},
+  {"name_en":"Dolly Left","name_cn":"左横移","note":"镜头向左侧向平移"},
+  {"name_en":"Dolly Right","name_cn":"右横移","note":"镜头向右侧向平移"},
+  {"name_en":"Zoom In","name_cn":"变焦推近","note":"镜头位置不动，焦距缓慢拉近主体"},
+  {"name_en":"Zoom Out","name_cn":"变焦拉远","note":"焦距缓慢拉远"},
+  {"name_en":"Crash Zoom In","name_cn":"急推变焦","note":"快速猛推向主体"},
+  {"name_en":"Crash Zoom Out","name_cn":"急拉变焦","note":"快速猛拉离主体"},
+  {"name_en":"Rapid Zoom In","name_cn":"快速推近","note":"快速推近，用于戏剧或喜剧节奏"},
+  {"name_en":"Rapid Zoom Out","name_cn":"快速拉远","note":"快速拉远"},
+  {"name_en":"Dolly Zoom In","name_cn":"滑动变焦（推）","note":"镜头一边靠近、焦距一边拉远，背景透视被扭曲"},
+  {"name_en":"Dolly Zoom Out","name_cn":"滑动变焦（拉）","note":"反向的滑动变焦"},
+  {"name_en":"YoYo Zoom","name_cn":"悠悠球变焦","note":"快速反复推拉变焦，俏皮有节奏"},
+  {"name_en":"Eyes In","name_cn":"推入眼睛","note":"镜头推进到角色眼睛里"},
+  {"name_en":"Mouth In","name_cn":"推入嘴巴","note":"快速推进嘴巴，用于超现实或搞笑转场"},
+  {"name_en":"Eating Zoom","name_cn":"吃东西变焦","note":"搞笑向的吃东西特写推进，不是通用运镜"},
+  {"name_en":"Crane Up","name_cn":"摇臂上升","note":"镜头升起，露出下方场景"},
+  {"name_en":"Crane Down","name_cn":"摇臂下降","note":"镜头降落到主体上"},
+  {"name_en":"Crane Over The Head","name_cn":"摇臂过头顶","note":"摇臂从人物头顶越过（官方/第三方均无描述，按名字推断）"},
+  {"name_en":"Jib Up","name_cn":"小摇臂上升","note":"更短更平滑的垂直上升"},
+  {"name_en":"Jib Down","name_cn":"小摇臂下降","note":"更短更平滑的垂直下降"},
+  {"name_en":"Tilt Up","name_cn":"向上摇","note":"机位不动，角度向上转"},
+  {"name_en":"Tilt Down","name_cn":"向下摇","note":"机位不动，角度向下转"},
+  {"name_en":"Aerial Pullback","name_cn":"航拍后拉","note":"升起后拉，主体缩小融进广阔场景（官方示例：山上岩石上的人，镜头拉远露出草坡和远山）"},
+  {"name_en":"Overhead","name_cn":"俯拍","note":"镜头在主体正上方，跟随其动作"},
+  {"name_en":"Arc Left","name_cn":"左弧线环绕","note":"围绕主体向左划弧"},
+  {"name_en":"Arc Right","name_cn":"右弧线环绕","note":"围绕主体向右划弧"},
+  {"name_en":"360 Orbit","name_cn":"360 度环绕","note":"绕主体转一整圈"},
+  {"name_en":"Lazy Susan","name_cn":"转盘式旋转","note":"像转盘一样围绕静止主体旋转"},
+  {"name_en":"3D Rotation","name_cn":"3D 旋转","note":"主体或产品原地旋转展示全貌"},
+  {"name_en":"Bullet Time","name_cn":"子弹时间","note":"动作冻结或极慢，镜头绕主体转"},
+  {"name_en":"Hero Cam","name_cn":"英雄镜头","note":"高速环绕，强度最大（官方示例：红夹克女子由暗剪影到明亮）"},
+  {"name_en":"Glam","name_cn":"魅力环绕","note":"高速环绕加慢动作的时尚大片感"},
+  {"name_en":"Pan Left","name_cn":"左摇","note":"机位不动向左转，揭示或跟随"},
+  {"name_en":"Pan Right","name_cn":"右摇","note":"机位不动向右转"},
+  {"name_en":"Whip Pan","name_cn":"甩镜","note":"极快的摇，画面模糊"},
+  {"name_en":"Flying Cam Transition","name_cn":"飞行镜头转场","note":"第一人称式快速俯冲与上升，穿越不同场景（官方示例：男子穿过拱门从尘土城市走进温暖客厅）"},
+  {"name_en":"FPV Drone","name_cn":"FPV 穿越机","note":"第一人称无人机流畅穿过狭窄空间"},
+  {"name_en":"Road Rush","name_cn":"公路疾驰","note":"高速向前的模糊感（官方示例：黑色 SUV 行驶在秋林弯道）"},
+  {"name_en":"Car Chasing","name_cn":"追车","note":"跟随高速行驶的车"},
+  {"name_en":"Car Grip","name_cn":"车载固定机位","note":"相机固定在车上"},
+  {"name_en":"Handheld","name_cn":"手持","note":"自然晃动、纪实粗粝感"},
+  {"name_en":"Wiggle","name_cn":"轻晃","note":"轻微抖动加平滑推拉或摇"},
+  {"name_en":"Snorricam","name_cn":"人体固定机位（Snorricam）","note":"相机绑在演员身上跟着其脚步，人脸稳定、背景晃，带眩晕感"},
+  {"name_en":"Head Tracking","name_cn":"头部跟随","note":"锁定头部，背景移动、脸保持居中"},
+  {"name_en":"Robo Arm","name_cn":"机械臂","note":"快速、精确的机械臂运镜"},
+  {"name_en":"Object POV","name_cn":"物体视角","note":"从某个物体的视点看场景"},
+  {"name_en":"Through Object In","name_cn":"穿过物体推入","note":"穿过一个物体进入场景（官方示例：通过物体看躺椅上读书的人）"},
+  {"name_en":"Through Object Out","name_cn":"穿过物体拉出","note":"穿过物体拉出场景（官方示例：骑车人透过门镜看，拉远露出门）"},
+  {"name_en":"Dutch Angle","name_cn":"荷兰角","note":"地平线倾斜，不安或惊悚感"},
+  {"name_en":"Incline","name_cn":"倾斜世界","note":"画面被倾到很陡的角度"},
+  {"name_en":"Fisheye","name_cn":"鱼眼","note":"超广角畸变，边缘弯曲"},
+  {"name_en":"Focus Change","name_cn":"焦点切换","note":"焦点从一个主体转到另一个"},
+  {"name_en":"Low Shutter","name_cn":"慢快门","note":"慢快门拖影，梦幻或拖尾"},
+  {"name_en":"Hyperlapse","name_cn":"移动延时","note":"镜头移动的延时摄影"},
+  {"name_en":"Timelapse Human","name_cn":"人物延时","note":"人物快进（官方示例：夜街上站着不动的女子）"},
+  {"name_en":"Timelapse Landscape","name_cn":"风景延时","note":"风景快进（官方示例：城市天际线由日落转入夜晚）"},
+  {"name_en":"Timelapse Glam","name_cn":"造型延时","note":"造型过程快进（官方示例：路边女子被人造型）"},
+  {"name_en":"Buckle Up","name_cn":"低位仰拍（系好安全带）","note":"从下方低角度，像隔着玻璃地板往上拍"},
+  {"name_en":"BTS","name_cn":"幕后花絮","note":"后拉露出摄制组和灯光，偏搞笑玩法（官方示例：黑西装男子坐长椅吃三明治，背后剧组布景）"}
+ ],
+ "keywords":[
+  {"en":"dolly / pan / zoom / orbit / tracking","cn":"推轨 / 摇 / 变焦 / 环绕 / 跟拍","quote":"官方博客的 Movement Dictionary 定义：Pan 机位不动水平转；Dolly 沿直线靠近或远离主体；Zoom 焦距变化；Orbit 绕主体环绕；Tracking 与移动主体保持相同距离并行。","url":"https://higgsfield.ai/blog/ai-video-camera-control"}
+ ],
+ "prompt_pattern":"Cinema Studio：先在界面选 Camera / Lens / Aperture / Movement（生成前选，不写进提示词），官方推荐顺序：先相机，再镜头，再光圈和调色；具体运镜动作仍由提示词给出，预设决定质感。Camera Controls：选一个预设加首帧图。第三方（非官方）建议在提示词里直接写预设的完整名字。",
+ "limits":"官网 camera-controls 页没有每个预设的说明，也没有总数声明；这页有重复名字（Jib down/Jib Down、Tilt up/Tilt Up 大小写变体）。Cinema Studio 4.0 的 30+ 预设官方只点名了几个，没有完整清单。预设描述除官方示例标注的外，来自第三方 Aliteq（它复述 Higgsfield 预设文字）。没有找到 Higgsfield 官方 API 里的运镜参数文档（docs.higgsfield.ai 只覆盖 Soul V2 和 Genjutsu 动作迁移）。",
+ "sources":[
+  {"title":"Higgsfield Camera Controls（官网，65 个预设名）","url":"https://higgsfield.ai/camera-controls","official":true},
+  {"title":"Higgsfield Creator Hub：AI video camera control","url":"https://higgsfield.ai/blog/ai-video-camera-control","official":true},
+  {"title":"Higgsfield Cinema Studio 4.0","url":"https://higgsfield.ai/blog/cinema-studio-4-0","official":true},
+  {"title":"Higgsfield API 文档","url":"https://docs.higgsfield.ai","official":true},
+  {"title":"Aliteq：Higgsfield camera moves（预设描述，第三方）","url":"https://aliteq.com/higgsfield-camera-moves","official":false}
+ ],
+ "checked":"2026-12-07","confidence":"中。预设名来自官方页面（65 个，较全）；中文说明里只有带「官方示例」的是官方原文改写，其余按第三方 Aliteq 描述或名字推断，未在 App 里逐个验证；Crane Over The Head、General 无描述。"},
+
+{"key":"midjourney","name":"Midjourney Video","vendor":"Midjourney","latest_version":"官方帮助中心没有写具体视频模型版本号，只写「Turn your images into captivating 5 second videos」。2025-06 发布的是 Video V1；第三方 2026 年文章说 Video V2 在开发中，没有官方发布证据。",
+ "control":["--motion low|high（唯一的运动强度开关）","首帧图","--end 结束帧","--loop","提示词（文字描述运动）","--raw"],
+ "params":[
+  {"name":"--motion","values":"low（默认）| high","note":"官方：Low Motion 'is more likely to result in still scenes, low camera motion, slow motion, or subtle character movements.'；High Motion 'is more likely to result in big camera motions and larger character movements.'，可能出现不真实或抖动。","url":"https://docs.midjourney.com/api/v2/help_center/en-us/articles/37460773864589.json"},
+  {"name":"--end","values":"图片 URL","note":"指定另一张图作结束帧。","url":"https://docs.midjourney.com/api/v2/help_center/en-us/articles/37460773864589.json"},
+  {"name":"--loop","values":"无值开关","note":"首尾相同做循环。","url":"https://docs.midjourney.com/api/v2/help_center/en-us/articles/37460773864589.json"},
+  {"name":"--raw","values":"开关","note":"'reduces the extra creative flair that Midjourney usually adds'，让提示词影响更大。","url":"https://docs.midjourney.com/api/v2/help_center/en-us/articles/37460773864589.json"},
+  {"name":"长度 / 分辨率","values":"起始 5 秒，每次延长 4 秒，最多延长 4 次到 21 秒；默认 480p，Standard/Pro/Mega 计划可在 Fast 模式出 720p","note":"输出比例跟随起始图。","url":"https://docs.midjourney.com/api/v2/help_center/en-us/articles/37460773864589.json"}
+ ],
+ "presets":[],
+ "keywords":[],
+ "prompt_pattern":"没查到官方运镜词清单。官方说明运镜主要由 --motion low/high 控制，再用文字描述想要的动作（官方帮助页没列具体运镜词）。",
+ "limits":"官方：没有专门运镜控制，只有 low/high 两档；high 可能不真实或抖动；输出 480p 默认；最长 21 秒。docs.midjourney.com/docs/video 和帮助中心页面本次 403，内容来自帮助中心 JSON 接口。",
+ "sources":[
+  {"title":"Midjourney 帮助中心：Video（JSON 接口读取）","url":"https://docs.midjourney.com/api/v2/help_center/en-us/articles/37460773864589.json","official":true},
+  {"title":"Midjourney docs: Video（403，仅见摘要）","url":"https://docs.midjourney.com/docs/video","official":true},
+  {"title":"TechCrunch：Midjourney V1 视频模型发布（第三方报道）","url":"https://techcrunch.com/2025/06/18/midjourney-launches-its-first-ai-video-generation-model-v1/","official":false}
+ ],
+ "checked":"2026-12-07","confidence":"中。官方帮助中心的 motion 说明读到了原文；视频模型最新版本号没查到官方说法（V2 是否发布不确定）。"},
+
+{"key":"grok","name":"xAI Grok Imagine 视频","vendor":"xAI","latest_version":"grok-imagine-video-1.5（原生 1080p，支持参考视频生成、首尾帧、关键帧）；grok-imagine-video-1.5-lite（最低价，720p 放大到 1080p）；经典版 grok-imagine-video（支持编辑和延长，最高 720p）。Runway 的 API 里叫 Grok Imagine Video 1.5。",
+ "control":["提示词","首帧图","last_frame 尾帧","keyframes 关键帧","reference_images 参考图","视频编辑 / 延长（经典版）"],
+ "params":[
+  {"name":"（无运镜参数）","values":"官方视频文档没有专门运镜字段","note":"运镜靠提示词。","url":"https://docs.grok.com/developers/model-capabilities/video/generation"},
+  {"name":"duration","values":"1–15 秒（默认 8）","note":"经典版参考生成最多 10 秒。","url":"https://docs.grok.com/developers/model-capabilities/video/generation"},
+  {"name":"aspect_ratio","values":"1:1, 16:9（默认）, 9:16, 4:3, 3:4, 3:2, 2:3, 21:9, 5:2","note":"图生视频时忽略，输出跟随输入图比例。","url":"https://docs.grok.com/developers/model-capabilities/video/generation"},
+  {"name":"resolution","values":"480p（默认）| 720p | 1080p","note":"","url":"https://docs.grok.com/developers/model-capabilities/video/generation"},
+  {"name":"image / last_frame","values":"首帧 / 尾帧；同时给则首尾都固定","note":"经典版不支持 last_frame、keyframes。","url":"https://docs.grok.com/developers/model-capabilities/video/generation"},
+  {"name":"keyframes","values":"最多 4 个 {image, timestamp_s}，时间点在 1/3 秒网格上，必须严格落在片段内部","note":"仅 1.5 系列。","url":"https://docs.grok.com/developers/model-capabilities/video/generation"},
+  {"name":"reference_images / reference_audios","values":"参考图；最多 3 个说话人预设声音","note":"参考生成在 1.5 上最高 720p。","url":"https://docs.grok.com/developers/model-capabilities/video/generation"}
+ ],
+ "presets":[],
+ "keywords":[
+  {"en":"drone shot","cn":"无人机镜头","quote":"Epic cinematic drone shot flying through mountain peaks","url":"https://docs.grok.com/developers/model-capabilities/video/generation"},
+  {"en":"camera pans out","cn":"镜头拉出/摇出","quote":"（官方示例请求提示词里让水冲下来、镜头 pans out，具体原句本次没抓到）","url":"https://docs.x.ai/docs/guides/video-generation"}
+ ],
+ "prompt_pattern":"没查到 xAI 官方运镜提示词指南。官方只在示例里用自然语言（如 'Epic cinematic drone shot flying through mountain peaks'）；运镜想精确控制，官方提供的是首帧 + 尾帧 / 关键帧。第三方（DEV 文章）建议分层：主体与场景 → 动作 → 镜头 → 风格光线，非官方。",
+ "limits":"官方：没有运镜参数；剪辑模式输出保留原时长（最多 8.7 秒）、最高 720p；经典版不支持 last_frame / keyframes；1.5 文生视频内部会先生成中间图但不返回；视频 URL 是临时的。没查到官方运镜词表。",
+ "sources":[
+  {"title":"xAI 文档：Video generation","url":"https://docs.grok.com/developers/model-capabilities/video/generation","official":true},
+  {"title":"xAI 文档：Model Capabilities（视频）","url":"https://docs.x.ai/docs/guides/video-generation","official":true},
+  {"title":"Runway API 模型列表（Grok Imagine Video 1.5 条目）","url":"https://docs.dev.runwayml.com/guides/models/","official":false},
+  {"title":"Replicate：How to prompt Grok Imagine Video 1.5（第三方）","url":"https://replicate.com/blog/grok-imagine","official":false}
+ ],
+ "checked":"2026-12-07","confidence":"中低。版本与参数是官方文档原文；运镜词和句式没查到官方说明。"},
+
+{"key":"ltx","name":"LTX（Lightricks）","vendor":"Lightricks","latest_version":"LTX-2.5（API：ltx-2-5-fast / ltx-2-5-pro，文生/图生/音频生视频，最高 4K）；前代 LTX-2.3（ltx-2-3-fast / ltx-2-3-pro）；开源 LTX-2 19B 有官方运镜 LoRA。",
+ "control":["提示词","camera_motion 预设参数（第三方平台转述，官方 API 文档页没写）","官方运镜 LoRA（开源 LTX-2 19B）","图生视频首帧","Motion Control IC-LoRA（控制物体运动，不是运镜）","多镜头提示词（LTX-2.5）"],
+ "params":[
+  {"name":"camera_motion","values":"dolly_in | dolly_out | dolly_left | dolly_right | jib_up | jib_down | static | focus_shift（部分平台另有 none）","note":"来自第三方平台（Atlas Cloud、Runware、fal）对 LTX-2.3 / 2.5 的说明：static 锁定镜头，none 由提示词决定。官方 docs.ltx.io 的图生视频接口页没列出该字段，需要上官方接口参考核对，所以这条标第三方。","url":"https://runware.ai/docs/models/lightricks-ltx-2-5-pro/guides/camera-movement"},
+  {"name":"官方运镜 LoRA（LTX-2 19B）","values":"Camera-Control Dolly-In / Dolly-Out / Dolly-Left / Dolly-Right / Jib-Up / Jib-Down / Static","note":"Lightricks 在 Hugging Face 发布；官方卡片建议：'To get the best results with Motion Camera LoRAs, you should describe the \"destination\" of the movement.'；LoRA 权重 1.0，用 ltx_pipelines.ti2vid_two_stages_hq；LTX-2 Community License。","url":"https://huggingface.co/Lightricks/LTX-2-19b-LoRA-Camera-Control-Dolly-In/blob/main/README.md"},
+  {"name":"API 模型","values":"ltx-2-5-fast / ltx-2-5-pro；示例 duration 8，resolution 1920x1080","note":"官方文档页。","url":"https://docs.ltx.io/api-documentation/api-reference/video-generation/image-to-video"}
+ ],
+ "presets":[
+  {"name_en":"Dolly In","name_cn":"推近","note":"镜头向前推向主体（官方 LoRA 名 Dolly-In）"},
+  {"name_en":"Dolly Out","name_cn":"拉远","note":"镜头后退拉远"},
+  {"name_en":"Dolly Left","name_cn":"左横移","note":"镜头向左平移，右侧内容揭示（Dolly-Right 卡片原意：横移揭示右侧内容）"},
+  {"name_en":"Dolly Right","name_cn":"右横移","note":"镜头向右平移，揭示右侧内容"},
+  {"name_en":"Jib Up","name_cn":"小摇臂上升","note":"镜头垂直上升"},
+  {"name_en":"Jib Down","name_cn":"小摇臂下降","note":"镜头垂直下降"},
+  {"name_en":"Static","name_cn":"固定","note":"锁定镜头不动"},
+  {"name_en":"Focus Shift","name_cn":"焦点转移","note":"在不同主体之间移焦（仅第三方平台列出）"}
+ ],
+ "keywords":[
+  {"en":"Follows / Tracks","cn":"跟随 / 跟拍","quote":"Follows, Tracks, Pans across, Circles around, Tilts upward, Pushes in / pulls back, Overhead view, Handheld movement, Over-the-shoulder, Wide establishing shot, Static frame","url":"https://docs.ltx.io/api-documentation/prompting-guide"},
+  {"en":"The camera pans right","cn":"镜头右摇","quote":"The camera pans right, slowly revealing a construction site surrounded by workers in hard hats.","url":"https://docs.ltx.io/api-documentation/prompting-guide"},
+  {"en":"The camera pans slowly left","cn":"镜头缓慢左摇","quote":"The camera pans slowly left to a small frog in the front row","url":"https://docs.ltx.io/api-documentation/prompting-guide"},
+  {"en":"lingering shot","cn":"停留镜头","quote":"A lingering shot holds on the guilty frog.","url":"https://docs.ltx.io/api-documentation/prompting-guide"},
+  {"en":"hard cut / match cut（多镜头）","cn":"硬切 / 匹配剪辑","quote":"A hard cut transitions to… / The view cuts to a close-up of… / A match cut connects…","url":"https://docs.ltx.io/api-documentation/prompting-guide"}
+ ],
+ "prompt_pattern":"官方提示词指南：单镜头写一段流畅的现在时段落，约 4–8 句；运镜相对主体描述，并写运动完成后主体的样子（'Describing how subjects appear after the movement helps the model complete the motion accurately.'）。多镜头（LTX-2.5）：按时间顺序写一段，每次切换写明转场、重建新景别，建议每次生成 2–4 个镜头。官方 LoRA 卡片建议描述运动的「终点」。例：The camera pans right, slowly revealing a construction site surrounded by workers in hard hats.",
+ "limits":"官方：多镜头仅 LTX-2.5，建议 2–4 个镜头；图生视频建议单一连续镜头；高度混乱的运动易出伪影；不要把别的模型的标签语法或镜头清单格式直接贴过来。官方运镜 LoRA 针对开源 LTX-2 19B，社区 LoRA（如 2.3 的 tilt/pan/zoom）不是官方发布。LTX 官方 prompting-guide 页面用 docs.ltx.io 域名读取（旧域名 docs.ltx.video 返回 403/301）。",
+ "sources":[
+  {"title":"LTX API 文档：Prompting Guide","url":"https://docs.ltx.io/api-documentation/prompting-guide","official":true},
+  {"title":"LTX API 文档索引 llms.txt（模型 LTX-2.5 / 2.3）","url":"https://docs.ltx.io/llms.txt","official":true},
+  {"title":"LTX API：image-to-video 接口参考","url":"https://docs.ltx.io/api-documentation/api-reference/video-generation/image-to-video","official":true},
+  {"title":"Lightricks Hugging Face：LTX-2 19B Camera Control Dolly-In","url":"https://huggingface.co/Lightricks/LTX-2-19b-LoRA-Camera-Control-Dolly-In/blob/main/README.md","official":true},
+  {"title":"Runware：LTX-2.5 Pro camera movement（第三方，camera_motion 值）","url":"https://runware.ai/docs/models/lightricks-ltx-2-5-pro/guides/camera-movement","official":false},
+  {"title":"Atlas Cloud：LTX 2.3 Pro image-to-video（第三方）","url":"https://www.atlascloud.ai/models/ltx/ltx-2.3-pro/image-to-video","official":false}
+ ],
+ "checked":"2026-12-07","confidence":"中。提示词指南和运镜 LoRA 是官方原文；camera_motion 参数值只有第三方平台来源，官方 API 参考页没写。"}
+]

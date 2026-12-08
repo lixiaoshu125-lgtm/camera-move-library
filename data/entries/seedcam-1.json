@@ -1,0 +1,2404 @@
+[
+ {
+  "id": "seedcam-act01-bullettimeorbit",
+  "name_cn": "子弹时间环绕",
+  "name_en": "Bullet-time orbit",
+  "aliases": [
+   "子弹时间",
+   "时间定格环绕",
+   "冻结时间环绕",
+   "Matrix effect",
+   "freeze-frame orbit",
+   "time slice",
+   "bullet time"
+  ],
+  "type": "环绕",
+  "level": "进阶",
+  "summary": "动作到最高点时画面几乎定住，摄影机绕着悬在半空的主体转半圈（约180°），转完时间恢复正常。",
+  "feel": "时间停了，我们在一个瞬间里绕着走一圈：震撼，又有点不真实。",
+  "content": [
+   "动作运动",
+   "美食饮品",
+   "奇幻科幻"
+  ],
+  "genres": [
+   "产品广告",
+   "发布片",
+   "MV与时尚片"
+  ],
+  "mood": [
+   "炫技眩晕",
+   "紧张冲击"
+  ],
+  "pairs": "前面用正常速度的助跑、起跳铺垫，转完接正常速度的落地；配一声低沉的音效更有「时间停住」的感觉。",
+  "pitfalls": "定格的瞬间要选「结果发生之前」，定在没信息的姿势上就白转了。一片只用一次，多了就不稀罕。AI 模型常见问题：环绕转不满半圈、转到一半主体动了、定格时衣服头发还在飘（要写清「全部悬停」）。",
+  "spot": "主体和周围的灰尘、水花、衣角都停在半空，只有摄影机在动，背景视差持续变化。",
+  "confuse": "普通环绕（主体和世界都在动）；慢动作（时间慢但不停，镜头不绕）。",
+  "prompt_cn": "动作到最高点时时间几乎冻结，【主体】悬在半空，周围的灰尘和衣角都停住；镜头保持全景，绕着【主体】匀速转半圈约180°，转完时间恢复正常，【主体】落地。",
+  "prompt_en": "At the apex of the action time freezes, [subject] hangs in mid-air with dust and fabric suspended; the camera holds a full shot and orbits 180 degrees around [subject] at a steady speed, then time resumes and [subject] lands.",
+  "numbers": "28mm，全景（含身边的物体）；最高点前 0.3 秒把时间放慢到近乎静止，静止约 3.8 秒、镜头绕 180°（约 47°/秒），之后缓回正常速度落地。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-act01-bullettimeorbit.mp4",
+   "poster": "media/seedcam-act01-bullettimeorbit.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ACT01-BulletTimeOrbit"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ACT01-BulletTimeOrbit",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "广告的高潮一击：饮料开瓶、运动员起跳、产品爆开的瞬间用它定格，一片只用一次。",
+  "avatar_how": "",
+  "look": "时间定住，镜头绕着半空中的人或动作转一圈，周围世界悬停，慢而震撼。"
+ },
+ {
+  "id": "seedcam-act02-snorricam",
+  "name_cn": "胸挂镜头（斯诺里镜头）",
+  "name_en": "Snorricam",
+  "aliases": [
+   "Snorricam",
+   "斯诺里摄影",
+   "身体绑定镜头",
+   "胸挂摄影",
+   "body-mounted camera",
+   "body cam rig",
+   "胸前固定机位"
+  ],
+  "type": "第一人称与装机",
+  "level": "进阶",
+  "summary": "摄影机用支架固定在演员胸前，镜头正对他的脸，人在画面里几乎不动，背景跟着身体剧烈晃动。",
+  "feel": "我们被绑在他身上：他定着，世界在甩，慌乱、失控。",
+  "content": [
+   "人物/时尚",
+   "动作运动"
+  ],
+  "genres": [
+   "剧情短片",
+   "MV与时尚片"
+  ],
+  "mood": [
+   "紧张冲击",
+   "炫技眩晕"
+  ],
+  "pairs": "常夹在追逐戏里，只用几秒；前后接普通的跑动镜头，对比更强。",
+  "pitfalls": "镜头焦段长或支架臂太长，主体填不满画面，就变成普通跟拍，背景也不晃了。别拍太久，观众会晕。AI 模型常见问题：人脸在画面里漂移而不是固定、背景不够晃，要写明「人脸始终固定在画面中央」。",
+  "spot": "人脸在画面里位置不动，背景在他身后左右上下剧烈摇。",
+  "confuse": "第一人称（看到的是他看到的东西，不是他的脸）；手持跟拍（人也在画面里晃）。",
+  "prompt_cn": "摄影机固定在【主体】胸前，镜头朝向他的脸，18mm 广角；【主体】的脸始终固定在画面中央几乎不动，背景随着奔跑剧烈晃动，转弯时整体倾斜。",
+  "prompt_en": "A body-mounted camera strapped to [subject]'s chest, 18mm wide lens facing his face; his face stays locked in the centre of the frame while the background lurches violently with each stride and tilts in turns.",
+  "numbers": "18mm；支架臂离胸口约 1.4 米，主体填满画面；跟着身体自己的起伏（实测约 18 厘米），转弯时跟着倾斜。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-act02-snorricam.mp4",
+   "poster": "media/seedcam-act02-snorricam.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ACT02-Snorricam"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ACT02-Snorricam",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "游戏预告或悬疑广告里表现惊慌逃跑的几秒；一般产品广告不适合。",
+  "avatar_how": "",
+  "look": "镜头像绑在人身上，人几乎不动、背景剧烈晃，有慌乱失控的紧张感。"
+ },
+ {
+  "id": "seedcam-act03-crashzoomfight",
+  "name_cn": "打斗急推甩镜",
+  "name_en": "Crash zoom and whip (fight)",
+  "aliases": [
+   "急推变焦",
+   "crash zoom",
+   "whip pan",
+   "甩镜",
+   "急甩",
+   "快速变焦+甩摇",
+   "打斗镜头"
+  ],
+  "type": "甩与急动",
+  "level": "进阶",
+  "summary": "手持双人镜头里，拳头命中的瞬间镜头在 0.2 秒内猛推到拳头和头部，停约 1 秒，再随着人倒下快速甩下去，接一个低位广角。",
+  "feel": "那一下打中了：镜头一冲、一甩，冲击感和节奏都很猛。",
+  "content": [
+   "动作运动",
+   "对话剧情"
+  ],
+  "genres": [
+   "剧情短片",
+   "发布片"
+  ],
+  "mood": [
+   "紧张冲击"
+  ],
+  "pairs": "后面接低机位广角站在倒下的人上方（同一侧，不越轴）；配一声重击音效，镜头跟着声音切。",
+  "pitfalls": "拳还没到就先推，会预告结果；甩到的画面没构图就是废镜头。一场戏只用一次。AI 模型常见问题：急推一路推过头、甩完画面糊成一团、一句话里写太多动作模型只做一个，建议拆成「推」和「甩」两个镜头分开出。",
+  "spot": "一次很快的变焦（画面整体放大、没有视差），接着一次快速的横甩或下甩，中间有短暂停顿。",
+  "confuse": "普通推镜头（慢、有视差）；单纯的甩镜转场（没有命中点的急推）。",
+  "prompt_cn": "手持中景拍两人对打；【主体】出拳命中的瞬间镜头快速变焦推近到拳头和头部，停一秒，再顺着倒下的人快速向下甩，落到一个稳定的中近景。",
+  "prompt_en": "Handheld two-shot of a fight; the instant [subject]'s punch lands, the lens crash-zooms in on fist and head, holds for a beat, then whips down with the falling body and settles on a stable medium close-up.",
+  "numbers": "手持 35mm 双人镜头；命中时 35mm→85mm 仅 0.2 秒；停 1 秒；顺着倒下甩 0.28 秒，落在 45mm；之后切到同一侧的 24mm 低位广角。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-act03-crashzoomfight.mp4",
+   "poster": "media/seedcam-act03-crashzoomfight.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ACT03-CrashZoomFight"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ACT03-CrashZoomFight",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "动作类游戏预告的打击点；广告里做一击即中的转折可短用。",
+  "avatar_how": "",
+  "look": "命中瞬间镜头猛推再甩向倒下的人，冲击感强、节奏很快。"
+ },
+ {
+  "id": "seedcam-act04-sprintdollyzoom",
+  "name_cn": "冲刺滑动变焦",
+  "name_en": "Sprint dolly zoom",
+  "aliases": [
+   "滑动变焦",
+   "希区柯克变焦",
+   "dolly zoom",
+   "vertigo effect",
+   "Hitchcock zoom",
+   "推拉变焦",
+   "跑步滑动变焦"
+  ],
+  "type": "滑动变焦",
+  "level": "进阶",
+  "summary": "摄影机退着领跑，一边后拉一边把焦段从广角拉到长焦，跑步的人景别不变，身后远处的大门却越来越大、越逼越近。",
+  "feel": "人越跑，身后的世界追得越紧，空间被拉扯，速度和压迫感一起上来。",
+  "content": [
+   "动作运动",
+   "人物/时尚"
+  ],
+  "genres": [
+   "发布片",
+   "剧情短片",
+   "品牌片"
+  ],
+  "mood": [
+   "紧张冲击",
+   "炫技眩晕"
+  ],
+  "pairs": "背景要有远处的大形状（门、柱廊）；前面用普通跑步镜头铺垫，滑动变焦放在高潮处。",
+  "pitfalls": "镜头移动和焦段变化没配好，人的大小会跟着变；背景没有线条和远处的东西，就看不出空间被拉扯。AI 模型常见问题：只做了推或只做了变焦，没有「人不变、背景变」的效果，要写清人的景别始终不变。",
+  "spot": "人在画面里大小不变，远处背景却在放大、逼近，透视被压缩。",
+  "confuse": "普通推镜头（人也在变大）；单纯变焦（没有摄影机移动）。",
+  "prompt_cn": "摄影机在【主体】前方退着领跑，一边向后拉一边把焦段从广角拉长到中长焦；【主体】始终保持全景大小，身后远处的大门越来越大、越逼越近，画面保持水平。",
+  "prompt_en": "The camera leads [subject] while backing away and zooming from wide to telephoto at the same time; [subject] stays the same size in a full shot while the gate far behind grows larger and looms closer, framing kept level.",
+  "numbers": "24mm→85mm，约 5.6 秒；摄影机从 3.5 米退到 12 米，髋部高度保持水平；跑者速度约 5.2 米/秒，始终保持全景，远处大门放大约 3.5 倍。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-act04-sprintdollyzoom.mp4",
+   "poster": "media/seedcam-act04-sprintdollyzoom.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ACT04-SprintDollyZoom"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ACT04-SprintDollyZoom",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "运动品牌广告的奔跑镜头，或游戏预告里的追逐段落。",
+  "avatar_how": "",
+  "look": "人奔跑时背景尽头越逼越近，空间被拉扯，速度感很强。"
+ },
+ {
+  "id": "seedcam-act05-parkourtrack",
+  "name_cn": "跑酷跟拍",
+  "name_en": "Parkour track",
+  "aliases": [
+   "跑酷侧跟",
+   "侧面跟拍",
+   "平行跟拍",
+   "tracking shot",
+   "side tracking",
+   "track alongside",
+   "车载跟拍"
+  ],
+  "type": "跟拍",
+  "level": "进阶",
+  "summary": "摄影机装在车上，在人侧面约 5 米处平行跟着跑，全景完整拍下他冲刺、爬上石块、跳下翻滚再继续跑，一镜到底。",
+  "feel": "我们和他一起跑，整个身体怎么解决障碍看得清清楚楚：技巧、速度、流畅。",
+  "content": [
+   "动作运动"
+  ],
+  "genres": [
+   "发布片",
+   "产品广告",
+   "MV与时尚片"
+  ],
+  "mood": [
+   "紧张冲击",
+   "沉浸代入"
+  ],
+  "pairs": "整个动作用一镜拍完，观众才信这是真的；前面可以先给一个起跑的近景。",
+  "pitfalls": "把动作剪成好几段就失去「真的做到了」的说服力；跟拍镜头不要跟着人的跳动一起上下跳，要平滑。AI 模型常见问题：长动作中途人物变形、障碍物位置漂移、速度越来越慢，建议把动作拆短并写清起点终点。",
+  "spot": "镜头与人保持同速、侧面平行移动，人始终全身在画面里，背景横向掠过。",
+  "confuse": "手持跟在身后的跟拍（那是背面）；普通横移（摄影机不一定跟着人的速度）。",
+  "prompt_cn": "全景侧面跟拍，摄影机在【主体】侧面约5米处平行同速移动，一镜到底拍下他冲刺、跃上障碍、翻滚落地继续奔跑；镜头平稳不跟着人上下跳，【主体】始终全身在画面内。",
+  "prompt_en": "A side-on full-shot tracking move, the camera running alongside [subject] about 5 metres away at matching speed, one continuous take of sprint, leap onto the obstacle, roll and run on; the camera stays smooth and does not bob with the runner, [subject] always fully in frame.",
+  "numbers": "35mm，全景侧面；摄影机离人约 5 米平行同速移动；机位高度用约 1.4 秒平滑，不随跑者起伏。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-act05-parkourtrack.mp4",
+   "poster": "media/seedcam-act05-parkourtrack.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ACT05-ParkourTrack"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ACT05-ParkourTrack",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "运动、出行类广告展示身体能力与流畅感。",
+  "avatar_how": "",
+  "look": "镜头跟着全身一起跑，看人越过障碍，流畅有速度。"
+ },
+ {
+  "id": "seedcam-act06-herolowarc",
+  "name_cn": "英雄低位弧线",
+  "name_en": "Hero low arc",
+  "aliases": [
+   "低角度弧线",
+   "英雄镜头",
+   "hero shot",
+   "low angle arc",
+   "低机位环绕",
+   "英雄登场",
+   "地面环绕"
+  ],
+  "type": "环绕",
+  "level": "进阶",
+  "summary": "摄影机贴着地面、微微仰拍，在迎面走来的人前方画出约 80° 的弧线，弧线中段人的步伐放慢一拍再恢复。",
+  "feel": "他来了：比生活大一号，时间都在他身边弯了一下。",
+  "content": [
+   "人物/时尚",
+   "动作运动",
+   "汽车交通"
+  ],
+  "genres": [
+   "品牌片",
+   "发布片",
+   "MV与时尚片"
+  ],
+  "mood": [
+   "紧张冲击",
+   "高级舒缓"
+  ],
+  "pairs": "前面接远景的人影，后面接近景脸或产品；配一声低频的鼓点。",
+  "pitfalls": "只把走路放慢、别的东西都不动，很假：灰尘、衣角、镜头也要同步变慢。仰角太大会看不清脸。AI 模型常见问题：弧线变成直线推进、中间放慢不自然，要写明弧线方向和放慢只在中段。",
+  "spot": "镜头很低、微仰，在人前方画弧；中段动作放慢，两头恢复正常速度。",
+  "confuse": "普通环绕（平视、速度不变）；仰拍静止镜头（不画弧）。",
+  "prompt_cn": "镜头贴近地面微微仰拍，中景偏广，在迎面走来的【主体】前方缓慢画出约80°弧线；弧线中段【主体】的步伐放慢，灰尘和镜头同步变慢，随后恢复正常速度。",
+  "prompt_en": "A ground-hugging camera looking slightly up in a medium-wide frame sweeps in a slow 80-degree arc across the front of [subject] walking toward it; midway the walk slows to a heavy pace with dust and camera slowing together, then returns to normal speed.",
+  "numbers": "21mm，镜头离地约 0.45 米，仰角约 30°，中景偏广；绕前方弧线 80°，匀速约 9°/秒；弧线中段约 1.5 秒时间放慢到约 0.3 倍。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-act06-herolowarc.mp4",
+   "poster": "media/seedcam-act06-herolowarc.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ACT06-HeroLowArc"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ACT06-HeroLowArc",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "品牌片中的主角登场、代言人亮相。",
+  "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+  "look": "低机位绕出弧线，人显得比生活大，时间像被弯过。"
+ },
+ {
+  "id": "seedcam-act07-fightcoverage",
+  "name_cn": "打斗分镜覆盖",
+  "name_en": "Fight coverage",
+  "aliases": [
+   "打斗覆盖",
+   "格斗分镜",
+   "fight coverage",
+   "master shot + OTS",
+   "过肩对打",
+   "动作戏分镜",
+   "对打调度"
+  ],
+  "type": "组合与一镜到底",
+  "level": "组合",
+  "summary": "一套四五个镜头讲清一场对打：先手持远景交代位置，再过肩看出拳，再特写关键一击，最后单人镜头拍倒下，全都在同一侧不越轴。",
+  "feel": "谁打谁、先后顺序一目了然：先看清场面，再逐步压近，把重点一击放大。",
+  "content": [
+   "动作运动",
+   "对话剧情"
+  ],
+  "genres": [
+   "剧情短片",
+   "发布片"
+  ],
+  "mood": [
+   "紧张冲击"
+  ],
+  "pairs": "在每一拳刚开始时切，不在中间切；音效和拳击点对齐，节奏更紧。",
+  "pitfalls": "拳还没打完就切走；越轴（左右打乱），观众搞不清谁在打谁。AI 模型常见问题：一句提示里写多镜头，模型常只做一个或位置乱掉，多段分镜要一镜一镜出再剪。",
+  "spot": "同一场戏里远景、过肩、特写、单人依次出现，机位都在一条线的同一侧。",
+  "confuse": "一镜到底的打斗（不切镜头）；跑酷跟拍（只有一个镜头）。",
+  "prompt_cn": "打斗分四个镜头，机位始终在同一侧：手持广角交代两人位置；过肩中景看【主体】出拳；长焦近景拍关键一击；最后给被打倒的人一个单人镜头。每次在出拳开始时切镜，不在拳中间切。",
+  "prompt_en": "A fight in four shots, all from the same side of the line: a handheld wide master of both fighters; an over-the-shoulder medium on [subject] throwing the punch; a tight telephoto insert on the key blow; a single of the one who goes down. Cut at the start of each blow, never during it.",
+  "numbers": "手持 28mm 广角主镜头，过肩 50mm，关键一击 85mm 特写，倒下的人 32mm 单人；全部在轴线同一侧，在每一拳开始时切。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-act07-fightcoverage.mp4",
+   "poster": "media/seedcam-act07-fightcoverage.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ACT07-FightCoverage"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ACT07-FightCoverage",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "游戏预告里的战斗过场；广告里很少用。",
+  "avatar_how": "",
+  "look": "先远景交代位置，再逐步推近到近景，把打斗讲清谁打谁。"
+ },
+ {
+  "id": "seedcam-act08-falldrop",
+  "name_cn": "坠落镜头",
+  "name_en": "Fall drop",
+  "aliases": [
+   "坠落镜头",
+   "跟随倒下",
+   "falling camera",
+   "drop shot",
+   "fall drop",
+   "跟着倒地下降",
+   "下坠摇臂"
+  ],
+  "type": "升降",
+  "level": "进阶",
+  "summary": "一个人被打倒后向后倒，摄影机落后一拍，跟着从 1.45 米快速降到离地 0.24 米，落在他头旁，随后焦点转到站着的那个人。",
+  "feel": "我们跟着他往下掉，地面迎上来，最后站着的那个人显得特别高大。",
+  "content": [
+   "动作运动",
+   "对话剧情"
+  ],
+  "genres": [
+   "剧情短片",
+   "发布片"
+  ],
+  "mood": [
+   "紧张冲击"
+  ],
+  "pairs": "前面接命中一拳的镜头，后面用焦点转移到站着的人；配地面撞击音效。",
+  "pitfalls": "摄影机比人先掉就像预告，镜头要永远落后一拍跟随。AI 模型常见问题：摄影机没降到地面、人倒下和镜头不同步，要写清先后。",
+  "spot": "摄影机下降的速度像自由落体，跟在身体后面，最后很低、仰视站着的人。",
+  "confuse": "普通下降（升降）；低角度静止镜头。",
+  "prompt_cn": "【主体】被击中后向后倒下，镜头落后一拍跟着快速下降，从站立高度降到贴近地面，落在他头旁；落地后焦点转向站着的人，对方在画面上方显得高大。",
+  "prompt_en": "[subject] collapses backward and the camera drops a beat behind the body, falling from standing height to near the floor beside his head; then focus pulls to the person left standing, towering above in frame.",
+  "numbers": "35mm→28mm；摄影机在约 0.75 秒内从离地 1.45 米降到 0.24 米（按重力加速的节奏），落点离头约 1.6 米。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-act08-falldrop.mp4",
+   "poster": "media/seedcam-act08-falldrop.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ACT08-FallDrop"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ACT08-FallDrop",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "游戏预告或灾难感广告的坠落、转折一刻。",
+  "avatar_how": "",
+  "look": "跟着人往下掉，地面迎上来，最后站着的那个显得高大。"
+ },
+ {
+  "id": "seedcam-ang01-extremewide",
+  "name_cn": "极远景",
+  "name_en": "Extreme wide shot",
+  "aliases": [
+   "大远景",
+   "极远景",
+   "EWS",
+   "ELS",
+   "extreme long shot",
+   "extreme wide shot",
+   "全景远眺",
+   "环境镜头"
+  ],
+  "type": "景别",
+  "level": "角度景别",
+  "summary": "摄影机离得很远（约 40 米）固定不动，人只占画面高度的二十分之一，地点才是主角。",
+  "feel": "空旷、有气势，人显得很小，环境和孤独感先出来。",
+  "content": [
+   "风景城市",
+   "建筑空间",
+   "人物/时尚"
+  ],
+  "genres": [
+   "品牌片",
+   "旅拍纪录",
+   "剧情短片"
+  ],
+  "mood": [
+   "高级舒缓",
+   "稳定克制"
+  ],
+  "pairs": "常放在开场建立环境，或结尾拉远落 logo；后面接远景或全景介绍人物。",
+  "pitfalls": "人太小就找不到，要保证观众还能一眼找到他；时间太长会闷。AI 模型常见问题：人物细节糊成一团，要写明「人只占画面的一小块、仍能认出」。",
+  "spot": "人是一个小点，占画面高度约二十分之一。",
+  "confuse": "远景（人是全身、占画面一半以上）。",
+  "prompt_cn": "极远景，固定机位，24mm 广角，【主体】很小地站在空旷场景中，只占画面高度约二十分之一，环境是主角，镜头不动。",
+  "prompt_en": "Extreme wide shot, locked-off 24mm, [subject] a tiny figure in a vast setting taking about one twentieth of the frame height, the environment is the subject, no camera movement.",
+  "numbers": "24mm，距离约 40 米，固定机位，人物约占画面高度 1/20。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-ang01-extremewide.mp4",
+   "poster": "media/seedcam-ang01-extremewide.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG01-ExtremeWide"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG01-ExtremeWide",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "广告开场建立环境，或收尾时拉远落品牌 logo。",
+  "avatar_how": "",
+  "look": "地点是主角，人小小地站在场景里，空旷大气。"
+ },
+ {
+  "id": "seedcam-ang02-wide",
+  "name_cn": "远景",
+  "name_en": "Wide shot",
+  "aliases": [
+   "远景",
+   "大全景",
+   "WS",
+   "wide shot",
+   "long shot",
+   "LS",
+   "全景",
+   "建立镜头"
+  ],
+  "type": "景别",
+  "level": "角度景别",
+  "summary": "整个人完整入镜，周围场景也在，镜头固定在平视高度。",
+  "feel": "交代清楚：他是谁，在哪儿。",
+  "content": [
+   "人物/时尚",
+   "建筑空间",
+   "口播真人"
+  ],
+  "genres": [
+   "数字人口播",
+   "品牌片",
+   "剧情短片"
+  ],
+  "mood": [
+   "稳定克制"
+  ],
+  "pairs": "常接在极远景后，再切中景或近景；口播前先用它交代场景。",
+  "pitfalls": "停太久而画面没变化会冷场；人太小看不清表情。AI 模型常见问题：「远景」被理解成极远景，要写「全身并带周围环境」。",
+  "spot": "全身在画面里，上下留有空间，周围环境占大半。",
+  "confuse": "极远景（人只是个点）；全身景（更聚焦人，环境少）。",
+  "prompt_cn": "远景，固定机位，平视高度，28mm，【主体】全身入镜，周围环境完整可见，镜头不动。",
+  "prompt_en": "Wide shot, locked-off at eye height, 28mm, [subject] seen head to toe with the surrounding set visible, no camera movement.",
+  "numbers": "28mm，全身加周围场景，平视高度，固定机位。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-ang02-wide.mp4",
+   "poster": "media/seedcam-ang02-wide.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG02-Wide"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG02-Wide",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "口播前先用远景交代场景，再切近景开口。",
+  "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+  "look": "交代人是谁、在哪，空间和人物都在。"
+ },
+ {
+  "id": "seedcam-ang03-full",
+  "name_cn": "全身景",
+  "name_en": "Full shot",
+  "aliases": [
+   "全身景",
+   "全身镜头",
+   "全景",
+   "FS",
+   "full shot",
+   "full-length shot",
+   "头到脚"
+  ],
+  "type": "景别",
+  "level": "角度景别",
+  "summary": "从头到脚拍全身，脚刚好留在画面下边缘之内，机位约 6 米。",
+  "feel": "看清他站姿、走姿和整体气质。",
+  "content": [
+   "人物/时尚",
+   "动作运动",
+   "口播真人"
+  ],
+  "genres": [
+   "产品广告",
+   "数字人口播",
+   "MV与时尚片"
+  ],
+  "mood": [
+   "稳定克制"
+  ],
+  "pairs": "常接中景或特写看细节；服装、鞋类广告先全身再给细节。",
+  "pitfalls": "把脚在脚踝处切掉很难看，要么完整露脚、要么拉得更远。AI 模型常见问题：脚被裁掉、人物比例变形，要写「脚完整在画面内」。",
+  "spot": "头顶和脚底都在画面里，头和脚各留一点空。",
+  "confuse": "牛仔景（只到大腿）；远景（人更小、环境更多）。",
+  "prompt_cn": "全身景，35mm，镜头距离约6米，【主体】从头到脚完整入画，脚刚好留在画面下边缘内，镜头固定。",
+  "prompt_en": "Full shot, 35mm from about 6 metres, [subject] head to toe fully in frame with the feet just inside the bottom edge, locked-off camera.",
+  "numbers": "35mm，距离约 6 米，脚刚好在画面下边缘内。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-ang03-full.mp4",
+   "poster": "media/seedcam-ang03-full.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG03-Full"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG03-Full",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "服装、运动品牌展示全身造型，数字人全身口播也用。",
+  "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+  "look": "从头到脚的全身，看姿态和气质。"
+ },
+ {
+  "id": "seedcam-ang04-cowboy",
+  "name_cn": "牛仔景（大腿以上）",
+  "name_en": "Cowboy shot (medium wide)",
+  "aliases": [
+   "牛仔镜头",
+   "七分身",
+   "中远景",
+   "cowboy shot",
+   "medium wide shot",
+   "MWS",
+   "American shot",
+   "美式镜头"
+  ],
+  "type": "景别",
+  "level": "角度景别",
+  "summary": "画面下边缘落在大腿中部，手和脸都在画面里，机位约 4 米。",
+  "feel": "手和脸都能看清：有对峙感，也方便看动作。",
+  "content": [
+   "人物/时尚",
+   "产品特写",
+   "口播真人"
+  ],
+  "genres": [
+   "数字人口播",
+   "产品广告",
+   "剧情短片"
+  ],
+  "mood": [
+   "稳定克制",
+   "紧张冲击"
+  ],
+  "pairs": "介于全身和中景之间，常用来看手拿产品、做手势；前面全身、后面中景都顺。",
+  "pitfalls": "画面边缘切在膝盖或关节上很别扭，要落在关节之间（大腿中部）。AI 模型常见问题：被理解成普通中景或全身，要写「到大腿中部」。",
+  "spot": "画面下沿在大腿中部，手垂在画面里。",
+  "confuse": "中景（到腰）；全身景（到脚）。",
+  "prompt_cn": "牛仔景，40mm，镜头距离约4米，画面下边缘落在大腿中部，【主体】的手和脸都清楚入画，镜头固定。",
+  "prompt_en": "Cowboy shot, 40mm from about 4 metres, frame cut at mid-thigh so [subject]'s hands and face are both visible, locked-off camera.",
+  "numbers": "40mm，距离约 4 米，画面下沿在大腿中部。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-ang04-cowboy.mp4",
+   "poster": "media/seedcam-ang04-cowboy.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG04-Cowboy"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG04-Cowboy",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "产品演示：手拿产品、人在讲解，数字人口播很实用。",
+  "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+  "look": "大腿以上入镜，手和脸都能看清。"
+ },
+ {
+  "id": "seedcam-ang05-medium",
+  "name_cn": "中景",
+  "name_en": "Medium shot",
+  "aliases": [
+   "中景",
+   "半身镜头",
+   "腰部以上",
+   "MS",
+   "medium shot",
+   "mid shot",
+   "标准景别"
+  ],
+  "type": "景别",
+  "level": "角度景别",
+  "summary": "拍到腰以上，机位约 3 米，眼睛落在画面上三分之一线附近。",
+  "feel": "自然、不用力：人和环境刚好平衡。",
+  "content": [
+   "口播真人",
+   "对话剧情",
+   "人物/时尚"
+  ],
+  "genres": [
+   "数字人口播",
+   "科普短视频",
+   "剧情短片"
+  ],
+  "mood": [
+   "稳定克制",
+   "真实随性"
+  ],
+  "pairs": "是默认景别，常和更近、更远的镜头交替用；对话戏用它做基础覆盖。",
+  "pitfalls": "整片都用中景会平淡，要和近景、远景交替。AI 模型常见问题：人物手部变形、被自动推近，写清「画面固定、到腰部」。",
+  "spot": "画面下沿在腰部，头顶留一点空。",
+  "confuse": "牛仔景（到大腿）；中近景（到胸口）。",
+  "prompt_cn": "中景，50mm，镜头距离约3米，拍到【主体】腰部以上，眼睛落在画面上三分之一，镜头固定。",
+  "prompt_en": "Medium shot, 50mm from about 3 metres, [subject] framed from the waist up with the eyes on the upper third, locked-off camera.",
+  "numbers": "50mm，距离约 3 米，腰部以上，眼睛在画面上三分之一。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-ang05-medium.mp4",
+   "poster": "media/seedcam-ang05-medium.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG05-Medium"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG05-Medium",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "数字人口播的默认机位，也是产品介绍最稳的镜头。",
+  "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+  "look": "人和环境平衡的默认景别，自然不出错。"
+ },
+ {
+  "id": "seedcam-ang06-mediumcloseup",
+  "name_cn": "中近景",
+  "name_en": "Medium close-up",
+  "aliases": [
+   "中近景",
+   "胸像",
+   "胸部以上",
+   "MCU",
+   "medium close-up",
+   "medium close up",
+   "MCU shot"
+  ],
+  "type": "景别",
+  "level": "角度景别",
+  "summary": "拍到胸口以上，机位约 2.5 米，表情和肩膀的肢体语言都能看到。",
+  "feel": "近到能看清表情，又不逼人：亲近、可信。",
+  "content": [
+   "口播真人",
+   "对话剧情",
+   "人物/时尚"
+  ],
+  "genres": [
+   "数字人口播",
+   "科普短视频",
+   "剧情短片"
+  ],
+  "mood": [
+   "稳定克制",
+   "沉浸代入"
+  ],
+  "pairs": "采访、口播常用；重点句切到特写，反应镜头也用它。",
+  "pitfalls": "肩膀被裁得别扭：画面下沿落在胸口，不要卡在肩头。AI 模型常见问题：人脸被画得过于完美或口型漂移，口播里写明说话和固定机位。",
+  "spot": "画面下沿在胸口，头顶留一点空。",
+  "confuse": "中景（到腰）；近景特写（到肩，只有脸）。",
+  "prompt_cn": "中近景，65mm，镜头距离约2.5米，拍到【主体】胸口以上，表情清楚，画面下沿落在胸口，镜头固定。",
+  "prompt_en": "Medium close-up, 65mm from about 2.5 metres, [subject] framed from the chest up with the expression clearly readable, frame edge at the chest, locked-off camera.",
+  "numbers": "65mm，距离约 2.5 米，胸口以上。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-ang06-mediumcloseup.mp4",
+   "poster": "media/seedcam-ang06-mediumcloseup.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG06-MediumCloseUp"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG06-MediumCloseUp",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "数字人口播的主力景别，适合讲卖点。",
+  "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+  "look": "看得清表情又保留肢体语言，亲近而不压迫。"
+ },
+ {
+  "id": "seedcam-ang07-closeup",
+  "name_cn": "近景特写",
+  "name_en": "Close-up",
+  "aliases": [
+   "特写",
+   "近景特写",
+   "脸部特写",
+   "CU",
+   "close-up",
+   "close up",
+   "大特写前一级"
+  ],
+  "type": "景别",
+  "level": "角度景别",
+  "summary": "画面里只剩一张脸，机位约 2 米，浅景深，眼睛在画面上三分之一。",
+  "feel": "只有他的脸：他此刻在想什么、感觉什么。",
+  "content": [
+   "人物/时尚",
+   "口播真人",
+   "对话剧情"
+  ],
+  "genres": [
+   "剧情短片",
+   "品牌片",
+   "数字人口播"
+  ],
+  "mood": [
+   "沉浸代入",
+   "高级舒缓"
+  ],
+  "pairs": "放在情绪点或最重要的一句话上；前面用中景铺垫再切入。",
+  "pitfalls": "太早用就不值钱，要先铺垫再给特写。AI 模型常见问题：皮肤和牙齿细节不稳，近景口型对不准，台词放短一点。",
+  "spot": "脸占满画面，背景虚化成色块。",
+  "confuse": "极近特写（只剩眼睛或嘴）；中近景（到胸口）。",
+  "prompt_cn": "特写，85mm，镜头距离约2米，只拍【主体】的脸，浅景深，眼睛落在画面上三分之一，镜头固定。",
+  "prompt_en": "Close-up, 85mm from about 2 metres, [subject]'s face fills the frame with shallow depth of field and eyes on the upper third, locked-off camera.",
+  "numbers": "85mm，距离约 2 米，浅景深，眼睛在上三分之一。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-ang07-closeup.mp4",
+   "poster": "media/seedcam-ang07-closeup.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG07-CloseUp"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG07-CloseUp",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "广告里的情绪点和结尾金句；数字人口播强调一句话时切入。",
+  "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+  "look": "只剩一张脸，突出情绪。"
+ },
+ {
+  "id": "seedcam-ang08-extremecloseup",
+  "name_cn": "极近特写",
+  "name_en": "Extreme close-up",
+  "aliases": [
+   "极近特写",
+   "大特写",
+   "细节特写",
+   "ECU",
+   "XCU",
+   "extreme close-up",
+   "extreme close up",
+   "宏观特写"
+  ],
+  "type": "景别",
+  "level": "角度景别",
+  "summary": "只拍一个细节，比如两只眼睛，机位约 1 米，对焦范围极薄。",
+  "feel": "近到细节本身变成故事：一点眼神、一次抿嘴就是全部。",
+  "content": [
+   "人物/时尚",
+   "产品特写"
+  ],
+  "genres": [
+   "品牌片",
+   "产品广告",
+   "剧情短片"
+  ],
+  "mood": [
+   "沉浸代入",
+   "紧张冲击"
+  ],
+  "pairs": "放在恐惧、说谎、流泪这类关键瞬间；美妆、珠宝广告也用来展示质感。",
+  "pitfalls": "只在故事需要时才再往单个瞳孔推进。AI 模型常见问题：眼睛细节变形、睫毛皮肤失真，数字人里尽量不用。",
+  "spot": "画面里只有眼睛区域或嘴唇，对焦极薄。",
+  "confuse": "特写（整张脸）；微距产品镜头（物体而非人）。",
+  "prompt_cn": "极近特写，100mm，镜头距离约1米，只拍【主体】双眼，对焦范围极浅，镜头固定。",
+  "prompt_en": "Extreme close-up, 100mm from about 1 metre, only [subject]'s eyes in frame with razor-thin depth of field, locked-off camera.",
+  "numbers": "100mm，距离约 1 米，只拍双眼，对焦范围极薄。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-ang08-extremecloseup.mp4",
+   "poster": "media/seedcam-ang08-extremecloseup.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG08-ExtremeCloseUp"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG08-ExtremeCloseUp",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "美妆、珠宝类广告的细节特写；数字人慎用，容易穿帮。",
+  "avatar_how": "",
+  "look": "眼睛、嘴唇这类细节占满画面，细节即故事。"
+ },
+ {
+  "id": "seedcam-ang10-eyelevel",
+  "name_cn": "平视",
+  "name_en": "Eye level",
+  "aliases": [
+   "平视",
+   "平拍",
+   "水平视角",
+   "eye-level shot",
+   "eye level angle",
+   "neutral angle",
+   "平视角度",
+   "正常视角"
+  ],
+  "type": "角度机位",
+  "level": "角度景别",
+  "summary": "摄影机和人眼同高，画面水平，不仰不俯。",
+  "feel": "中性、不评判：我们和他站在一个高度。",
+  "content": [
+   "口播真人",
+   "对话剧情",
+   "人物/时尚"
+  ],
+  "genres": [
+   "数字人口播",
+   "科普短视频",
+   "剧情短片"
+  ],
+  "mood": [
+   "稳定克制",
+   "真实随性"
+  ],
+  "pairs": "是最基本的机位，对话、口播都用；想表现强弱再换仰拍或俯拍。",
+  "pitfalls": "别觉得它「没特色」：画面平稳、水平本身就是选择。AI 模型常见问题：镜头会自己微微漂移或倾斜，写「画面水平、镜头固定」。",
+  "spot": "地平线水平，人的视线落在画面上三分之一附近。",
+  "confuse": "仰拍、俯拍（机位偏高或偏低）。",
+  "prompt_cn": "平视机位，40mm，中景，镜头与【主体】眼睛同高、画面水平，镜头固定。",
+  "prompt_en": "Eye-level shot, 40mm medium shot, the camera at [subject]'s eye height with a level horizon, locked-off.",
+  "numbers": "40mm，中景，镜头在主体眼睛高度，保持水平。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-ang10-eyelevel.mp4",
+   "poster": "media/seedcam-ang10-eyelevel.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG10-EyeLevel"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG10-EyeLevel",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "数字人口播最自然的机位，信任感强。",
+  "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+  "look": "镜头与人眼同高，中性、不评判。"
+ },
+ {
+  "id": "seedcam-ang11-birdseye",
+  "name_cn": "垂直俯拍",
+  "name_en": "Bird's-eye (straight down)",
+  "aliases": [
+   "垂直俯拍",
+   "顶拍",
+   "正上方俯拍",
+   "鸟瞰",
+   "bird's-eye view",
+   "overhead shot",
+   "top-down",
+   "top shot"
+  ],
+  "type": "角度机位",
+  "level": "角度景别",
+  "summary": "摄影机在正上方约 14 米垂直向下拍，固定不动，人走过画面，像在看一张地图。",
+  "feel": "站在一切之上往下看：人像棋子，有疏离感，也像命运。",
+  "content": [
+   "美食饮品",
+   "产品特写",
+   "建筑空间",
+   "风景城市"
+  ],
+  "genres": [
+   "产品广告",
+   "品牌片",
+   "MV与时尚片"
+  ],
+  "mood": [
+   "稳定克制",
+   "炫技眩晕"
+  ],
+  "pairs": "桌面摆拍、食品广告的俯拍常用；也可做转场的衔接。",
+  "pitfalls": "长时间不变会变得抽象，要有变化（人动、物动）。AI 模型常见问题：垂直俯视容易被画成斜俯，写「正下方90度垂直」。",
+  "spot": "地面铺满画面，人只看得到头和肩，没有地平线。",
+  "confuse": "高机位俯视（有斜角，能看到人的脸和身体）。",
+  "prompt_cn": "正上方垂直俯拍，24mm，镜头在约14米高处正对地面，固定不动，【主体】从画面一侧走到另一侧约6米。",
+  "prompt_en": "Straight-down bird's-eye shot, 24mm from about 14 metres directly above, locked-off, [subject] walks across the frame for about 6 metres.",
+  "numbers": "24mm，正上方约 14 米垂直向下，固定；人物横穿画面约 6 米。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-ang11-birdseye.mp4",
+   "poster": "media/seedcam-ang11-birdseye.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG11-BirdsEye"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG11-BirdsEye",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "桌面产品摆拍、食品广告的俯拍；也可作转场。",
+  "avatar_how": "",
+  "look": "从正上方往下看，人像棋子，画面像地图。"
+ },
+ {
+  "id": "seedcam-ang12-wormseye",
+  "name_cn": "贴地仰拍",
+  "name_en": "Worm's-eye (ground level)",
+  "aliases": [
+   "贴地仰拍",
+   "蚁视",
+   "地面仰拍",
+   "仰拍",
+   "worm's-eye view",
+   "ground-level low angle",
+   "low angle",
+   "极低角度"
+  ],
+  "type": "角度机位",
+  "level": "角度景别",
+  "summary": "摄影机贴在离地 12 厘米处，距脚下 2 米，向上仰约 40° 看着人的脸，人高高耸立。",
+  "feel": "他很有气场：高大、有力量，或带点压迫。",
+  "content": [
+   "人物/时尚",
+   "汽车交通",
+   "动作运动"
+  ],
+  "genres": [
+   "产品广告",
+   "发布片",
+   "MV与时尚片"
+  ],
+  "mood": [
+   "紧张冲击",
+   "沉浸代入"
+  ],
+  "pairs": "运动鞋、汽车广告强调力量；接一个正常机位的脸，缓一口气。",
+  "pitfalls": "只剩鼻孔和下巴就丢了表情，眼睛要还能看清。AI 模型常见问题：仰角过大人物腿变得极长，写明「仰约40度、脸要入画」。",
+  "spot": "地面纹理占画面下半部，人从下往上长，背景是天空。",
+  "confuse": "普通仰拍（机位在膝盖到腰）；膝盖机位。",
+  "prompt_cn": "贴地仰拍，18mm 广角，镜头离地约12厘米、距离脚下约2米，向上仰约40度看【主体】的脸，眼睛仍然看得清，镜头固定。",
+  "prompt_en": "Worm's-eye shot, 18mm wide lens about 12cm off the ground and 2 metres from [subject]'s feet, tilted up about 40 degrees at the face with the eyes still readable, locked-off.",
+  "numbers": "18mm，镜头离地 0.12 米，距脚下 2 米，向上仰约 40°对着脸。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-ang12-wormseye.mp4",
+   "poster": "media/seedcam-ang12-wormseye.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG12-WormsEye"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG12-WormsEye",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "运动鞋、汽车类广告强调气场与力量。",
+  "avatar_how": "",
+  "look": "镜头贴着地面，人高高耸立。"
+ },
+ {
+  "id": "seedcam-ang13-profile",
+  "name_cn": "侧面",
+  "name_en": "Profile",
+  "aliases": [
+   "侧面",
+   "正侧面",
+   "侧脸",
+   "profile shot",
+   "side profile",
+   "90-degree angle",
+   "侧影",
+   "侧拍"
+  ],
+  "type": "角度机位",
+  "level": "角度景别",
+  "summary": "摄影机在人的正侧面（90°）平视拍中近景，面朝的方向前留出空间。",
+  "feel": "安静、在想事情，也适合和另一样东西并排。",
+  "content": [
+   "人物/时尚",
+   "口播真人",
+   "对话剧情"
+  ],
+  "genres": [
+   "品牌片",
+   "剧情短片",
+   "数字人口播"
+  ],
+  "mood": [
+   "高级舒缓",
+   "稳定克制"
+  ],
+  "pairs": "两个人面对面对话用侧面；人物与产品并置也好用。",
+  "pitfalls": "视线前方不留空间会显得被挤住；侧面会少了眼神交流。AI 模型常见问题：侧脸被转成四分之三，要写「严格90度」。",
+  "spot": "只看到一只眼睛、半边脸，鼻子和下巴轮廓清楚。",
+  "confuse": "四分之三侧脸（40°左右，两只眼睛都能看到）。",
+  "prompt_cn": "侧面机位，70mm，中近景，镜头与【主体】面部成90度平视，面朝方向留出空间，镜头固定。",
+  "prompt_en": "Profile shot, 70mm medium close-up, the camera at 90 degrees to [subject]'s face at eye level with lead room in front of the face, locked-off.",
+  "numbers": "70mm，中近景，与面部成 90°，平视。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-ang13-profile.mp4",
+   "poster": "media/seedcam-ang13-profile.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG13-Profile"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG13-Profile",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "品牌片里表现思考、专注；人物与产品并置。",
+  "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+  "look": "从侧面看人，安静、思考，或与另一物并排。"
+ },
+ {
+  "id": "seedcam-ang14-threequarter",
+  "name_cn": "四分之三侧脸",
+  "name_en": "Three-quarter",
+  "aliases": [
+   "四分之三侧脸",
+   "3/4侧脸",
+   "斜侧面",
+   "three-quarter view",
+   "three-quarter angle",
+   "3/4 angle",
+   "半侧脸",
+   "四五十度角"
+  ],
+  "type": "角度机位",
+  "level": "角度景别",
+  "summary": "摄影机在人脸斜前方约 40°，略高于眼睛，拍中近景。",
+  "feel": "最耐看的脸部角度：有立体感，又还看着我们。",
+  "content": [
+   "人物/时尚",
+   "口播真人"
+  ],
+  "genres": [
+   "数字人口播",
+   "品牌片",
+   "剧情短片"
+  ],
+  "mood": [
+   "高级舒缓",
+   "稳定克制"
+  ],
+  "pairs": "数字人口播换个机位别一直正脸；人物介绍、采访都顺。",
+  "pitfalls": "转过 60°就变成侧面了，要守在 40° 左右。AI 模型常见问题：角度被画成正脸或侧脸，写明约40度。",
+  "spot": "两只眼睛都看得见，一边脸颊更大，鼻梁在脸颊线之内。",
+  "confuse": "侧面（90°，只看到一只眼）；正脸平视。",
+  "prompt_cn": "四分之三侧脸，70mm，中近景，镜头在【主体】脸部斜前方约40度，略高于眼睛，镜头固定。",
+  "prompt_en": "Three-quarter view, 70mm medium close-up, camera about 40 degrees off [subject]'s face and slightly above eye level, locked-off.",
+  "numbers": "70mm，中近景，与面部约 40°，略高于眼睛。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-ang14-threequarter.mp4",
+   "poster": "media/seedcam-ang14-threequarter.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG14-ThreeQuarter"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG14-ThreeQuarter",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "数字人口播换一个更有质感的机位，避免一直正脸。",
+  "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+  "look": "最耐看的脸部角度，有立体感又看向镜头。"
+ },
+ {
+  "id": "seedcam-ang15-frombehind",
+  "name_cn": "背影",
+  "name_en": "From behind",
+  "aliases": [
+   "背影",
+   "背面镜头",
+   "背后跟拍机位",
+   "from behind",
+   "rear view",
+   "back shot",
+   "over the back",
+   "背拍"
+  ],
+  "type": "角度机位",
+  "level": "角度景别",
+  "summary": "摄影机在人身后约 3 米平视拍中景，肩膀占画面下三分之一，和他一起面向前方。",
+  "feel": "我们站在他身后，看他看的东西：期待、犹豫，或下一刻要发生什么。",
+  "content": [
+   "人物/时尚",
+   "风景城市",
+   "建筑空间"
+  ],
+  "genres": [
+   "剧情短片",
+   "品牌片",
+   "旅拍纪录"
+  ],
+  "mood": [
+   "沉浸代入",
+   "高级舒缓"
+  ],
+  "pairs": "走向某处、推门进房间时用；后面接他看到的东西。",
+  "pitfalls": "最后又给正脸就破了「不让看」的悬念，要么一直不给。AI 模型常见问题：人物转身或头发遮住，写「始终背对镜头」。",
+  "spot": "看不到脸，看到的是头发、肩背和前方的场景。",
+  "confuse": "第一人称（我们就是他的眼睛）；过肩镜头（带另一个人的肩）。",
+  "prompt_cn": "背影中景，40mm，镜头在【主体】身后约3米平视，肩膀占画面下三分之一，【主体】始终背对镜头面向前方，镜头固定。",
+  "prompt_en": "Medium shot from behind, 40mm about 3 metres behind [subject] at eye level, shoulders filling the lower third, [subject] stays facing away toward the scene ahead, locked-off.",
+  "numbers": "40mm，中景，身后约 3 米，平视，肩膀占画面下三分之一。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-ang15-frombehind.mp4",
+   "poster": "media/seedcam-ang15-frombehind.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG15-FromBehind"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG15-FromBehind",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "广告开场走向某地，引出下一个场景。",
+  "avatar_how": "",
+  "look": "镜头在人身后，和人一起看向前方。"
+ },
+ {
+  "id": "seedcam-ang16-dutchlow",
+  "name_cn": "低位荷兰角",
+  "name_en": "Dutch and low",
+  "aliases": [
+   "荷兰角",
+   "斜角镜头",
+   "倾斜构图",
+   "Dutch angle",
+   "Dutch tilt",
+   "canted angle",
+   "low Dutch",
+   "歪镜头"
+  ],
+  "type": "角度机位",
+  "level": "角度景别",
+  "summary": "摄影机在人眼下方约 1.1 米，镜头顺时针歪了约 14°，用 20mm 广角拍中景，房间斜、人压过来。",
+  "feel": "房间是歪的，人像要压下来，不安，他也不稳。",
+  "content": [
+   "人物/时尚",
+   "对话剧情",
+   "奇幻科幻"
+  ],
+  "genres": [
+   "剧情短片",
+   "MV与时尚片"
+  ],
+  "mood": [
+   "紧张冲击",
+   "炫技眩晕"
+  ],
+  "pairs": "反派登场、幻觉、主角陷入麻烦的瞬间；和平视的稳定镜头交替用更有对比。",
+  "pitfalls": "演员得带着不安的表情，否则只是歪画面；滥用就廉价。AI 模型常见问题：倾斜角度不稳定、画面一动就回正，要写「固定倾斜约14度」。",
+  "spot": "水平线倾斜，人从下往上拍，广角让人压向镜头。",
+  "confuse": "倒置镜头（180°翻转）；纯仰拍（不倾斜）。",
+  "prompt_cn": "低位荷兰角，20mm 广角，镜头在【主体】眼睛下方约1.1米，画面顺时针倾斜约14度，中景，镜头固定，人物显得压迫。",
+  "prompt_en": "Low Dutch angle, 20mm wide lens about 1.1 metres below [subject]'s eye level, the frame rolled about 14 degrees, medium shot, locked-off, the figure looming.",
+  "numbers": "20mm，中景，低于眼睛约 1.1 米，画面倾斜约 14°。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-ang16-dutchlow.mp4",
+   "poster": "media/seedcam-ang16-dutchlow.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG16-DutchLow"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG16-DutchLow",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "游戏预告的反派登场；一般商业广告慎用。",
+  "avatar_how": "",
+  "look": "房间歪斜、人物压迫感强，带不安。"
+ },
+ {
+  "id": "seedcam-ang17-upsidedown",
+  "name_cn": "倒置镜头",
+  "name_en": "Upside-down",
+  "aliases": [
+   "倒置镜头",
+   "颠倒画面",
+   "180度翻转",
+   "upside-down shot",
+   "inverted camera",
+   "roll 180",
+   "倒转",
+   "上下颠倒"
+  ],
+  "type": "角度机位",
+  "level": "角度景别",
+  "summary": "摄影机整个翻转 180° 后固定，地平线在上方，中景里的人是倒着的。",
+  "feel": "世界翻过来了，人也跟着倒：梦境、失重或心里颠覆了。",
+  "content": [
+   "奇幻科幻",
+   "动作运动",
+   "人物/时尚"
+  ],
+  "genres": [
+   "MV与时尚片",
+   "品牌片",
+   "剧情短片"
+  ],
+  "mood": [
+   "炫技眩晕"
+  ],
+  "pairs": "放在剧情反转点；可接翻回来的画面，当作转场。",
+  "pitfalls": "当成搞笑段子用就没劲，故事也翻转了才有意义。AI 模型常见问题：画面被自动转正、重力方向不对（头发衣服往下垂还是往上），要写清「整个画面倒置、头发衣物向上落」。",
+  "spot": "天空在画面下方、地面在上方，人头朝下。",
+  "confuse": "荷兰角（只倾斜十几度）；真实倒立的人（背景仍是正的）。",
+  "prompt_cn": "倒置镜头，28mm，中景，摄影机整体翻转180度后固定，地平线在画面上方，【主体】头朝下，头发和衣物向上悬垂。",
+  "prompt_en": "Upside-down shot, 28mm medium shot, the camera rolled 180 degrees and locked, the horizon at the top of the frame, [subject] appearing inverted with hair and clothing hanging upward.",
+  "numbers": "28mm，中景，摄影机翻转 180°后固定，地平线在上方。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-ang17-upsidedown.mp4",
+   "poster": "media/seedcam-ang17-upsidedown.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG17-UpsideDown"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG17-UpsideDown",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "创意广告、MV 的反转时刻，做颠覆概念。",
+  "avatar_how": "",
+  "look": "整个世界颠倒，人也倒过来。"
+ },
+ {
+  "id": "seedcam-ang18-twothirdshigh",
+  "name_cn": "高机位俯视",
+  "name_en": "High angle (looking down)",
+  "aliases": [
+   "高角度俯拍",
+   "高机位",
+   "斜俯拍",
+   "high angle",
+   "high-angle shot",
+   "looking down",
+   "俯视",
+   "俯拍"
+  ],
+  "type": "角度机位",
+  "level": "角度景别",
+  "summary": "摄影机在高于眼睛约 3.5 米处，向下约 40° 拍全身，人显得小。",
+  "feel": "我们居高临下看他：他渺小、被盯着、被抓到。",
+  "content": [
+   "人物/时尚",
+   "对话剧情"
+  ],
+  "genres": [
+   "剧情短片",
+   "品牌片"
+  ],
+  "mood": [
+   "稳定克制",
+   "紧张冲击"
+  ],
+  "pairs": "表现压力、孤独、失败；后面接一个平视或仰拍，翻转关系。",
+  "pitfalls": "再高就变成垂直俯拍了，意思也变。AI 模型常见问题：俯角不稳定、被画成垂直，要写「约40度斜向下」。",
+  "spot": "能看到人的头顶和肩、地面占画面大部分，有明显透视。",
+  "confuse": "垂直俯拍（正上方 90°）；普通平视。",
+  "prompt_cn": "高机位俯视，28mm，摄影机比眼睛高约3.5米，向下约40度拍【主体】全身，镜头固定，人物显得渺小。",
+  "prompt_en": "High-angle shot, 28mm from about 3.5 metres above eye level looking down about 40 degrees at [subject] in a full shot, locked-off, the figure small in frame.",
+  "numbers": "28mm，全身，高于眼睛约 3.5 米，向下约 40°。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-ang18-twothirdshigh.mp4",
+   "poster": "media/seedcam-ang18-twothirdshigh.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG18-TwoThirdsHigh"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG18-TwoThirdsHigh",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "表现压力或孤独的剧情广告。",
+  "avatar_how": "",
+  "look": "从高处往下看，人显得小、被注视。"
+ },
+ {
+  "id": "seedcam-ang20-superwide",
+  "name_cn": "超广角 14mm",
+  "name_en": "Super wide (14 mm)",
+  "aliases": [
+   "超广角",
+   "14mm",
+   "超广角镜头",
+   "super wide lens",
+   "ultra-wide",
+   "14mm lens",
+   "wide-angle distortion",
+   "广角变形"
+  ],
+  "type": "镜头焦段与构图",
+  "level": "角度景别",
+  "summary": "用 14mm 超广角、约 1.4 米近距离拍中景：脸大、背景被拉开、边缘线条向外倾斜。",
+  "feel": "空间向外撑开，靠近镜头的东西显得巨大。",
+  "content": [
+   "建筑空间",
+   "汽车交通",
+   "动作运动"
+  ],
+  "genres": [
+   "产品广告",
+   "发布片",
+   "MV与时尚片"
+  ],
+  "mood": [
+   "炫技眩晕",
+   "紧张冲击"
+  ],
+  "pairs": "狭小房间、地产、汽车内外；手伸向镜头这类动作靠它显得很近。",
+  "pitfalls": "人脸放在画面边缘会被拉长变形。AI 模型常见问题：广角变形过头、人物比例怪，要写「人在画面中央」。",
+  "spot": "边缘的直线向外歪，近处的手或脸看起来特别大。",
+  "confuse": "鱼眼（直线弯成弧）；普通广角 28mm（变形小）。",
+  "prompt_cn": "14mm 超广角，中景，镜头距离【主体】约1.4米，脸显得大、背景被拉开，边缘线条略向外倾斜，【主体】放在画面中央，镜头固定。",
+  "prompt_en": "Super-wide 14mm lens, medium shot from about 1.4 metres, [subject]'s face large and the background stretched, lines leaning outward at the edges, [subject] kept near frame centre, locked-off.",
+  "numbers": "14mm，中景，距离约 1.4 米；脸大、背景被拉开、边缘线条外倾。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-ang20-superwide.mp4",
+   "poster": "media/seedcam-ang20-superwide.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG20-SuperWide"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG20-SuperWide",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "空间感强的地产、汽车、空间类广告。",
+  "avatar_how": "",
+  "look": "空间从中心向外撑开，近处的东西显得巨大。"
+ },
+ {
+  "id": "seedcam-ang21-ultrawidecloseup",
+  "name_cn": "超广角近脸",
+  "name_en": "Ultra wide close-up (10 mm)",
+  "aliases": [
+   "超广角近脸",
+   "10mm近景",
+   "大鼻子镜头",
+   "ultra-wide close-up",
+   "10mm close-up",
+   "wide-angle face distortion",
+   "怼脸广角",
+   "夸张变形近景"
+  ],
+  "type": "镜头焦段与构图",
+  "level": "角度景别",
+  "summary": "用 10mm 超广角贴到约 0.5 米拍脸：鼻子很大、耳朵向两边缩小，变形夸张。",
+  "feel": "脸凑得太近：搞笑，或者怪吓人。",
+  "content": [
+   "人物/时尚",
+   "对话剧情"
+  ],
+  "genres": [
+   "MV与时尚片",
+   "剧情短片",
+   "品牌片"
+  ],
+  "mood": [
+   "炫技眩晕",
+   "紧张冲击"
+  ],
+  "pairs": "放在笑点或惊吓点；前后接平视的稳定镜头，对比更强。",
+  "pitfalls": "笑点或惊吓点过了还停着就没意思。AI 模型常见问题：变形程度不好控制、五官错位，写清距离和焦段。",
+  "spot": "鼻子和额头特别大，耳朵和背景向画面边缘退去。",
+  "confuse": "鱼眼（整个画面弯曲）；普通特写。",
+  "prompt_cn": "10mm 超广角近景，镜头距离【主体】约0.5米，鼻子显得大、耳朵向两侧缩小，变形夸张，镜头固定。",
+  "prompt_en": "Ultra-wide 10mm close-up from about 0.5 metres, [subject]'s nose large and ears falling away to the sides, exaggerated distortion, locked-off camera.",
+  "numbers": "10mm，近景，距离约 0.5 米，鼻子大、耳朵向两侧缩小。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-ang21-ultrawidecloseup.mp4",
+   "poster": "media/seedcam-ang21-ultrawidecloseup.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG21-UltraWideCloseUp"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG21-UltraWideCloseUp",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "搞笑社媒短片、反差梗广告。",
+  "avatar_how": "",
+  "look": "脸凑得很近、变形夸张，搞笑或惊悚。"
+ },
+ {
+  "id": "seedcam-ang22-fisheye",
+  "name_cn": "鱼眼",
+  "name_en": "Fisheye (8 mm)",
+  "aliases": [
+   "鱼眼",
+   "鱼眼镜头",
+   "8mm鱼眼",
+   "fisheye lens",
+   "fish-eye",
+   "8mm fisheye",
+   "圆形畸变",
+   "桶形变形"
+  ],
+  "type": "镜头焦段与构图",
+  "level": "角度景别",
+  "summary": "用 8mm 鱼眼，约 1 米近距离拍中景：中心的人基本正常，边缘的直线向外弯成弧形。",
+  "feel": "整个世界绕着中间那个人弯，有街头潮流感。",
+  "content": [
+   "人物/时尚",
+   "动作运动",
+   "汽车交通"
+  ],
+  "genres": [
+   "MV与时尚片",
+   "产品广告",
+   "品牌片"
+  ],
+  "mood": [
+   "炫技眩晕",
+   "真实随性"
+  ],
+  "pairs": "滑板、街舞、嘻哈 MV 常用；用在高潮或失控的一刻。",
+  "pitfalls": "每个镜头都用就失去效果，要有理由才弯世界。AI 模型常见问题：把鱼眼画成黑色圆形暗角，写「全画幅鱼眼、直线向外弯」。",
+  "spot": "中心正常、四周直线弯曲，墙和地面向外鼓。",
+  "confuse": "超广角（直线倾斜但不弯）；后期加的圆形暗角。",
+  "prompt_cn": "8mm 鱼眼，中景，镜头距离【主体】约1米，中心的人基本正常，边缘的直线向外弯曲，镜头固定。",
+  "prompt_en": "8mm fisheye, medium shot from about 1 metre, [subject] natural at the centre while straight lines curve outward toward the edges, locked-off.",
+  "numbers": "8mm 鱼眼，中景，距离约 1 米；直线向边缘弯曲，中心保持自然。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-ang22-fisheye.mp4",
+   "poster": "media/seedcam-ang22-fisheye.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG22-Fisheye"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG22-Fisheye",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "潮牌、运动广告的街头感镜头。",
+  "avatar_how": "",
+  "look": "整个世界围着中心人物弯曲，潮流感。"
+ },
+ {
+  "id": "seedcam-ang23-fisheyelow",
+  "name_cn": "低位鱼眼滑板镜头",
+  "name_en": "Fisheye low (skate-cam)",
+  "aliases": [
+   "滑板镜头",
+   "低位鱼眼",
+   "skate cam",
+   "skate-cam",
+   "fisheye low angle",
+   "low fisheye",
+   "街头鱼眼跟拍",
+   "鱼眼跟拍"
+  ],
+  "type": "镜头焦段与构图",
+  "level": "角度景别",
+  "summary": "8mm 鱼眼放到比眼睛低约 0.9 米，在人身后约 2 米跟着走，带一点手持的抖，地面飞快掠过，地平线是弯的。",
+  "feel": "地面从镜头下飞过，人在上方走：滑板视频的味道。",
+  "content": [
+   "人物/时尚",
+   "动作运动"
+  ],
+  "genres": [
+   "MV与时尚片",
+   "产品广告"
+  ],
+  "mood": [
+   "真实随性",
+   "炫技眩晕"
+  ],
+  "pairs": "街头潮牌、运动鞋广告；接个平视的鞋或脸做收尾。",
+  "pitfalls": "别把地平线拉直，要让它弯。AI 模型常见问题：跟拍时画面像只是变形没有飞快的地面感，写清地面快速掠过、轻微手抖。",
+  "spot": "地面占画面下半部并向镜头滑来，人在上方，地平线向下鼓。",
+  "confuse": "普通鱼眼（机位在平视高度）；贴地仰拍（镜头不动）。",
+  "prompt_cn": "低位鱼眼跟拍，8mm 鱼眼，镜头比眼睛低约0.9米，在【主体】身后约2米跟着他走，带轻微手抖，地面飞快掠过，地平线弯曲。",
+  "prompt_en": "Low fisheye follow shot, 8mm fisheye about 0.9 metres below eye level, following [subject] from about 2 metres behind with slight handheld shake, the ground rushing past and the horizon bowed.",
+  "numbers": "8mm 鱼眼，低于眼睛约 0.9 米，在人身后约 2 米跟着走，轻微手抖。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-ang23-fisheyelow.mp4",
+   "poster": "media/seedcam-ang23-fisheyelow.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG23-FisheyeLow"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG23-FisheyeLow",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "街头潮牌、运动鞋广告。",
+  "avatar_how": "",
+  "look": "地面飞速掠过，人在上方走，滑板视频的味道。"
+ },
+ {
+  "id": "seedcam-ang24-peephole",
+  "name_cn": "门镜视角",
+  "name_en": "Peephole",
+  "aliases": [
+   "门镜视角",
+   "猫眼视角",
+   "门孔镜头",
+   "peephole view",
+   "door viewer",
+   "peephole shot",
+   "5mm fisheye",
+   "猫眼镜头"
+  ],
+  "type": "镜头焦段与构图",
+  "level": "角度景别",
+  "summary": "用 5mm 鱼眼放在约 1.5 米高、从门内往外看，来访的人在 6 秒里从 8 米外走到 2 米，从小变大。",
+  "feel": "我们在门的这一边，看着有人走近：悬疑、紧张。",
+  "content": [
+   "对话剧情",
+   "人物/时尚"
+  ],
+  "genres": [
+   "剧情短片",
+   "品牌片"
+  ],
+  "mood": [
+   "紧张冲击",
+   "沉浸代入"
+  ],
+  "pairs": "悬疑片、游戏预告的开头；后接门内人物的近景反应。",
+  "pitfalls": "太早露脸就没悬念，让人慢慢长大。AI 模型常见问题：圆形门镜的黑边消失、人物速度不均匀，写明从远到近的时长。",
+  "spot": "圆形画面、极强鱼眼畸变，人从远处走到近处。",
+  "confuse": "普通鱼眼；监控镜头（俯拍、在角落）。",
+  "prompt_cn": "门镜视角，5mm 鱼眼，镜头约1.5米高从门内往外看，圆形边缘；【主体】6秒内从约8米外走到约2米，由小变大，镜头固定。",
+  "prompt_en": "Peephole view, 5mm fisheye at about 1.5 metres height looking out through a door with a round vignette; [subject] walks from about 8 metres to 2 metres over 6 seconds, growing larger, locked-off.",
+  "numbers": "5mm 鱼眼，高约 1.5 米，来人 6 秒内从 8 米走到 2 米。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-ang24-peephole.mp4",
+   "poster": "media/seedcam-ang24-peephole.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG24-Peephole"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG24-Peephole",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "悬疑类社媒短片、游戏预告的开场。",
+  "avatar_how": "",
+  "look": "像从门镜里看，有人到来的悬疑感。"
+ },
+ {
+  "id": "seedcam-ang25-securitycam",
+  "name_cn": "监控镜头",
+  "name_en": "Security camera",
+  "aliases": [
+   "监控镜头",
+   "监控视角",
+   "CCTV",
+   "security camera shot",
+   "surveillance cam",
+   "CCTV footage",
+   "角落俯拍",
+   "监控画面"
+  ],
+  "type": "角度机位",
+  "level": "角度景别",
+  "summary": "摄影机装在房间角落约 3.6 米高，用 12mm 半鱼眼向下约 30° 拍，人穿过房间。",
+  "feel": "没人知道有人在看：监视、偷拍、事后回放。",
+  "content": [
+   "对话剧情",
+   "建筑空间"
+  ],
+  "genres": [
+   "剧情短片",
+   "品牌片"
+  ],
+  "mood": [
+   "紧张冲击",
+   "真实随性"
+  ],
+  "pairs": "悬疑、发现录像、事后回放；后面接干净的主镜头要有理由，比如切回现场。",
+  "pitfalls": "无理由地从监控画面切到电影级画面，观众会出戏。AI 模型常见问题：画面太干净、不像监控，要写「画质偏低、有时间码」。",
+  "spot": "从高处角落往下拍，鱼眼边缘弯曲，一般没有运镜。",
+  "confuse": "俯拍（不是角落、没有鱼眼）；门镜视角。",
+  "prompt_cn": "监控镜头，12mm 半鱼眼，摄影机装在房间角落约3.6米高、向下约30度，固定不动，【主体】穿过房间，画质偏低像监控录像。",
+  "prompt_en": "Security camera shot, 12mm semi-fisheye mounted in a room corner about 3.6 metres up looking down 30 degrees, locked-off, [subject] crossing the room, low-fidelity CCTV look.",
+  "numbers": "12mm 半鱼眼，角落约 3.6 米高，向下约 30°，固定；人穿过房间。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-ang25-securitycam.mp4",
+   "poster": "media/seedcam-ang25-securitycam.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG25-SecurityCam"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG25-SecurityCam",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "悬疑、安防类广告，或做被拍到的梗。",
+  "avatar_how": "",
+  "look": "角落俯拍，像无人知晓的监视画面。"
+ },
+ {
+  "id": "seedcam-ang26-longlens",
+  "name_cn": "长焦 135mm",
+  "name_en": "Long lens (135 mm)",
+  "aliases": [
+   "长焦",
+   "135mm",
+   "长焦镜头",
+   "long lens",
+   "telephoto lens",
+   "135mm lens",
+   "压缩透视",
+   "望远镜头"
+  ],
+  "type": "镜头焦段与构图",
+  "level": "角度景别",
+  "summary": "用 135mm 长焦在约 14 米外拍中景：纵深被压扁，人和背后的树像贴在一起。",
+  "feel": "远远地看着，人和背景黏成一片：跟踪、迷失在城市里、原地打转。",
+  "content": [
+   "风景城市",
+   "人物/时尚",
+   "汽车交通"
+  ],
+  "genres": [
+   "品牌片",
+   "旅拍纪录",
+   "剧情短片"
+  ],
+  "mood": [
+   "高级舒缓",
+   "真实随性"
+  ],
+  "pairs": "街景、行走类氛围镜头；前景或背景要留一个清楚的东西，其余交给浅景深。",
+  "pitfalls": "忘了留一处清晰的焦点；手一抖画面就大幅度晃。AI 模型常见问题：不一定能真的压缩透视，要写「背景被压扁、浅景深」。",
+  "spot": "远处的东西看起来贴近人、背景虚化成大色块。",
+  "confuse": "超长焦（200mm，更远更偷拍）；普通浅景深中景。",
+  "prompt_cn": "长焦 135mm，中景，镜头距离【主体】约14米，透视被压扁，背景的树像贴在人头后，浅景深，镜头固定。",
+  "prompt_en": "135mm long lens, medium shot from about 14 metres, depth compressed so the trees behind sit flat against [subject]'s head, shallow focus, locked-off.",
+  "numbers": "135mm，中景，距离约 14 米，纵深被压缩。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-ang26-longlens.mp4",
+   "poster": "media/seedcam-ang26-longlens.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG26-LongLens"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG26-LongLens",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "街景、行走类广告的氛围镜头。",
+  "avatar_how": "",
+  "look": "远距离拍，人和背景被压扁黏在一起。"
+ },
+ {
+  "id": "seedcam-ang27-telephotocloseup",
+  "name_cn": "超长焦近景",
+  "name_en": "Telephoto close-up (200 mm)",
+  "aliases": [
+   "超长焦近景",
+   "200mm",
+   "偷拍视角",
+   "telephoto close-up",
+   "200mm lens",
+   "candid long-lens shot",
+   "super telephoto",
+   "狗仔长焦"
+  ],
+  "type": "镜头焦段与构图",
+  "level": "角度景别",
+  "summary": "用 200mm 在约 30 米外拍特写，背景被虚成一片色块。",
+  "feel": "很远地看着一个陌生人，对方不知道有人在看。",
+  "content": [
+   "人物/时尚",
+   "风景城市"
+  ],
+  "genres": [
+   "品牌片",
+   "旅拍纪录",
+   "剧情短片"
+  ],
+  "mood": [
+   "真实随性",
+   "紧张冲击"
+  ],
+  "pairs": "跟踪、等待、抓拍式人像；接近景特写的反应。",
+  "pitfalls": "200mm 下每一点抖都放大成大幅晃动，要用稳定的机位。AI 模型常见问题：近景时背景虚化假、脸部细节糊，写清「背景虚成色块」。",
+  "spot": "背景被虚成色块、人物脸被拉得很近、景深极浅。",
+  "confuse": "长焦 135mm（景别是中景）；普通特写。",
+  "prompt_cn": "超长焦 200mm 特写，镜头距离【主体】约30米，背景虚化成一片色块，像远处偷拍，镜头稳定不抖。",
+  "prompt_en": "200mm telephoto close-up from about 30 metres, the background a smear of colour, candid long-distance feel on [subject], camera held steady.",
+  "numbers": "200mm，特写，距离约 30 米，背景虚成色块。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-ang27-telephotocloseup.mp4",
+   "poster": "media/seedcam-ang27-telephotocloseup.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG27-TelephotoCloseUp"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG27-TelephotoCloseUp",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "纪录或悬疑感品牌片的旁观视角。",
+  "avatar_how": "",
+  "look": "从很远处偷拍般看着陌生人，对方不知情。"
+ },
+ {
+  "id": "seedcam-ang30-hiplevel",
+  "name_cn": "腰部机位",
+  "name_en": "Hip level",
+  "aliases": [
+   "腰部机位",
+   "腰际镜头",
+   "手部高度机位",
+   "hip level",
+   "hip-level shot",
+   "waist-level camera",
+   "low waist angle",
+   "腰间视角"
+  ],
+  "type": "角度机位",
+  "level": "角度景别",
+  "summary": "摄影机放在离地约 1 米处（比眼睛低 0.65 米），平拍中景，脸还要留在画面上三分之一。",
+  "feel": "镜头和手在同一高度：好像有东西要被掏出来，表面平静、其实不对劲。",
+  "content": [
+   "产品特写",
+   "人物/时尚",
+   "动作运动"
+  ],
+  "genres": [
+   "产品广告",
+   "剧情短片"
+  ],
+  "mood": [
+   "紧张冲击",
+   "稳定克制"
+  ],
+  "pairs": "展示手持产品、手部动作；牛仔对峙类戏常用。",
+  "pitfalls": "丢了脸：镜头可以略微上仰，让眼睛还落在上三分之一。AI 模型常见问题：机位被当成仰拍、手臂变形，写「水平、手在画面中」。",
+  "spot": "手和腰在画面中心，脸在画面上部。",
+  "confuse": "膝盖机位（更低）；普通仰拍。",
+  "prompt_cn": "腰部机位，35mm，中景，镜头离地约1米、比眼睛低约0.65米，保持水平，略微上仰让【主体】的眼睛落在画面上三分之一。",
+  "prompt_en": "Hip-level shot, 35mm medium shot with the camera about 1 metre off the ground, 0.65 metres below eye level and level, tilted up slightly to keep [subject]'s eyes in the top third.",
+  "numbers": "35mm，中景，离地约 1 米（低于眼睛 0.65 米），水平。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-ang30-hiplevel.mp4",
+   "poster": "media/seedcam-ang30-hiplevel.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG30-HipLevel"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG30-HipLevel",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "展示手持产品、手部动作的广告。",
+  "avatar_how": "",
+  "look": "镜头在手的高度，好像有东西要被拔出来。"
+ },
+ {
+  "id": "seedcam-ang31-kneelevel",
+  "name_cn": "膝盖机位",
+  "name_en": "Knee level",
+  "aliases": [
+   "膝盖机位",
+   "膝部机位",
+   "低位机位",
+   "knee level",
+   "knee-level shot",
+   "low camera",
+   "pet's eye view",
+   "宠物视角"
+  ],
+  "type": "角度机位",
+  "level": "角度景别",
+  "summary": "摄影机离地约 0.5 米（比眼睛低 1.15 米），拍全身，视角低而贴近地面。",
+  "feel": "低到地上，有点鬼祟、好奇，或带点搞笑。",
+  "content": [
+   "人物/时尚",
+   "产品特写",
+   "动画"
+  ],
+  "genres": [
+   "产品广告",
+   "剧情短片",
+   "品牌片"
+  ],
+  "mood": [
+   "真实随性"
+  ],
+  "pairs": "儿童、宠物视角；人悄悄走过、人比房间大时都可用。",
+  "pitfalls": "太低就丢了脸，头要留在画面里。AI 模型常见问题：把机位拍成贴地仰拍，写「离地约0.5米、头仍入画」。",
+  "spot": "地面占画面下半部，人的腿占画面一半。",
+  "confuse": "贴地仰拍（0.12 米，向上仰很大）；腰部机位。",
+  "prompt_cn": "膝盖机位，28mm，全身，镜头离地约0.5米、比眼睛低约1.15米，视角低而贴近地面，【主体】的头仍在画面内，镜头固定。",
+  "prompt_en": "Knee-level shot, 28mm full shot with the camera about 0.5 metres off the ground, 1.15 metres below eye level, [subject]'s head kept in frame, locked-off.",
+  "numbers": "28mm，全身，离地约 0.5 米（低于眼睛 1.15 米）。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "sora",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-ang31-kneelevel.mp4",
+   "poster": "media/seedcam-ang31-kneelevel.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG31-KneeLevel"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG31-KneeLevel",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "儿童、宠物类广告的低视角镜头。",
+  "avatar_how": "",
+  "look": "低而贴近地面，带点鬼祟或搞笑的视角。"
+ }
+]
