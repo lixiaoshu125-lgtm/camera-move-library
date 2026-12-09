@@ -23,7 +23,7 @@
   "prompt_en": "Slow dolly in toward [subject], from a medium shot to a medium close-up, then hold; the camera physically moves forward with natural parallax in the background.",
   "numbers": "50mm，中景到中近景，4–8 秒，0.15–0.4 m/s，两头各留一拍。",   // 镜头参数（可空）
   "models": ["seedance", "kling", "veo", "runway", "hailuo", "wan", "sora", "luma", "pika", "pixverse", "vidu", "higgsfield", "code"],
-                                   // 适配的模型，键名见 data/models.json；"code" = 用代码 / 后期在画面上做
+                                   // 官方资料里出现过这个运镜词 / 预设的模型（不是「只有这些能做」：运镜名是通用叫法，任何视频模型都能照提示词写）；键名见 data/models.json；"code" = 用代码 / 后期在画面上做
   "model_notes": {"hailuo": "导演模式写 [Push in]", "higgsfield": "预设 Dolly In / Super Dolly In / Double Dolly"},  // 某个模型的专门写法或参数（可空）
   "example": {"kind": "video", "video": "media/seedcam-cam03-pushin.mp4", "poster": "media/seedcam-cam03-pushin.jpg",
               "note": "Seedance 2.5 运镜库的三维预演片（MIT）", "url": ""},
@@ -60,3 +60,11 @@
 - 关键帧：`{"keys": [{"t":0,"pos":[x,y,z],"look":[x,y,z],"fov":40,"roll":0}, {"t":1,...}], "ease":"inout"}`
   坐标：主体站在原点，身高约 1.7，y 向上，摄影机默认在 z 正方向看向主体；t 从 0 到 1；fov 是竖向视角（度），roll 是画面倾斜（度）。
   可选 `"subject":"walk"`（主体沿 x 方向走）、`"subject":"spin"`（主体原地转）、`"subject":"car"`（主体沿 z 负方向快速前进）。
+
+## build 自动加的字段（不用手写）
+
+- `intent`：用途，给不懂运镜的人按目的挑。取值：开场抓眼球、展示产品细节、交代环境和场面、突出人物和情绪、跟着动作走、有速度感、揭晓、反转、镜头之间转场、结尾收住、口播画面不呆板。来自 `data/intents.json`（卡号 → 1–3 个标签）；加新条目时在那里补一行。
+- `how`：怎么做出来。「写提示词，各家模型都能试」「有模型带现成按钮 / 预设」「代码 / 后期也能做」「只用代码 / 后期做」。
+- `native`：有专门叫法 / 按钮的模型（= `model_notes` 里有的模型）。看板上「哪家模型有专门写法」筛的就是它。
+
+2026-12-08 用户意见（原话大意）：「适配模型的分类并不对，大部分运镜来自 Seedance 官方，但只要知道运镜名称就可以通过其他模型实现；我的目的是给不太懂运镜的人使用。」所以看板不再有「适配模型」筛选，改成上面三个字段。

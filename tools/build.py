@@ -15,6 +15,9 @@ TYPE_FIX = {"摇": "摇（横摇、俯仰）", "摇(横摇、俯仰)": "摇（�
 LEVELS = ["基础", "进阶", "组合", "转场", "角度景别"]
 CONTENT = ["人物/时尚", "产品特写", "美食饮品", "汽车交通", "风景城市", "建筑空间", "奇幻科幻", "动作运动", "动画", "界面录屏", "口播真人", "对话剧情"]
 GENRES = ["产品广告", "发布片", "数字人口播", "科普短视频", "品牌片", "剧情短片", "MV与时尚片", "旅拍纪录"]
+INTENTS = ["开场抓眼球", "展示产品细节", "交代环境和场面", "突出人物和情绪", "跟着动作走、有速度感", "揭晓、反转", "镜头之间转场", "结尾收住", "口播画面不呆板"]
+HOWS = ["写提示词，各家模型都能试", "有模型带现成按钮 / 预设", "代码 / 后期也能做", "只用代码 / 后期做"]
+BUTTON = {"higgsfield", "pixverse", "hailuo", "ltx", "luma"}  # 界面上有运镜按钮 / 预设 / 方括号指令的模型
 MOODS = ["稳定克制", "高级舒缓", "沉浸代入", "紧张冲击", "真实随性", "炫技眩晕"]
 REQUIRED = ["id", "name_cn", "name_en", "aliases", "type", "level", "summary", "feel", "content", "genres", "pairs",
             "pitfalls", "prompt_cn", "prompt_en", "models", "example", "sources"]
@@ -100,10 +103,23 @@ def main():
                 old = e["model_notes"].get(k)
                 if not old: e["model_notes"][k] = v
                 elif v not in old: e["model_notes"][k] = v + "；" + old
+    intents = load("intents.json", {})
     for e in items:
         e["related"] = [r for r in e["related"] if r in ids and r != e["id"]]
+        # 用途（给不懂运镜的人按目的挑）
+        e["intent"] = [x for x in intents.get(e["id"], []) if x in INTENTS]
+        if not e["intent"]: problems.append(f"{e['id']}: data/intents.json 里没有用途标签")
+        # 怎么做出来：运镜名是通用叫法，不是哪个模型专有的。models 只表示「官方资料里出现过这个词 / 预设的模型」
+        ms, mn = e.get("models") or [], e.get("model_notes") or {}
+        video = [m for m in ms if m != "code"]
+        e["native"] = [k for k in mn if k not in ("code", "sora")]   # 有专门叫法 / 按钮的模型
+        how = []
+        if video: how.append(HOWS[0])
+        if any(k in BUTTON or "预设" in v for k, v in mn.items() if k != "code"): how.append(HOWS[1])
+        if "code" in ms: how.append(HOWS[2] if video else HOWS[3])
+        e["how"] = how
     (ROOT / "library.json").write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
-    meta = {"total": len(items), "types": TYPES, "content": CONTENT, "genres": GENRES, "moods": MOODS, "levels": LEVELS,
+    meta = {"total": len(items), "types": TYPES, "content": CONTENT, "genres": GENRES, "moods": MOODS, "levels": LEVELS, "intents": INTENTS, "hows": HOWS,
             "built": __import__("datetime").date.today().isoformat()}
     (ROOT / "site" / "library.js").write_text(
         "window.LIB=" + json.dumps(items, ensure_ascii=False) + ";\nwindow.MODELS=" + json.dumps(models, ensure_ascii=False)
@@ -113,13 +129,13 @@ def main():
     (ROOT / "site" / "models.json").write_text(json.dumps(models, ensure_ascii=False), encoding="utf-8")
     (ROOT / "site" / ".nojekyll").write_text("", encoding="utf-8")
     guide = (ROOT / "给AI用.md").read_text(encoding="utf-8")
-    index = "\n".join(f"- {e['id']}｜{e['name_cn']}｜{e['name_en']}｜{e['type']}｜{e['summary']}" for e in items)
+    index = "\n".join(f"- {e['id']}｜{e['name_cn']}｜{e['name_en']}｜{e['type']}｜{'、'.join(e['intent'])}｜{e['summary']}" for e in items)
     (ROOT / "site" / "llms.txt").write_text(
         f"# 运镜库（camera-move-library）\n\n{len(items)} 种运镜（镜头怎么动）：每条有中英名、别名、怎么动、观众感觉、适用内容和片种、搭配、容易翻车的地方、"
-        f"中英提示词、适配的视频模型和各模型的专门写法、示例、来源。给写镜头表和写 AI 视频提示词用。更新于 {meta['built']}。\n\n"
+        f"中英提示词、用途（intent）、怎么做出来（how）、各模型的专门写法（model_notes）、示例、来源。运镜名是通用叫法，任何视频模型都能照提示词写，不限于列出来的模型。给写镜头表和写 AI 视频提示词用。更新于 {meta['built']}。\n\n"
         f"## 怎么读（AI 直接抓下面的地址）\n- 全部条目（JSON 数组，约 1 MB）：{ONLINE}library.json\n- 各视频模型官方怎么控制运镜（JSON）：{ONLINE}models.json\n"
         f"- 某一条的网页：{ONLINE}#卡号\n- 示例片：{ONLINE} 加条目里 example.video 的路径\n- 字段说明：https://github.com/lixiaoshu125-lgtm/camera-move-library/blob/main/data/SCHEMA.md\n\n"
-        f"## 用法\n\n{guide}\n\n## 条目索引（卡号｜中文名｜英文名｜类型｜怎么动）\n\n{index}\n", encoding="utf-8")
+        f"## 用法\n\n{guide}\n\n## 条目索引（卡号｜中文名｜英文名｜类型｜用途｜怎么动）\n\n{index}\n", encoding="utf-8")
     print(f"共 {len(items)} 条")
     print("按来源：", dict(Counter(e["origin"] for e in items)))
     print("按类型：", dict(Counter(e["type"] for e in items).most_common()))

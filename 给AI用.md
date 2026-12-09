@@ -4,7 +4,7 @@
 
 1. **直接抓在线文件**（任何能联网的 AI、任何账号都行）：`https://lixiaoshu125-lgtm.github.io/camera-move-library/llms.txt`（说明 + 全部条目的索引）、`https://lixiaoshu125-lgtm.github.io/camera-move-library/library.json`（全部条目）、`https://lixiaoshu125-lgtm.github.io/camera-move-library/models.json`（各模型运镜写法）。
 2. **本机有仓库时读文件**：`library.json`、`data/models.json`；字段含义见 `data/SCHEMA.md`。
-3. **命令行**：`python -I -X utf8 tools/search.py 关键词 [--type 环绕] [--model kling] [--content 产品特写] [--genre 发布片]`；`--get 卡号` 取全文；`--facets` 看分类；`--model-info hailuo` 看某个模型官方怎么控运镜。
+3. **命令行**：`python -I -X utf8 tools/search.py 关键词 [--type 环绕] [--intent 开场] [--content 产品特写] [--model kling（只留可灵有专门写法的）] [--genre 发布片]`；`--get 卡号` 取全文；`--facets` 看分类；`--model-info hailuo` 看某个模型官方怎么控运镜。
 4. **MCP 插件**（可选，`mcp/server.py`，工具 `search_moves`、`get_move`、`list_facets`、`model_camera_guide`）：不装也不影响上面几种。
 
 ## 什么时候用

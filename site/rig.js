@@ -173,7 +173,7 @@
     ctx.fillStyle = col.text; ctx.font = '10px sans-serif'; ctx.fillText('俯视 · 高 ' + pos[1].toFixed(1) + 'm · 视角 ' + Math.round(c.fov) + '°', mx + 4, my + mw + 12);
   }
 
-  const DARK = { bg: '#14161b', bg2: '#1b1420', bgBlur: 'rgba(20,22,27,0.18)', grid: '#2c313b', pillar: '#55606f', pillar2: '#7a5c86', subject: '#f2f4f7', face: '#ffffff', map: 'rgba(0,0,0,.45)', path: '#ff9d3c', cone: 'rgba(255,157,60,.3)', text: '#9aa3b0' };
+  const DARK = { bg: '#f4f5f7', bg2: '#e9ecf1', bgBlur: 'rgba(244,245,247,0.18)', grid: '#cfd4dc', pillar: '#9aa3b2', pillar2: '#b497c2', subject: '#22262e', face: '#22262e', map: 'rgba(255,255,255,.85)', path: '#c2560a', cone: 'rgba(194,86,10,.28)', text: '#5d6470' };  // 名字没改，现在是浅色
 
   const live = new Map();
   let raf = 0;

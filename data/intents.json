@@ -1,0 +1,995 @@
+{
+ "adcam-static": [
+  "口播画面不呆板",
+  "展示产品细节"
+ ],
+ "adcam-push-in": [
+  "口播画面不呆板",
+  "突出人物和情绪",
+  "展示产品细节"
+ ],
+ "adcam-pull-out": [
+  "揭晓、反转",
+  "结尾收住"
+ ],
+ "adcam-pan": [
+  "交代环境和场面"
+ ],
+ "adcam-tilt": [
+  "突出人物和情绪",
+  "交代环境和场面"
+ ],
+ "adcam-truck": [
+  "展示产品细节",
+  "交代环境和场面"
+ ],
+ "adcam-pedestal": [
+  "交代环境和场面",
+  "结尾收住",
+  "开场抓眼球"
+ ],
+ "adcam-zoom": [
+  "展示产品细节"
+ ],
+ "adcam-crash-zoom": [
+  "揭晓、反转",
+  "突出人物和情绪"
+ ],
+ "adcam-orbit": [
+  "开场抓眼球",
+  "展示产品细节"
+ ],
+ "adcam-turntable": [
+  "展示产品细节"
+ ],
+ "adcam-follow": [
+  "跟着动作走、有速度感",
+  "突出人物和情绪"
+ ],
+ "adcam-handheld": [
+  "口播画面不呆板",
+  "跟着动作走、有速度感"
+ ],
+ "adcam-whip-pan": [
+  "镜头之间转场",
+  "跟着动作走、有速度感"
+ ],
+ "adcam-roll": [
+  "镜头之间转场"
+ ],
+ "adcam-drone": [
+  "开场抓眼球",
+  "交代环境和场面"
+ ],
+ "adcam-fpv": [
+  "跟着动作走、有速度感",
+  "交代环境和场面",
+  "开场抓眼球"
+ ],
+ "adcam-dolly-zoom": [
+  "揭晓、反转",
+  "突出人物和情绪"
+ ],
+ "adcam-screen-zoom": [
+  "展示产品细节"
+ ],
+ "hf-camera-dolly-zoom": [
+  "揭晓、反转",
+  "突出人物和情绪"
+ ],
+ "cm-hf-super-dolly-in": [
+  "开场抓眼球",
+  "展示产品细节"
+ ],
+ "cm-hf-super-dolly-out": [
+  "揭晓、反转",
+  "结尾收住"
+ ],
+ "cm-hf-double-dolly": [
+  "开场抓眼球",
+  "展示产品细节"
+ ],
+ "cm-hf-yoyo-zoom": [
+  "开场抓眼球",
+  "揭晓、反转"
+ ],
+ "cm-hf-crane-over-head": [
+  "揭晓、反转",
+  "开场抓眼球"
+ ],
+ "cm-hf-lazy-susan": [
+  "展示产品细节"
+ ],
+ "cm-hf-wiggle": [
+  "口播画面不呆板"
+ ],
+ "cm-hf-through-object-in": [
+  "镜头之间转场",
+  "开场抓眼球"
+ ],
+ "cm-hf-through-object-out": [
+  "镜头之间转场",
+  "揭晓、反转"
+ ],
+ "cm-hf-car-grip": [
+  "跟着动作走、有速度感"
+ ],
+ "cm-hf-road-rush": [
+  "跟着动作走、有速度感",
+  "开场抓眼球"
+ ],
+ "cm-hf-head-tracking": [
+  "跟着动作走、有速度感",
+  "突出人物和情绪"
+ ],
+ "cm-hf-aerial-pullback": [
+  "交代环境和场面",
+  "揭晓、反转",
+  "结尾收住"
+ ],
+ "cm-hf-eyes-in": [
+  "突出人物和情绪",
+  "镜头之间转场"
+ ],
+ "cm-hf-mouth-in": [
+  "突出人物和情绪",
+  "镜头之间转场"
+ ],
+ "cm-hf-robo-arm": [
+  "展示产品细节",
+  "开场抓眼球"
+ ],
+ "cm-hf-focus-change": [
+  "揭晓、反转",
+  "展示产品细节"
+ ],
+ "cm-hf-low-shutter": [
+  "跟着动作走、有速度感"
+ ],
+ "cm-dji-dronie": [
+  "交代环境和场面",
+  "结尾收住"
+ ],
+ "cm-dji-rocket": [
+  "开场抓眼球",
+  "交代环境和场面"
+ ],
+ "cm-dji-circle": [
+  "交代环境和场面",
+  "开场抓眼球"
+ ],
+ "cm-dji-helix": [
+  "交代环境和场面",
+  "开场抓眼球"
+ ],
+ "cm-dji-boomerang": [
+  "交代环境和场面",
+  "开场抓眼球"
+ ],
+ "cm-dji-asteroid": [
+  "镜头之间转场",
+  "开场抓眼球"
+ ],
+ "cm-dji-mastershots": [
+  "交代环境和场面",
+  "开场抓眼球"
+ ],
+ "cm-dji-spotlight": [
+  "交代环境和场面"
+ ],
+ "cm-dji-poi": [
+  "交代环境和场面",
+  "开场抓眼球"
+ ],
+ "cm-dji-activetrack": [
+  "跟着动作走、有速度感"
+ ],
+ "cm-osmo-spinshot": [
+  "镜头之间转场",
+  "开场抓眼球"
+ ],
+ "cm-osmo-fpv": [
+  "跟着动作走、有速度感"
+ ],
+ "cm-osmo-panorama": [
+  "交代环境和场面"
+ ],
+ "cm-dji-motionlapse": [
+  "交代环境和场面"
+ ],
+ "cm-low-angle-push": [
+  "突出人物和情绪",
+  "开场抓眼球"
+ ],
+ "cm-ground-glide": [
+  "跟着动作走、有速度感",
+  "展示产品细节"
+ ],
+ "cm-orbit-pullback": [
+  "揭晓、反转",
+  "结尾收住"
+ ],
+ "cm-overhead-spin-rise": [
+  "开场抓眼球",
+  "揭晓、反转"
+ ],
+ "cm-foreground-pass": [
+  "镜头之间转场",
+  "揭晓、反转"
+ ],
+ "cm-reflection-flip": [
+  "镜头之间转场",
+  "揭晓、反转"
+ ],
+ "cm-low-angle-spin": [
+  "突出人物和情绪",
+  "开场抓眼球"
+ ],
+ "cm-ken-burns": [
+  "口播画面不呆板",
+  "突出人物和情绪"
+ ],
+ "cm-parallax-25d": [
+  "口播画面不呆板",
+  "展示产品细节"
+ ],
+ "cm-iso-tilt": [
+  "展示产品细节",
+  "开场抓眼球"
+ ],
+ "cm-cursor-follow-pan": [
+  "展示产品细节"
+ ],
+ "cm-scroll-through": [
+  "展示产品细节",
+  "交代环境和场面"
+ ],
+ "cm-zoom-out-grid": [
+  "揭晓、反转",
+  "交代环境和场面"
+ ],
+ "cm-infinite-zoom": [
+  "镜头之间转场",
+  "开场抓眼球"
+ ],
+ "cm-mockup-orbit": [
+  "展示产品细节",
+  "开场抓眼球"
+ ],
+ "cm-card-flip-enter": [
+  "镜头之间转场"
+ ],
+ "cm-canvas-pan": [
+  "镜头之间转场",
+  "交代环境和场面"
+ ],
+ "cm-text-fly-through": [
+  "开场抓眼球",
+  "镜头之间转场"
+ ],
+ "cm-locked-on": [
+  "展示产品细节",
+  "跟着动作走、有速度感"
+ ],
+ "cm-jump-cut-punch": [
+  "口播画面不呆板",
+  "突出人物和情绪"
+ ],
+ "cm-slow-digital-push": [
+  "口播画面不呆板",
+  "突出人物和情绪"
+ ],
+ "cm-keyword-snap-zoom": [
+  "口播画面不呆板",
+  "揭晓、反转"
+ ],
+ "cm-two-cam-switch": [
+  "口播画面不呆板"
+ ],
+ "cm-pip-zoom-switch": [
+  "口播画面不呆板",
+  "展示产品细节"
+ ],
+ "cm-split-slide-in": [
+  "镜头之间转场"
+ ],
+ "cm-crab": [
+  "交代环境和场面",
+  "展示产品细节"
+ ],
+ "cm-jib-swing": [
+  "交代环境和场面",
+  "开场抓眼球"
+ ],
+ "cm-pan-360": [
+  "交代环境和场面"
+ ],
+ "cm-reactive-pan": [
+  "突出人物和情绪",
+  "揭晓、反转"
+ ],
+ "cm-pan-to-pan": [
+  "镜头之间转场",
+  "交代环境和场面"
+ ],
+ "cm-dolly-pan": [
+  "交代环境和场面",
+  "揭晓、反转"
+ ],
+ "cm-counter-move": [
+  "开场抓眼球",
+  "突出人物和情绪"
+ ],
+ "cm-car-hood-mount": [
+  "跟着动作走、有速度感"
+ ],
+ "cm-russian-arm": [
+  "跟着动作走、有速度感"
+ ],
+ "cm-cable-cam": [
+  "跟着动作走、有速度感",
+  "交代环境和场面"
+ ],
+ "cm-motion-control": [
+  "展示产品细节",
+  "开场抓眼球"
+ ],
+ "cm-underwater": [
+  "交代环境和场面",
+  "开场抓眼球"
+ ],
+ "cm-split-level": [
+  "交代环境和场面"
+ ],
+ "cm-motion-timelapse": [
+  "交代环境和场面"
+ ],
+ "cm-hyperlapse": [
+  "跟着动作走、有速度感",
+  "交代环境和场面"
+ ],
+ "cm-slow-motion": [
+  "展示产品细节",
+  "突出人物和情绪"
+ ],
+ "cm-fast-motion": [
+  "跟着动作走、有速度感"
+ ],
+ "cm-speed-ramp": [
+  "跟着动作走、有速度感",
+  "揭晓、反转"
+ ],
+ "cm-freeze-frame": [
+  "结尾收住",
+  "揭晓、反转"
+ ],
+ "cm-impact-shake": [
+  "跟着动作走、有速度感",
+  "揭晓、反转"
+ ],
+ "cm-subtle-drift": [
+  "口播画面不呆板",
+  "突出人物和情绪"
+ ],
+ "cm-pendulum": [
+  "跟着动作走、有速度感"
+ ],
+ "cm-corkscrew": [
+  "开场抓眼球",
+  "揭晓、反转"
+ ],
+ "cm-over-the-top": [
+  "镜头之间转场",
+  "揭晓、反转"
+ ],
+ "cm-fall-back": [
+  "揭晓、反转",
+  "突出人物和情绪"
+ ],
+ "cm-pull-focus-reveal": [
+  "揭晓、反转"
+ ],
+ "cm-split-diopter": [
+  "突出人物和情绪",
+  "交代环境和场面"
+ ],
+ "cm-tilt-shift": [
+  "交代环境和场面"
+ ],
+ "cm-shutter-drag": [
+  "跟着动作走、有速度感"
+ ],
+ "cm-drunk-pov": [
+  "突出人物和情绪"
+ ],
+ "cm-animal-pov": [
+  "突出人物和情绪",
+  "交代环境和场面"
+ ],
+ "cm-object-pov": [
+  "展示产品细节",
+  "揭晓、反转"
+ ],
+ "cm-cross-axis": [
+  "揭晓、反转"
+ ],
+ "cm-push-rise": [
+  "开场抓眼球",
+  "揭晓、反转"
+ ],
+ "cm-pull-rise": [
+  "结尾收住",
+  "交代环境和场面"
+ ],
+ "cm-pan-push": [
+  "揭晓、反转",
+  "突出人物和情绪"
+ ],
+ "cm-orbit-push": [
+  "开场抓眼球",
+  "突出人物和情绪"
+ ],
+ "cm-follow-orbit": [
+  "跟着动作走、有速度感",
+  "突出人物和情绪"
+ ],
+ "cm-crane-pan": [
+  "交代环境和场面",
+  "揭晓、反转"
+ ],
+ "cm-truck-pan": [
+  "突出人物和情绪",
+  "展示产品细节"
+ ],
+ "cm-foreground-truck": [
+  "展示产品细节",
+  "交代环境和场面"
+ ],
+ "cm-push-through-foreground": [
+  "开场抓眼球",
+  "揭晓、反转"
+ ],
+ "cm-compound-move": [
+  "开场抓眼球",
+  "展示产品细节"
+ ],
+ "cm-whip-transition": [
+  "镜头之间转场"
+ ],
+ "cm-occlusion-transition": [
+  "镜头之间转场"
+ ],
+ "cm-push-into-black": [
+  "镜头之间转场"
+ ],
+ "cm-pull-out-transition": [
+  "镜头之间转场",
+  "揭晓、反转"
+ ],
+ "cm-match-move": [
+  "镜头之间转场"
+ ],
+ "cm-spin-transition": [
+  "镜头之间转场"
+ ],
+ "cm-tilt-sky-ground": [
+  "镜头之间转场"
+ ],
+ "cm-through-screen-mirror": [
+  "镜头之间转场"
+ ],
+ "cm-into-eye": [
+  "镜头之间转场",
+  "突出人物和情绪"
+ ],
+ "cm-zoom-transition": [
+  "镜头之间转场"
+ ],
+ "cm-through-floor-ceiling": [
+  "镜头之间转场"
+ ],
+ "cm-hidden-cut-oner": [
+  "镜头之间转场"
+ ],
+ "cm-morph-motion": [
+  "镜头之间转场"
+ ],
+ "cm-charge-lens": [
+  "镜头之间转场",
+  "跟着动作走、有速度感"
+ ],
+ "cm-lens-cover": [
+  "镜头之间转场"
+ ],
+ "seedcam-act01-bullettimeorbit": [
+  "揭晓、反转",
+  "跟着动作走、有速度感"
+ ],
+ "seedcam-act02-snorricam": [
+  "跟着动作走、有速度感",
+  "突出人物和情绪"
+ ],
+ "seedcam-act03-crashzoomfight": [
+  "跟着动作走、有速度感",
+  "揭晓、反转"
+ ],
+ "seedcam-act04-sprintdollyzoom": [
+  "跟着动作走、有速度感"
+ ],
+ "seedcam-act05-parkourtrack": [
+  "跟着动作走、有速度感"
+ ],
+ "seedcam-act06-herolowarc": [
+  "开场抓眼球",
+  "突出人物和情绪"
+ ],
+ "seedcam-act07-fightcoverage": [
+  "跟着动作走、有速度感"
+ ],
+ "seedcam-act08-falldrop": [
+  "揭晓、反转",
+  "跟着动作走、有速度感"
+ ],
+ "seedcam-ang01-extremewide": [
+  "交代环境和场面",
+  "开场抓眼球",
+  "结尾收住"
+ ],
+ "seedcam-ang02-wide": [
+  "交代环境和场面",
+  "口播画面不呆板"
+ ],
+ "seedcam-ang03-full": [
+  "突出人物和情绪",
+  "展示产品细节"
+ ],
+ "seedcam-ang04-cowboy": [
+  "口播画面不呆板",
+  "展示产品细节"
+ ],
+ "seedcam-ang05-medium": [
+  "口播画面不呆板"
+ ],
+ "seedcam-ang06-mediumcloseup": [
+  "口播画面不呆板",
+  "突出人物和情绪"
+ ],
+ "seedcam-ang07-closeup": [
+  "突出人物和情绪",
+  "结尾收住"
+ ],
+ "seedcam-ang08-extremecloseup": [
+  "展示产品细节",
+  "突出人物和情绪"
+ ],
+ "seedcam-ang10-eyelevel": [
+  "口播画面不呆板"
+ ],
+ "seedcam-ang11-birdseye": [
+  "展示产品细节",
+  "交代环境和场面"
+ ],
+ "seedcam-ang12-wormseye": [
+  "突出人物和情绪",
+  "开场抓眼球"
+ ],
+ "seedcam-ang13-profile": [
+  "突出人物和情绪"
+ ],
+ "seedcam-ang14-threequarter": [
+  "口播画面不呆板",
+  "突出人物和情绪"
+ ],
+ "seedcam-ang15-frombehind": [
+  "开场抓眼球",
+  "镜头之间转场"
+ ],
+ "seedcam-ang16-dutchlow": [
+  "突出人物和情绪"
+ ],
+ "seedcam-ang17-upsidedown": [
+  "揭晓、反转"
+ ],
+ "seedcam-ang18-twothirdshigh": [
+  "突出人物和情绪"
+ ],
+ "seedcam-ang20-superwide": [
+  "交代环境和场面"
+ ],
+ "seedcam-ang21-ultrawidecloseup": [
+  "突出人物和情绪"
+ ],
+ "seedcam-ang22-fisheye": [
+  "开场抓眼球",
+  "跟着动作走、有速度感"
+ ],
+ "seedcam-ang23-fisheyelow": [
+  "开场抓眼球",
+  "跟着动作走、有速度感"
+ ],
+ "seedcam-ang24-peephole": [
+  "开场抓眼球"
+ ],
+ "seedcam-ang25-securitycam": [
+  "交代环境和场面"
+ ],
+ "seedcam-ang26-longlens": [
+  "交代环境和场面"
+ ],
+ "seedcam-ang27-telephotocloseup": [
+  "突出人物和情绪"
+ ],
+ "seedcam-ang30-hiplevel": [
+  "展示产品细节"
+ ],
+ "seedcam-ang31-kneelevel": [
+  "交代环境和场面",
+  "突出人物和情绪"
+ ],
+ "seedcam-ang32-groundlevelwalk": [
+  "跟着动作走、有速度感"
+ ],
+ "seedcam-ang33-shoulderlevel": [
+  "突出人物和情绪",
+  "口播画面不呆板"
+ ],
+ "seedcam-ang34-highthreequarter": [
+  "突出人物和情绪"
+ ],
+ "seedcam-ang35-lowthreequarter": [
+  "突出人物和情绪"
+ ],
+ "seedcam-ang36-overthehead": [
+  "展示产品细节"
+ ],
+ "seedcam-ang37-symmetrical": [
+  "口播画面不呆板",
+  "开场抓眼球"
+ ],
+ "seedcam-ang38-framedshot": [
+  "口播画面不呆板",
+  "交代环境和场面"
+ ],
+ "seedcam-ang39-leadinglines": [
+  "交代环境和场面"
+ ],
+ "seedcam-ang40-slightlowcloseup": [
+  "口播画面不呆板",
+  "突出人物和情绪"
+ ],
+ "seedcam-cam01-lockedoff": [
+  "口播画面不呆板",
+  "展示产品细节"
+ ],
+ "seedcam-cam02-panwith": [
+  "交代环境和场面",
+  "跟着动作走、有速度感"
+ ],
+ "seedcam-cam03-pushin": [
+  "口播画面不呆板",
+  "突出人物和情绪"
+ ],
+ "seedcam-cam04-pulloutreveal": [
+  "揭晓、反转",
+  "结尾收住"
+ ],
+ "seedcam-cam05-dollyzoom": [
+  "揭晓、反转",
+  "突出人物和情绪"
+ ],
+ "seedcam-cam06-orbit": [
+  "开场抓眼球",
+  "展示产品细节"
+ ],
+ "seedcam-cam07-craneup": [
+  "结尾收住",
+  "交代环境和场面"
+ ],
+ "seedcam-cam08-cranedown": [
+  "开场抓眼球",
+  "交代环境和场面"
+ ],
+ "seedcam-cam09-steadicamfollow": [
+  "跟着动作走、有速度感",
+  "交代环境和场面"
+ ],
+ "seedcam-cam10-steadicamlead": [
+  "口播画面不呆板",
+  "跟着动作走、有速度感"
+ ],
+ "seedcam-cam11-trackingside": [
+  "口播画面不呆板",
+  "跟着动作走、有速度感"
+ ],
+ "seedcam-cam12-otspair": [
+  "突出人物和情绪"
+ ],
+ "seedcam-cam13-whippan": [
+  "镜头之间转场"
+ ],
+ "seedcam-cam14-handheld": [
+  "口播画面不呆板"
+ ],
+ "seedcam-cam15-chasedrone": [
+  "跟着动作走、有速度感",
+  "交代环境和场面"
+ ],
+ "seedcam-cam16-fpv": [
+  "跟着动作走、有速度感",
+  "开场抓眼球"
+ ],
+ "seedcam-cam17-slowzoomin": [
+  "口播画面不呆板",
+  "突出人物和情绪"
+ ],
+ "seedcam-cam18-slowzoomout": [
+  "结尾收住",
+  "口播画面不呆板"
+ ],
+ "seedcam-cam19-tiltup": [
+  "突出人物和情绪",
+  "开场抓眼球"
+ ],
+ "seedcam-cam20-tiltdown": [
+  "镜头之间转场",
+  "展示产品细节"
+ ],
+ "seedcam-cam21-panreveal": [
+  "揭晓、反转"
+ ],
+ "seedcam-cam22-pedestalup": [
+  "开场抓眼球",
+  "口播画面不呆板"
+ ],
+ "seedcam-cam23-pedestaldown": [
+  "镜头之间转场",
+  "展示产品细节"
+ ],
+ "seedcam-cam24-shortarc": [
+  "口播画面不呆板"
+ ],
+ "seedcam-cam25-arcandrise": [
+  "结尾收住"
+ ],
+ "seedcam-cam26-dutchangle": [
+  "突出人物和情绪"
+ ],
+ "seedcam-cam27-dutchpush": [
+  "突出人物和情绪",
+  "揭晓、反转"
+ ],
+ "seedcam-cam28-barrelroll": [
+  "镜头之间转场"
+ ],
+ "seedcam-cam29-lowanglehero": [
+  "开场抓眼球",
+  "突出人物和情绪"
+ ],
+ "seedcam-cam30-highangle": [
+  "突出人物和情绪"
+ ],
+ "seedcam-cam31-overheadrise": [
+  "结尾收住"
+ ],
+ "seedcam-cam32-runandgun": [
+  "跟着动作走、有速度感"
+ ],
+ "seedcam-cam33-povwalk": [
+  "跟着动作走、有速度感",
+  "交代环境和场面"
+ ],
+ "seedcam-cam34-povlookaround": [
+  "交代环境和场面"
+ ],
+ "seedcam-cam35-otspushin": [
+  "突出人物和情绪"
+ ],
+ "seedcam-cam36-twoshottruck": [
+  "突出人物和情绪"
+ ],
+ "seedcam-cam37-sliderportrait": [
+  "口播画面不呆板",
+  "突出人物和情绪"
+ ],
+ "seedcam-cam38-pushtocloseup": [
+  "结尾收住",
+  "突出人物和情绪",
+  "口播画面不呆板"
+ ],
+ "seedcam-cam39-whiptilt": [
+  "镜头之间转场"
+ ],
+ "seedcam-cam40-reversedollyzoom": [
+  "突出人物和情绪",
+  "结尾收住"
+ ],
+ "seedcam-cam41-droneorbithigh": [
+  "开场抓眼球",
+  "交代环境和场面"
+ ],
+ "seedcam-cam42-dronedive": [
+  "开场抓眼球"
+ ],
+ "seedcam-cam43-dronerevealoverterrace": [
+  "揭晓、反转",
+  "交代环境和场面"
+ ],
+ "seedcam-cam44-droneriseup": [
+  "结尾收住",
+  "交代环境和场面"
+ ],
+ "seedcam-cam45-lowfollow": [
+  "跟着动作走、有速度感"
+ ],
+ "seedcam-cam46-rackbetweenpeople": [
+  "突出人物和情绪"
+ ],
+ "seedcam-cam47-handheldpushin": [
+  "揭晓、反转",
+  "突出人物和情绪"
+ ],
+ "seedcam-cam48-orbitwalk": [
+  "跟着动作走、有速度感",
+  "突出人物和情绪"
+ ],
+ "seedcam-fam01-booth360": [
+  "开场抓眼球",
+  "跟着动作走、有速度感"
+ ],
+ "seedcam-fam02-explosionwalk": [
+  "开场抓眼球",
+  "突出人物和情绪"
+ ],
+ "seedcam-fam03-trunkshot": [
+  "揭晓、反转"
+ ],
+ "seedcam-fam04-leapoffaith": [
+  "跟着动作走、有速度感",
+  "揭晓、反转"
+ ],
+ "seedcam-fam05-bay360": [
+  "开场抓眼球",
+  "突出人物和情绪"
+ ],
+ "seedcam-fam06-peterpanflight": [
+  "跟着动作走、有速度感",
+  "交代环境和场面"
+ ],
+ "seedcam-obj01-pushinobject": [
+  "展示产品细节"
+ ],
+ "seedcam-obj02-orbithero": [
+  "展示产品细节",
+  "开场抓眼球"
+ ],
+ "seedcam-obj03-craneupstatue": [
+  "交代环境和场面",
+  "展示产品细节"
+ ],
+ "seedcam-obj04-truckpastparallax": [
+  "交代环境和场面",
+  "开场抓眼球"
+ ],
+ "seedcam-obj05-trackingcarlow": [
+  "跟着动作走、有速度感"
+ ],
+ "seedcam-obj06-topdown": [
+  "展示产品细节",
+  "交代环境和场面"
+ ],
+ "seedcam-obj07-rackfocus": [
+  "揭晓、反转",
+  "展示产品细节"
+ ],
+ "seedcam-obj08-wipereveal": [
+  "揭晓、反转",
+  "镜头之间转场"
+ ],
+ "seedcam-obj09-throughdoorway": [
+  "镜头之间转场"
+ ],
+ "seedcam-obj10-crashzoom": [
+  "揭晓、反转"
+ ],
+ "seedcam-obj11-tiltuptall": [
+  "展示产品细节",
+  "交代环境和场面"
+ ],
+ "seedcam-obj12-flybypan": [
+  "跟着动作走、有速度感"
+ ],
+ "seedcam-obj13-macroslider": [
+  "展示产品细节"
+ ],
+ "seedcam-obj14-flythroughwindow": [
+  "交代环境和场面",
+  "镜头之间转场"
+ ],
+ "seedcam-obj15-topdownspiral": [
+  "揭晓、反转",
+  "交代环境和场面"
+ ],
+ "seedcam-obj16-productspin": [
+  "展示产品细节"
+ ],
+ "seedcam-one01-cranetofollowwhip": [
+  "开场抓眼球",
+  "揭晓、反转"
+ ],
+ "seedcam-one02-dronedivechase": [
+  "跟着动作走、有速度感",
+  "开场抓眼球"
+ ],
+ "seedcam-one03-interioroner": [
+  "交代环境和场面"
+ ],
+ "seedcam-one04-orbitpushrack": [
+  "突出人物和情绪"
+ ],
+ "seedcam-prd01-frozensplashorbit": [
+  "展示产品细节",
+  "开场抓眼球"
+ ],
+ "seedcam-prd02-robotarmsnap": [
+  "展示产品细节"
+ ],
+ "seedcam-prd03-explodedbuild": [
+  "展示产品细节"
+ ],
+ "seedcam-prd04-probeflythrough": [
+  "展示产品细节"
+ ],
+ "seedcam-prd05-skylinedive": [
+  "开场抓眼球",
+  "交代环境和场面"
+ ],
+ "seedcam-prd06-glambot": [
+  "突出人物和情绪",
+  "展示产品细节"
+ ],
+ "seedcam-sc01-forestclearing": [
+  "交代环境和场面",
+  "揭晓、反转"
+ ],
+ "seedcam-sc02-interiordialogue": [
+  "突出人物和情绪"
+ ],
+ "seedcam-sc03-streetwalktalk": [
+  "口播画面不呆板",
+  "跟着动作走、有速度感"
+ ],
+ "seedcam-sc04-carinterior": [
+  "突出人物和情绪"
+ ],
+ "seedcam-sc05-spaceflyby": [
+  "交代环境和场面",
+  "跟着动作走、有速度感"
+ ],
+ "seedcam-sc06-rooftopchase": [
+  "跟着动作走、有速度感"
+ ],
+ "seedcam-sc07-alleyfight": [
+  "跟着动作走、有速度感"
+ ],
+ "seedcam-sc08-heistapproach": [
+  "跟着动作走、有速度感"
+ ],
+ "seedcam-sc09-standoffdebris": [
+  "揭晓、反转",
+  "突出人物和情绪"
+ ],
+ "seedcam-sc10-carcrashbarrier": [
+  "跟着动作走、有速度感",
+  "揭晓、反转"
+ ],
+ "seedcam-show01-thehandoff": [
+  "交代环境和场面"
+ ],
+ "seedcam-story02-divetoshutter": [
+  "开场抓眼球",
+  "交代环境和场面"
+ ],
+ "seedcam-story03-thegap": [
+  "交代环境和场面"
+ ]
+}

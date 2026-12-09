@@ -37,7 +37,7 @@ def models():
 def _hay(e):
     return " ".join(str(x) for x in (e["id"], e["name_cn"], e["name_en"], " ".join(e.get("aliases") or []), e.get("summary"),
                     e.get("feel"), e.get("pairs"), e.get("pitfalls"), e.get("ad_use"), e.get("ad_tip"), e.get("type"),
-                    " ".join(e.get("content") or []), " ".join(e.get("genres") or []), " ".join(e.get("mood") or []),
+                    " ".join(e.get("content") or []), " ".join(e.get("genres") or []), " ".join(e.get("mood") or []), " ".join(e.get("intent") or []),
                     e.get("prompt_en"), e.get("prompt_cn"), " ".join((e.get("model_notes") or {}).values()))).lower()
 
 
@@ -45,19 +45,20 @@ def brief(e):
     ex = e.get("example") or {}
     return {"id": e["id"], "名字": e["name_cn"], "英文": e["name_en"], "类型": e["type"], "级别": e["level"],
             "怎么动": e["summary"], "感觉": e["feel"], "适合拍": e.get("content"), "片种": e.get("genres"),
-            "适配模型": e.get("models"), "示例": {"video": "有示例片", "link": "外链示例"}.get(ex.get("kind"), "只有示意动画"),
+            "用途": e.get("intent"), "怎么做": e.get("how"), "有专门写法的模型": e.get("native"), "示例": {"video": "有示例片", "link": "外链示例"}.get(ex.get("kind"), "只有示意动画"),
             **({"广告里出现次数": e["ad_count"]} if e.get("ad_count") is not None else {}),
             **({"有用户意见": len(e["user_notes"])} if e.get("user_notes") else {}),
             "看板": f"{BOARD}#{e['id']}", "在线看": f"{ONLINE}#{e['id']}"}
 
 
-def search(query="", type="", level="", content="", genre="", model="", mood="", has_video=None, limit=20):
+def search(query="", type="", level="", content="", genre="", model="", mood="", has_video=None, limit=20, intent=""):
     items = lib()
     if type: items = [e for e in items if type in e["type"]]
     if level: items = [e for e in items if e["level"] == level]
     if content: items = [e for e in items if any(content in c for c in e.get("content") or [])]
     if genre: items = [e for e in items if any(genre in g for g in e.get("genres") or [])]
-    if model: items = [e for e in items if model in (e.get("models") or [])]
+    if model: items = [e for e in items if model in (e.get("native") or []) or (model == "code" and "code" in (e.get("models") or []))]  # 只留这个模型有专门叫法 / 按钮的；别的模型照通用提示词也能做
+    if intent: items = [e for e in items if any(intent in x for x in e.get("intent") or [])]
     if mood: items = [e for e in items if mood in (e.get("mood") or [])]
     if has_video is not None:
         items = [e for e in items if ((e.get("example") or {}).get("kind") == "video") == bool(has_video)]
@@ -104,7 +105,9 @@ def facets():
             "按级别": Counter(e["level"] for e in L).most_common(),
             "按适合拍什么": Counter(c for e in L for c in e.get("content") or []).most_common(),
             "按片种": Counter(g for e in L for g in e.get("genres") or []).most_common(),
-            "按适配模型": Counter(m for e in L for m in e.get("models") or []).most_common(),
+            "按用途": Counter(m for e in L for m in e.get("intent") or []).most_common(),
+            "按怎么做": Counter(m for e in L for m in e.get("how") or []).most_common(),
+            "按哪家模型有专门写法": Counter(m for e in L for m in e.get("native") or []).most_common(),
             "按情绪": Counter(m for e in L for m in e.get("mood") or []).most_common(),
             "按示例": Counter((e.get("example") or {}).get("kind") for e in L).most_common(),
             "模型键": {m["key"]: m["name"] for m in models()}, "看板": BOARD}
@@ -124,14 +127,14 @@ def main():
     ap = argparse.ArgumentParser(description="检索运镜库")
     ap.add_argument("query", nargs="*"); ap.add_argument("--type", default=""); ap.add_argument("--level", default="")
     ap.add_argument("--content", default=""); ap.add_argument("--genre", default=""); ap.add_argument("--model", default="")
-    ap.add_argument("--mood", default=""); ap.add_argument("--limit", type=int, default=20)
+    ap.add_argument("--mood", default=""); ap.add_argument("--intent", default=""); ap.add_argument("--limit", type=int, default=20)
     ap.add_argument("--get"); ap.add_argument("--facets", action="store_true"); ap.add_argument("--model-info", nargs="?", const="")
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args()
     if a.get: r = get(a.get)
     elif a.facets: r = facets()
     elif a.model_info is not None: r = model_info(a.model_info)
-    else: r = search(" ".join(a.query), a.type, a.level, a.content, a.genre, a.model, a.mood, None, a.limit)
+    else: r = search(" ".join(a.query), a.type, a.level, a.content, a.genre, a.model, a.mood, None, a.limit, a.intent)
     if a.json or not (isinstance(r, dict) and "列出" in r):
         print(json.dumps(r, ensure_ascii=False, indent=1)); return
     print(f"共找到 {r['共找到']} 条")

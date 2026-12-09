@@ -166,7 +166,29 @@
    "seedcam-cam01-lockedoff"
   ],
   "origin": "adcam",
-  "src_file": "adcam.json"
+  "src_file": "adcam.json",
+  "intent": [
+   "口播画面不呆板",
+   "展示产品细节"
+  ],
+  "native": [
+   "higgsfield",
+   "hailuo",
+   "kling",
+   "wan",
+   "luma",
+   "ltx",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "adcam-push-in",
@@ -345,7 +367,30 @@
    "seedcam-cam35-otspushin"
   ],
   "origin": "adcam",
-  "src_file": "adcam.json"
+  "src_file": "adcam.json",
+  "intent": [
+   "口播画面不呆板",
+   "突出人物和情绪",
+   "展示产品细节"
+  ],
+  "native": [
+   "higgsfield",
+   "hailuo",
+   "kling",
+   "wan",
+   "luma",
+   "ltx",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "adcam-pull-out",
@@ -476,7 +521,28 @@
    "seedcam-cam04-pulloutreveal"
   ],
   "origin": "adcam",
-  "src_file": "adcam.json"
+  "src_file": "adcam.json",
+  "intent": [
+   "揭晓、反转",
+   "结尾收住"
+  ],
+  "native": [
+   "higgsfield",
+   "hailuo",
+   "kling",
+   "wan",
+   "luma",
+   "ltx",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "adcam-pan",
@@ -596,7 +662,26 @@
    "seedcam-obj12-flybypan"
   ],
   "origin": "adcam",
-  "src_file": "adcam.json"
+  "src_file": "adcam.json",
+  "intent": [
+   "交代环境和场面"
+  ],
+  "native": [
+   "higgsfield",
+   "hailuo",
+   "kling",
+   "wan",
+   "luma",
+   "hunyuan",
+   "pixverse",
+   "runway",
+   "veo",
+   "ltx"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "adcam-tilt",
@@ -711,7 +796,24 @@
    "seedcam-obj11-tiltuptall"
   ],
   "origin": "adcam",
-  "src_file": "adcam.json"
+  "src_file": "adcam.json",
+  "intent": [
+   "突出人物和情绪",
+   "交代环境和场面"
+  ],
+  "native": [
+   "higgsfield",
+   "hailuo",
+   "kling",
+   "wan",
+   "hunyuan",
+   "runway",
+   "veo"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "adcam-truck",
@@ -808,7 +910,28 @@
    "seedcam-obj13-macroslider"
   ],
   "origin": "adcam",
-  "src_file": "adcam.json"
+  "src_file": "adcam.json",
+  "intent": [
+   "展示产品细节",
+   "交代环境和场面"
+  ],
+  "native": [
+   "higgsfield",
+   "hailuo",
+   "kling",
+   "luma",
+   "ltx",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "adcam-pedestal",
@@ -916,7 +1039,29 @@
    "seedcam-cam08-cranedown"
   ],
   "origin": "adcam",
-  "src_file": "adcam.json"
+  "src_file": "adcam.json",
+  "intent": [
+   "交代环境和场面",
+   "结尾收住",
+   "开场抓眼球"
+  ],
+  "native": [
+   "higgsfield",
+   "hailuo",
+   "kling",
+   "wan",
+   "luma",
+   "ltx",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "adcam-zoom",
@@ -1018,7 +1163,22 @@
    "seedcam-cam18-slowzoomout"
   ],
   "origin": "adcam",
-  "src_file": "adcam.json"
+  "src_file": "adcam.json",
+  "intent": [
+   "展示产品细节"
+  ],
+  "native": [
+   "higgsfield",
+   "hailuo",
+   "kling",
+   "luma",
+   "veo"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "adcam-crash-zoom",
@@ -1145,7 +1305,22 @@
    "seedcam-act03-crashzoomfight"
   ],
   "origin": "adcam",
-  "src_file": "adcam.json"
+  "src_file": "adcam.json",
+  "intent": [
+   "揭晓、反转",
+   "突出人物和情绪"
+  ],
+  "native": [
+   "higgsfield",
+   "wan",
+   "pixverse",
+   "runway"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "adcam-orbit",
@@ -1263,7 +1438,27 @@
    "seedcam-cam48-orbitwalk"
   ],
   "origin": "adcam",
-  "src_file": "adcam.json"
+  "src_file": "adcam.json",
+  "intent": [
+   "开场抓眼球",
+   "展示产品细节"
+  ],
+  "native": [
+   "higgsfield",
+   "kling",
+   "wan",
+   "luma",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "adcam-turntable",
@@ -1341,7 +1536,18 @@
    "seedcam-obj16-productspin"
   ],
   "origin": "adcam",
-  "src_file": "adcam.json"
+  "src_file": "adcam.json",
+  "intent": [
+   "展示产品细节"
+  ],
+  "native": [
+   "higgsfield"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "adcam-follow",
@@ -1548,7 +1754,28 @@
    "seedcam-cam45-lowfollow"
   ],
   "origin": "adcam",
-  "src_file": "adcam.json"
+  "src_file": "adcam.json",
+  "intent": [
+   "跟着动作走、有速度感",
+   "突出人物和情绪"
+  ],
+  "native": [
+   "higgsfield",
+   "hailuo",
+   "kling",
+   "wan",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo",
+   "ltx",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "adcam-handheld",
@@ -1703,7 +1930,25 @@
    "seedcam-cam32-runandgun"
   ],
   "origin": "adcam",
-  "src_file": "adcam.json"
+  "src_file": "adcam.json",
+  "intent": [
+   "口播画面不呆板",
+   "跟着动作走、有速度感"
+  ],
+  "native": [
+   "higgsfield",
+   "hailuo",
+   "kling",
+   "wan",
+   "luma",
+   "runway",
+   "veo",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "adcam-whip-pan",
@@ -1803,7 +2048,24 @@
    "seedcam-cam39-whiptilt"
   ],
   "origin": "adcam",
-  "src_file": "adcam.json"
+  "src_file": "adcam.json",
+  "intent": [
+   "镜头之间转场",
+   "跟着动作走、有速度感"
+  ],
+  "native": [
+   "higgsfield",
+   "kling",
+   "wan",
+   "pixverse",
+   "runway",
+   "veo"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "adcam-roll",
@@ -1919,7 +2181,21 @@
    "seedcam-cam26-dutchangle"
   ],
   "origin": "adcam",
-  "src_file": "adcam.json"
+  "src_file": "adcam.json",
+  "intent": [
+   "镜头之间转场"
+  ],
+  "native": [
+   "higgsfield",
+   "kling",
+   "pixverse",
+   "vidu"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "adcam-drone",
@@ -2024,7 +2300,26 @@
    "seedcam-cam44-droneriseup"
   ],
   "origin": "adcam",
-  "src_file": "adcam.json"
+  "src_file": "adcam.json",
+  "intent": [
+   "开场抓眼球",
+   "交代环境和场面"
+  ],
+  "native": [
+   "higgsfield",
+   "wan",
+   "luma",
+   "vidu",
+   "runway",
+   "veo",
+   "grok",
+   "seedance",
+   "pixverse"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "adcam-fpv",
@@ -2118,7 +2413,22 @@
    "seedcam-obj14-flythroughwindow"
   ],
   "origin": "adcam",
-  "src_file": "adcam.json"
+  "src_file": "adcam.json",
+  "intent": [
+   "跟着动作走、有速度感",
+   "交代环境和场面",
+   "开场抓眼球"
+  ],
+  "native": [
+   "higgsfield",
+   "vidu",
+   "seedance",
+   "pixverse"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "adcam-dolly-zoom",
@@ -2206,7 +2516,22 @@
    "hf-camera-dolly-zoom"
   ],
   "origin": "adcam",
-  "src_file": "adcam.json"
+  "src_file": "adcam.json",
+  "intent": [
+   "揭晓、反转",
+   "突出人物和情绪"
+  ],
+  "native": [
+   "higgsfield",
+   "pixverse",
+   "luma",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "adcam-screen-zoom",
@@ -2338,7 +2663,14 @@
   ],
   "related": [],
   "origin": "adcam",
-  "src_file": "adcam.json"
+  "src_file": "adcam.json",
+  "intent": [
+   "展示产品细节"
+  ],
+  "native": [],
+  "how": [
+   "只用代码 / 后期做"
+  ]
  },
  {
   "id": "hf-camera-dolly-zoom",
@@ -2407,7 +2739,15 @@
    "seedcam-cam40-reversedollyzoom"
   ],
   "origin": "hfreg",
-  "src_file": "adcam.json"
+  "src_file": "adcam.json",
+  "intent": [
+   "揭晓、反转",
+   "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "只用代码 / 后期做"
+  ]
  },
  {
   "id": "cm-hf-super-dolly-in",
@@ -2488,7 +2828,18 @@
    "adcam-crash-zoom"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "开场抓眼球",
+   "展示产品细节"
+  ],
+  "native": [
+   "higgsfield"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "cm-hf-super-dolly-out",
@@ -2567,7 +2918,18 @@
    "adcam-pull-out"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "揭晓、反转",
+   "结尾收住"
+  ],
+  "native": [
+   "higgsfield"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "cm-hf-double-dolly",
@@ -2693,7 +3055,18 @@
    "cm-hf-super-dolly-in"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "开场抓眼球",
+   "展示产品细节"
+  ],
+  "native": [
+   "higgsfield"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "cm-hf-yoyo-zoom",
@@ -2824,7 +3197,18 @@
    "seedcam-obj10-crashzoom"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "开场抓眼球",
+   "揭晓、反转"
+  ],
+  "native": [
+   "higgsfield"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "cm-hf-crane-over-head",
@@ -2925,7 +3309,18 @@
    "seedcam-cam31-overheadrise"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "揭晓、反转",
+   "开场抓眼球"
+  ],
+  "native": [
+   "higgsfield"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "cm-hf-lazy-susan",
@@ -3003,7 +3398,17 @@
    "seedcam-obj16-productspin"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "展示产品细节"
+  ],
+  "native": [
+   "higgsfield"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "cm-hf-wiggle",
@@ -3077,7 +3482,17 @@
    "seedcam-cam14-handheld"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "口播画面不呆板"
+  ],
+  "native": [
+   "higgsfield"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "cm-hf-through-object-in",
@@ -3154,7 +3569,18 @@
    "adcam-fpv"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "镜头之间转场",
+   "开场抓眼球"
+  ],
+  "native": [
+   "higgsfield"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "cm-hf-through-object-out",
@@ -3231,7 +3657,18 @@
    "cm-hf-through-object-in"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "镜头之间转场",
+   "揭晓、反转"
+  ],
+  "native": [
+   "higgsfield"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "cm-hf-car-grip",
@@ -3307,7 +3744,17 @@
    "adcam-follow"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "跟着动作走、有速度感"
+  ],
+  "native": [
+   "higgsfield"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "cm-hf-road-rush",
@@ -3385,7 +3832,18 @@
    "seedcam-obj05-trackingcarlow"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "跟着动作走、有速度感",
+   "开场抓眼球"
+  ],
+  "native": [
+   "higgsfield"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "cm-hf-head-tracking",
@@ -3463,7 +3921,18 @@
    "seedcam-cam09-steadicamfollow"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "跟着动作走、有速度感",
+   "突出人物和情绪"
+  ],
+  "native": [
+   "higgsfield"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "cm-hf-aerial-pullback",
@@ -3543,7 +4012,19 @@
    "cm-dji-dronie"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "交代环境和场面",
+   "揭晓、反转",
+   "结尾收住"
+  ],
+  "native": [
+   "higgsfield"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "cm-hf-eyes-in",
@@ -3613,7 +4094,18 @@
    "seedcam-cam38-pushtocloseup"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "突出人物和情绪",
+   "镜头之间转场"
+  ],
+  "native": [
+   "higgsfield"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "cm-hf-mouth-in",
@@ -3682,7 +4174,18 @@
    "seedcam-ang08-extremecloseup"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "突出人物和情绪",
+   "镜头之间转场"
+  ],
+  "native": [
+   "higgsfield"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "cm-hf-robo-arm",
@@ -3762,7 +4265,18 @@
    "adcam-orbit"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "展示产品细节",
+   "开场抓眼球"
+  ],
+  "native": [
+   "higgsfield"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "cm-hf-focus-change",
@@ -3833,7 +4347,18 @@
    "seedcam-cam46-rackbetweenpeople"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "揭晓、反转",
+   "展示产品细节"
+  ],
+  "native": [
+   "higgsfield"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "cm-hf-low-shutter",
@@ -3903,7 +4428,17 @@
    "adcam-handheld"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "跟着动作走、有速度感"
+  ],
+  "native": [
+   "higgsfield"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "cm-dji-dronie",
@@ -3985,7 +4520,17 @@
    "seedcam-cam44-droneriseup"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "交代环境和场面",
+   "结尾收住"
+  ],
+  "native": [
+   "kling"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-dji-rocket",
@@ -4063,7 +4608,15 @@
    "seedcam-ang11-birdseye"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "开场抓眼球",
+   "交代环境和场面"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-dji-circle",
@@ -4144,7 +4697,15 @@
    "seedcam-cam06-orbit"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "交代环境和场面",
+   "开场抓眼球"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-dji-helix",
@@ -4227,7 +4788,15 @@
    "cm-dji-circle"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "交代环境和场面",
+   "开场抓眼球"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-dji-boomerang",
@@ -4303,7 +4872,15 @@
    "cm-dji-helix"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "交代环境和场面",
+   "开场抓眼球"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-dji-asteroid",
@@ -4380,7 +4957,15 @@
    "cm-dji-rocket"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "镜头之间转场",
+   "开场抓眼球"
+  ],
+  "native": [],
+  "how": [
+   "只用代码 / 后期做"
+  ]
  },
  {
   "id": "cm-dji-mastershots",
@@ -4504,7 +5089,18 @@
    "cm-dji-dronie"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "交代环境和场面",
+   "开场抓眼球"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "cm-dji-spotlight",
@@ -4580,7 +5176,14 @@
    "cm-dji-activetrack"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "交代环境和场面"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-dji-poi",
@@ -4654,7 +5257,15 @@
    "adcam-orbit"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "交代环境和场面",
+   "开场抓眼球"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-dji-activetrack",
@@ -4733,7 +5344,14 @@
    "seedcam-cam15-chasedrone"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "跟着动作走、有速度感"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-osmo-spinshot",
@@ -4805,7 +5423,15 @@
    "adcam-roll"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "镜头之间转场",
+   "开场抓眼球"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-osmo-fpv",
@@ -4873,7 +5499,14 @@
    "adcam-handheld"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "跟着动作走、有速度感"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-osmo-panorama",
@@ -4944,7 +5577,14 @@
    "seedcam-cam21-panreveal"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "交代环境和场面"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-dji-motionlapse",
@@ -5012,7 +5652,14 @@
    "adcam-pan"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "交代环境和场面"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-low-angle-push",
@@ -5086,7 +5733,15 @@
    "seedcam-cam03-pushin"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "突出人物和情绪",
+   "开场抓眼球"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-ground-glide",
@@ -5160,7 +5815,15 @@
    "adcam-truck"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "跟着动作走、有速度感",
+   "展示产品细节"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-orbit-pullback",
@@ -5235,7 +5898,15 @@
    "seedcam-cam24-shortarc"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "揭晓、反转",
+   "结尾收住"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-overhead-spin-rise",
@@ -5308,7 +5979,15 @@
    "seedcam-ang11-birdseye"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "开场抓眼球",
+   "揭晓、反转"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-foreground-pass",
@@ -5406,7 +6085,15 @@
    "seedcam-cam03-pushin"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "镜头之间转场",
+   "揭晓、反转"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-reflection-flip",
@@ -5475,7 +6162,15 @@
    "seedcam-cam28-barrelroll"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "镜头之间转场",
+   "揭晓、反转"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-low-angle-spin",
@@ -5549,7 +6244,15 @@
    "seedcam-act01-bullettimeorbit"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "突出人物和情绪",
+   "开场抓眼球"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-ken-burns",
@@ -5621,7 +6324,15 @@
    "adcam-screen-zoom"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "口播画面不呆板",
+   "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "只用代码 / 后期做"
+  ]
  },
  {
   "id": "cm-parallax-25d",
@@ -5693,7 +6404,15 @@
    "cm-ken-burns"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "口播画面不呆板",
+   "展示产品细节"
+  ],
+  "native": [],
+  "how": [
+   "只用代码 / 后期做"
+  ]
  },
  {
   "id": "cm-iso-tilt",
@@ -5789,7 +6508,15 @@
    "cm-mockup-orbit"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "展示产品细节",
+   "开场抓眼球"
+  ],
+  "native": [],
+  "how": [
+   "只用代码 / 后期做"
+  ]
  },
  {
   "id": "cm-cursor-follow-pan",
@@ -5859,7 +6586,14 @@
    "cm-scroll-through"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "展示产品细节"
+  ],
+  "native": [],
+  "how": [
+   "只用代码 / 后期做"
+  ]
  },
  {
   "id": "cm-scroll-through",
@@ -5928,7 +6662,15 @@
    "seedcam-cam23-pedestaldown"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "展示产品细节",
+   "交代环境和场面"
+  ],
+  "native": [],
+  "how": [
+   "只用代码 / 后期做"
+  ]
  },
  {
   "id": "cm-zoom-out-grid",
@@ -5998,7 +6740,15 @@
    "adcam-pull-out"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "揭晓、反转",
+   "交代环境和场面"
+  ],
+  "native": [],
+  "how": [
+   "只用代码 / 后期做"
+  ]
  },
  {
   "id": "cm-infinite-zoom",
@@ -6070,7 +6820,15 @@
    "cm-zoom-out-grid"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "镜头之间转场",
+   "开场抓眼球"
+  ],
+  "native": [],
+  "how": [
+   "只用代码 / 后期做"
+  ]
  },
  {
   "id": "cm-mockup-orbit",
@@ -6142,7 +6900,15 @@
    "seedcam-obj02-orbithero"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "展示产品细节",
+   "开场抓眼球"
+  ],
+  "native": [],
+  "how": [
+   "只用代码 / 后期做"
+  ]
  },
  {
   "id": "cm-card-flip-enter",
@@ -6212,7 +6978,14 @@
    "seedcam-obj09-throughdoorway"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "镜头之间转场"
+  ],
+  "native": [],
+  "how": [
+   "只用代码 / 后期做"
+  ]
  },
  {
   "id": "cm-canvas-pan",
@@ -6318,7 +7091,15 @@
    "adcam-screen-zoom"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "镜头之间转场",
+   "交代环境和场面"
+  ],
+  "native": [],
+  "how": [
+   "只用代码 / 后期做"
+  ]
  },
  {
   "id": "cm-text-fly-through",
@@ -6389,7 +7170,15 @@
    "adcam-fpv"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "开场抓眼球",
+   "镜头之间转场"
+  ],
+  "native": [],
+  "how": [
+   "只用代码 / 后期做"
+  ]
  },
  {
   "id": "cm-locked-on",
@@ -6461,7 +7250,15 @@
    "seedcam-act02-snorricam"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "展示产品细节",
+   "跟着动作走、有速度感"
+  ],
+  "native": [],
+  "how": [
+   "只用代码 / 后期做"
+  ]
  },
  {
   "id": "cm-jump-cut-punch",
@@ -6530,7 +7327,15 @@
    "seedcam-cam17-slowzoomin"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "口播画面不呆板",
+   "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "只用代码 / 后期做"
+  ]
  },
  {
   "id": "cm-slow-digital-push",
@@ -6599,7 +7404,15 @@
    "cm-jump-cut-punch"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "口播画面不呆板",
+   "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "只用代码 / 后期做"
+  ]
  },
  {
   "id": "cm-keyword-snap-zoom",
@@ -6668,7 +7481,15 @@
    "seedcam-obj10-crashzoom"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "口播画面不呆板",
+   "揭晓、反转"
+  ],
+  "native": [],
+  "how": [
+   "只用代码 / 后期做"
+  ]
  },
  {
   "id": "cm-two-cam-switch",
@@ -6788,7 +7609,17 @@
    "seedcam-ang13-profile"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "口播画面不呆板"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "cm-pip-zoom-switch",
@@ -6858,7 +7689,15 @@
    "cm-split-slide-in"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "口播画面不呆板",
+   "展示产品细节"
+  ],
+  "native": [],
+  "how": [
+   "只用代码 / 后期做"
+  ]
  },
  {
   "id": "cm-split-slide-in",
@@ -6930,7 +7769,14 @@
    "adcam-screen-zoom"
   ],
   "origin": "new",
-  "src_file": "new-ai-drone-code.json"
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "镜头之间转场"
+  ],
+  "native": [],
+  "how": [
+   "只用代码 / 后期做"
+  ]
  },
  {
   "id": "cm-crab",
@@ -7023,7 +7869,17 @@
    "adcam-truck"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "交代环境和场面",
+   "展示产品细节"
+  ],
+  "native": [
+   "wan"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-jib-swing",
@@ -7101,7 +7957,15 @@
    "seedcam-cam25-arcandrise"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "交代环境和场面",
+   "开场抓眼球"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-pan-360",
@@ -7238,7 +8102,15 @@
    "seedcam-cam34-povlookaround"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "交代环境和场面"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "cm-reactive-pan",
@@ -7305,7 +8177,15 @@
    "seedcam-cam02-panwith"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "突出人物和情绪",
+   "揭晓、反转"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-pan-to-pan",
@@ -7423,7 +8303,15 @@
    "seedcam-cam21-panreveal"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "镜头之间转场",
+   "交代环境和场面"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-dolly-pan",
@@ -7540,7 +8428,15 @@
    "adcam-pan"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "交代环境和场面",
+   "揭晓、反转"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-counter-move",
@@ -7609,7 +8505,15 @@
    "adcam-follow"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "开场抓眼球",
+   "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-car-hood-mount",
@@ -7681,7 +8585,14 @@
    "seedcam-obj05-trackingcarlow"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "跟着动作走、有速度感"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-russian-arm",
@@ -7748,7 +8659,14 @@
    "adcam-follow"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "跟着动作走、有速度感"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-cable-cam",
@@ -7816,7 +8734,15 @@
    "adcam-drone"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "跟着动作走、有速度感",
+   "交代环境和场面"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-motion-control",
@@ -7898,7 +8824,19 @@
    "seedcam-prd06-glambot"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "展示产品细节",
+   "开场抓眼球"
+  ],
+  "native": [
+   "luma",
+   "pixverse"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "cm-underwater",
@@ -7966,7 +8904,15 @@
    "adcam-push-in"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "交代环境和场面",
+   "开场抓眼球"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-split-level",
@@ -8030,7 +8976,14 @@
    "cm-underwater"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "交代环境和场面"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-motion-timelapse",
@@ -8102,7 +9055,15 @@
    "adcam-truck"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "交代环境和场面"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "cm-hyperlapse",
@@ -8180,7 +9141,20 @@
    "cm-motion-timelapse"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "跟着动作走、有速度感",
+   "交代环境和场面"
+  ],
+  "native": [
+   "higgsfield",
+   "vidu"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "cm-slow-motion",
@@ -8255,7 +9229,16 @@
    "seedcam-prd01-frozensplashorbit"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "展示产品细节",
+   "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "cm-fast-motion",
@@ -8328,7 +9311,15 @@
    "cm-motion-timelapse"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "跟着动作走、有速度感"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "cm-speed-ramp",
@@ -8405,7 +9396,19 @@
    "adcam-crash-zoom"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "跟着动作走、有速度感",
+   "揭晓、反转"
+  ],
+  "native": [
+   "seedance",
+   "wan"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "cm-freeze-frame",
@@ -8473,7 +9476,15 @@
    "cm-speed-ramp"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "结尾收住",
+   "揭晓、反转"
+  ],
+  "native": [],
+  "how": [
+   "只用代码 / 后期做"
+  ]
  },
  {
   "id": "cm-impact-shake",
@@ -8544,7 +9555,16 @@
    "seedcam-fam02-explosionwalk"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "跟着动作走、有速度感",
+   "揭晓、反转"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "cm-subtle-drift",
@@ -8615,7 +9635,15 @@
    "adcam-static"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "口播画面不呆板",
+   "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-pendulum",
@@ -8721,7 +9749,14 @@
    "adcam-orbit"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "跟着动作走、有速度感"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-corkscrew",
@@ -8794,7 +9829,15 @@
    "seedcam-obj15-topdownspiral"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "开场抓眼球",
+   "揭晓、反转"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-over-the-top",
@@ -8902,7 +9945,15 @@
    "seedcam-ang17-upsidedown"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "镜头之间转场",
+   "揭晓、反转"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-fall-back",
@@ -9008,7 +10059,15 @@
    "adcam-tilt"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "揭晓、反转",
+   "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-pull-focus-reveal",
@@ -9080,7 +10139,14 @@
    "seedcam-cam46-rackbetweenpeople"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "揭晓、反转"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-split-diopter",
@@ -9146,7 +10212,16 @@
    "seedcam-cam12-otspair"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "突出人物和情绪",
+   "交代环境和场面"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "cm-tilt-shift",
@@ -9217,7 +10292,15 @@
    "seedcam-obj06-topdown"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "交代环境和场面"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "cm-shutter-drag",
@@ -9290,7 +10373,15 @@
    "adcam-whip-pan"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "跟着动作走、有速度感"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "cm-drunk-pov",
@@ -9358,7 +10449,14 @@
    "adcam-handheld"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-animal-pov",
@@ -9428,7 +10526,15 @@
    "seedcam-cam33-povwalk"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "突出人物和情绪",
+   "交代环境和场面"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-object-pov",
@@ -9543,7 +10649,18 @@
    "adcam-fpv"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "展示产品细节",
+   "揭晓、反转"
+  ],
+  "native": [
+   "higgsfield"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "cm-cross-axis",
@@ -9612,7 +10729,14 @@
    "seedcam-cam12-otspair"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "揭晓、反转"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-push-rise",
@@ -9681,7 +10805,15 @@
    "adcam-push-in"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "开场抓眼球",
+   "揭晓、反转"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-pull-rise",
@@ -9750,7 +10882,15 @@
    "seedcam-cam07-craneup"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "结尾收住",
+   "交代环境和场面"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-pan-push",
@@ -9840,7 +10980,15 @@
    "adcam-pan"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "揭晓、反转",
+   "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-orbit-push",
@@ -9910,7 +11058,15 @@
    "seedcam-one04-orbitpushrack"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "开场抓眼球",
+   "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-follow-orbit",
@@ -9980,7 +11136,15 @@
    "adcam-follow"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "跟着动作走、有速度感",
+   "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-crane-pan",
@@ -10048,7 +11212,15 @@
    "adcam-tilt"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "交代环境和场面",
+   "揭晓、反转"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-truck-pan",
@@ -10139,7 +11311,15 @@
    "cm-crab"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "突出人物和情绪",
+   "展示产品细节"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-foreground-truck",
@@ -10207,7 +11387,15 @@
    "adcam-truck"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "展示产品细节",
+   "交代环境和场面"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-push-through-foreground",
@@ -10275,7 +11463,15 @@
    "adcam-push-in"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "开场抓眼球",
+   "揭晓、反转"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-compound-move",
@@ -10400,7 +11596,15 @@
    "adcam-follow"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "开场抓眼球",
+   "展示产品细节"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "cm-whip-transition",
@@ -10481,7 +11685,15 @@
    "adcam-whip-pan"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "镜头之间转场"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "cm-occlusion-transition",
@@ -10557,7 +11769,15 @@
    "seedcam-obj08-wipereveal"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "镜头之间转场"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "cm-push-into-black",
@@ -10628,7 +11848,15 @@
    "cm-pull-out-transition"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "镜头之间转场"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "cm-pull-out-transition",
@@ -10702,7 +11930,16 @@
    "cm-push-into-black"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "镜头之间转场",
+   "揭晓、反转"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "cm-match-move",
@@ -10779,7 +12016,15 @@
    "cm-whip-transition"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "镜头之间转场"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "cm-spin-transition",
@@ -10854,7 +12099,15 @@
    "adcam-roll"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "镜头之间转场"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "cm-tilt-sky-ground",
@@ -10923,7 +12176,15 @@
    "seedcam-cam20-tiltdown"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "镜头之间转场"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "cm-through-screen-mirror",
@@ -10996,7 +12257,15 @@
    "cm-push-into-black"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "镜头之间转场"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "cm-into-eye",
@@ -11066,7 +12335,16 @@
    "cm-push-into-black"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "镜头之间转场",
+   "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "cm-zoom-transition",
@@ -11142,7 +12420,15 @@
    "seedcam-obj10-crashzoom"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "镜头之间转场"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "cm-through-floor-ceiling",
@@ -11212,7 +12498,15 @@
    "seedcam-obj09-throughdoorway"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "镜头之间转场"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "cm-hidden-cut-oner",
@@ -11286,7 +12580,15 @@
    "cm-occlusion-transition"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "镜头之间转场"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "cm-morph-motion",
@@ -11356,7 +12658,19 @@
    "cm-match-move"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "镜头之间转场"
+  ],
+  "native": [
+   "kling",
+   "seedance",
+   "runway"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "cm-charge-lens",
@@ -11426,7 +12740,16 @@
    "cm-push-into-black"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "镜头之间转场",
+   "跟着动作走、有速度感"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "cm-lens-cover",
@@ -11495,7 +12818,15 @@
    "cm-occlusion-transition"
   ],
   "origin": "new",
-  "src_file": "new-film-terms.json"
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "镜头之间转场"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试",
+   "代码 / 后期也能做"
+  ]
  },
  {
   "id": "seedcam-act01-bullettimeorbit",
@@ -11563,7 +12894,19 @@
   "ad_tip": "广告的高潮一击：饮料开瓶、运动员起跳、产品爆开的瞬间用它定格，一片只用一次。",
   "avatar_how": "",
   "look": "时间定住，镜头绕着半空中的人或动作转一圈，周围世界悬停，慢而震撼。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "揭晓、反转",
+   "跟着动作走、有速度感"
+  ],
+  "native": [
+   "seedance",
+   "higgsfield"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-act02-snorricam",
@@ -11629,7 +12972,19 @@
   "ad_tip": "游戏预告或悬疑广告里表现惊慌逃跑的几秒；一般产品广告不适合。",
   "avatar_how": "",
   "look": "镜头像绑在人身上，人几乎不动、背景剧烈晃，有慌乱失控的紧张感。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "跟着动作走、有速度感",
+   "突出人物和情绪"
+  ],
+  "native": [
+   "seedance",
+   "higgsfield"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-act03-crashzoomfight",
@@ -11697,7 +13052,17 @@
   "ad_tip": "动作类游戏预告的打击点；广告里做一击即中的转折可短用。",
   "avatar_how": "",
   "look": "命中瞬间镜头猛推再甩向倒下的人，冲击感强、节奏很快。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "跟着动作走、有速度感",
+   "揭晓、反转"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-act04-sprintdollyzoom",
@@ -11769,7 +13134,16 @@
   "ad_tip": "运动品牌广告的奔跑镜头，或游戏预告里的追逐段落。",
   "avatar_how": "",
   "look": "人奔跑时背景尽头越逼越近，空间被拉扯，速度感很强。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "跟着动作走、有速度感"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-act05-parkourtrack",
@@ -11833,7 +13207,16 @@
   "ad_tip": "运动、出行类广告展示身体能力与流畅感。",
   "avatar_how": "",
   "look": "镜头跟着全身一起跑，看人越过障碍，流畅有速度。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "跟着动作走、有速度感"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-act06-herolowarc",
@@ -11899,7 +13282,17 @@
   "ad_tip": "品牌片中的主角登场、代言人亮相。",
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "低机位绕出弧线，人显得比生活大，时间像被弯过。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "开场抓眼球",
+   "突出人物和情绪"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-act07-fightcoverage",
@@ -11962,7 +13355,16 @@
   "ad_tip": "游戏预告里的战斗过场；广告里很少用。",
   "avatar_how": "",
   "look": "先远景交代位置，再逐步推近到近景，把打斗讲清谁打谁。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "跟着动作走、有速度感"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-act08-falldrop",
@@ -12025,7 +13427,17 @@
   "ad_tip": "游戏预告或灾难感广告的坠落、转折一刻。",
   "avatar_how": "",
   "look": "跟着人往下掉，地面迎上来，最后站着的那个显得高大。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "揭晓、反转",
+   "跟着动作走、有速度感"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang01-extremewide",
@@ -12096,7 +13508,16 @@
   "ad_tip": "广告开场建立环境，或收尾时拉远落品牌 logo。",
   "avatar_how": "",
   "look": "地点是主角，人小小地站在场景里，空旷大气。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "交代环境和场面",
+   "开场抓眼球",
+   "结尾收住"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang02-wide",
@@ -12166,7 +13587,15 @@
   "ad_tip": "口播前先用远景交代场景，再切近景开口。",
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "交代人是谁、在哪，空间和人物都在。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "交代环境和场面",
+   "口播画面不呆板"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang03-full",
@@ -12235,7 +13664,15 @@
   "ad_tip": "服装、运动品牌展示全身造型，数字人全身口播也用。",
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "从头到脚的全身，看姿态和气质。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "突出人物和情绪",
+   "展示产品细节"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang04-cowboy",
@@ -12306,7 +13743,15 @@
   "ad_tip": "产品演示：手拿产品、人在讲解，数字人口播很实用。",
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "大腿以上入镜，手和脸都能看清。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "口播画面不呆板",
+   "展示产品细节"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang05-medium",
@@ -12376,7 +13821,14 @@
   "ad_tip": "数字人口播的默认机位，也是产品介绍最稳的镜头。",
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "人和环境平衡的默认景别，自然不出错。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "口播画面不呆板"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang06-mediumcloseup",
@@ -12446,7 +13898,15 @@
   "ad_tip": "数字人口播的主力景别，适合讲卖点。",
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "看得清表情又保留肢体语言，亲近而不压迫。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "口播画面不呆板",
+   "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang07-closeup",
@@ -12516,7 +13976,15 @@
   "ad_tip": "广告里的情绪点和结尾金句；数字人口播强调一句话时切入。",
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "只剩一张脸，突出情绪。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "突出人物和情绪",
+   "结尾收住"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang08-extremecloseup",
@@ -12586,7 +14054,15 @@
   "ad_tip": "美妆、珠宝类广告的细节特写；数字人慎用，容易穿帮。",
   "avatar_how": "",
   "look": "眼睛、嘴唇这类细节占满画面，细节即故事。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "展示产品细节",
+   "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang10-eyelevel",
@@ -12657,7 +14133,14 @@
   "ad_tip": "数字人口播最自然的机位，信任感强。",
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "镜头与人眼同高，中性、不评判。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "口播画面不呆板"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang11-birdseye",
@@ -12729,7 +14212,15 @@
   "ad_tip": "桌面产品摆拍、食品广告的俯拍；也可作转场。",
   "avatar_how": "",
   "look": "从正上方往下看，人像棋子，画面像地图。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "展示产品细节",
+   "交代环境和场面"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang12-wormseye",
@@ -12800,7 +14291,15 @@
   "ad_tip": "运动鞋、汽车类广告强调气场与力量。",
   "avatar_how": "",
   "look": "镜头贴着地面，人高高耸立。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "突出人物和情绪",
+   "开场抓眼球"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang13-profile",
@@ -12871,7 +14370,14 @@
   "ad_tip": "品牌片里表现思考、专注；人物与产品并置。",
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "从侧面看人，安静、思考，或与另一物并排。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang14-threequarter",
@@ -12941,7 +14447,15 @@
   "ad_tip": "数字人口播换一个更有质感的机位，避免一直正脸。",
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "最耐看的脸部角度，有立体感又看向镜头。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "口播画面不呆板",
+   "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang15-frombehind",
@@ -13012,7 +14526,15 @@
   "ad_tip": "广告开场走向某地，引出下一个场景。",
   "avatar_how": "",
   "look": "镜头在人身后，和人一起看向前方。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "开场抓眼球",
+   "镜头之间转场"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang16-dutchlow",
@@ -13082,7 +14604,14 @@
   "ad_tip": "游戏预告的反派登场；一般商业广告慎用。",
   "avatar_how": "",
   "look": "房间歪斜、人物压迫感强，带不安。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang17-upsidedown",
@@ -13152,7 +14681,14 @@
   "ad_tip": "创意广告、MV 的反转时刻，做颠覆概念。",
   "avatar_how": "",
   "look": "整个世界颠倒，人也倒过来。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "揭晓、反转"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang18-twothirdshigh",
@@ -13221,7 +14757,14 @@
   "ad_tip": "表现压力或孤独的剧情广告。",
   "avatar_how": "",
   "look": "从高处往下看，人显得小、被注视。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang20-superwide",
@@ -13292,7 +14835,14 @@
   "ad_tip": "空间感强的地产、汽车、空间类广告。",
   "avatar_how": "",
   "look": "空间从中心向外撑开，近处的东西显得巨大。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "交代环境和场面"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang21-ultrawidecloseup",
@@ -13362,7 +14912,14 @@
   "ad_tip": "搞笑社媒短片、反差梗广告。",
   "avatar_how": "",
   "look": "脸凑得很近、变形夸张，搞笑或惊悚。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang22-fisheye",
@@ -13436,7 +14993,18 @@
   "ad_tip": "潮牌、运动广告的街头感镜头。",
   "avatar_how": "",
   "look": "整个世界围着中心人物弯曲，潮流感。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "开场抓眼球",
+   "跟着动作走、有速度感"
+  ],
+  "native": [
+   "higgsfield"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-ang23-fisheyelow",
@@ -13505,7 +15073,15 @@
   "ad_tip": "街头潮牌、运动鞋广告。",
   "avatar_how": "",
   "look": "地面飞速掠过，人在上方走，滑板视频的味道。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "开场抓眼球",
+   "跟着动作走、有速度感"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang24-peephole",
@@ -13574,7 +15150,14 @@
   "ad_tip": "悬疑类社媒短片、游戏预告的开场。",
   "avatar_how": "",
   "look": "像从门镜里看，有人到来的悬疑感。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "开场抓眼球"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang25-securitycam",
@@ -13643,7 +15226,14 @@
   "ad_tip": "悬疑、安防类广告，或做被拍到的梗。",
   "avatar_how": "",
   "look": "角落俯拍，像无人知晓的监视画面。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "交代环境和场面"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang26-longlens",
@@ -13714,7 +15304,14 @@
   "ad_tip": "街景、行走类广告的氛围镜头。",
   "avatar_how": "",
   "look": "远距离拍，人和背景被压扁黏在一起。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "交代环境和场面"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang27-telephotocloseup",
@@ -13784,7 +15381,14 @@
   "ad_tip": "纪录或悬疑感品牌片的旁观视角。",
   "avatar_how": "",
   "look": "从很远处偷拍般看着陌生人，对方不知情。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang30-hiplevel",
@@ -13854,7 +15458,14 @@
   "ad_tip": "展示手持产品、手部动作的广告。",
   "avatar_how": "",
   "look": "镜头在手的高度，好像有东西要被拔出来。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "展示产品细节"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang31-kneelevel",
@@ -13924,7 +15535,15 @@
   "ad_tip": "儿童、宠物类广告的低视角镜头。",
   "avatar_how": "",
   "look": "低而贴近地面，带点鬼祟或搞笑的视角。",
-  "src_file": "seedcam-1.json"
+  "src_file": "seedcam-1.json",
+  "intent": [
+   "交代环境和场面",
+   "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang32-groundlevelwalk",
@@ -13992,7 +15611,14 @@
   "avatar_how": "",
   "look": "只看脚步，不见脸，从步伐知道去哪。",
   "model_notes": {},
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "跟着动作走、有速度感"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang33-shoulderlevel",
@@ -14061,7 +15687,15 @@
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "略低于眼睛，像纪实报道，人略高于观众。",
   "model_notes": {},
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "突出人物和情绪",
+   "口播画面不呆板"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang34-highthreequarter",
@@ -14130,7 +15764,14 @@
   "avatar_how": "",
   "look": "从斜上方往下看，人小但仍是个人，不是符号。",
   "model_notes": {},
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang35-lowthreequarter",
@@ -14200,7 +15841,14 @@
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "斜下方往上看，人后面是天空，有向上的力量。",
   "model_notes": {},
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang36-overthehead",
@@ -14270,7 +15918,14 @@
   "avatar_how": "",
   "look": "在人身后上方，越过头顶看他面对的东西。",
   "model_notes": {},
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "展示产品细节"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang37-symmetrical",
@@ -14341,7 +15996,15 @@
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "一切围着中间的人左右平衡，仪式感，海报式。",
   "model_notes": {},
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "口播画面不呆板",
+   "开场抓眼球"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang38-framedshot",
@@ -14412,7 +16075,15 @@
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "人被门框、柱子等框起来，有层次。",
   "model_notes": {},
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "口播画面不呆板",
+   "交代环境和场面"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang39-leadinglines",
@@ -14482,7 +16153,14 @@
   "avatar_how": "",
   "look": "地面线条全部指向一个人，视线自然聚焦。",
   "model_notes": {},
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "交代环境和场面"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-ang40-slightlowcloseup",
@@ -14550,7 +16228,15 @@
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "略微仰视一张脸，自信或看向上方。",
   "model_notes": {},
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "口播画面不呆板",
+   "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-cam01-lockedoff",
@@ -14643,7 +16329,28 @@
    "veo": "static shot",
    "seedance": "locked-off camera / fixed shot"
   },
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "口播画面不呆板",
+   "展示产品细节"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "wan",
+   "luma",
+   "ltx",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam02-panwith",
@@ -14730,7 +16437,26 @@
    "veo": "pan / slow pan",
    "ltx": "The camera pans right / pans slowly left"
   },
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "交代环境和场面",
+   "跟着动作走、有速度感"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "wan",
+   "luma",
+   "hunyuan",
+   "pixverse",
+   "runway",
+   "veo",
+   "ltx"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam03-pushin",
@@ -14827,7 +16553,28 @@
    "sora": "slow push-in / slow dolly-in（API 已于 2026-09-24 关停）",
    "seedance": "push in / dolly in，一个镜头只写一种运镜"
   },
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "口播画面不呆板",
+   "突出人物和情绪"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "wan",
+   "luma",
+   "ltx",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam04-pulloutreveal",
@@ -14914,7 +16661,27 @@
    "veo": "dolly（out）",
    "seedance": "pull out / pull back"
   },
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "揭晓、反转",
+   "结尾收住"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "wan",
+   "luma",
+   "ltx",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam05-dollyzoom",
@@ -14988,7 +16755,17 @@
   "ad_tip": "广告里的突然明白转折，只用 2–3 秒。",
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "人不动、背景忽近忽远，眩晕感与恍然大悟。",
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "揭晓、反转",
+   "突出人物和情绪"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-cam06-orbit",
@@ -15078,7 +16855,26 @@
    "veo": "arc shot / 180-degree arc shot",
    "seedance": "orbit / wrap-around camera movement"
   },
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "开场抓眼球",
+   "展示产品细节"
+  ],
+  "native": [
+   "kling",
+   "wan",
+   "luma",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam07-craneup",
@@ -15168,7 +16964,27 @@
    "runway": "pedestal up/down；crane up",
    "veo": "pedestal；crane shot"
   },
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "结尾收住",
+   "交代环境和场面"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "wan",
+   "luma",
+   "ltx",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam08-cranedown",
@@ -15258,7 +17074,27 @@
    "runway": "pedestal up/down；crane up",
    "veo": "pedestal；crane shot"
   },
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "开场抓眼球",
+   "交代环境和场面"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "wan",
+   "luma",
+   "ltx",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam09-steadicamfollow",
@@ -15351,7 +17187,27 @@
    "ltx": "Follows / Tracks",
    "seedance": "track / follow"
   },
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "跟着动作走、有速度感",
+   "交代环境和场面"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "wan",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo",
+   "ltx",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam10-steadicamlead",
@@ -15444,7 +17300,27 @@
    "ltx": "Follows / Tracks",
    "seedance": "track / follow"
   },
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "口播画面不呆板",
+   "跟着动作走、有速度感"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "wan",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo",
+   "ltx",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam11-trackingside",
@@ -15537,7 +17413,27 @@
    "ltx": "Follows / Tracks",
    "seedance": "track / follow"
   },
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "口播画面不呆板",
+   "跟着动作走、有速度感"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "wan",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo",
+   "ltx",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam12-otspair",
@@ -15603,7 +17499,16 @@
   "ad_tip": "对话式广告、客服类数字人双人场景。",
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "越过一人肩膀拍另一人，对话里谁占上风一目了然。",
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "突出人物和情绪"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-cam13-whippan",
@@ -15690,7 +17595,22 @@
    "veo": "whip pan",
    "higgsfield": "预设 Whip Pan"
   },
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "镜头之间转场"
+  ],
+  "native": [
+   "kling",
+   "wan",
+   "pixverse",
+   "runway",
+   "veo",
+   "higgsfield"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam14-handheld",
@@ -15777,7 +17697,23 @@
    "veo": "handheld",
    "seedance": "handheld shake"
   },
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "口播画面不呆板"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "wan",
+   "luma",
+   "runway",
+   "veo",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam15-chasedrone",
@@ -15866,7 +17802,25 @@
    "seedance": "aerial perspective",
    "pixverse": "aerial view"
   },
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "跟着动作走、有速度感",
+   "交代环境和场面"
+  ],
+  "native": [
+   "wan",
+   "luma",
+   "vidu",
+   "runway",
+   "veo",
+   "grok",
+   "seedance",
+   "pixverse"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam16-fpv",
@@ -15948,7 +17902,21 @@
    "pixverse": "POV movement",
    "higgsfield": "预设 FPV Drone / Through Object In / Out"
   },
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "跟着动作走、有速度感",
+   "开场抓眼球"
+  ],
+  "native": [
+   "vidu",
+   "seedance",
+   "pixverse",
+   "higgsfield"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam17-slowzoomin",
@@ -16029,7 +17997,21 @@
    "luma": "Zoom In",
    "veo": "zoom"
   },
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "口播画面不呆板",
+   "突出人物和情绪"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "luma",
+   "veo"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam18-slowzoomout",
@@ -16110,7 +18092,21 @@
    "luma": "Zoom In",
    "veo": "zoom"
   },
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "结尾收住",
+   "口播画面不呆板"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "luma",
+   "veo"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam19-tiltup",
@@ -16192,7 +18188,23 @@
    "runway": "tilt up/down",
    "veo": "tilt"
   },
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "突出人物和情绪",
+   "开场抓眼球"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "wan",
+   "hunyuan",
+   "runway",
+   "veo"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam20-tiltdown",
@@ -16274,7 +18286,23 @@
    "runway": "tilt up/down",
    "veo": "tilt"
   },
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "镜头之间转场",
+   "展示产品细节"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "wan",
+   "hunyuan",
+   "runway",
+   "veo"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam21-panreveal",
@@ -16361,7 +18389,25 @@
    "veo": "pan / slow pan",
    "ltx": "The camera pans right / pans slowly left"
   },
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "揭晓、反转"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "wan",
+   "luma",
+   "hunyuan",
+   "pixverse",
+   "runway",
+   "veo",
+   "ltx"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam22-pedestalup",
@@ -16450,7 +18496,27 @@
    "runway": "pedestal up/down；crane up",
    "veo": "pedestal；crane shot"
   },
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "开场抓眼球",
+   "口播画面不呆板"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "wan",
+   "luma",
+   "ltx",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam23-pedestaldown",
@@ -16539,7 +18605,27 @@
    "runway": "pedestal up/down；crane up",
    "veo": "pedestal；crane shot"
   },
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "镜头之间转场",
+   "展示产品细节"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "wan",
+   "luma",
+   "ltx",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam24-shortarc",
@@ -16629,7 +18715,25 @@
    "veo": "arc shot / 180-degree arc shot",
    "seedance": "orbit / wrap-around camera movement"
   },
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "口播画面不呆板"
+  ],
+  "native": [
+   "kling",
+   "wan",
+   "luma",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam25-arcandrise",
@@ -16696,7 +18800,16 @@
   "ad_tip": "品牌片收尾的升华镜头。",
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "边绕边升，一个瞬间扩成一片风景。",
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "结尾收住"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-cam26-dutchangle",
@@ -16779,7 +18892,21 @@
    "higgsfield": "预设 Dutch Angle",
    "runway": "Dutch angle"
   },
-  "src_file": "seedcam-2.json"
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "突出人物和情绪"
+  ],
+  "native": [
+   "kling",
+   "pixverse",
+   "vidu",
+   "higgsfield",
+   "runway"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam27-dutchpush",
@@ -16844,7 +18971,17 @@
   "ad_tip": "游戏预告、悬疑广告的紧张时刻。",
   "avatar_how": "",
   "look": "倾斜越来越大并推近，脑子里出了问题。",
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "突出人物和情绪",
+   "揭晓、反转"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-cam28-barrelroll",
@@ -16913,7 +19050,16 @@
   "ad_tip": "炫技转场，创意广告、MV。",
   "avatar_how": "",
   "look": "镜头绕光轴翻转一圈，整个世界翻过来。",
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "镜头之间转场"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-cam29-lowanglehero",
@@ -16984,7 +19130,15 @@
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "仰拍，人比房间还大，有力量或威胁。",
   "model_notes": {},
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "开场抓眼球",
+   "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-cam30-highangle",
@@ -17053,7 +19207,14 @@
   "avatar_how": "",
   "look": "俯拍，人显得小、被盯着。",
   "model_notes": {},
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-cam31-overheadrise",
@@ -17124,7 +19285,14 @@
   "avatar_how": "",
   "look": "从人身上升起，垂直向下看他站的位置。",
   "model_notes": {},
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "结尾收住"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-cam32-runandgun",
@@ -17211,7 +19379,23 @@
    "veo": "handheld",
    "seedance": "handheld shake"
   },
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "跟着动作走、有速度感"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "wan",
+   "luma",
+   "runway",
+   "veo",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam33-povwalk",
@@ -17282,7 +19466,15 @@
   "avatar_how": "",
   "look": "观众就是主角，只看他看到的。",
   "model_notes": {},
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "跟着动作走、有速度感",
+   "交代环境和场面"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-cam34-povlookaround",
@@ -17353,7 +19545,14 @@
   "avatar_how": "",
   "look": "站着不动转头，镜头跟着环视。",
   "model_notes": {},
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "交代环境和场面"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-cam35-otspushin",
@@ -17450,7 +19649,27 @@
    "sora": "slow push-in / slow dolly-in（API 已于 2026-09-24 关停）",
    "seedance": "push in / dolly in，一个镜头只写一种运镜"
   },
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "突出人物和情绪"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "wan",
+   "luma",
+   "ltx",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam36-twoshottruck",
@@ -17538,7 +19757,26 @@
    "veo": "truck",
    "seedance": "truck"
   },
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "突出人物和情绪"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "luma",
+   "ltx",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam37-sliderportrait",
@@ -17628,7 +19866,27 @@
    "veo": "truck",
    "seedance": "truck"
   },
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "口播画面不呆板",
+   "突出人物和情绪"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "luma",
+   "ltx",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam38-pushtocloseup",
@@ -17725,7 +19983,29 @@
    "sora": "slow push-in / slow dolly-in（API 已于 2026-09-24 关停）",
    "seedance": "push in / dolly in，一个镜头只写一种运镜"
   },
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "结尾收住",
+   "突出人物和情绪",
+   "口播画面不呆板"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "wan",
+   "luma",
+   "ltx",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam39-whiptilt",
@@ -17812,7 +20092,22 @@
    "veo": "whip pan",
    "higgsfield": "预设 Whip Pan"
   },
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "镜头之间转场"
+  ],
+  "native": [
+   "kling",
+   "wan",
+   "pixverse",
+   "runway",
+   "veo",
+   "higgsfield"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam40-reversedollyzoom",
@@ -17885,7 +20180,17 @@
   "ad_tip": "品牌片里表达离开、放下的情绪点。",
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "人大小不变、身后空间展开，世界在离开。",
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "突出人物和情绪",
+   "结尾收住"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-cam41-droneorbithigh",
@@ -17974,7 +20279,25 @@
    "seedance": "aerial perspective",
    "pixverse": "aerial view"
   },
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "开场抓眼球",
+   "交代环境和场面"
+  ],
+  "native": [
+   "wan",
+   "luma",
+   "vidu",
+   "runway",
+   "veo",
+   "grok",
+   "seedance",
+   "pixverse"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam42-dronedive",
@@ -18063,7 +20386,24 @@
    "seedance": "aerial perspective",
    "pixverse": "aerial view"
   },
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "开场抓眼球"
+  ],
+  "native": [
+   "wan",
+   "luma",
+   "vidu",
+   "runway",
+   "veo",
+   "grok",
+   "seedance",
+   "pixverse"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam43-dronerevealoverterrace",
@@ -18136,7 +20476,17 @@
   "ad_tip": "文旅、地产、工厂宣传片揭示全貌。",
   "avatar_how": "",
   "look": "升过边缘，眼前展开整片地方。",
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "揭晓、反转",
+   "交代环境和场面"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-cam44-droneriseup",
@@ -18225,7 +20575,25 @@
    "seedance": "aerial perspective",
    "pixverse": "aerial view"
   },
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "结尾收住",
+   "交代环境和场面"
+  ],
+  "native": [
+   "wan",
+   "luma",
+   "vidu",
+   "runway",
+   "veo",
+   "grok",
+   "seedance",
+   "pixverse"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam45-lowfollow",
@@ -18318,7 +20686,26 @@
    "ltx": "Follows / Tracks",
    "seedance": "track / follow"
   },
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "跟着动作走、有速度感"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "wan",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo",
+   "ltx",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam46-rackbetweenpeople",
@@ -18389,7 +20776,14 @@
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "焦点从一人移到另一人，谁重要一下子看懂。",
   "model_notes": {},
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-cam47-handheldpushin",
@@ -18476,7 +20870,24 @@
    "veo": "handheld",
    "seedance": "handheld shake"
   },
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "揭晓、反转",
+   "突出人物和情绪"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "wan",
+   "luma",
+   "runway",
+   "veo",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-cam48-orbitwalk",
@@ -18566,7 +20977,26 @@
    "veo": "arc shot / 180-degree arc shot",
    "seedance": "orbit / wrap-around camera movement"
   },
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "跟着动作走、有速度感",
+   "突出人物和情绪"
+  ],
+  "native": [
+   "kling",
+   "wan",
+   "luma",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-fam01-booth360",
@@ -18633,7 +21063,17 @@
   "ad_tip": "社交类、饮品类社媒短片，产品跳起的酷炫镜头。",
   "avatar_how": "",
   "look": "镜头在手臂距离绕人一圈，起跳时慢动作，再绕回脸。",
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "开场抓眼球",
+   "跟着动作走、有速度感"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-fam02-explosionwalk",
@@ -18700,7 +21140,17 @@
   "ad_tip": "电影感广告的高光镜头，汽车类、男性向。",
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "英雄朝镜头走来，身后爆炸，头也不回。",
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "开场抓眼球",
+   "突出人物和情绪"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-fam03-trunkshot",
@@ -18767,7 +21217,16 @@
   "ad_tip": "悬疑搞笑类社媒短片、产品开箱梗。",
   "avatar_how": "",
   "look": "从箱子里往外看，盖子打开，三人俯视镜头。",
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "揭晓、反转"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-fam04-leapoffaith",
@@ -18834,7 +21293,17 @@
   "ad_tip": "游戏预告、极限运动广告。",
   "avatar_how": "",
   "look": "从高塔跳下，镜头跟着坠落，世界翻转，最后特写脸。",
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "跟着动作走、有速度感",
+   "揭晓、反转"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-fam05-bay360",
@@ -18901,7 +21370,17 @@
   "ad_tip": "电影感品牌片、游戏预告的团队亮相。",
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "英雄在天空前慢动作站起，低机位从背面转到正脸。",
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "开场抓眼球",
+   "突出人物和情绪"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-fam06-peterpanflight",
@@ -18968,7 +21447,17 @@
   "ad_tip": "旅行、出行、梦想类品牌广告。",
   "avatar_how": "",
   "look": "人在屋顶上方飞行，镜头一直绕着人转，充满喜悦。",
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "跟着动作走、有速度感",
+   "交代环境和场面"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-obj01-pushinobject",
@@ -19065,7 +21554,27 @@
    "sora": "slow push-in / slow dolly-in（API 已于 2026-09-24 关停）",
    "seedance": "push in / dolly in，一个镜头只写一种运镜"
   },
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "展示产品细节"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "wan",
+   "luma",
+   "ltx",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-obj02-orbithero",
@@ -19155,7 +21664,26 @@
    "veo": "arc shot / 180-degree arc shot",
    "seedance": "orbit / wrap-around camera movement"
   },
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "展示产品细节",
+   "开场抓眼球"
+  ],
+  "native": [
+   "kling",
+   "wan",
+   "luma",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-obj03-craneupstatue",
@@ -19226,7 +21754,15 @@
   "avatar_how": "",
   "look": "沿着高大物体升起，感受体量和敬畏。",
   "model_notes": {},
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "交代环境和场面",
+   "展示产品细节"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-obj04-truckpastparallax",
@@ -19316,7 +21852,27 @@
    "veo": "truck",
    "seedance": "truck"
   },
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "交代环境和场面",
+   "开场抓眼球"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "luma",
+   "ltx",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-obj05-trackingcarlow",
@@ -19387,7 +21943,14 @@
   "avatar_how": "",
   "look": "贴近地面和车并行，路面飞掠，速度和力量。",
   "model_notes": {},
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "跟着动作走、有速度感"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-obj06-topdown",
@@ -19463,7 +22026,20 @@
    "luma": "角度概念 Overhead",
    "runway": "bird's eye"
   },
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "展示产品细节",
+   "交代环境和场面"
+  ],
+  "native": [
+   "higgsfield",
+   "luma",
+   "runway"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-obj07-rackfocus",
@@ -19539,7 +22115,20 @@
    "ltx": "camera_motion 预设 Focus Shift（第三方平台转述）",
    "seedance": "官方词表点名 rack focus"
   },
-  "src_file": "seedcam-3.json"
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "揭晓、反转",
+   "展示产品细节"
+  ],
+  "native": [
+   "runway",
+   "ltx",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-obj08-wipereveal",
@@ -19605,7 +22194,17 @@
   "ad_tip": "产品揭幕、转场进入下一镜。",
   "avatar_how": "",
   "look": "近处物体划过镜头，主体随即出现，像幕布拉开。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "揭晓、反转",
+   "镜头之间转场"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-obj09-throughdoorway",
@@ -19672,7 +22271,16 @@
   "ad_tip": "广告里进入场景或故事的转场。",
   "avatar_how": "",
   "look": "穿过门槛，进入一个人的房间与故事。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "镜头之间转场"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-obj10-crashzoom",
@@ -19752,7 +22360,19 @@
   "ad_tip": "搞笑广告的包袱、卖点冲击。",
   "avatar_how": "",
   "look": "镜头猛地推到重点物体，惊吓或笑点。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "揭晓、反转"
+  ],
+  "native": [
+   "wan",
+   "pixverse",
+   "runway"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-obj11-tiltuptall",
@@ -19835,7 +22455,23 @@
   "ad_tip": "大楼、设备、机器人等产品的体量展示。",
   "avatar_how": "",
   "look": "从底部一路向上看，显出高度。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "展示产品细节",
+   "交代环境和场面"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "wan",
+   "hunyuan",
+   "runway",
+   "veo"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-obj12-flybypan",
@@ -19922,7 +22558,25 @@
   "ad_tip": "汽车、飞行器广告。",
   "avatar_how": "",
   "look": "物体呼啸而过，镜头摇着跟，有速度和体量。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "跟着动作走、有速度感"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "wan",
+   "luma",
+   "hunyuan",
+   "pixverse",
+   "runway",
+   "veo",
+   "ltx"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-obj13-macroslider",
@@ -20011,7 +22665,26 @@
   "ad_tip": "珠宝、美妆、食品、手表的微距特写。",
   "avatar_how": "",
   "look": "对着小物件缓慢横移，时间让它变得珍贵。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "展示产品细节"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "luma",
+   "ltx",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo",
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
  },
  {
   "id": "seedcam-obj14-flythroughwindow",
@@ -20081,7 +22754,17 @@
   "ad_tip": "地产、餐厅、家居广告的进入店内一镜。",
   "avatar_how": "",
   "look": "不切镜头从户外飞进室内，门槛本身就是时刻。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "交代环境和场面",
+   "镜头之间转场"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-obj15-topdownspiral",
@@ -20148,7 +22831,17 @@
   "ad_tip": "品牌 logo 或建筑的揭示。",
   "avatar_how": "",
   "look": "从地图般的高空螺旋落下，目标物升起迎接。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "揭晓、反转",
+   "交代环境和场面"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-obj16-productspin",
@@ -20219,7 +22912,14 @@
   "ad_tip": "产品发布 / 电商广告的标准展示。",
   "avatar_how": "",
   "look": "快速转遍各个侧面，再停定：就是这个。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "展示产品细节"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-one01-cranetofollowwhip",
@@ -20285,7 +22985,17 @@
   "ad_tip": "一镜到底的品牌片开场，到进入场景并揭示目的地。",
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "从高处落下，跟着人走，一甩看到他走向的东西。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "开场抓眼球",
+   "揭晓、反转"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-one02-dronedivechase",
@@ -20352,7 +23062,17 @@
   "ad_tip": "户外、汽车广告的一镜到底。",
   "avatar_how": "",
   "look": "从高空俯冲下来，跟着人跑，再放他走。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "跟着动作走、有速度感",
+   "开场抓眼球"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-one03-interioroner",
@@ -20421,7 +23141,17 @@
   "ad_tip": "门店、办公室、展厅导览，数字人带路。",
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "不切镜地跟着人走完整个空间，没人能躲。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "交代环境和场面"
+  ],
+  "native": [
+   "seedance",
+   "wan"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-one04-orbitpushrack",
@@ -20487,7 +23217,16 @@
   "ad_tip": "访谈、对话类品牌片。",
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "先绕着对话，再过肩推近，最后焦点转向另一人。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "突出人物和情绪"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-prd01-frozensplashorbit",
@@ -20552,7 +23291,17 @@
   "ad_tip": "饮料、啤酒、护肤水类广告的招牌镜头。",
   "avatar_how": "",
   "look": "瓶子砸向湿桌，水花定格，镜头绕 270 度再恢复时间。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "展示产品细节",
+   "开场抓眼球"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-prd02-robotarmsnap",
@@ -20618,7 +23367,16 @@
   "ad_tip": "电子产品、美妆新品的快节奏展示。",
   "avatar_how": "",
   "look": "镜头一秒内横穿摄影棚，停在产品上，再两次变换角度。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "展示产品细节"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-prd03-explodedbuild",
@@ -20683,7 +23441,16 @@
   "ad_tip": "硬件产品发布，展示结构和内部做工。",
   "avatar_how": "",
   "look": "产品由零件组成，镜头穿过中间，零件合拢成一个。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "展示产品细节"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-prd04-probeflythrough",
@@ -20748,7 +23515,16 @@
   "ad_tip": "食品原料、芯片、化妆品成分展示。",
   "avatar_how": "",
   "look": "缩小到可以飞过产品的原料或内部，像一片风景。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "展示产品细节"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-prd05-skylinedive",
@@ -20815,7 +23591,17 @@
   "ad_tip": "线下零售、本地服务广告：从城市到产品。",
   "avatar_how": "",
   "look": "从整座城市一口气收窄到桌上的一个产品。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "开场抓眼球",
+   "交代环境和场面"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-prd06-glambot",
@@ -20881,7 +23667,17 @@
   "ad_tip": "人像、美妆、时尚类广告，也可用于数字人亮相。",
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "机械臂向着摆姿势的人切入，时间落入慢动作。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "突出人物和情绪",
+   "展示产品细节"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-sc01-forestclearing",
@@ -20948,7 +23744,17 @@
   "ad_tip": "品牌短片的发现与惊喜场景。",
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "一个人走到某处发现了什么。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "交代环境和场面",
+   "揭晓、反转"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-sc02-interiordialogue",
@@ -21014,7 +23820,16 @@
   "ad_tip": "对话式广告、数字人与顾客的双人场景。",
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "两人交谈，镜头告诉你该关注谁。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "突出人物和情绪"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-sc03-streetwalktalk",
@@ -21081,7 +23896,17 @@
   "ad_tip": "生活方式广告，数字人街头口播。",
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "两人边走边说，城市在周围继续运转。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "口播画面不呆板",
+   "跟着动作走、有速度感"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-sc04-carinterior",
@@ -21148,7 +23973,16 @@
   "ad_tip": "汽车广告的车内对话、人物情感。",
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
   "look": "两人困在车里，亲密、紧张或坦白。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "突出人物和情绪"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-sc05-spaceflyby",
@@ -21214,7 +24048,17 @@
   "ad_tip": "科技、游戏、科幻类预告与品牌片。",
   "avatar_how": "",
   "look": "小飞船对巨大世界，体量与速度。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "交代环境和场面",
+   "跟着动作走、有速度感"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-sc06-rooftopchase",
@@ -21280,7 +24124,16 @@
   "ad_tip": "游戏预告、动作类短片。",
   "avatar_how": "",
   "look": "一人逃脱，一人被留在边缘，两屋之间的空隙是重点。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "跟着动作走、有速度感"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-sc07-alleyfight",
@@ -21345,7 +24198,16 @@
   "ad_tip": "游戏预告的战斗片段。",
   "avatar_how": "",
   "look": "谁打谁、代价是什么，先展示后撞上。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "跟着动作走、有速度感"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-sc08-heistapproach",
@@ -21412,7 +24274,16 @@
   "ad_tip": "游戏预告、悬疑类社媒短片。",
   "avatar_how": "",
   "look": "无声潜入：墙、走位、门，和放风的人。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "跟着动作走、有速度感"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-sc09-standoffdebris",
@@ -21478,7 +24349,17 @@
   "ad_tip": "游戏预告的对决收尾。",
   "avatar_how": "",
   "look": "两人一条街，一场等待，最终一击打中开头展示的东西。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "揭晓、反转",
+   "突出人物和情绪"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-sc10-carcrashbarrier",
@@ -21543,7 +24424,17 @@
   "ad_tip": "汽车广告的安全或冲击场景，游戏预告。",
   "avatar_how": "",
   "look": "势不可挡的东西撞上挡路的东西，有人在远处看着。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "跟着动作走、有速度感",
+   "揭晓、反转"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-show01-thehandoff",
@@ -21608,7 +24499,16 @@
   "ad_tip": "给团队当范例，看多个运镜怎么串成一条完整短片。",
   "avatar_how": "",
   "look": "30 秒十个镜头的完整短片，用模板运镜搭出：两人、手提箱、无人机和追逐。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "交代环境和场面"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-story02-divetoshutter",
@@ -21673,7 +24573,17 @@
   "ad_tip": "叙事型品牌片：用一镜到底把观众带到故事核心。",
   "avatar_how": "",
   "look": "从天空俯冲到一个几乎走不动的人，穿过荒地，在一个点转动钥匙。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "开场抓眼球",
+   "交代环境和场面"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  },
  {
   "id": "seedcam-story03-thegap",
@@ -21737,6 +24647,15 @@
   "ad_tip": "叙事型品牌片，一镜串起场景。",
   "avatar_how": "",
   "look": "与俯冲到卷帘门同一类叙事运镜，从天空落到人再到一个关键点。",
-  "src_file": "seedcam-4.json"
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "交代环境和场面"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
  }
 ]
