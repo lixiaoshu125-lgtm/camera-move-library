@@ -1,6 +1,6 @@
 # 运镜库（camera-move-library）
 
-217 种运镜（镜头怎么动）：每条有中英名、别名、怎么动、观众感觉、适用内容和片种、搭配、容易翻车的地方、中英提示词、用途（intent）、怎么做出来（how）、各模型的专门写法（model_notes）、示例、来源。运镜名是通用叫法，任何视频模型都能照提示词写，不限于列出来的模型。给写镜头表和写 AI 视频提示词用。更新于 2026-12-10。
+233 种运镜（镜头怎么动）：每条有中英名、别名、怎么动、观众感觉、适用内容和片种、搭配、容易翻车的地方、中英提示词、用途（intent）、怎么做出来（how）、各模型的专门写法（model_notes）、示例、来源。运镜名是通用叫法，任何视频模型都能照提示词写，不限于列出来的模型。给写镜头表和写 AI 视频提示词用。更新于 2026-12-10。
 
 ## 怎么读（AI 直接抓下面的地址）
 - 全部条目（JSON 数组，约 1 MB）：https://lixiaoshu125-lgtm.github.io/camera-move-library/library.json
@@ -57,7 +57,7 @@
 - adcam-pan｜横摇（摇镜头）｜Pan｜摇（横摇、俯仰）｜交代环境和场面｜机位不动，机身在水平方向左右转，像人站着转头看。
 - adcam-tilt｜俯仰摇（上下摇）｜Tilt｜摇（横摇、俯仰）｜突出人物和情绪、交代环境和场面｜机位不动，机身上下转，像人抬头或低头看。
 - adcam-truck｜横移｜Truck (Lateral tracking)｜横移｜展示产品细节、交代环境和场面｜摄影机整体平行地向左或向右移动，镜头朝向不变。
-- adcam-pedestal｜升降镜头｜Crane / Pedestal (Boom up-down)｜升降｜交代环境和场面、结尾收住、开场抓眼球｜整台摄影机垂直上升或下降（摇臂、升降柱），常常同时调整俯仰角。
+- adcam-pedestal｜升降｜Pedestal (Boom up-down)｜升降｜交代环境和场面、结尾收住、开场抓眼球｜整台摄影机垂直上升或下降（摇臂、升降柱），常常同时调整俯仰角。
 - adcam-zoom｜变焦推拉｜Zoom in / Zoom out｜变焦｜展示产品细节｜摄影机不动，只改变焦距，整张画面等比放大或缩小。
 - adcam-crash-zoom｜急推变焦｜Crash zoom (Snap zoom)｜变焦｜揭晓、反转、突出人物和情绪｜在很短的时间里（常常不到半秒）猛地推近或拉远，带运动模糊。
 - adcam-orbit｜环绕｜Orbit (Arc shot)｜环绕｜开场抓眼球、展示产品细节｜摄影机绕着主体画弧线移动，镜头一直对着主体。
@@ -76,6 +76,7 @@
 - cm-hf-yoyo-zoom｜悠悠球变焦｜YoYo Zoom｜变焦｜开场抓眼球、揭晓、反转｜画面快速放大到主体，立刻又退回原来的景别，像悠悠球一收一放。
 - cm-hf-crane-over-head｜越过头顶的摇臂｜Crane Over The Head｜升降｜揭晓、反转、开场抓眼球｜摄影机从人物身后升起，越过他的头顶往前，最后看到他正在看的东西。
 - cm-hf-wiggle｜轻晃｜Wiggle｜手持与稳定器｜口播画面不呆板｜摄影机围着主体做很小的、俏皮的左右晃动，不是手持那种杂乱抖，更有节奏。
+- cm-hf-through-object-in｜穿过物体推进｜Through Object In｜穿越｜镜头之间转场、开场抓眼球｜摄影机向前飞，穿过前景物体上的洞或缝隙，把后面的主体显出来。
 - cm-hf-through-object-out｜穿过物体退出｜Through Object Out｜穿越｜镜头之间转场、揭晓、反转｜摄影机倒着飞，从主体身边退出，穿过前景物体的洞，露出更大的场景。
 - cm-hf-head-tracking｜头部锁定跟拍｜Head Tracking｜跟拍｜跟着动作走、有速度感、突出人物和情绪｜摄影机一直盯着人的脸，不管他怎么走怎么转，脸在画面里的位置和大小基本不变。
 - cm-hf-eyes-in｜推进眼睛｜Eyes In｜推拉｜突出人物和情绪、镜头之间转场｜镜头向人脸推进，最后停在眼睛的极近特写上。
@@ -86,7 +87,9 @@
 - cm-dji-asteroid｜小星球（小行星）｜Tiny planet (Asteroid)｜航拍与FPV｜镜头之间转场、开场抓眼球｜无人机倒飞升高到设定位置，拍一张全景，之后画面从地面特写‘翻’成一个小星球，再降回主体。
 - cm-dji-mastershots｜大师镜头（MasterShots）｜DJI MasterShots｜组合与一镜到底｜交代环境和场面、开场抓眼球｜选中主体后，无人机自动飞一连串预设的运镜（拉远、环绕、俯冲等），再自动剪成一条带音乐的成片。
 - cm-dji-spotlight｜聚焦（Spotlight）｜DJI FocusTrack Spotlight｜摇（横摇、俯仰）｜交代环境和场面｜人手动控制无人机飞，云台自动转动锁住主体，不论怎么飞主体始终在画面里。
+- cm-dji-activetrack｜智能跟随（ActiveTrack）｜DJI FocusTrack ActiveTrack｜跟拍｜跟着动作走、有速度感｜无人机自己追着人、车、船飞，保持固定的距离和高度，可从后面、前面或侧面跟。
 - cm-osmo-fpv｜稳定器 FPV 模式｜DJI Osmo FPV mode｜手持与稳定器｜跟着动作走、有速度感｜稳定器三个轴都跟着手的动作转，手一斜画面就一斜，拍出像穿越机的飞行感。
+- cm-osmo-panorama｜全景拍摄｜DJI Osmo Panorama｜摇（横摇、俯仰）｜交代环境和场面｜镜头缓慢地水平摇过一个大场景，常拼成一张很宽的画面。
 - cm-low-angle-push｜低角度前推｜Low-angle push-in｜推拉｜突出人物和情绪、开场抓眼球｜手机或相机贴近地面，向前推近主体，镜头略微仰起。
 - cm-ground-glide｜贴地滑行｜Ground glide｜横移｜跟着动作走、有速度感、展示产品细节｜镜头贴地、侧着滑过，前景的地面纹理飞快掠过，主体在后。
 - cm-orbit-pullback｜环绕拉远｜Orbit and pull back｜组合与一镜到底｜揭晓、反转、结尾收住｜镜头一边绕着主体转一小段，一边向后拉开，终点是更大的景别。
@@ -145,16 +148,20 @@
 - cm-object-pov｜物体主观｜Object POV｜第一人称与装机｜展示产品细节、揭晓、反转｜视角挂在一个物体上（球、箭、子弹、快递包裹），随它的运动一起飞、滚、落。
 - cm-cross-axis｜越轴运动｜Crossing the 180° line with movement｜组合与一镜到底｜揭晓、反转｜用镜头移动本身把机位从对话轴线的一侧移到另一侧，不靠硬切，所以观众不会迷失。
 - cm-push-rise｜推升｜Push in + rise / Push and boom up｜组合与一镜到底｜开场抓眼球、揭晓、反转｜镜头一边向前推，一边抬高，视线从平视逐渐变成俯视，景别收紧的同时视角升高。
+- cm-pull-rise｜拉升｜Pull back + rise / Jib up and back｜组合与一镜到底｜结尾收住、交代环境和场面｜镜头向后拉的同时升高，主体越来越小，周围环境逐渐显露。
 - cm-pan-push｜摇推同步｜Pan + push in｜组合与一镜到底｜揭晓、反转、突出人物和情绪｜镜头一边向前推，一边往一侧摇，视线一路扫向新的目标并靠近。
 - cm-orbit-push｜环绕推近（螺旋推进）｜Orbit + push in (Corkscrew)｜组合与一镜到底｜开场抓眼球、突出人物和情绪｜镜头一边绕主体转，一边向主体靠近，景别在转的同时变小。
 - cm-follow-orbit｜跟拍转环绕｜Follow into orbit｜组合与一镜到底｜跟着动作走、有速度感、突出人物和情绪｜先从背后跟着走的人，随后绕到他侧面、再绕到正面，把背影转成正脸。
 - cm-crane-pan｜升降加摇｜Crane up + tilt/pan｜组合与一镜到底｜交代环境和场面、揭晓、反转｜镜头升起或降下的同时摇动镜头，使主体始终在画面里同一位置，或把视线从一处带到另一处。
 - cm-truck-pan｜横移盯主体｜Truck + pan to keep subject｜横移｜突出人物和情绪、展示产品细节｜镜头横向移动的同时机身朝主体摇动，主体在画面里不动，背景快速经过。
+- cm-foreground-truck｜前景掠过横移｜Truck past foreground｜横移｜展示产品细节、交代环境和场面｜镜头横向移动，近处的栏杆、树枝、柱子不断从画面前掠过，主体在背景里时隐时现。
 - cm-compound-move｜综合运动镜头｜Compound camera movement｜组合与一镜到底｜开场抓眼球、展示产品细节｜一个镜头里把推、拉、摇、移、升降等几种运动接连或同时用，机位和镜头方向不断变化，直到把几处内容都交代完。
+- cm-whip-transition｜甩镜转场｜Whip pan transition｜转场式运镜｜镜头之间转场｜上一镜末尾向一侧猛甩、画面全是模糊条纹；下一镜从同一方向的模糊中甩出来、落定，两镜用甩的模糊接在一起。
 - cm-occlusion-transition｜遮挡转场｜Wipe transition (Occlusion)｜转场式运镜｜镜头之间转场｜人、车、柱子或其他物体从镜头前擦过，把整个画面挡住的瞬间切到下一个镜头，下一镜物体再移开，露出新场景。
 - cm-push-into-black｜推入黑（物体）转场｜Push into object / Reveal transition｜转场式运镜｜镜头之间转场｜镜头向一个物体或暗处（衣服、门缝、口袋）推到整个镜头被填满或变黑，下一镜从同样的黑暗里拉出，来到新地点。
 - cm-pull-out-transition｜拉出转场｜Pull-out transition｜转场式运镜｜镜头之间转场、揭晓、反转｜下一镜开头紧贴着某个物体（屏幕、眼睛、窗），然后向后拉开，显示它其实在另一个更大的场景里。
 - cm-match-move｜匹配运动转场｜Match-move transition / Matched movement｜转场式运镜｜镜头之间转场｜两个镜头的运镜方向、速度和主体位置相同，在运动中切，观众感觉这个运动没有断。
+- cm-spin-transition｜旋转转场｜Spin / Roll transition｜转场式运镜｜镜头之间转场｜镜头在光轴上旋转，旋到 90° 或 180° 时切到另一镜头，让下一镜也继续旋转着落正。
 - cm-tilt-sky-ground｜上摇天空 / 下摇地面转场｜Tilt-up to sky / Tilt-down to ground transition｜转场式运镜｜镜头之间转场｜上一镜上摇到天空（或下摇到地面），画面里只剩一片均匀的天空；下一镜再从天空下摇，落到新场景。
 - cm-through-screen-mirror｜穿越屏幕 / 镜面转场｜Through screen / mirror transition｜转场式运镜｜镜头之间转场｜镜头推向屏幕、镜子或窗，穿过表面进入里面的世界（或反过来），下一镜是屏幕里或镜子里的场景。
 - cm-into-eye｜穿入眼睛转场｜Into the eye / Pupil transition｜转场式运镜｜镜头之间转场、突出人物和情绪｜镜头推向眼睛的特写，进入瞳孔，瞳孔的黑色变成画面，下一镜从黑色中出现，变成记忆或另一个世界。
@@ -208,15 +215,19 @@
 - seedcam-ang39-leadinglines｜引导线构图｜Leading lines｜镜头焦段与构图｜交代环境和场面｜镜头放低约 0.7 米，对着地面铺砖缝，线条全部向远处 16 米外的人汇聚。
 - seedcam-ang40-slightlowcloseup｜轻微仰拍近景｜Slight low-angle close-up｜角度机位｜口播画面不呆板、突出人物和情绪｜长焦近景，机位比眼睛低约 0.35 米，向上仰约 10 度拍脸。
 - seedcam-cam02-panwith｜跟摇｜Pan with｜摇（横摇、俯仰）｜交代环境和场面、跟着动作走、有速度感｜摄影机位置不动，只左右转动镜头，一直把走动的人保持在画面里。
+- seedcam-cam07-craneup｜升降机上升｜Crane up｜升降｜结尾收住、交代环境和场面｜摄影机从人身边慢慢升高约 7 米，镜头同时低头，一直保持人在画面里。
+- seedcam-cam08-cranedown｜升降机下降（到达）｜Crane down (arrival)｜升降｜开场抓眼球、交代环境和场面｜摄影机从约 10 米高空降到眼睛高度，停在人面前。
 - seedcam-cam10-steadicamlead｜稳定器倒拍迎面｜Steadicam lead｜跟拍｜口播画面不呆板、跟着动作走、有速度感｜摄影机在人前方倒着退，和他同速，拍他迎面走来。
 - seedcam-cam11-trackingside｜侧向跟拍｜Tracking alongside｜跟拍｜口播画面不呆板、跟着动作走、有速度感｜摄影机在人侧面，和他同速平行移动，人稍微靠后。
 - seedcam-cam12-otspair｜过肩镜头｜Over-the-shoulder (OTS)｜角度机位｜突出人物和情绪｜摄影机在一人肩后约 3.5 米，越过他的肩膀拍对面的人；再切到对面，同样的位置反着拍。
-- seedcam-cam15-chasedrone｜航拍追拍｜Chase drone (ActiveTrack)｜航拍与FPV｜跟着动作走、有速度感、交代环境和场面｜无人机在目标身后约 20 米、高约 6 米处，同速追着飞，转弯时倾斜。
+- seedcam-cam15-chasedrone｜航拍追拍｜Chase drone｜航拍与FPV｜跟着动作走、有速度感、交代环境和场面｜无人机在目标身后约 20 米、高约 6 米处，同速追着飞，转弯时倾斜。
 - seedcam-cam21-panreveal｜摇镜揭示｜Pan reveal｜摇（横摇、俯仰）｜揭晓、反转｜机位固定，先对着空墙，然后约 3.5 秒横摇约 40 度，把画面转到人身上，再停成中景。
+- seedcam-cam24-shortarc｜短弧线｜Short arc｜环绕｜口播画面不呆板｜摄影机围着人慢慢转约 60 度，距离不变，眼睛始终在画面上三分之一处。
 - seedcam-cam26-dutchangle｜荷兰角（斜角镜头）｜Dutch angle｜角度机位｜突出人物和情绪｜三脚架固定，中景，整个画面倾斜约 14 度，地平线是斜的。
 - seedcam-cam27-dutchpush｜倾斜推近｜Dutch push-in｜推拉｜突出人物和情绪、揭晓、反转｜摄影机从中景往中近景慢推，同时画面倾斜角度一点点加大，从水平到约16度。
 - seedcam-cam29-lowanglehero｜低角度仰拍｜Low angle｜角度机位｜开场抓眼球、突出人物和情绪｜三脚架固定在低于人眼约1.1米的位置，镜头仰拍约25度，人物背后是天花板或天空。
 - seedcam-cam30-highangle｜高角度俯拍｜High angle｜角度机位｜突出人物和情绪｜摄影机固定在高于人眼约3米处，镜头向下约40度，全景，地面占满大半个画面。
+- seedcam-cam31-overheadrise｜头顶升起｜Overhead rise｜升降｜结尾收住｜镜头从人物身边0.5米高处升到14米，边升边向下转，最后垂直俯看，人物保持在画面中心。
 - seedcam-cam32-runandgun｜边跑边拍｜Run and gun｜跟拍｜跟着动作走、有速度感｜摄影机在人物背后约3米，手持并带明显晃动，跟着人慢跑，主体始终在画面里。
 - seedcam-cam33-povwalk｜第一人称行走｜POV walk｜第一人称与装机｜跟着动作走、有速度感、交代环境和场面｜镜头放在人物眼睛的高度，随步伐轻微上下起伏，略低于地平线，往前走，画面里看不到人物身体。
 - seedcam-cam34-povlookaround｜第一人称环顾｜POV look around｜第一人称与装机｜交代环境和场面｜镜头站在原地不动，从左往右平摇约100度，像一个人在转头看，两头各停一下。
@@ -225,6 +236,7 @@
 - seedcam-cam37-sliderportrait｜滑轨脸部慢移｜Slider on the face｜横移｜口播画面不呆板、突出人物和情绪｜85mm长焦拍中近景，沿滑轨横向缓慢移动约0.9米，镜头对准眼睛，背景在人脸后面慢慢错开。
 - seedcam-cam38-pushtocloseup｜推到特写｜Push to the close-up｜推拉｜结尾收住、突出人物和情绪、口播画面不呆板｜镜头从中近景缓慢向前推到特写，眼睛始终在画面上三分之一处，推到只剩脸。
 - seedcam-cam39-whiptilt｜甩摇上拉｜Whip tilt｜甩与急动｜镜头之间转场｜三脚架不动，镜头用约0.35秒从中景猛地向上甩到天空，画面糊掉，镜头在模糊中结束。
+- seedcam-cam40-reversedollyzoom｜反向滑动变焦｜Reverse dolly zoom｜滑动变焦｜突出人物和情绪、结尾收住｜人物保持中近景大小不变，镜头从90mm变到32mm，同时摄影机后拉配合，身后的空间被展开。
 - seedcam-cam41-droneorbithigh｜航拍环绕｜Drone orbit (Circle / POI)｜航拍与FPV｜开场抓眼球、交代环境和场面｜无人机在9米高空，以固定半径在场地上空环绕180度，用24mm拍全景，主体始终在画面中央。
 - seedcam-cam42-dronedive｜航拍俯冲｜Drone dive｜航拍与FPV｜开场抓眼球｜从25米高空、14米外向主体俯冲，6秒内降到3.4米处的中远景，焦距从24mm收紧到50mm，先快后缓。
 - seedcam-cam43-dronerevealoverterrace｜航拍越崖揭示｜Drone reveal｜航拍与FPV｜揭晓、反转、交代环境和场面｜镜头从高大物体后面的低处向上升，约8秒升到14米，越过边缘，眼前展开整片场地，视线始终落在人物上。
@@ -239,13 +251,16 @@
 - seedcam-fam05-bay360｜贝氏环绕｜Bay 360｜环绕｜开场抓眼球、突出人物和情绪｜低机位仰拍，绕着慢动作站起来的英雄们转约136度，从背面转到正面，背景是天空。
 - seedcam-fam06-peterpanflight｜彼得潘飞行｜Peter Pan flight｜组合与一镜到底｜跟着动作走、有速度感、交代环境和场面｜一镜到底16秒：人物在城市屋顶上方飞行，镜头一直绕着他转一圈半，从背后、侧面、正面到头顶都经过。
 - seedcam-obj01-pushinobject｜推近物体｜Push in on an object｜推拉｜展示产品细节｜镜头从看得出物体在哪的全景，缓慢推到物体占满画面的插入镜头，略微俯视，约5到7秒。
+- seedcam-obj03-craneupstatue｜纪念碑升降上升｜Crane up a monument｜升降｜交代环境和场面、展示产品细节｜从高大物体的底部低位开始，向上升约6米，6到8秒，看到它的整体和它俯视的地方。
 - seedcam-obj05-trackingcarlow｜车辆低位跟拍｜Low tracking (vehicle)｜跟拍｜跟着动作走、有速度感｜镜头贴地约0.4米，与车辆等速并行，在车侧略靠前，路面飞速后退。
 - seedcam-obj07-rackfocus｜移焦｜Rack focus (Focus pull)｜焦点与景深｜揭晓、反转、展示产品细节｜镜头不动，只把焦点从近处的物体移到远处的物体，用0.6到1秒，在一个有理由的节拍上完成。
 - seedcam-obj09-throughdoorway｜穿过门口｜Through a doorway｜穿越｜镜头之间转场｜摄影机不停顿地向前穿过门框，门框从画面两边划过，进到室内，看到里面的人或空间。
+- seedcam-obj11-tiltuptall｜仰摇显高｜Tilt up (height reveal)｜摇（横摇、俯仰）｜展示产品细节、交代环境和场面｜机位在底部不动，镜头从物体根部一路向上摇，约 45 度，最后停在顶端，显出它有多高。
 - seedcam-obj12-flybypan｜掠过摇镜｜Flyby pan｜摇（横摇、俯仰）｜跟着动作走、有速度感｜机位不动，镜头跟着一个高速掠过近处的物体横摇，物体从近到远冲过画面后飞走。
 - seedcam-obj13-macroslider｜微距滑轨｜Macro slider｜横移｜展示产品细节｜镜头贴近小物件，沿滑轨极慢地横向平移，物体在画面里缓缓滑过约三分之一。
 - seedcam-obj14-flythroughwindow｜穿窗飞入｜Fly through a window｜穿越｜交代环境和场面、镜头之间转场｜一条不切镜头的航拍路径，从户外下降着穿过窗框进到室内，最后稳稳停在室内的主体上。
 - seedcam-obj15-topdownspiral｜俯拍螺旋下降｜Top-down spiral｜航拍与FPV｜揭晓、反转、交代环境和场面｜从正上方俯视，一边绕着目标旋转约 270 度一边下降到贴近地面，镜头从朝下抬到仰视，最后从底部仰望目标。
+- seedcam-obj16-productspin｜产品旋转展示｜Product spin｜环绕｜展示产品细节｜产品在转台上高速旋转，快速展示各个侧面，然后刹停在最好看的角度，镜头同时缓缓靠近。
 - seedcam-one01-cranetofollowwhip｜升降转跟拍甩镜｜Crane to follow, whip reveal｜组合与一镜到底｜开场抓眼球、揭晓、反转｜一镜到底：摇臂从高处落到人物前面，换成稳定器倒退着跟拍她走，最后猛地甩向她走向的目的地。
 - seedcam-one02-dronedivechase｜航拍俯冲追拍｜Drone dive into a chase｜组合与一镜到底｜跟着动作走、有速度感、开场抓眼球｜一镜到底的航拍：先在高空看大地，然后俯冲下来贴在车后追着跑，最后拉高退远放它走。
 - seedcam-one03-interioroner｜室内一镜到底｜Interior oner｜组合与一镜到底｜交代环境和场面｜不切镜头地走完一个空间：先在她前面引导，绕到她右侧转 180 度到她背后，再跟拍穿过门，最后停在过肩位上看着另一个人。
@@ -268,3 +283,4 @@
 - seedcam-sc10-carcrashbarrier｜车冲破护栏（六镜场景）｜Car through the barrier｜组合与一镜到底｜跟着动作走、有速度感、揭晓、反转｜六个镜头拍一辆车冲破路障：广角、贴近路边的跟拍、中近景、撞击广角、慢动作回放、事后。
 - seedcam-show01-thehandoff｜交接（成片范例）｜The Handoff｜组合与一镜到底｜交代环境和场面｜一部 30 秒十个镜头的完整短片：两个人、一个手提箱、一架无人机和一场追逐，用模板运镜拼成，先用预演片排好每次切点。
 - seedcam-story02-divetoshutter｜俯冲到卷帘门（七镜叙事）｜Dive to the shutter｜组合与一镜到底｜开场抓眼球、交代环境和场面｜七个镜头、30 秒：从空中俯冲到一个几乎走不动的男人身上，穿过荒地，在卷帘门前蹲下，转动钥匙。
+- seedcam-story03-thegap｜空隙（俯冲叙事续）｜The Gap (dive narrative)｜组合与一镜到底｜交代环境和场面｜和“俯冲到卷帘门”同一类叙事运镜：从天空落到人，再到一个关键点；这一条是接着上一段最后一帧续写的 30 秒一镜。

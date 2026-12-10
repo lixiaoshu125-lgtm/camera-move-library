@@ -647,12 +647,7 @@
   "aliases": [
    "左右摇",
    "横摇",
-   "摇镜",
-   "全景拍摄",
-   "DJI Osmo Panorama",
-   "全景",
-   "Panorama",
-   "180° 全景"
+   "摇镜"
   ],
   "type": "摇（横摇、俯仰）",
   "level": "基础",
@@ -666,8 +661,7 @@
   "genres": [
    "品牌片",
    "产品广告",
-   "旅拍纪录",
-   "发布片"
+   "旅拍纪录"
   ],
   "mood": [
    "稳定克制",
@@ -755,11 +749,6 @@
     "name": "公司广告运镜库（Vivago，内部）",
     "url": "https://vivago-camera-moves.vercel.app/",
     "date": "2026-12-07"
-   },
-   {
-    "name": "通用做法（未找到单一出处）",
-    "url": "",
-    "date": "2026-12-07"
    }
   ],
   "user_notes": [],
@@ -770,19 +759,6 @@
   ],
   "origin": "adcam",
   "src_file": "adcam.json",
-  "variants": [
-   {
-    "id": "cm-osmo-panorama",
-    "name_cn": "全景拍摄",
-    "name_en": "DJI Osmo Panorama",
-    "summary": "镜头缓慢地水平摇过一个大场景，常拼成一张很宽的画面。",
-    "feel": "展开：从左看到右，场景好大。",
-    "pitfalls": "全景是静态拼接；视频里就写‘缓慢水平摇’。",
-    "numbers": "10–20 秒摇完。",
-    "prompt_cn": "镜头保持水平，用 10 秒从左向右匀速平摇过整个场景，地平线保持水平。",
-    "prompt_en": "Slow level pan from left to right across the whole scene over ten seconds, horizon kept flat."
-   }
-  ],
   "intent": [
    "交代环境和场面"
   ],
@@ -826,12 +802,7 @@
    "从上往下摇",
    "tilt down reveal",
    "pan down",
-   "俯角摇",
-   "仰摇显高",
-   "Tilt up (height reveal)",
-   "向上摇",
-   "摇上去",
-   "仰摇镜头"
+   "俯角摇"
   ],
   "type": "摇（横摇、俯仰）",
   "level": "基础",
@@ -840,16 +811,13 @@
   "content": [
    "人物/时尚",
    "建筑空间",
-   "产品特写",
-   "奇幻科幻"
+   "产品特写"
   ],
   "genres": [
    "产品广告",
    "品牌片",
    "MV与时尚片",
-   "剧情短片",
-   "发布片",
-   "旅拍纪录"
+   "剧情短片"
   ],
   "mood": [
    "稳定克制",
@@ -944,15 +912,12 @@
     "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
     "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM20-TiltDown",
     "date": "2026-12-07"
-   },
-   {
-    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
-    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ11-TiltUpTall",
-    "date": "2026-12-07"
    }
   ],
   "user_notes": [],
-  "related": [],
+  "related": [
+   "seedcam-obj11-tiltuptall"
+  ],
   "origin": "adcam",
   "src_file": "adcam.json",
   "variants": [
@@ -990,24 +955,6 @@
      "poster": "media/seedcam-cam20-tiltdown.jpg",
      "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
      "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM20-TiltDown"
-    }
-   },
-   {
-    "id": "seedcam-obj11-tiltuptall",
-    "name_cn": "仰摇显高",
-    "name_en": "Tilt up (height reveal)",
-    "summary": "机位在底部不动，镜头从物体根部一路向上摇，约 45 度，最后停在顶端，显出它有多高。",
-    "feel": "它有多高：从底下一路往上看，越看越大。",
-    "pitfalls": "摇过了顶端，画面里只剩空天空，要写清落在顶端；速度太快会糊或抖，要慢而匀；模型常不知道摇多少，要写起止位置；每次只写一个运动。",
-    "numbers": "18mm，低机位贴近底部，向上摇约 45 度，用时 8–9 秒，缓入缓出（24 帧下慢到不抖）。",
-    "prompt_cn": "机位固定在【主体】底部附近，镜头缓慢匀速向上摇，从底部一路摇到顶端后停住，不摇出顶端进入空天空。",
-    "prompt_en": "A low static camera at the base of [subject] tilts up slowly and steadily from the bottom to the very top, then holds on the top without tilting into empty sky.",
-    "example": {
-     "kind": "video",
-     "video": "media/seedcam-obj11-tiltuptall.mp4",
-     "poster": "media/seedcam-obj11-tiltuptall.jpg",
-     "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
-     "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ11-TiltUpTall"
     }
    }
   ],
@@ -1048,13 +995,7 @@
    "truck past",
    "parallax truck",
    "lateral track",
-   "sideways dolly",
-   "前景掠过横移",
-   "Truck past foreground",
-   "前景横移",
-   "foreground wipe truck",
-   "穿梭前景",
-   "through foreground"
+   "sideways dolly"
   ],
   "type": "横移",
   "level": "基础",
@@ -1072,8 +1013,7 @@
    "产品广告",
    "品牌片",
    "发布片",
-   "旅拍纪录",
-   "剧情短片"
+   "旅拍纪录"
   ],
   "mood": [
    "高级舒缓",
@@ -1139,11 +1079,6 @@
     "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
     "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ04-TruckPastParallax",
     "date": "2026-12-07"
-   },
-   {
-    "name": "通用影视术语（未找到单一出处）",
-    "url": "",
-    "date": "2026-12-07"
    }
   ],
   "user_notes": [],
@@ -1172,17 +1107,6 @@
      "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
      "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ04-TruckPastParallax"
     }
-   },
-   {
-    "id": "cm-foreground-truck",
-    "name_cn": "前景掠过横移",
-    "name_en": "Truck past foreground",
-    "summary": "镜头横向移动，近处的栏杆、树枝、柱子不断从画面前掠过，主体在背景里时隐时现。",
-    "feel": "偷窥、纵深、空间立体。",
-    "pitfalls": "前景物体易变形或被主体穿过；写清前景间隔和速度。",
-    "numbers": "",
-    "prompt_cn": "镜头向右横移，前景的柱子和树枝一根根从镜头前掠过，背景中的【主体】时隐时现，景深分明。",
-    "prompt_en": "The camera trucks right as foreground pillars and branches slide past the lens one by one, [subject] in the background appearing and disappearing, strong depth."
    }
   ],
   "intent": [
@@ -1209,10 +1133,9 @@
  },
  {
   "id": "adcam-pedestal",
-  "name_cn": "升降镜头",
-  "name_en": "Crane / Pedestal (Boom up-down)",
+  "name_cn": "升降",
+  "name_en": "Pedestal (Boom up-down)",
   "aliases": [
-   "升降",
    "Pedestal / Crane / Boom up-down",
    "摇臂",
    "升降机",
@@ -1220,28 +1143,11 @@
    "Pedestal",
    "Crane",
    "Boom up-down",
-   "升降机上升",
-   "Crane up",
-   "摇臂上升",
-   "升镜头",
-   "上升摇臂",
-   "jib up",
-   "boom up",
-   "rising shot",
-   "升降机下降（到达）",
-   "Crane down (arrival)",
-   "升降机下降",
-   "摇臂下降",
-   "降镜头",
-   "下降摇臂",
-   "crane down",
-   "jib down",
-   "boom down",
-   "descending shot",
    "垂直升起",
    "Pedestal up",
    "垂直升降上升",
    "摇臂垂直上升",
+   "boom up",
    "vertical rise",
    "camera elevator up",
    "垂直下降",
@@ -1250,9 +1156,7 @@
    "摇臂垂直下降",
    "vertical drop",
    "camera elevator down",
-   "纪念碑升降上升",
-   "Crane up a monument",
-   "沿高物升起"
+   "boom down"
   ],
   "type": "升降",
   "level": "基础",
@@ -1264,16 +1168,14 @@
    "人物/时尚",
    "产品特写",
    "口播真人",
-   "对话剧情",
-   "汽车交通",
-   "奇幻科幻"
+   "对话剧情"
   ],
   "genres": [
    "品牌片",
    "产品广告",
    "发布片",
-   "剧情短片",
-   "数字人口播"
+   "数字人口播",
+   "剧情短片"
   ],
   "mood": [
    "高级舒缓",
@@ -1348,16 +1250,6 @@
    },
    {
     "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
-    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM07-CraneUp",
-    "date": "2026-12-07"
-   },
-   {
-    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
-    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM08-CraneDown",
-    "date": "2026-12-07"
-   },
-   {
-    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
     "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM22-PedestalUp",
     "date": "2026-12-07"
    },
@@ -1365,54 +1257,16 @@
     "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
     "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM23-PedestalDown",
     "date": "2026-12-07"
-   },
-   {
-    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
-    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ03-CraneUpStatue",
-    "date": "2026-12-07"
    }
   ],
   "user_notes": [],
-  "related": [],
+  "related": [
+   "seedcam-cam07-craneup",
+   "seedcam-cam08-cranedown"
+  ],
   "origin": "adcam",
   "src_file": "adcam.json",
   "variants": [
-   {
-    "id": "seedcam-cam07-craneup",
-    "name_cn": "升降机上升",
-    "name_en": "Crane up",
-    "summary": "摄影机从人身边慢慢升高约 7 米，镜头同时低头，一直保持人在画面里。",
-    "feel": "有释放感：升起来，看见他要去的地方。",
-    "pitfalls": "升上去没有东西可揭示就浪费；模型常升的同时加推或加摇，要写明只升不推。",
-    "numbers": "28mm，全景，6–8 秒上升 0→7 米，缓入缓出，镜头随升高俯下。",
-    "prompt_cn": "摄影机从【主体】身边缓慢垂直升起约七米，镜头随之向下俯，始终保持他在画面中，最后停在高空俯视他所到之处的全景。",
-    "prompt_en": "Slow crane up from beside [subject], rising about 7 m while tilting down to keep them in frame, ending on a high wide shot looking down at where they have arrived.",
-    "example": {
-     "kind": "video",
-     "video": "media/seedcam-cam07-craneup.mp4",
-     "poster": "media/seedcam-cam07-craneup.jpg",
-     "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
-     "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM07-CraneUp"
-    }
-   },
-   {
-    "id": "seedcam-cam08-cranedown",
-    "name_cn": "升降机下降（到达）",
-    "name_en": "Crane down (arrival)",
-    "summary": "摄影机从约 10 米高空降到眼睛高度，停在人面前。",
-    "feel": "像从天上降落到这个世界，然后遇见里面的人。",
-    "pitfalls": "降下来没停在重点上就空了，终点要落在下一拍的主体上；模型常降到一半就停，要写明降到平视高度。",
-    "numbers": "28mm，从高 10 米降到眼睛高度，6–8 秒，缓入，最后在中景停住。",
-    "prompt_cn": "摄影机从约十米高空缓缓下降，最后落到平视高度停在【主体】面前，下降平稳，终点是稳定的中景。",
-    "prompt_en": "Slow crane down from about 10 m up to eye level, arriving in front of [subject] and settling into a held medium shot.",
-    "example": {
-     "kind": "video",
-     "video": "media/seedcam-cam08-cranedown.mp4",
-     "poster": "media/seedcam-cam08-cranedown.jpg",
-     "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
-     "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM08-CraneDown"
-    }
-   },
    {
     "id": "seedcam-cam22-pedestalup",
     "name_cn": "垂直升起",
@@ -1447,24 +1301,6 @@
      "poster": "media/seedcam-cam23-pedestaldown.jpg",
      "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
      "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM23-PedestalDown"
-    }
-   },
-   {
-    "id": "seedcam-obj03-craneupstatue",
-    "name_cn": "纪念碑升降上升",
-    "name_en": "Crane up a monument",
-    "summary": "从高大物体的底部低位开始，向上升约6米，6到8秒，看到它的整体和它俯视的地方。",
-    "feel": "体量和敬畏：随着它一起升起，看它有多大，又在俯瞰着什么。",
-    "pitfalls": "别从高处开始，升起本身就是揭示。起点低角度有分量。模型常把升起做成仰摇，镜头没有真正升起，要写“整个摄影机垂直升起”。",
-    "numbers": "28mm，从底部低位开始，上升约6米，6到8秒。",
-    "prompt_cn": "镜头从【高大物体】底部的低位开始，缓慢垂直向上升起约6米，约7秒，沿着它向上看，直到看到它的全貌和周围环境。",
-    "prompt_en": "Slow crane up along [tall monument or structure], starting low at its base and rising about 6 m over 6 to 8 seconds so we see its full scale and what it overlooks.",
-    "example": {
-     "kind": "video",
-     "video": "media/seedcam-obj03-craneupstatue.mp4",
-     "poster": "media/seedcam-obj03-craneupstatue.jpg",
-     "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
-     "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ03-CraneUpStatue"
     }
    }
   ],
@@ -1864,13 +1700,6 @@
    "orbit shot",
    "360 orbit",
    "circle around",
-   "短弧线",
-   "Short arc",
-   "小弧度环绕",
-   "弧线运镜",
-   "slight arc",
-   "partial orbit",
-   "arc move",
    "物体英雄环绕",
    "Hero orbit (object)",
    "产品环绕",
@@ -1889,17 +1718,13 @@
    "产品特写",
    "人物/时尚",
    "汽车交通",
-   "奇幻科幻",
-   "对话剧情",
-   "口播真人"
+   "奇幻科幻"
   ],
   "genres": [
    "产品广告",
    "发布片",
    "MV与时尚片",
-   "品牌片",
-   "数字人口播",
-   "剧情短片"
+   "品牌片"
   ],
   "mood": [
    "高级舒缓",
@@ -1989,11 +1814,6 @@
    },
    {
     "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
-    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM24-ShortArc",
-    "date": "2026-12-07"
-   },
-   {
-    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
     "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ02-OrbitHero",
     "date": "2026-12-07"
    }
@@ -2002,6 +1822,7 @@
    "只来自 Vivago 原创 2 一条片子（没有用户评价）：环绕带轻微旋转的镜头，绕到新角度后舱壁上转进来一张带假字的红框贴纸，要遮掉。环绕会让模型现编原来看不到的那一面，出片后查新转出来的区域。"
   ],
   "related": [
+   "seedcam-cam24-shortarc",
    "seedcam-cam48-orbitwalk"
   ],
   "origin": "adcam",
@@ -2023,24 +1844,6 @@
      "poster": "media/seedcam-cam06-orbit.jpg",
      "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
      "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM06-Orbit"
-    }
-   },
-   {
-    "id": "seedcam-cam24-shortarc",
-    "name_cn": "短弧线",
-    "name_en": "Short arc",
-    "summary": "摄影机围着人慢慢转约 60 度，距离不变，眼睛始终在画面上三分之一处。",
-    "feel": "绕过去一点，看到他真正面对的是谁。",
-    "pitfalls": "一路转完就成了环绕，意思更大；转的角度没写，模型会乱转；眼睛的位置跑了人就会看着很怪。",
-    "numbers": "35mm，中景，6 秒转 60 度，距离不变，眼睛在画面上三分之一。",
-    "prompt_cn": "镜头围绕【主体】缓慢向右弧形移动约六十度，距离不变，中景，眼睛始终保持在画面上三分之一，最后停住。",
-    "prompt_en": "Slow arc around [subject] of about 60 degrees at a constant distance, medium shot, keeping their eyes on the upper third of the frame, ending on a hold.",
-    "example": {
-     "kind": "video",
-     "video": "media/seedcam-cam24-shortarc.mp4",
-     "poster": "media/seedcam-cam24-shortarc.jpg",
-     "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
-     "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM24-ShortArc"
     }
    },
    {
@@ -2099,15 +1902,7 @@
    "Lazy Susan",
    "3D Rotation",
    "主体自转",
-   "转盘展示",
-   "产品旋转展示",
-   "产品转盘",
-   "转台展示",
-   "360度展示",
-   "环绕展示",
-   "turntable shot",
-   "360 product",
-   "turntable orbit"
+   "转盘展示"
   ],
   "type": "主体转动",
   "level": "基础",
@@ -2116,8 +1911,7 @@
   "content": [
    "产品特写",
    "美食饮品",
-   "人物/时尚",
-   "汽车交通"
+   "人物/时尚"
   ],
   "genres": [
    "产品广告",
@@ -2126,8 +1920,7 @@
   ],
   "mood": [
    "稳定克制",
-   "高级舒缓",
-   "炫技眩晕"
+   "高级舒缓"
   ],
   "pairs": "纯色背景、轮廓光、字幕标注卖点。",
   "pitfalls": "模型常做成镜头绕着转（背景也在动）；要写「镜头锁死，产品自己在转台上匀速转」。转到背面时 logo 和细节容易变，先出产品多角度图更稳。",
@@ -2182,15 +1975,12 @@
     "name": "公司广告运镜库 · Higgsfield 预设对照",
     "url": "https://vivago-camera-moves.vercel.app/",
     "date": "2026-12-07"
-   },
-   {
-    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
-    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ16-ProductSpin",
-    "date": "2026-12-07"
    }
   ],
   "user_notes": [],
-  "related": [],
+  "related": [
+   "seedcam-obj16-productspin"
+  ],
   "origin": "adcam",
   "src_file": "adcam.json",
   "variants": [
@@ -2204,24 +1994,6 @@
     "numbers": "一圈 4–8 秒，匀速。",
     "prompt_cn": "镜头固定不动，【主体】在原地像放在转盘上一样匀速缓慢自转一圈，背景保持不动，光线均匀。",
     "prompt_en": "Locked-off camera; [subject] rotates slowly and evenly in place like on a turntable, one full turn, the background stays still, soft even lighting."
-   },
-   {
-    "id": "seedcam-obj16-productspin",
-    "name_cn": "产品旋转展示",
-    "name_en": "Product spin",
-    "summary": "产品在转台上高速旋转，快速展示各个侧面，然后刹停在最好看的角度，镜头同时缓缓靠近。",
-    "feel": "每个侧面都快速看一遍，然后定住：就是这一件。",
-    "pitfalls": "停在侧面或背面就废了，要先定好最好看的角度（通常是前三分之四）作为落点；模型常转得不匀、停不住，要写“逐渐减速刹停”；转太快产品会变形。",
-    "numbers": "40mm，低机位 0.9 米；转台起始 0.9 转/秒，在 4.7 秒按三次曲线减速到停，镜头缓推 1.2 米；停在前三分之四角度定住 1.8 秒。",
-    "prompt_cn": "【产品】在转台上快速旋转，随后逐渐减速刹停，镜头低机位缓缓靠近，最后定在产品最好看的前三分之四角度上。",
-    "prompt_en": "[Product] spins quickly on a turntable, then brakes smoothly to a dead stop while the low camera creeps in, settling on its three-quarter front beauty angle and holding.",
-    "example": {
-     "kind": "video",
-     "video": "media/seedcam-obj16-productspin.mp4",
-     "poster": "media/seedcam-obj16-productspin.jpg",
-     "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
-     "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ16-ProductSpin"
-    }
    }
   ],
   "intent": [
@@ -2717,11 +2489,7 @@
    "甩摇",
    "快摇转场",
    "flick pan",
-   "fast pan",
-   "Whip pan transition",
-   "swish transition",
-   "甩切",
-   "whip cut"
+   "fast pan"
   ],
   "type": "甩与急动",
   "level": "进阶",
@@ -2807,21 +2575,6 @@
     "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
     "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM13-WhipPan",
     "date": "2026-12-07"
-   },
-   {
-    "name": "Epidemic Sound 5 种镜头内转场",
-    "url": "https://www.epidemicsound.com/blog/5-camera-transitions-you-need-to-know/",
-    "date": "2026-12-07"
-   },
-   {
-    "name": "Wolfcrow 3 种镜头内转场",
-    "url": "https://wolfcrow.com/the-3-important-in-camera-transitions-in-filmmaking/",
-    "date": "2026-12-07"
-   },
-   {
-    "name": "StudioBinder: Whip Pan Shot",
-    "url": "https://www.studiobinder.com/camera-shots/camera-movements/whip-pan-shot/",
-    "date": "2026-12-07"
    }
   ],
   "user_notes": [
@@ -2852,17 +2605,6 @@
      "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
      "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM13-WhipPan"
     }
-   },
-   {
-    "id": "cm-whip-transition",
-    "name_cn": "甩镜转场",
-    "name_en": "Whip pan transition",
-    "summary": "上一镜末尾向一侧猛甩、画面全是模糊条纹；下一镜从同一方向的模糊中甩出来、落定，两镜用甩的模糊接在一起。",
-    "feel": "节奏快、能量大，像时间或空间被甩过去。",
-    "pitfalls": "一次生成里模型常整个镜头都在甩；分成两段分别生成再拼接，并写明开头或结尾的模糊。",
-    "numbers": "",
-    "prompt_cn": "上一镜：镜头向右急速甩出，画面模糊成条纹；下一镜：从右向左的模糊中急速甩入，在【新主体】上落定。",
-    "prompt_en": "Shot A ends with a fast whip pan to the right into streaking blur; shot B opens with a matching rightward blur that quickly settles on [new subject]."
    }
   ],
   "intent": [
@@ -2909,12 +2651,7 @@
    "Inception",
    "盗梦空间",
    "盗梦空间模式",
-   "画面旋转",
-   "Spin / Roll transition",
-   "roll transition",
-   "镜头旋转切",
-   "spin wipe",
-   "滚转转场"
+   "画面旋转"
   ],
   "type": "旋转翻滚",
   "level": "进阶",
@@ -2925,8 +2662,7 @@
    "奇幻科幻",
    "人物/时尚",
    "动画",
-   "风景城市",
-   "对话剧情"
+   "风景城市"
   ],
   "genres": [
    "MV与时尚片",
@@ -2957,9 +2693,7 @@
    "higgsfield",
    "code",
    "pixverse",
-   "vidu",
-   "wan",
-   "luma"
+   "vidu"
   ],
   "model_notes": {
    "higgsfield": "预设：Dutch Angle（dutch angle on [subject], the horizon tilted）",
@@ -3030,16 +2764,6 @@
     "name": "DJI Osmo Mobile 6 官方 FAQ（SpinShot / FPV 模式）",
     "url": "https://www.dji.com/osmo-mobile-6/faq",
     "date": "2026-12-07"
-   },
-   {
-    "name": "Epidemic Sound 5 种镜头内转场",
-    "url": "https://www.epidemicsound.com/blog/5-camera-transitions-you-need-to-know/",
-    "date": "2026-12-07"
-   },
-   {
-    "name": "通用影视术语（未找到单一出处）",
-    "url": "",
-    "date": "2026-12-07"
    }
   ],
   "user_notes": [],
@@ -3077,17 +2801,6 @@
     "numbers": "每圈 2–6 秒。",
     "prompt_cn": "镜头围绕光轴匀速滚转 360 度，地平线不断翻转，【主体】位置保持不变。",
     "prompt_en": "Rotate the camera continuously around its lens axis, one full 360-degree roll over about 3 seconds, [subject] stays centered while the horizon spins."
-   },
-   {
-    "id": "cm-spin-transition",
-    "name_cn": "旋转转场",
-    "name_en": "Spin / Roll transition",
-    "summary": "镜头在光轴上旋转，旋到 90° 或 180° 时切到另一镜头，让下一镜也继续旋转着落正。",
-    "feel": "眩晕、年轻、节奏感强。",
-    "pitfalls": "旋转方向和角度要一致；模型常中途变形。",
-    "numbers": "",
-    "prompt_cn": "上一镜：画面顺时针快速旋转 180° 并加速；下一镜：从旋转 180° 的状态继续转回正，落在【新场景】。",
-    "prompt_en": "Shot A: the frame spins clockwise 180 degrees, accelerating; Shot B starts mid-spin and finishes the rotation, settling upright on [new scene]."
    }
   ],
   "intent": [
@@ -3390,14 +3103,6 @@
    "推轨变焦",
    "Hitchcock zoom",
    "contra zoom",
-   "反向滑动变焦",
-   "Reverse dolly zoom",
-   "反向希区柯克变焦",
-   "反向眩晕变焦",
-   "反向推拉变焦",
-   "reverse vertigo",
-   "reverse Hitchcock zoom",
-   "contra-zoom out",
    "滑动变焦（代码版）",
    "Dolly Zoom (HyperFrames block)",
    "vertigo shot",
@@ -3412,7 +3117,6 @@
    "人物/时尚",
    "奇幻科幻",
    "对话剧情",
-   "风景城市",
    "界面录屏",
    "动画"
   ],
@@ -3426,8 +3130,7 @@
   ],
   "mood": [
    "紧张冲击",
-   "炫技眩晕",
-   "沉浸代入"
+   "炫技眩晕"
   ],
   "pairs": "常配主体静止、音效拉长。",
   "pitfalls": "模型常只做成普通推近；变焦过程中色调、发色可能变。只在「意识到了什么」那一下用，一条片子一次。",
@@ -3481,11 +3184,6 @@
     "date": "2026-12-07"
    },
    {
-    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
-    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM40-ReverseDollyZoom",
-    "date": "2026-12-07"
-   },
-   {
     "name": "HyperFrames 官方模板库（HeyGen，Apache-2.0）",
     "url": "https://github.com/heygen-com/hyperframes/tree/main/registry/blocks/camera-dolly-zoom",
     "date": "2026-12-07"
@@ -3496,6 +3194,7 @@
    "只来自 Vivago 原创 2 一条片子（bytedance/seedance-2.5/image-to-video）：只靠提示词做出过一次，量到人物约 1.2 倍、背景的牛和栅栏缩到 0.43 倍；副作用是变焦过程中色调和发色有变化。试过给尾帧让背景变广，没用上。"
   ],
   "related": [
+   "seedcam-cam40-reversedollyzoom",
    "seedcam-act04-sprintdollyzoom"
   ],
   "origin": "adcam",
@@ -3517,24 +3216,6 @@
      "poster": "media/seedcam-cam05-dollyzoom.jpg",
      "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
      "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM05-DollyZoom"
-    }
-   },
-   {
-    "id": "seedcam-cam40-reversedollyzoom",
-    "name_cn": "反向滑动变焦",
-    "name_en": "Reverse dolly zoom",
-    "summary": "人物保持中近景大小不变，镜头从90mm变到32mm，同时摄影机后拉配合，身后的空间被展开。",
-    "feel": "人没变，世界在往外退，像在告别或松开。",
-    "pitfalls": "人物大小变了就破功了，诀窍就是人保持不变。多数模型只会做普通拉远，要写明人物大小不变、背景展开。变焦和后拉必须同步，两件事写在一句里模型常只做一个。",
-    "numbers": "中近景保持不变，焦距从90mm变到32mm，摄影机后拉配合，约5秒。",
-    "prompt_cn": "【主体】保持中近景大小不变，镜头焦距由长到短，同时摄影机向后拉，两者同步，主体不变大小，身后的空间向外展开。",
-    "prompt_en": "Reverse dolly zoom on [subject]: hold a medium close-up size while the lens widens from 90 mm to 32 mm and the camera pulls back to match, so the subject stays the same size and the space behind them opens out.",
-    "example": {
-     "kind": "video",
-     "video": "media/seedcam-cam40-reversedollyzoom.mp4",
-     "poster": "media/seedcam-cam40-reversedollyzoom.jpg",
-     "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
-     "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM40-ReverseDollyZoom"
     }
    },
    {
@@ -4265,8 +3946,8 @@
   ],
   "user_notes": [],
   "related": [
-   "adcam-pedestal",
-   "seedcam-cam44-droneriseup"
+   "seedcam-cam07-craneup",
+   "seedcam-cam31-overheadrise"
   ],
   "origin": "new",
   "src_file": "new-ai-drone-code.json",
@@ -4366,6 +4047,94 @@
   ]
  },
  {
+  "id": "cm-hf-through-object-in",
+  "name_cn": "穿过物体推进",
+  "name_en": "Through Object In",
+  "aliases": [
+   "Through Object In",
+   "穿过前景推进",
+   "钻进去",
+   "穿洞推近"
+  ],
+  "type": "穿越",
+  "level": "进阶",
+  "summary": "摄影机向前飞，穿过前景物体上的洞或缝隙，把后面的主体显出来。",
+  "feel": "钻进去的探索感、被带入另一个空间。",
+  "content": [
+   "产品特写",
+   "奇幻科幻",
+   "汽车交通"
+  ],
+  "genres": [
+   "产品广告",
+   "发布片",
+   "MV与时尚片"
+  ],
+  "mood": [
+   "沉浸代入",
+   "炫技眩晕"
+  ],
+  "pairs": "穿过的那一刻可以接场景切换或产品内部镜头。",
+  "pitfalls": "模型常撞上物体或穿不过去；要写清‘从哪个洞穿过’，洞要大。",
+  "spot": "前景物体从画面边缘向外扩张直到消失。",
+  "confuse": "穿窗而入（库里已有，偏建筑场景）。",
+  "prompt_cn": "镜头向前飞行，穿过【前景物体】中间的空隙，继续向前直到【主体】出现在画面中央。",
+  "prompt_en": "The camera flies forward through the gap in the foreground [object] and keeps moving until [subject] fills the center of the frame.",
+  "numbers": "2–4 秒，穿过时最快。",
+  "models": [
+   "higgsfield",
+   "seedance",
+   "kling",
+   "veo"
+  ],
+  "model_notes": {
+   "higgsfield": "预设名 Through Object In"
+  },
+  "example": {
+   "kind": "link",
+   "note": "Higgsfield 官网预设列表（Through Object In）",
+   "url": "https://higgsfield.ai/camera-controls"
+  },
+  "rig": {
+   "preset": "flythrough",
+   "from": 12,
+   "to": 1.5,
+   "wobble": 0.4,
+   "dur": 3.5
+  },
+  "sources": [
+   {
+    "name": "Higgsfield Camera Controls 官方预设列表",
+    "url": "https://higgsfield.ai/camera-controls",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "公司广告运镜库 · Higgsfield 预设对照",
+    "url": "https://vivago-camera-moves.vercel.app/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "seedcam-obj14-flythroughwindow",
+   "seedcam-obj09-throughdoorway",
+   "adcam-fpv"
+  ],
+  "origin": "new",
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "镜头之间转场",
+   "开场抓眼球"
+  ],
+  "native": [
+   "higgsfield"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
+ },
+ {
   "id": "cm-hf-through-object-out",
   "name_cn": "穿过物体退出",
   "name_en": "Through Object Out",
@@ -4437,7 +4206,7 @@
   "user_notes": [],
   "related": [
    "adcam-pull-out",
-   "cm-foreground-pass"
+   "cm-hf-through-object-in"
   ],
   "origin": "new",
   "src_file": "new-ai-drone-code.json",
@@ -4719,12 +4488,7 @@
    "Aerial Pullback",
    "航拍拉升",
    "后退升高揭示",
-   "drone pull back and up",
-   "拉升",
-   "Pull back + rise / Jib up and back",
-   "拉+升",
-   "jib up pull back",
-   "crane out"
+   "drone pull back and up"
   ],
   "type": "航拍与FPV",
   "level": "基础",
@@ -4735,15 +4499,13 @@
    "风景城市",
    "动作运动",
    "建筑空间",
-   "汽车交通",
-   "对话剧情"
+   "汽车交通"
   ],
   "genres": [
    "旅拍纪录",
    "品牌片",
    "科普短视频",
-   "发布片",
-   "剧情短片"
+   "发布片"
   ],
   "mood": [
    "高级舒缓",
@@ -4804,19 +4566,12 @@
     "name": "公司广告运镜库 · Higgsfield 预设对照",
     "url": "https://vivago-camera-moves.vercel.app/",
     "date": "2026-12-07"
-   },
-   {
-    "name": "通用影视术语（未找到单一出处）",
-    "url": "",
-    "date": "2026-12-07"
    }
   ],
   "user_notes": [],
   "related": [
    "adcam-drone",
-   "seedcam-cam44-droneriseup",
-   "adcam-pull-out",
-   "adcam-pedestal"
+   "seedcam-cam44-droneriseup"
   ],
   "origin": "new",
   "src_file": "new-ai-drone-code.json",
@@ -4831,17 +4586,6 @@
     "numbers": "后退 30–100 米、升高 20–60 米，6–10 秒。",
     "prompt_cn": "无人机从【主体】上方缓缓向后拉升，高度逐渐升高，画面展开成周围山川或城市的全景。",
     "prompt_en": "Aerial shot pulling back and rising from [subject], steadily revealing the surrounding landscape in a wide establishing view."
-   },
-   {
-    "id": "cm-pull-rise",
-    "name_cn": "拉升",
-    "name_en": "Pull back + rise / Jib up and back",
-    "summary": "镜头向后拉的同时升高，主体越来越小，周围环境逐渐显露。",
-    "feel": "孤独或结束的感觉，像从故事里抽身。",
-    "pitfalls": "模型会拉远但不升；写明机位同时升高并变成俯视。",
-    "numbers": "",
-    "prompt_cn": "镜头从【主体】近景开始，一边向后拉开、一边缓缓升高，最终成为远处俯视的全景，主体变得渺小。",
-    "prompt_en": "Starting on a close shot of [subject], the camera pulls back and rises at once, ending as a high wide shot with the subject small in the environment."
    }
   ],
   "intent": [
@@ -5364,12 +5108,98 @@
   "user_notes": [],
   "related": [
    "seedcam-cam02-panwith",
-   "seedcam-cam15-chasedrone"
+   "cm-dji-activetrack"
   ],
   "origin": "new",
   "src_file": "new-ai-drone-code.json",
   "intent": [
    "交代环境和场面"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
+ },
+ {
+  "id": "cm-dji-activetrack",
+  "name_cn": "智能跟随（ActiveTrack）",
+  "name_en": "DJI FocusTrack ActiveTrack",
+  "aliases": [
+   "ActiveTrack",
+   "智能跟随",
+   "自动跟拍",
+   "航拍跟随",
+   "FocusTrack ActiveTrack"
+  ],
+  "type": "跟拍",
+  "level": "基础",
+  "summary": "无人机自己追着人、车、船飞，保持固定的距离和高度，可从后面、前面或侧面跟。",
+  "feel": "主体在动，镜头像长了眼睛一样跟着：稳、专业。",
+  "content": [
+   "动作运动",
+   "汽车交通",
+   "人物/时尚"
+  ],
+  "genres": [
+   "旅拍纪录",
+   "品牌片",
+   "MV与时尚片"
+  ],
+  "mood": [
+   "稳定克制",
+   "真实随性"
+  ],
+  "pairs": "骑行、跑步、车辆；与 Spotlight 交替用。",
+  "pitfalls": "文字模型常把距离写丢；要写‘从后方、距离 5 米、高度 2 米’。",
+  "spot": "主体在画面里位置固定，背景在动。",
+  "confuse": "跟拍（通用）；Spotlight（机身不追）。",
+  "prompt_cn": "无人机从【主体】后方斜上方保持固定距离跟随，镜头平稳锁定主体，背景随之流动。",
+  "prompt_en": "ActiveTrack-style follow: the drone trails [subject] from behind and slightly above at a fixed distance, steady, with the background flowing past.",
+  "numbers": "距离 5–10 米。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "follow",
+   "side": "back",
+   "dist": 5,
+   "height": 2.5,
+   "subject": "run",
+   "dur": 5
+  },
+  "sources": [
+   {
+    "name": "DroneXL：DJI Mini 5 Pro FocusTrack 指南（POI / Spotlight / ActiveTrack）",
+    "url": "https://dronexl.co/2025/10/17/dji-mini-5-pro-focus-track-user-guide",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "Heliguy：DJI Mini 4 Pro 的 QuickShots 用法",
+    "url": "https://heliguy.com/blogs/knowledge-base/how-to-use-quickshots-on-dji-mini-4-pro",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "adcam-follow",
+   "seedcam-cam15-chasedrone"
+  ],
+  "origin": "new",
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "跟着动作走、有速度感"
   ],
   "native": [],
   "how": [
@@ -5445,6 +5275,84 @@
   "src_file": "new-ai-drone-code.json",
   "intent": [
    "跟着动作走、有速度感"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
+ },
+ {
+  "id": "cm-osmo-panorama",
+  "name_cn": "全景拍摄",
+  "name_en": "DJI Osmo Panorama",
+  "aliases": [
+   "全景",
+   "Panorama",
+   "全景拍摄",
+   "180° 全景"
+  ],
+  "type": "摇（横摇、俯仰）",
+  "level": "基础",
+  "summary": "镜头缓慢地水平摇过一个大场景，常拼成一张很宽的画面。",
+  "feel": "展开：从左看到右，场景好大。",
+  "content": [
+   "风景城市",
+   "建筑空间"
+  ],
+  "genres": [
+   "旅拍纪录",
+   "发布片"
+  ],
+  "mood": [
+   "高级舒缓",
+   "稳定克制"
+  ],
+  "pairs": "场馆、风景介绍；用作开场。",
+  "pitfalls": "全景是静态拼接；视频里就写‘缓慢水平摇’。",
+  "spot": "画面横向展开，没有主体运动。",
+  "confuse": "横摇（基础）。",
+  "prompt_cn": "镜头保持水平，用 10 秒从左向右匀速平摇过整个场景，地平线保持水平。",
+  "prompt_en": "Slow level pan from left to right across the whole scene over ten seconds, horizon kept flat.",
+  "numbers": "10–20 秒摇完。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "pan",
+   "from": -50,
+   "to": 50,
+   "dist": 6,
+   "dur": 6,
+   "ease": "linear"
+  },
+  "sources": [
+   {
+    "name": "通用做法（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "adcam-pan",
+   "seedcam-cam21-panreveal"
+  ],
+  "origin": "new",
+  "src_file": "new-ai-drone-code.json",
+  "intent": [
+   "交代环境和场面"
   ],
   "native": [],
   "how": [
@@ -5683,7 +5591,8 @@
   "user_notes": [],
   "related": [
    "adcam-orbit",
-   "adcam-pull-out"
+   "adcam-pull-out",
+   "seedcam-cam24-shortarc"
   ],
   "origin": "new",
   "src_file": "new-ai-drone-code.json",
@@ -5762,7 +5671,7 @@
   ],
   "user_notes": [],
   "related": [
-   "seedcam-cam44-droneriseup",
+   "seedcam-cam31-overheadrise",
    "seedcam-obj15-topdownspiral",
    "seedcam-ang11-birdseye"
   ],
@@ -5792,12 +5701,7 @@
    "Push in through foreground",
    "穿过前景推",
    "穿树推进",
-   "分开前景推进",
-   "穿过物体推进",
-   "Through Object In",
-   "穿过前景推进",
-   "钻进去",
-   "穿洞推近"
+   "分开前景推进"
   ],
   "type": "穿越",
   "level": "进阶",
@@ -5806,23 +5710,16 @@
   "content": [
    "人物/时尚",
    "风景城市",
-   "对话剧情",
-   "产品特写",
-   "奇幻科幻",
-   "汽车交通"
+   "对话剧情"
   ],
   "genres": [
    "剧情短片",
    "品牌片",
-   "旅拍纪录",
-   "产品广告",
-   "发布片",
-   "MV与时尚片"
+   "旅拍纪录"
   ],
   "mood": [
    "沉浸代入",
-   "真实随性",
-   "炫技眩晕"
+   "真实随性"
   ],
   "pairs": "做转场也好用：用前景遮满画面再切下一段。",
   "pitfalls": "模型容易把前景变成画面主体；写‘前景虚化、掠过画面边缘’。",
@@ -5838,12 +5735,9 @@
    "runway",
    "hailuo",
    "wan",
-   "luma",
-   "higgsfield"
+   "luma"
   ],
-  "model_notes": {
-   "higgsfield": "预设名 Through Object In"
-  },
+  "model_notes": {},
   "example": {
    "kind": "diagram",
    "note": "程序画的示意动画",
@@ -5890,25 +5784,13 @@
     "name": "通用影视术语（未找到单一出处）",
     "url": "",
     "date": "2026-12-07"
-   },
-   {
-    "name": "Higgsfield Camera Controls 官方预设列表",
-    "url": "https://higgsfield.ai/camera-controls",
-    "date": "2026-12-07"
-   },
-   {
-    "name": "公司广告运镜库 · Higgsfield 预设对照",
-    "url": "https://vivago-camera-moves.vercel.app/",
-    "date": "2026-12-07"
    }
   ],
   "user_notes": [],
   "related": [
    "cm-occlusion-transition",
    "seedcam-obj09-throughdoorway",
-   "adcam-push-in",
-   "seedcam-obj14-flythroughwindow",
-   "adcam-fpv"
+   "adcam-push-in"
   ],
   "origin": "new",
   "src_file": "new-ai-drone-code.json",
@@ -5923,29 +5805,15 @@
     "numbers": "",
     "prompt_cn": "镜头缓缓向前推进，从前景的树叶之间穿过，树叶在镜头边缘擦过，最后到达【主体】的中景。",
     "prompt_en": "The camera pushes forward through foreground leaves brushing the edges of the lens, arriving at a medium shot of [subject]."
-   },
-   {
-    "id": "cm-hf-through-object-in",
-    "name_cn": "穿过物体推进",
-    "name_en": "Through Object In",
-    "summary": "摄影机向前飞，穿过前景物体上的洞或缝隙，把后面的主体显出来。",
-    "feel": "钻进去的探索感、被带入另一个空间。",
-    "pitfalls": "模型常撞上物体或穿不过去；要写清‘从哪个洞穿过’，洞要大。",
-    "numbers": "2–4 秒，穿过时最快。",
-    "prompt_cn": "镜头向前飞行，穿过【前景物体】中间的空隙，继续向前直到【主体】出现在画面中央。",
-    "prompt_en": "The camera flies forward through the gap in the foreground [object] and keeps moving until [subject] fills the center of the frame."
    }
   ],
   "intent": [
    "镜头之间转场",
    "揭晓、反转"
   ],
-  "native": [
-   "higgsfield"
-  ],
+  "native": [],
   "how": [
-   "写提示词，各家模型都能试",
-   "有模型带现成按钮 / 预设"
+   "写提示词，各家模型都能试"
   ]
  },
  {
@@ -7803,7 +7671,7 @@
   ],
   "user_notes": [],
   "related": [
-   "adcam-pedestal",
+   "seedcam-cam07-craneup",
    "cm-dji-helix"
   ],
   "origin": "new",
@@ -9699,6 +9567,7 @@
   ],
   "user_notes": [],
   "related": [
+   "seedcam-cam24-shortarc",
    "adcam-orbit"
   ],
   "origin": "new",
@@ -10703,7 +10572,7 @@
   ],
   "user_notes": [],
   "related": [
-   "adcam-pedestal",
+   "seedcam-cam07-craneup",
    "adcam-push-in"
   ],
   "origin": "new",
@@ -10711,6 +10580,83 @@
   "intent": [
    "开场抓眼球",
    "揭晓、反转"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
+ },
+ {
+  "id": "cm-pull-rise",
+  "name_cn": "拉升",
+  "name_en": "Pull back + rise / Jib up and back",
+  "aliases": [
+   "拉+升",
+   "拉升",
+   "jib up pull back",
+   "crane out"
+  ],
+  "type": "组合与一镜到底",
+  "level": "组合",
+  "summary": "镜头向后拉的同时升高，主体越来越小，周围环境逐渐显露。",
+  "feel": "孤独或结束的感觉，像从故事里抽身。",
+  "content": [
+   "风景城市",
+   "对话剧情",
+   "人物/时尚"
+  ],
+  "genres": [
+   "品牌片",
+   "剧情短片"
+  ],
+  "mood": [
+   "高级舒缓"
+  ],
+  "pairs": "结尾镜头：人物逐渐变小。",
+  "pitfalls": "模型会拉远但不升；写明机位同时升高并变成俯视。",
+  "spot": "主体越变越小，地平线不断变低。",
+  "confuse": "拉远揭示（不升）。",
+  "prompt_cn": "镜头从【主体】近景开始，一边向后拉开、一边缓缓升高，最终成为远处俯视的全景，主体变得渺小。",
+  "prompt_en": "Starting on a close shot of [subject], the camera pulls back and rises at once, ending as a high wide shot with the subject small in the environment.",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "crane",
+   "from": 1.5,
+   "to": 6,
+   "dist": 3,
+   "dist_to": 9
+  },
+  "sources": [
+   {
+    "name": "通用影视术语（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "adcam-pull-out",
+   "seedcam-cam07-craneup"
+  ],
+  "origin": "new",
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "结尾收住",
+   "交代环境和场面"
   ],
   "native": [],
   "how": [
@@ -11057,7 +11003,7 @@
   ],
   "user_notes": [],
   "related": [
-   "adcam-pedestal",
+   "seedcam-cam07-craneup",
    "adcam-tilt"
   ],
   "origin": "new",
@@ -11164,6 +11110,81 @@
   "intent": [
    "突出人物和情绪",
    "展示产品细节"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
+ },
+ {
+  "id": "cm-foreground-truck",
+  "name_cn": "前景掠过横移",
+  "name_en": "Truck past foreground",
+  "aliases": [
+   "前景横移",
+   "foreground wipe truck",
+   "穿梭前景",
+   "through foreground"
+  ],
+  "type": "横移",
+  "level": "进阶",
+  "summary": "镜头横向移动，近处的栏杆、树枝、柱子不断从画面前掠过，主体在背景里时隐时现。",
+  "feel": "偷窥、纵深、空间立体。",
+  "content": [
+   "人物/时尚",
+   "风景城市",
+   "建筑空间"
+  ],
+  "genres": [
+   "剧情短片",
+   "品牌片"
+  ],
+  "mood": [
+   "沉浸代入"
+  ],
+  "pairs": "窥视；森林；街景。",
+  "pitfalls": "前景物体易变形或被主体穿过；写清前景间隔和速度。",
+  "spot": "近处快，远处慢，层次分明。",
+  "confuse": "视差平移（已有，更偏风景）。",
+  "prompt_cn": "镜头向右横移，前景的柱子和树枝一根根从镜头前掠过，背景中的【主体】时隐时现，景深分明。",
+  "prompt_en": "The camera trucks right as foreground pillars and branches slide past the lens one by one, [subject] in the background appearing and disappearing, strong depth.",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "truck",
+   "from": -3,
+   "to": 3,
+   "dist": 5
+  },
+  "sources": [
+   {
+    "name": "通用影视术语（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "adcam-truck"
+  ],
+  "origin": "new",
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "展示产品细节",
+   "交代环境和场面"
   ],
   "native": [],
   "how": [
@@ -11301,6 +11322,94 @@
   "native": [],
   "how": [
    "写提示词，各家模型都能试"
+  ]
+ },
+ {
+  "id": "cm-whip-transition",
+  "name_cn": "甩镜转场",
+  "name_en": "Whip pan transition",
+  "aliases": [
+   "甩镜转场",
+   "swish transition",
+   "甩切",
+   "快摇转场",
+   "whip cut"
+  ],
+  "type": "转场式运镜",
+  "level": "转场",
+  "summary": "上一镜末尾向一侧猛甩、画面全是模糊条纹；下一镜从同一方向的模糊中甩出来、落定，两镜用甩的模糊接在一起。",
+  "feel": "节奏快、能量大，像时间或空间被甩过去。",
+  "content": [
+   "人物/时尚",
+   "对话剧情"
+  ],
+  "genres": [
+   "品牌片",
+   "剧情短片"
+  ],
+  "mood": [
+   "炫技眩晕"
+  ],
+  "pairs": "常配音效嗖声；两镜甩的方向要一致、速度相近。",
+  "pitfalls": "一次生成里模型常整个镜头都在甩；分成两段分别生成再拼接，并写明开头或结尾的模糊。",
+  "spot": "模糊条纹遮住切点。",
+  "confuse": "急速甩镜（单镜内的甩）。",
+  "prompt_cn": "上一镜：镜头向右急速甩出，画面模糊成条纹；下一镜：从右向左的模糊中急速甩入，在【新主体】上落定。",
+  "prompt_en": "Shot A ends with a fast whip pan to the right into streaking blur; shot B opens with a matching rightward blur that quickly settles on [new subject].",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "luma",
+   "code"
+  ],
+  "model_notes": {
+   "code": "两段素材首尾各加定向运动模糊并拼接；或用甩镜转场预设"
+  },
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "whip",
+   "from": -80,
+   "to": 0,
+   "cut": 0.5
+  },
+  "sources": [
+   {
+    "name": "Epidemic Sound 5 种镜头内转场",
+    "url": "https://www.epidemicsound.com/blog/5-camera-transitions-you-need-to-know/",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "Wolfcrow 3 种镜头内转场",
+    "url": "https://wolfcrow.com/the-3-important-in-camera-transitions-in-filmmaking/",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "StudioBinder: Whip Pan Shot",
+    "url": "https://www.studiobinder.com/camera-shots/camera-movements/whip-pan-shot/",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "adcam-whip-pan"
+  ],
+  "origin": "new",
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "镜头之间转场"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试",
+   "代码 / 后期也能做"
   ]
  },
  {
@@ -11664,7 +11773,89 @@
   "user_notes": [],
   "related": [
    "adcam-truck",
-   "adcam-whip-pan"
+   "cm-whip-transition"
+  ],
+  "origin": "new",
+  "src_file": "new-film-terms.json",
+  "intent": [
+   "镜头之间转场"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试",
+   "代码 / 后期也能做"
+  ]
+ },
+ {
+  "id": "cm-spin-transition",
+  "name_cn": "旋转转场",
+  "name_en": "Spin / Roll transition",
+  "aliases": [
+   "旋转转场",
+   "roll transition",
+   "镜头旋转切",
+   "spin wipe",
+   "滚转转场"
+  ],
+  "type": "转场式运镜",
+  "level": "转场",
+  "summary": "镜头在光轴上旋转，旋到 90° 或 180° 时切到另一镜头，让下一镜也继续旋转着落正。",
+  "feel": "眩晕、年轻、节奏感强。",
+  "content": [
+   "人物/时尚",
+   "对话剧情"
+  ],
+  "genres": [
+   "品牌片",
+   "剧情短片"
+  ],
+  "mood": [
+   "炫技眩晕"
+  ],
+  "pairs": "和音乐的鼓点配；下一镜从旋转状态回正。",
+  "pitfalls": "旋转方向和角度要一致；模型常中途变形。",
+  "spot": "画面在旋转时切换。",
+  "confuse": "桶滚（单镜，不换景）。",
+  "prompt_cn": "上一镜：画面顺时针快速旋转 180° 并加速；下一镜：从旋转 180° 的状态继续转回正，落在【新场景】。",
+  "prompt_en": "Shot A: the frame spins clockwise 180 degrees, accelerating; Shot B starts mid-spin and finishes the rotation, settling upright on [new scene].",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "luma",
+   "code"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画",
+   "url": ""
+  },
+  "rig": {
+   "preset": "roll",
+   "from": 0,
+   "to": 360,
+   "cut": 0.5,
+   "dur": 3
+  },
+  "sources": [
+   {
+    "name": "Epidemic Sound 5 种镜头内转场",
+    "url": "https://www.epidemicsound.com/blog/5-camera-transitions-you-need-to-know/",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "通用影视术语（未找到单一出处）",
+    "url": "",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "adcam-roll"
   ],
   "origin": "new",
   "src_file": "new-film-terms.json",
@@ -12691,7 +12882,8 @@
    "（记在「希区柯克变焦」上的）只来自 Vivago 原创 2 一条片子（bytedance/seedance-2.5/image-to-video）：只靠提示词做出过一次，量到人物约 1.2 倍、背景的牛和栅栏缩到 0.43 倍；副作用是变焦过程中色调和发色有变化。试过给尾帧让背景变广，没用上。"
   ],
   "related": [
-   "adcam-dolly-zoom"
+   "adcam-dolly-zoom",
+   "seedcam-cam40-reversedollyzoom"
   ],
   "origin": "seedcam",
   "ad_tip": "运动品牌广告的奔跑镜头，或游戏预告里的追逐段落。",
@@ -15871,6 +16063,222 @@
   ]
  },
  {
+  "id": "seedcam-cam07-craneup",
+  "name_cn": "升降机上升",
+  "name_en": "Crane up",
+  "aliases": [
+   "升降机上升",
+   "摇臂上升",
+   "升镜头",
+   "上升摇臂",
+   "crane up",
+   "jib up",
+   "boom up",
+   "rising shot"
+  ],
+  "type": "升降",
+  "level": "进阶",
+  "summary": "摄影机从人身边慢慢升高约 7 米，镜头同时低头，一直保持人在画面里。",
+  "feel": "有释放感：升起来，看见他要去的地方。",
+  "content": [
+   "风景城市",
+   "建筑空间",
+   "人物/时尚"
+  ],
+  "genres": [
+   "品牌片",
+   "发布片",
+   "剧情短片"
+  ],
+  "mood": [
+   "高级舒缓",
+   "沉浸代入"
+  ],
+  "pairs": "常接定幅远景、落 logo；前面接人物走远的镜头。",
+  "pitfalls": "升上去没有东西可揭示就浪费；模型常升的同时加推或加摇，要写明只升不推。",
+  "spot": "地面越来越远，画面里的地平线下沉。",
+  "confuse": "拉远（距离变化，不是高度变化）。",
+  "prompt_cn": "摄影机从【主体】身边缓慢垂直升起约七米，镜头随之向下俯，始终保持他在画面中，最后停在高空俯视他所到之处的全景。",
+  "prompt_en": "Slow crane up from beside [subject], rising about 7 m while tilting down to keep them in frame, ending on a high wide shot looking down at where they have arrived.",
+  "numbers": "28mm，全景，6–8 秒上升 0→7 米，缓入缓出，镜头随升高俯下。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "luma",
+   "ltx",
+   "hunyuan",
+   "vidu",
+   "pixverse"
+  ],
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-cam07-craneup.mp4",
+   "poster": "media/seedcam-cam07-craneup.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM07-CraneUp"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM07-CraneUp",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "adcam-pedestal"
+  ],
+  "origin": "seedcam",
+  "ad_tip": "广告结尾升起拉出大场景，落品牌 logo。",
+  "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+  "look": "从人身边升高，看到他要去的地方，有释放感。",
+  "model_notes": {
+   "hailuo": "[Pedestal up] / [Pedestal down]",
+   "kling": "界面预设 Vertical；旧 API camera_control 的 vertical 字段",
+   "wan": "摇臂俯拍缓缓下降、航拍急速拉升 这类写法",
+   "luma": "Pedestal Up；Crane Up / Crane Down；Move Up / Down",
+   "ltx": "预设 Jib Up / Jib Down",
+   "hunyuan": "The camera moves upward/downward",
+   "vidu": "move up / move down",
+   "pixverse": "预设 vertical_up / vertical_down / crane_up",
+   "runway": "pedestal up/down；crane up",
+   "veo": "pedestal；crane shot"
+  },
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "结尾收住",
+   "交代环境和场面"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "wan",
+   "luma",
+   "ltx",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
+ },
+ {
+  "id": "seedcam-cam08-cranedown",
+  "name_cn": "升降机下降（到达）",
+  "name_en": "Crane down (arrival)",
+  "aliases": [
+   "升降机下降",
+   "摇臂下降",
+   "降镜头",
+   "下降摇臂",
+   "crane down",
+   "jib down",
+   "boom down",
+   "descending shot"
+  ],
+  "type": "升降",
+  "level": "进阶",
+  "summary": "摄影机从约 10 米高空降到眼睛高度，停在人面前。",
+  "feel": "像从天上降落到这个世界，然后遇见里面的人。",
+  "content": [
+   "风景城市",
+   "建筑空间",
+   "人物/时尚"
+  ],
+  "genres": [
+   "品牌片",
+   "发布片",
+   "剧情短片"
+  ],
+  "mood": [
+   "高级舒缓",
+   "沉浸代入"
+  ],
+  "pairs": "常用在开场：先交代环境再落到主角；之后接近景或对话。",
+  "pitfalls": "降下来没停在重点上就空了，终点要落在下一拍的主体上；模型常降到一半就停，要写明降到平视高度。",
+  "spot": "一开始画面里全是环境，越降人越大。",
+  "confuse": "推镜头（只改变距离，高度不变）。",
+  "prompt_cn": "摄影机从约十米高空缓缓下降，最后落到平视高度停在【主体】面前，下降平稳，终点是稳定的中景。",
+  "prompt_en": "Slow crane down from about 10 m up to eye level, arriving in front of [subject] and settling into a held medium shot.",
+  "numbers": "28mm，从高 10 米降到眼睛高度，6–8 秒，缓入，最后在中景停住。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "luma",
+   "ltx",
+   "hunyuan",
+   "vidu",
+   "pixverse"
+  ],
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-cam08-cranedown.mp4",
+   "poster": "media/seedcam-cam08-cranedown.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM08-CraneDown"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM08-CraneDown",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "adcam-pedestal"
+  ],
+  "origin": "seedcam",
+  "ad_tip": "广告开场建立场景再落到主角；片头。",
+  "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+  "look": "从高空降下，来到人物身边，像抵达这个世界。",
+  "model_notes": {
+   "hailuo": "[Pedestal up] / [Pedestal down]",
+   "kling": "界面预设 Vertical；旧 API camera_control 的 vertical 字段",
+   "wan": "摇臂俯拍缓缓下降、航拍急速拉升 这类写法",
+   "luma": "Pedestal Up；Crane Up / Crane Down；Move Up / Down",
+   "ltx": "预设 Jib Up / Jib Down",
+   "hunyuan": "The camera moves upward/downward",
+   "vidu": "move up / move down",
+   "pixverse": "预设 vertical_up / vertical_down / crane_up",
+   "runway": "pedestal up/down；crane up",
+   "veo": "pedestal；crane shot"
+  },
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "开场抓眼球",
+   "交代环境和场面"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "wan",
+   "luma",
+   "ltx",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
+ },
+ {
   "id": "seedcam-cam10-steadicamlead",
   "name_cn": "稳定器倒拍迎面",
   "name_en": "Steadicam lead",
@@ -16172,22 +16580,15 @@
  {
   "id": "seedcam-cam15-chasedrone",
   "name_cn": "航拍追拍",
-  "name_en": "Chase drone (ActiveTrack)",
+  "name_en": "Chase drone",
   "aliases": [
    "追拍航拍",
-   "Chase drone",
    "无人机追拍",
    "航拍跟随",
    "无人机跟拍",
    "drone chase shot",
    "drone follow",
-   "aerial chase",
-   "智能跟随（ActiveTrack）",
-   "DJI FocusTrack ActiveTrack",
-   "ActiveTrack",
-   "智能跟随",
-   "自动跟拍",
-   "FocusTrack ActiveTrack"
+   "aerial chase"
   ],
   "type": "航拍与FPV",
   "level": "进阶",
@@ -16196,20 +16597,16 @@
   "content": [
    "汽车交通",
    "风景城市",
-   "动作运动",
-   "人物/时尚"
+   "动作运动"
   ],
   "genres": [
    "旅拍纪录",
    "产品广告",
-   "品牌片",
-   "MV与时尚片"
+   "品牌片"
   ],
   "mood": [
    "炫技眩晕",
-   "紧张冲击",
-   "稳定克制",
-   "真实随性"
+   "紧张冲击"
   ],
   "pairs": "前面接起飞的低机位，后面接落地或远景；大风景配追拍。",
   "pitfalls": "追得太远，人变成一个小点，速度感就没了；模型常忘了同速，要写明跟在身后，保持距离。",
@@ -16242,16 +16639,6 @@
     "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
     "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM15-ChaseDrone",
     "date": "2026-12-07"
-   },
-   {
-    "name": "DroneXL：DJI Mini 5 Pro FocusTrack 指南（POI / Spotlight / ActiveTrack）",
-    "url": "https://dronexl.co/2025/10/17/dji-mini-5-pro-focus-track-user-guide",
-    "date": "2026-12-07"
-   },
-   {
-    "name": "Heliguy：DJI Mini 4 Pro 的 QuickShots 用法",
-    "url": "https://heliguy.com/blogs/knowledge-base/how-to-use-quickshots-on-dji-mini-4-pro",
-    "date": "2026-12-07"
    }
   ],
   "user_notes": [
@@ -16260,8 +16647,7 @@
   "related": [
    "adcam-drone",
    "seedcam-cam41-droneorbithigh",
-   "seedcam-cam42-dronedive",
-   "adcam-follow"
+   "seedcam-cam42-dronedive"
   ],
   "origin": "seedcam",
   "ad_tip": "户外、汽车、旅行广告。",
@@ -16278,19 +16664,6 @@
    "pixverse": "aerial view"
   },
   "src_file": "seedcam-2.json",
-  "variants": [
-   {
-    "id": "cm-dji-activetrack",
-    "name_cn": "智能跟随（ActiveTrack）",
-    "name_en": "DJI FocusTrack ActiveTrack",
-    "summary": "无人机自己追着人、车、船飞，保持固定的距离和高度，可从后面、前面或侧面跟。",
-    "feel": "主体在动，镜头像长了眼睛一样跟着：稳、专业。",
-    "pitfalls": "文字模型常把距离写丢；要写‘从后方、距离 5 米、高度 2 米’。",
-    "numbers": "距离 5–10 米。",
-    "prompt_cn": "无人机从【主体】后方斜上方保持固定距离跟随，镜头平稳锁定主体，背景随之流动。",
-    "prompt_en": "ActiveTrack-style follow: the drone trails [subject] from behind and slightly above at a fixed distance, steady, with the background flowing past."
-   }
-  ],
   "intent": [
    "跟着动作走、有速度感",
    "交代环境和场面"
@@ -16409,6 +16782,112 @@
    "runway",
    "veo",
    "ltx"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
+  ]
+ },
+ {
+  "id": "seedcam-cam24-shortarc",
+  "name_cn": "短弧线",
+  "name_en": "Short arc",
+  "aliases": [
+   "短弧线",
+   "小弧度环绕",
+   "半环绕",
+   "弧线运镜",
+   "short arc",
+   "slight arc",
+   "partial orbit",
+   "arc move"
+  ],
+  "type": "环绕",
+  "level": "进阶",
+  "summary": "摄影机围着人慢慢转约 60 度，距离不变，眼睛始终在画面上三分之一处。",
+  "feel": "绕过去一点，看到他真正面对的是谁。",
+  "content": [
+   "人物/时尚",
+   "对话剧情",
+   "口播真人"
+  ],
+  "genres": [
+   "数字人口播",
+   "剧情短片",
+   "品牌片"
+  ],
+  "mood": [
+   "高级舒缓",
+   "沉浸代入"
+  ],
+  "pairs": "重点台词或人物想通了的一刻；之后接近景。",
+  "pitfalls": "一路转完就成了环绕，意思更大；转的角度没写，模型会乱转；眼睛的位置跑了人就会看着很怪。",
+  "spot": "背景缓慢变换，人在画面中的大小不变。",
+  "confuse": "环绕（转的角度更大，90–180 度）。",
+  "prompt_cn": "镜头围绕【主体】缓慢向右弧形移动约六十度，距离不变，中景，眼睛始终保持在画面上三分之一，最后停住。",
+  "prompt_en": "Slow arc around [subject] of about 60 degrees at a constant distance, medium shot, keeping their eyes on the upper third of the frame, ending on a hold.",
+  "numbers": "35mm，中景，6 秒转 60 度，距离不变，眼睛在画面上三分之一。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "luma",
+   "hunyuan",
+   "vidu",
+   "pixverse"
+  ],
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-cam24-shortarc.mp4",
+   "poster": "media/seedcam-cam24-shortarc.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM24-ShortArc"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM24-ShortArc",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [
+   "（记在「环绕」上的）只来自 Vivago 原创 2 一条片子（没有用户评价）：环绕带轻微旋转的镜头，绕到新角度后舱壁上转进来一张带假字的红框贴纸，要遮掉。环绕会让模型现编原来看不到的那一面，出片后查新转出来的区域。"
+  ],
+  "related": [
+   "adcam-orbit"
+  ],
+  "origin": "seedcam",
+  "ad_tip": "数字人口播中途换一点角度，避免死板。",
+  "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+  "look": "绕人身边摆过一小段，看他真正面对的人。",
+  "model_notes": {
+   "kling": "orbit slowly",
+   "wan": "环绕 / 快速环绕 / 沿 120 度弧线环绕",
+   "luma": "Orbit Left / Orbit Right（camera orbit left）",
+   "hunyuan": "The camera circles around；The camera rotates 360 degrees",
+   "vidu": "顺时针 / 逆时针环绕",
+   "pixverse": "提示词 orbit / circles；预设 camera_rotation",
+   "runway": "orbit / arc（分阶段写更稳，如 arcs around… then rises）",
+   "veo": "arc shot / 180-degree arc shot",
+   "seedance": "orbit / wrap-around camera movement"
+  },
+  "src_file": "seedcam-2.json",
+  "intent": [
+   "口播画面不呆板"
+  ],
+  "native": [
+   "kling",
+   "wan",
+   "luma",
+   "hunyuan",
+   "vidu",
+   "pixverse",
+   "runway",
+   "veo",
+   "seedance"
   ],
   "how": [
    "写提示词，各家模型都能试",
@@ -16762,6 +17241,84 @@
   ],
   "intent": [
    "突出人物和情绪"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
+ },
+ {
+  "id": "seedcam-cam31-overheadrise",
+  "name_cn": "头顶升起",
+  "name_en": "Overhead rise",
+  "aliases": [
+   "垂直升起俯拍",
+   "头顶升起",
+   "升起俯拍",
+   "升降拍摄",
+   "overhead rise",
+   "crane up to top-down",
+   "rising top shot",
+   "pedestal rise"
+  ],
+  "type": "升降",
+  "level": "进阶",
+  "summary": "镜头从人物身边0.5米高处升到14米，边升边向下转，最后垂直俯看，人物保持在画面中心。",
+  "feel": "我们离开了他，从高处看他站的位置：孤单，或者结局发凉。",
+  "content": [
+   "人物/时尚",
+   "风景城市",
+   "建筑空间"
+  ],
+  "genres": [
+   "品牌片",
+   "剧情短片",
+   "旅拍纪录"
+  ],
+  "mood": [
+   "高级舒缓",
+   "沉浸代入"
+  ],
+  "pairs": "常放在片尾，收在俯拍的logo或字幕；配渐弱的音乐。",
+  "pitfalls": "升到顶人物不在中间就丢了，要写“主体始终在画面中央”。不写终点高度和角度，模型可能只做普通上升。升和下转两个动作写在一起，模型常只做一个。",
+  "spot": "地面纹理越来越大地展开，人物越缩越小，最后是正对头顶的俯视。",
+  "confuse": "航拍垂直升起（一直朝下看）；摇臂上升（视角不变）。",
+  "prompt_cn": "镜头从【主体】身边的低位缓慢升起，同时向下转动，约7秒后升到高空垂直俯视，主体始终保持在画面中央。",
+  "prompt_en": "The camera rises smoothly from near [subject] up to about 14 m while tilting down until it looks straight down, keeping the subject centred in frame throughout.",
+  "numbers": "28mm，高度从0.5米升到14米，约7秒，最后垂直俯视，主体居中。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "luma"
+  ],
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-cam31-overheadrise.mp4",
+   "poster": "media/seedcam-cam31-overheadrise.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM31-OverheadRise"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM31-OverheadRise",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "广告末尾升起俯拍，落 logo。",
+  "avatar_how": "",
+  "look": "从人身上升起，垂直向下看他站的位置。",
+  "model_notes": {},
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "结尾收住"
   ],
   "native": [],
   "how": [
@@ -17577,6 +18134,88 @@
   ]
  },
  {
+  "id": "seedcam-cam40-reversedollyzoom",
+  "name_cn": "反向滑动变焦",
+  "name_en": "Reverse dolly zoom",
+  "aliases": [
+   "反向希区柯克变焦",
+   "反向滑动变焦",
+   "反向眩晕变焦",
+   "反向推拉变焦",
+   "reverse dolly zoom",
+   "reverse vertigo",
+   "reverse Hitchcock zoom",
+   "contra-zoom out"
+  ],
+  "type": "滑动变焦",
+  "level": "进阶",
+  "summary": "人物保持中近景大小不变，镜头从90mm变到32mm，同时摄影机后拉配合，身后的空间被展开。",
+  "feel": "人没变，世界在往外退，像在告别或松开。",
+  "content": [
+   "人物/时尚",
+   "对话剧情",
+   "风景城市"
+  ],
+  "genres": [
+   "品牌片",
+   "剧情短片"
+  ],
+  "mood": [
+   "沉浸代入",
+   "炫技眩晕"
+  ],
+  "pairs": "接人物主观反应或空镜；配音乐渐弱、环境音变空。",
+  "pitfalls": "人物大小变了就破功了，诀窍就是人保持不变。多数模型只会做普通拉远，要写明人物大小不变、背景展开。变焦和后拉必须同步，两件事写在一句里模型常只做一个。",
+  "spot": "人物大小不变，背景越来越宽、越来越远。",
+  "confuse": "普通拉镜头（人物变小）；正向滑动变焦（背景压缩）。",
+  "prompt_cn": "【主体】保持中近景大小不变，镜头焦距由长到短，同时摄影机向后拉，两者同步，主体不变大小，身后的空间向外展开。",
+  "prompt_en": "Reverse dolly zoom on [subject]: hold a medium close-up size while the lens widens from 90 mm to 32 mm and the camera pulls back to match, so the subject stays the same size and the space behind them opens out.",
+  "numbers": "中近景保持不变，焦距从90mm变到32mm，摄影机后拉配合，约5秒。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-cam40-reversedollyzoom.mp4",
+   "poster": "media/seedcam-cam40-reversedollyzoom.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM40-ReverseDollyZoom"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM40-ReverseDollyZoom",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [
+   "（记在「希区柯克变焦」上的）2026-11-24 用户：「希区柯克变焦可以尝试用一下」；2026-11-25 用户：「希区柯克变焦不是频繁用，我说的是善用运镜，各种运镜手法都可以」。只放在「意识到了什么」的那一下，一条片子一处。",
+   "（记在「希区柯克变焦」上的）只来自 Vivago 原创 2 一条片子（bytedance/seedance-2.5/image-to-video）：只靠提示词做出过一次，量到人物约 1.2 倍、背景的牛和栅栏缩到 0.43 倍；副作用是变焦过程中色调和发色有变化。试过给尾帧让背景变广，没用上。"
+  ],
+  "related": [
+   "adcam-dolly-zoom",
+   "seedcam-act04-sprintdollyzoom"
+  ],
+  "origin": "seedcam",
+  "ad_tip": "品牌片里表达离开、放下的情绪点。",
+  "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+  "look": "人大小不变、身后空间展开，世界在离开。",
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "突出人物和情绪",
+   "结尾收住"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
+ },
+ {
   "id": "seedcam-cam41-droneorbithigh",
   "name_cn": "航拍环绕",
   "name_en": "Drone orbit (Circle / POI)",
@@ -17946,15 +18585,7 @@
    "Rocket",
    "冲天",
    "火箭",
-   "镜头朝下升空",
-   "头顶升起",
-   "Overhead rise",
-   "垂直升起俯拍",
-   "升起俯拍",
-   "升降拍摄",
-   "crane up to top-down",
-   "rising top shot",
-   "pedestal rise"
+   "镜头朝下升空"
   ],
   "type": "航拍与FPV",
   "level": "基础",
@@ -17969,8 +18600,7 @@
   "genres": [
    "品牌片",
    "旅拍纪录",
-   "发布片",
-   "剧情短片"
+   "发布片"
   ],
   "mood": [
    "高级舒缓",
@@ -18017,11 +18647,6 @@
     "name": "Heliguy：DJI Mini 4 Pro 的 QuickShots 用法",
     "url": "https://heliguy.com/blogs/knowledge-base/how-to-use-quickshots-on-dji-mini-4-pro",
     "date": "2026-12-07"
-   },
-   {
-    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
-    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM31-OverheadRise",
-    "date": "2026-12-07"
    }
   ],
   "user_notes": [
@@ -18031,6 +18656,7 @@
    "adcam-drone",
    "seedcam-cam15-chasedrone",
    "seedcam-cam41-droneorbithigh",
+   "seedcam-cam31-overheadrise",
    "seedcam-ang11-birdseye"
   ],
   "origin": "seedcam",
@@ -18059,24 +18685,6 @@
     "numbers": "升高 30–100 米，镜头垂直向下。",
     "prompt_cn": "无人机带着朝下的镜头从【主体】正上方笔直升起，主体在画面中心越来越小，地面图案逐渐显现。",
     "prompt_en": "Rocket: the drone rises straight up with the camera pointing down at [subject], who shrinks in the centre of the frame as the ground pattern emerges."
-   },
-   {
-    "id": "seedcam-cam31-overheadrise",
-    "name_cn": "头顶升起",
-    "name_en": "Overhead rise",
-    "summary": "镜头从人物身边0.5米高处升到14米，边升边向下转，最后垂直俯看，人物保持在画面中心。",
-    "feel": "我们离开了他，从高处看他站的位置：孤单，或者结局发凉。",
-    "pitfalls": "升到顶人物不在中间就丢了，要写“主体始终在画面中央”。不写终点高度和角度，模型可能只做普通上升。升和下转两个动作写在一起，模型常只做一个。",
-    "numbers": "28mm，高度从0.5米升到14米，约7秒，最后垂直俯视，主体居中。",
-    "prompt_cn": "镜头从【主体】身边的低位缓慢升起，同时向下转动，约7秒后升到高空垂直俯视，主体始终保持在画面中央。",
-    "prompt_en": "The camera rises smoothly from near [subject] up to about 14 m while tilting down until it looks straight down, keeping the subject centred in frame throughout.",
-    "example": {
-     "kind": "video",
-     "video": "media/seedcam-cam31-overheadrise.mp4",
-     "poster": "media/seedcam-cam31-overheadrise.jpg",
-     "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
-     "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM31-OverheadRise"
-    }
    }
   ],
   "intent": [
@@ -18997,6 +19605,85 @@
   ]
  },
  {
+  "id": "seedcam-obj03-craneupstatue",
+  "name_cn": "纪念碑升降上升",
+  "name_en": "Crane up a monument",
+  "aliases": [
+   "纪念碑升降上升",
+   "摇臂上升",
+   "沿高物升起",
+   "升镜头",
+   "crane up",
+   "crane up a monument",
+   "pedestal up",
+   "boom up"
+  ],
+  "type": "升降",
+  "level": "基础",
+  "summary": "从高大物体的底部低位开始，向上升约6米，6到8秒，看到它的整体和它俯视的地方。",
+  "feel": "体量和敬畏：随着它一起升起，看它有多大，又在俯瞰着什么。",
+  "content": [
+   "建筑空间",
+   "汽车交通",
+   "奇幻科幻"
+  ],
+  "genres": [
+   "品牌片",
+   "发布片",
+   "产品广告"
+  ],
+  "mood": [
+   "高级舒缓",
+   "沉浸代入"
+  ],
+  "pairs": "先接物体底部的近景，升到顶接全景；配音乐渐起。",
+  "pitfalls": "别从高处开始，升起本身就是揭示。起点低角度有分量。模型常把升起做成仰摇，镜头没有真正升起，要写“整个摄影机垂直升起”。",
+  "spot": "视线随物体向上，物体越来越完整，透视向上收。",
+  "confuse": "仰摇（机位不动）；航拍垂直升起（俯视）。",
+  "prompt_cn": "镜头从【高大物体】底部的低位开始，缓慢垂直向上升起约6米，约7秒，沿着它向上看，直到看到它的全貌和周围环境。",
+  "prompt_en": "Slow crane up along [tall monument or structure], starting low at its base and rising about 6 m over 6 to 8 seconds so we see its full scale and what it overlooks.",
+  "numbers": "28mm，从底部低位开始，上升约6米，6到8秒。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "luma"
+  ],
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-obj03-craneupstatue.mp4",
+   "poster": "media/seedcam-obj03-craneupstatue.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ03-CraneUpStatue"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ03-CraneUpStatue",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "建筑、品牌 logo 墙、大型设备展示。",
+  "avatar_how": "",
+  "look": "沿着高大物体升起，感受体量和敬畏。",
+  "model_notes": {},
+  "src_file": "seedcam-3.json",
+  "intent": [
+   "交代环境和场面",
+   "展示产品细节"
+  ],
+  "native": [],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
+ },
+ {
   "id": "seedcam-obj05-trackingcarlow",
   "name_cn": "车辆低位跟拍",
   "name_en": "Low tracking (vehicle)",
@@ -19327,6 +20014,103 @@
   ],
   "how": [
    "写提示词，各家模型都能试"
+  ]
+ },
+ {
+  "id": "seedcam-obj11-tiltuptall",
+  "name_cn": "仰摇显高",
+  "name_en": "Tilt up (height reveal)",
+  "aliases": [
+   "仰摇",
+   "上摇",
+   "向上摇",
+   "摇上去",
+   "tilt up",
+   "tilt up reveal",
+   "vertical pan up",
+   "仰摇镜头"
+  ],
+  "type": "摇（横摇、俯仰）",
+  "level": "基础",
+  "summary": "机位在底部不动，镜头从物体根部一路向上摇，约 45 度，最后停在顶端，显出它有多高。",
+  "feel": "它有多高：从底下一路往上看，越看越大。",
+  "content": [
+   "建筑空间",
+   "产品特写",
+   "奇幻科幻"
+  ],
+  "genres": [
+   "品牌片",
+   "发布片",
+   "旅拍纪录"
+  ],
+  "mood": [
+   "沉浸代入",
+   "高级舒缓"
+  ],
+  "pairs": "起幅可以是底部近景，落幅是顶端，接一个全景或仰拍远景；广角、低机位效果更强。",
+  "pitfalls": "摇过了顶端，画面里只剩空天空，要写清落在顶端；速度太快会糊或抖，要慢而匀；模型常不知道摇多少，要写起止位置；每次只写一个运动。",
+  "spot": "机位位置不变，只有镜头角度往上抬。",
+  "confuse": "升降镜头（机位本身上升）、仰拍（固定角度）。",
+  "prompt_cn": "机位固定在【主体】底部附近，镜头缓慢匀速向上摇，从底部一路摇到顶端后停住，不摇出顶端进入空天空。",
+  "prompt_en": "A low static camera at the base of [subject] tilts up slowly and steadily from the bottom to the very top, then holds on the top without tilting into empty sky.",
+  "numbers": "18mm，低机位贴近底部，向上摇约 45 度，用时 8–9 秒，缓入缓出（24 帧下慢到不抖）。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "luma",
+   "hunyuan"
+  ],
+  "model_notes": {
+   "hailuo": "[Tilt up] / [Tilt down]",
+   "kling": "界面预设 Tilt；提示词 tilt up / tilt down",
+   "wan": "上摇 / 下摇",
+   "hunyuan": "The camera tilts up/down",
+   "runway": "tilt up/down",
+   "veo": "tilt"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-obj11-tiltuptall.mp4",
+   "poster": "media/seedcam-obj11-tiltuptall.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ11-TiltUpTall"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ11-TiltUpTall",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "adcam-tilt"
+  ],
+  "origin": "seedcam",
+  "ad_tip": "大楼、设备、机器人等产品的体量展示。",
+  "avatar_how": "",
+  "look": "从底部一路向上看，显出高度。",
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "展示产品细节",
+   "交代环境和场面"
+  ],
+  "native": [
+   "hailuo",
+   "kling",
+   "wan",
+   "hunyuan",
+   "runway",
+   "veo"
+  ],
+  "how": [
+   "写提示词，各家模型都能试",
+   "有模型带现成按钮 / 预设"
   ]
  },
  {
@@ -19693,6 +20477,84 @@
   "native": [
    "seedance"
   ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
+ },
+ {
+  "id": "seedcam-obj16-productspin",
+  "name_cn": "产品旋转展示",
+  "name_en": "Product spin",
+  "aliases": [
+   "产品转盘",
+   "转台展示",
+   "360度展示",
+   "环绕展示",
+   "product spin",
+   "turntable shot",
+   "360 product",
+   "turntable orbit"
+  ],
+  "type": "环绕",
+  "level": "进阶",
+  "summary": "产品在转台上高速旋转，快速展示各个侧面，然后刹停在最好看的角度，镜头同时缓缓靠近。",
+  "feel": "每个侧面都快速看一遍，然后定住：就是这一件。",
+  "content": [
+   "产品特写",
+   "汽车交通"
+  ],
+  "genres": [
+   "产品广告",
+   "发布片"
+  ],
+  "mood": [
+   "高级舒缓",
+   "炫技眩晕"
+  ],
+  "pairs": "常接 logo 或品牌落版；前面常是快剪的卖点镜头。",
+  "pitfalls": "停在侧面或背面就废了，要先定好最好看的角度（通常是前三分之四）作为落点；模型常转得不匀、停不住，要写“逐渐减速刹停”；转太快产品会变形。",
+  "spot": "产品旋转，背景不动。",
+  "confuse": "环绕（机位转，产品不转，背景会动）。",
+  "prompt_cn": "【产品】在转台上快速旋转，随后逐渐减速刹停，镜头低机位缓缓靠近，最后定在产品最好看的前三分之四角度上。",
+  "prompt_en": "[Product] spins quickly on a turntable, then brakes smoothly to a dead stop while the low camera creeps in, settling on its three-quarter front beauty angle and holding.",
+  "numbers": "40mm，低机位 0.9 米；转台起始 0.9 转/秒，在 4.7 秒按三次曲线减速到停，镜头缓推 1.2 米；停在前三分之四角度定住 1.8 秒。",
+  "models": [
+   "seedance",
+   "kling",
+   "veo",
+   "runway",
+   "hailuo",
+   "wan",
+   "luma"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-obj16-productspin.mp4",
+   "poster": "media/seedcam-obj16-productspin.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ16-ProductSpin"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ16-ProductSpin",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "adcam-turntable"
+  ],
+  "origin": "seedcam",
+  "ad_tip": "产品发布 / 电商广告的标准展示。",
+  "avatar_how": "",
+  "look": "快速转遍各个侧面，再停定：就是这个。",
+  "src_file": "seedcam-4.json",
+  "intent": [
+   "展示产品细节"
+  ],
+  "native": [],
   "how": [
    "写提示词，各家模型都能试"
   ]
@@ -21293,17 +22155,12 @@
   "aliases": [
    "俯冲叙事",
    "七镜叙事",
+   "dive to the shutter",
    "narrative dive",
    "drone dive narrative",
    "30秒叙事短片",
    "叙事长镜头",
-   "风沙场景叙事",
-   "空隙（俯冲叙事续）",
-   "The Gap (dive narrative)",
-   "the gap",
-   "续写叙事",
-   "叙事运镜",
-   "一镜串场景"
+   "风沙场景叙事"
   ],
   "type": "组合与一镜到底",
   "level": "组合",
@@ -21319,8 +22176,7 @@
   ],
   "mood": [
    "沉浸代入",
-   "紧张冲击",
-   "稳定克制"
+   "紧张冲击"
   ],
   "pairs": "用于有“想要什么、被什么挡住、最后释放”的无声叙事；第四、五镜之间是一条不切的连续运镜。",
   "pitfalls": "蹲下和开锁之后的安静别赶着切；七个镜头写进一条提示词，模型常只做前面几个；人在风沙里走时，衣服和脸容易变形；要写清哪里是硬切、哪里是连续运镜。",
@@ -21347,11 +22203,6 @@
     "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
     "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/STORY02-DiveToShutter",
     "date": "2026-12-07"
-   },
-   {
-    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
-    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/STORY03-TheGap",
-    "date": "2026-12-07"
    }
   ],
   "user_notes": [],
@@ -21361,28 +22212,81 @@
   "avatar_how": "",
   "look": "从天空俯冲到一个几乎走不动的人，穿过荒地，在一个点转动钥匙。",
   "src_file": "seedcam-4.json",
-  "variants": [
-   {
-    "id": "seedcam-story03-thegap",
-    "name_cn": "空隙（俯冲叙事续）",
-    "name_en": "The Gap (dive narrative)",
-    "summary": "和“俯冲到卷帘门”同一类叙事运镜：从天空落到人，再到一个关键点；这一条是接着上一段最后一帧续写的 30 秒一镜。",
-    "feel": "从天空落到一个走不动的人身上，穿过荒地，在一个点转动钥匙。",
-    "pitfalls": "续写要从上一段最后一帧接，不能换地点和光线；对话较多时口型和声音容易对不上；人物在 30 秒里脸和衣服容易漂；写进一条提示词的动作越多，模型越容易漏。",
-    "numbers": "同俯冲到卷帘门：7 个镜头、30 秒，无人机俯冲，引导 50mm、靴子 25mm、绕升、跟拍 28mm、脸部 35mm、钥匙 50mm。",
-    "prompt_cn": "接上一段的最后一帧，同一场景、同一光线，不切镜头拍 30 秒：【人物】开锁后卷帘门从里面升起，镜头平稳跟随他走进屋内。",
-    "prompt_en": "Continue from the last frame of the previous clip as one unbroken 30-second take in the same place and light: the shutter lifts from inside and the camera follows [character] steadily into the room.",
-    "example": {
-     "kind": "video",
-     "video": "media/seedcam-story03-thegap.mp4",
-     "poster": "media/seedcam-story03-thegap.jpg",
-     "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
-     "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/STORY03-TheGap"
-    }
-   }
-  ],
   "intent": [
    "开场抓眼球",
+   "交代环境和场面"
+  ],
+  "native": [
+   "seedance"
+  ],
+  "how": [
+   "写提示词，各家模型都能试"
+  ]
+ },
+ {
+  "id": "seedcam-story03-thegap",
+  "name_cn": "空隙（俯冲叙事续）",
+  "name_en": "The Gap (dive narrative)",
+  "aliases": [
+   "俯冲叙事",
+   "the gap",
+   "narrative dive",
+   "续写叙事",
+   "30秒叙事短片",
+   "叙事运镜",
+   "一镜串场景"
+  ],
+  "type": "组合与一镜到底",
+  "level": "组合",
+  "summary": "和“俯冲到卷帘门”同一类叙事运镜：从天空落到人，再到一个关键点；这一条是接着上一段最后一帧续写的 30 秒一镜。",
+  "feel": "从天空落到一个走不动的人身上，穿过荒地，在一个点转动钥匙。",
+  "content": [
+   "对话剧情",
+   "人物/时尚"
+  ],
+  "genres": [
+   "剧情短片",
+   "品牌片"
+  ],
+  "mood": [
+   "沉浸代入",
+   "稳定克制"
+  ],
+  "pairs": "接在上一段的最后一帧后面，续写同一场景、同一光线；用于叙事型品牌片，用一镜串场景。",
+  "pitfalls": "续写要从上一段最后一帧接，不能换地点和光线；对话较多时口型和声音容易对不上；人物在 30 秒里脸和衣服容易漂；写进一条提示词的动作越多，模型越容易漏。",
+  "spot": "",
+  "confuse": "俯冲到卷帘门（同类，是前一段）。",
+  "prompt_cn": "接上一段的最后一帧，同一场景、同一光线，不切镜头拍 30 秒：【人物】开锁后卷帘门从里面升起，镜头平稳跟随他走进屋内。",
+  "prompt_en": "Continue from the last frame of the previous clip as one unbroken 30-second take in the same place and light: the shutter lifts from inside and the camera follows [character] steadily into the room.",
+  "numbers": "同俯冲到卷帘门：7 个镜头、30 秒，无人机俯冲，引导 50mm、靴子 25mm、绕升、跟拍 28mm、脸部 35mm、钥匙 50mm。",
+  "models": [
+   "seedance"
+  ],
+  "model_notes": {
+   "seedance": "原库是用三维预演片当参考视频出的，多段走位只写文字不稳"
+  },
+  "example": {
+   "kind": "video",
+   "video": "media/seedcam-story03-thegap.mp4",
+   "poster": "media/seedcam-story03-thegap.jpg",
+   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/STORY03-TheGap"
+  },
+  "sources": [
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/STORY03-TheGap",
+    "date": "2026-12-07"
+   }
+  ],
+  "user_notes": [],
+  "related": [],
+  "origin": "seedcam",
+  "ad_tip": "叙事型品牌片，一镜串起场景。",
+  "avatar_how": "",
+  "look": "与俯冲到卷帘门同一类叙事运镜，从天空落到人再到一个关键点。",
+  "src_file": "seedcam-4.json",
+  "intent": [
    "交代环境和场面"
   ],
   "native": [

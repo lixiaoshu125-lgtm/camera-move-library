@@ -1,5 +1,5 @@
 {
- "_说明": "只并真正重复的：同一个画面效果在库里出现两次以上、只是名字或来源不同（比如「固定镜头」和「固定机位」）。键是留下的条目，merge 里的是被并掉的重复条目（名字进别名，提示词留在卡片下面「同一效果的另一种写法」）。同一类运镜的不同拍法（缓推、推到特写、过肩推近……）不并，各自一张卡，用左边的分类选。name_cn / name_en 是改成通用叫法后的名字。只写 name 不写 merge = 只改名。想拆回来把卡号从 merge 里删掉再 build。用户原话见 data/SCHEMA.md 末尾。",
+ "_说明": "只并真正重复的：同一个画面效果在库里出现两次以上、只是名字或来源不同（比如「固定镜头」和「固定机位」）。键是留下的条目，merge 里的是被并掉的重复条目（名字进别名，提示词留在卡片下面「同一效果的另一种写法」）。同一类运镜的不同拍法（缓推、推到特写、过肩推近……）不并，各自一张卡，用左边的分类选。name_cn / name_en 是改成通用叫法后的名字。只写 name 不写 merge = 只改名。想拆回来把卡号从 merge 里删掉再 build。用户原话见 data/SCHEMA.md 末尾。 2026-12-10 用户又说「那些你不确定的就不要并了」：拿不准是不是同一个效果的 16 条拆回去了，只留有把握的。以后加合并也照这个尺度，拿不准就不并。",
  "adcam-static": {
   "name_cn": "固定镜头",
   "name_en": "Static shot (Locked-off)",
@@ -27,37 +27,29 @@
  },
  "adcam-pan": {
   "name_cn": "横摇（摇镜头）",
-  "name_en": "Pan",
-  "merge": [
-   "cm-osmo-panorama"
-  ]
+  "name_en": "Pan"
  },
  "adcam-tilt": {
   "name_cn": "俯仰摇（上下摇）",
   "name_en": "Tilt",
   "merge": [
    "seedcam-cam19-tiltup",
-   "seedcam-cam20-tiltdown",
-   "seedcam-obj11-tiltuptall"
+   "seedcam-cam20-tiltdown"
   ]
  },
  "adcam-truck": {
   "name_cn": "横移",
   "name_en": "Truck (Lateral tracking)",
   "merge": [
-   "seedcam-obj04-truckpastparallax",
-   "cm-foreground-truck"
+   "seedcam-obj04-truckpastparallax"
   ]
  },
  "adcam-pedestal": {
-  "name_cn": "升降镜头",
-  "name_en": "Crane / Pedestal (Boom up-down)",
+  "name_cn": "升降",
+  "name_en": "Pedestal (Boom up-down)",
   "merge": [
-   "seedcam-cam07-craneup",
-   "seedcam-cam08-cranedown",
    "seedcam-cam22-pedestalup",
-   "seedcam-cam23-pedestaldown",
-   "seedcam-obj03-craneupstatue"
+   "seedcam-cam23-pedestaldown"
   ]
  },
  "adcam-zoom": {
@@ -80,7 +72,6 @@
   "name_en": "Orbit (Arc shot)",
   "merge": [
    "seedcam-cam06-orbit",
-   "seedcam-cam24-shortarc",
    "seedcam-obj02-orbithero"
   ]
  },
@@ -106,8 +97,7 @@
   "name_cn": "转台展示（主体自转）",
   "name_en": "Turntable (Product spin)",
   "merge": [
-   "cm-hf-lazy-susan",
-   "seedcam-obj16-productspin"
+   "cm-hf-lazy-susan"
   ]
  },
  "adcam-follow": {
@@ -142,8 +132,7 @@
   "name_cn": "甩镜",
   "name_en": "Whip pan (Swish pan)",
   "merge": [
-   "seedcam-cam13-whippan",
-   "cm-whip-transition"
+   "seedcam-cam13-whippan"
   ]
  },
  "adcam-roll": {
@@ -151,8 +140,7 @@
   "name_en": "Roll (Barrel roll)",
   "merge": [
    "seedcam-cam28-barrelroll",
-   "cm-osmo-spinshot",
-   "cm-spin-transition"
+   "cm-osmo-spinshot"
   ]
  },
  "adcam-drone": {
@@ -163,16 +151,14 @@
   "name_cn": "后拉升空",
   "name_en": "Aerial pull-back (Dronie)",
   "merge": [
-   "cm-hf-aerial-pullback",
-   "cm-pull-rise"
+   "cm-hf-aerial-pullback"
   ]
  },
  "seedcam-cam44-droneriseup": {
   "name_cn": "垂直升空",
   "name_en": "Drone rise (Rocket)",
   "merge": [
-   "cm-dji-rocket",
-   "seedcam-cam31-overheadrise"
+   "cm-dji-rocket"
   ]
  },
  "cm-dji-asteroid": {
@@ -191,7 +177,6 @@
   "name_en": "Dolly zoom (Vertigo effect)",
   "merge": [
    "seedcam-cam05-dollyzoom",
-   "seedcam-cam40-reversedollyzoom",
    "hf-camera-dolly-zoom"
   ]
  },
@@ -199,8 +184,7 @@
   "name_cn": "穿过前景",
   "name_en": "Push through foreground",
   "merge": [
-   "cm-push-through-foreground",
-   "cm-hf-through-object-in"
+   "cm-push-through-foreground"
   ]
  },
  "seedcam-obj09-throughdoorway": {
@@ -212,11 +196,6 @@
   "name_en": "Motion control (Robot arm / Bolt)",
   "merge": [
    "cm-hf-robo-arm"
-  ]
- },
- "seedcam-story02-divetoshutter": {
-  "merge": [
-   "seedcam-story03-thegap"
   ]
  },
  "seedcam-obj07-rackfocus": {
@@ -359,10 +338,7 @@
   "name_en": "Drone orbit (Circle / POI)"
  },
  "seedcam-cam15-chasedrone": {
-  "merge": [
-   "cm-dji-activetrack"
-  ],
   "name_cn": "航拍追拍",
-  "name_en": "Chase drone (ActiveTrack)"
+  "name_en": "Chase drone"
  }
 }
