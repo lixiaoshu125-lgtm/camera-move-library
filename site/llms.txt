@@ -1,6 +1,6 @@
 # 运镜库（camera-move-library）
 
-155 种运镜（镜头怎么动）：每条有中英名、别名、怎么动、观众感觉、适用内容和片种、搭配、容易翻车的地方、中英提示词、用途（intent）、怎么做出来（how）、各模型的专门写法（model_notes）、示例、来源。运镜名是通用叫法，任何视频模型都能照提示词写，不限于列出来的模型。给写镜头表和写 AI 视频提示词用。更新于 2026-12-10。
+217 种运镜（镜头怎么动）：每条有中英名、别名、怎么动、观众感觉、适用内容和片种、搭配、容易翻车的地方、中英提示词、用途（intent）、怎么做出来（how）、各模型的专门写法（model_notes）、示例、来源。运镜名是通用叫法，任何视频模型都能照提示词写，不限于列出来的模型。给写镜头表和写 AI 视频提示词用。更新于 2026-12-10。
 
 ## 怎么读（AI 直接抓下面的地址）
 - 全部条目（JSON 数组，约 1 MB）：https://lixiaoshu125-lgtm.github.io/camera-move-library/library.json
@@ -70,14 +70,30 @@
 - adcam-fpv｜FPV 穿越机｜FPV drone (Fly-through)｜航拍与FPV｜跟着动作走、有速度感、交代环境和场面、开场抓眼球｜穿越机贴着地面和物体高速飞行，可以俯冲、翻转、穿过门窗缝隙。
 - adcam-dolly-zoom｜滑动变焦（希区柯克变焦）｜Dolly zoom (Vertigo effect)｜滑动变焦｜揭晓、反转、突出人物和情绪｜一边推（或拉）机位，一边反向变焦，主体大小不变，背景却在拉伸或压缩。
 - adcam-screen-zoom｜界面放大｜Screen zoom / Digital punch-in｜界面与代码运镜｜展示产品细节｜后期在录屏或界面截图上做缩放和平移，把观众视线带到某个按钮、某行字上。
+- cm-hf-super-dolly-in｜超级推近｜Super Dolly In｜推拉｜开场抓眼球、展示产品细节｜摄影机整个往前冲，起点是远景，一口气推到主体的近景或特写，比普通推镜头距离长、速度快。
+- cm-hf-super-dolly-out｜超级拉远｜Super Dolly Out｜推拉｜揭晓、反转、结尾收住｜摄影机从主体特写一路快速后退，退到能看见整个环境的远景。
+- cm-hf-double-dolly｜两段式推进｜Double Dolly｜推拉｜开场抓眼球、展示产品细节｜先推一段，停一下，再往前推第二段，比一次推到底多一个节拍。
+- cm-hf-yoyo-zoom｜悠悠球变焦｜YoYo Zoom｜变焦｜开场抓眼球、揭晓、反转｜画面快速放大到主体，立刻又退回原来的景别，像悠悠球一收一放。
+- cm-hf-crane-over-head｜越过头顶的摇臂｜Crane Over The Head｜升降｜揭晓、反转、开场抓眼球｜摄影机从人物身后升起，越过他的头顶往前，最后看到他正在看的东西。
+- cm-hf-wiggle｜轻晃｜Wiggle｜手持与稳定器｜口播画面不呆板｜摄影机围着主体做很小的、俏皮的左右晃动，不是手持那种杂乱抖，更有节奏。
+- cm-hf-through-object-out｜穿过物体退出｜Through Object Out｜穿越｜镜头之间转场、揭晓、反转｜摄影机倒着飞，从主体身边退出，穿过前景物体的洞，露出更大的场景。
+- cm-hf-head-tracking｜头部锁定跟拍｜Head Tracking｜跟拍｜跟着动作走、有速度感、突出人物和情绪｜摄影机一直盯着人的脸，不管他怎么走怎么转，脸在画面里的位置和大小基本不变。
+- cm-hf-eyes-in｜推进眼睛｜Eyes In｜推拉｜突出人物和情绪、镜头之间转场｜镜头向人脸推进，最后停在眼睛的极近特写上。
+- cm-hf-mouth-in｜推进嘴部｜Mouth In｜推拉｜突出人物和情绪、镜头之间转场｜镜头向人脸推进，停在嘴部特写：说话、咬东西、涂口红。
 - cm-dji-dronie｜后拉升空｜Aerial pull-back (Dronie)｜航拍与FPV｜交代环境和场面、结尾收住｜无人机锁定人物，先倒着飞、同时升高，镜头一直看着他，最后人越来越小、环境越来越大。
 - cm-dji-helix｜螺旋上升｜Helix (Orbit + rise)｜环绕｜交代环境和场面、开场抓眼球｜边绕主体转，边往上爬，轨迹是一条螺旋线，半径逐步变大。
+- cm-dji-boomerang｜回旋镖（Boomerang）｜DJI QuickShots Boomerang｜环绕｜交代环境和场面、开场抓眼球｜无人机绕主体飞一个椭圆，远端升高、近端降下，最后回到起点，像回旋镖。
 - cm-dji-asteroid｜小星球（小行星）｜Tiny planet (Asteroid)｜航拍与FPV｜镜头之间转场、开场抓眼球｜无人机倒飞升高到设定位置，拍一张全景，之后画面从地面特写‘翻’成一个小星球，再降回主体。
 - cm-dji-mastershots｜大师镜头（MasterShots）｜DJI MasterShots｜组合与一镜到底｜交代环境和场面、开场抓眼球｜选中主体后，无人机自动飞一连串预设的运镜（拉远、环绕、俯冲等），再自动剪成一条带音乐的成片。
+- cm-dji-spotlight｜聚焦（Spotlight）｜DJI FocusTrack Spotlight｜摇（横摇、俯仰）｜交代环境和场面｜人手动控制无人机飞，云台自动转动锁住主体，不论怎么飞主体始终在画面里。
+- cm-osmo-fpv｜稳定器 FPV 模式｜DJI Osmo FPV mode｜手持与稳定器｜跟着动作走、有速度感｜稳定器三个轴都跟着手的动作转，手一斜画面就一斜，拍出像穿越机的飞行感。
+- cm-low-angle-push｜低角度前推｜Low-angle push-in｜推拉｜突出人物和情绪、开场抓眼球｜手机或相机贴近地面，向前推近主体，镜头略微仰起。
+- cm-ground-glide｜贴地滑行｜Ground glide｜横移｜跟着动作走、有速度感、展示产品细节｜镜头贴地、侧着滑过，前景的地面纹理飞快掠过，主体在后。
 - cm-orbit-pullback｜环绕拉远｜Orbit and pull back｜组合与一镜到底｜揭晓、反转、结尾收住｜镜头一边绕着主体转一小段，一边向后拉开，终点是更大的景别。
 - cm-overhead-spin-rise｜俯视旋转上升｜Overhead spin-rise｜旋转翻滚｜开场抓眼球、揭晓、反转｜镜头垂直向下看，一边升高一边绕光轴转，主体变小，地面图案转成几何画面。
 - cm-foreground-pass｜穿过前景｜Push through foreground｜穿越｜镜头之间转场、揭晓、反转｜镜头从一片前景（树叶、栏杆、人群）背后向前或侧向穿过去，主体随后清晰出现。
 - cm-reflection-flip｜倒影翻转｜Reflection flip｜旋转翻滚｜镜头之间转场、揭晓、反转｜镜头先拍到水面或镜子里的倒影，再随着旋转翻转 180 度，倒影变成现实。
+- cm-low-angle-spin｜仰拍转圈｜Low-angle spin｜环绕｜突出人物和情绪、开场抓眼球｜镜头放得很低、向上看，围着主体绕一圈，天空和建筑在背景里转。
 - cm-ken-burns｜Ken Burns 推移｜Ken Burns effect｜界面与代码运镜｜口播画面不呆板、突出人物和情绪｜把一张静图在画面里缓慢放大并轻微平移，让图片看起来在动。
 - cm-parallax-25d｜2.5D 视差分层｜2.5D parallax｜界面与代码运镜｜口播画面不呆板、展示产品细节｜把一张图拆成前、中、后几层，镜头移动时每层速度不同，让平面图出现立体感。
 - cm-iso-tilt｜界面三维倾斜悬浮｜Isometric UI tilt｜界面与代码运镜｜展示产品细节、开场抓眼球｜平整的界面截图被轻轻倾成 3D 角度，像悬浮在背景上，镜头缓缓平移或轻微旋转。
@@ -91,9 +107,16 @@
 - cm-text-fly-through｜文字穿越｜Fly through text｜界面与代码运镜｜开场抓眼球、镜头之间转场｜镜头向前飞，从巨大的 3D 文字中间穿过去，文字从两边飞过。
 - cm-locked-on｜对象跟踪锁定｜Locked-on stabilization｜界面与代码运镜｜展示产品细节、跟着动作走、有速度感｜后期跟踪主体，让它在画面里保持固定位置，背景反而被甩着走。
 - cm-jump-cut-punch｜跳切放大｜Jump-cut punch-in｜界面与代码运镜｜口播画面不呆板、突出人物和情绪｜口播中在切点处把画面放大一点（常 110–125%），下一个切点又回到原大，节奏被切碎，不显单调。
+- cm-slow-digital-push｜缓慢数字推近｜Slow digital push-in｜变焦｜口播画面不呆板、突出人物和情绪｜整段口播画面从 100% 慢慢放大到约 110%，几乎察觉不到，让画面‘活’。
+- cm-keyword-snap-zoom｜关键词急推｜Keyword snap zoom｜变焦｜口播画面不呆板、揭晓、反转｜说到重点词的瞬间画面快速放大 10–20%，保持或缓缓回落，强调这个词。
 - cm-two-cam-switch｜双机位切换｜Two-camera switch (front / side)｜组合与一镜到底｜口播画面不呆板｜同一人口播，用正面和侧面（或 3/4）两个机位轮流切，每次换角度。
 - cm-pip-zoom-switch｜画中画缩放切换｜Picture-in-picture zoom switch｜界面与代码运镜｜口播画面不呆板、展示产品细节｜小窗里的画面放大成主画面，原来的主画面缩成小窗，两者互换。
 - cm-split-slide-in｜分屏滑入｜Split-screen slide-in｜界面与代码运镜｜镜头之间转场｜画面分成两块，其中一块从边缘滑进来，同时另一块被挤到旁边，常用于上下对照、人加界面。
+- cm-crab｜斜向横移（蟹行）｜Crab shot / Crab dolly｜横移｜交代环境和场面、展示产品细节｜摄影机不转机身，朝侧前或侧后斜着平移，主体在画面里的位置和大小一边移一边变。
+- cm-jib-swing｜摇臂横扫｜Jib swing / Jib arc｜升降｜交代环境和场面、开场抓眼球｜摄影机装在摇臂末端，臂杆水平摆动（常同时升降），镜头沿一条弧线扫过场景并保持盯着主体或场景中心。
+- cm-pan-360｜360° 摇｜360° pan / Full-circle pan｜摇（横摇、俯仰）｜交代环境和场面｜机位原地不动，镜头水平转满一整圈，把四周的东西依次扫一遍，回到起点。
+- cm-reactive-pan｜视线摇（反应式摇）｜Reactive pan / Eyeline pan｜摇（横摇、俯仰）｜突出人物和情绪、揭晓、反转｜人物先看向画外某处，镜头随后（略晚半拍）摇过去，显示他看到的东西。
+- cm-pan-to-pan｜摇接摇｜Pan to pan｜摇（横摇、俯仰）｜镜头之间转场、交代环境和场面｜第一段摇镜在一处停住，稍停后继续摇向另一处，把几个点串起来。
 - cm-dolly-pan｜推轨接摇｜Dolly then pan｜组合与一镜到底｜交代环境和场面、揭晓、反转｜先朝前推进，推到位后停止推进，改为原地摇向另一个对象。
 - cm-counter-move｜对冲运动｜Counter move / Counter-movement｜组合与一镜到底｜开场抓眼球、突出人物和情绪｜主体往一个方向走，镜头往相反方向移动，两者擦肩而过，视差感很强。
 - cm-car-hood-mount｜车载固定机位｜Car mount (Hood mount)｜第一人称与装机｜跟着动作走、有速度感｜摄影机固定在车上（引擎盖、车门、车内副驾），画面随车颠簸，车和人物在画面里相对不动，背景飞速后退。
@@ -126,6 +149,7 @@
 - cm-orbit-push｜环绕推近（螺旋推进）｜Orbit + push in (Corkscrew)｜组合与一镜到底｜开场抓眼球、突出人物和情绪｜镜头一边绕主体转，一边向主体靠近，景别在转的同时变小。
 - cm-follow-orbit｜跟拍转环绕｜Follow into orbit｜组合与一镜到底｜跟着动作走、有速度感、突出人物和情绪｜先从背后跟着走的人，随后绕到他侧面、再绕到正面，把背影转成正脸。
 - cm-crane-pan｜升降加摇｜Crane up + tilt/pan｜组合与一镜到底｜交代环境和场面、揭晓、反转｜镜头升起或降下的同时摇动镜头，使主体始终在画面里同一位置，或把视线从一处带到另一处。
+- cm-truck-pan｜横移盯主体｜Truck + pan to keep subject｜横移｜突出人物和情绪、展示产品细节｜镜头横向移动的同时机身朝主体摇动，主体在画面里不动，背景快速经过。
 - cm-compound-move｜综合运动镜头｜Compound camera movement｜组合与一镜到底｜开场抓眼球、展示产品细节｜一个镜头里把推、拉、摇、移、升降等几种运动接连或同时用，机位和镜头方向不断变化，直到把几处内容都交代完。
 - cm-occlusion-transition｜遮挡转场｜Wipe transition (Occlusion)｜转场式运镜｜镜头之间转场｜人、车、柱子或其他物体从镜头前擦过，把整个画面挡住的瞬间切到下一个镜头，下一镜物体再移开，露出新场景。
 - cm-push-into-black｜推入黑（物体）转场｜Push into object / Reveal transition｜转场式运镜｜镜头之间转场｜镜头向一个物体或暗处（衣服、门缝、口袋）推到整个镜头被填满或变黑，下一镜从同样的黑暗里拉出，来到新地点。
@@ -139,9 +163,13 @@
 - cm-hidden-cut-oner｜隐藏剪辑的伪一镜到底｜Hidden-cut oner / Fake one-take｜转场式运镜｜镜头之间转场｜用遮挡、甩镜、黑场、人物穿过等动作把多个镜头无缝接起来，看起来像一个镜头。
 - cm-morph-motion｜变形转场｜Morph transition with motion｜转场式运镜｜镜头之间转场｜运动中，上一镜的某个形状或物体渐渐变成下一镜的另一个形状，镜头运动保持，让两个镜头融合。
 - cm-charge-lens｜冲向 / 远离镜头接法｜Charge at lens / Away-from-lens match｜转场式运镜｜镜头之间转场、跟着动作走、有速度感｜上一镜里有东西（人、车、拳头）冲向镜头、撞上镜头，画面被占满的一刻切到下一镜；下一镜从同样的东西远离镜头开始。
+- cm-lens-cover｜手挡镜头转场｜Hand-over-lens transition｜转场式运镜｜镜头之间转场｜用手（或物体）盖住镜头，画面变黑，换一个场景后再把手拿开。
 - seedcam-act01-bullettimeorbit｜子弹时间｜Bullet time｜环绕｜揭晓、反转、跟着动作走、有速度感｜动作到最高点时画面几乎定住，摄影机绕着悬在半空的主体转半圈（约180°），转完时间恢复正常。
 - seedcam-act02-snorricam｜胸挂镜头｜SnorriCam｜第一人称与装机｜跟着动作走、有速度感、突出人物和情绪｜摄影机用支架固定在演员胸前，镜头正对他的脸，人在画面里几乎不动，背景跟着身体剧烈晃动。
 - seedcam-act03-crashzoomfight｜打斗急推甩镜｜Crash zoom and whip (fight)｜甩与急动｜跟着动作走、有速度感、揭晓、反转｜手持双人镜头里，拳头命中的瞬间镜头在 0.2 秒内猛推到拳头和头部，停约 1 秒，再随着人倒下快速甩下去，接一个低位广角。
+- seedcam-act04-sprintdollyzoom｜冲刺滑动变焦｜Sprint dolly zoom｜滑动变焦｜跟着动作走、有速度感｜摄影机退着领跑，一边后拉一边把焦段从广角拉到长焦，跑步的人景别不变，身后远处的大门却越来越大、越逼越近。
+- seedcam-act05-parkourtrack｜跑酷跟拍｜Parkour track｜跟拍｜跟着动作走、有速度感｜摄影机装在车上，在人侧面约 5 米处平行跟着跑，全景完整拍下他冲刺、爬上石块、跳下翻滚再继续跑，一镜到底。
+- seedcam-act06-herolowarc｜英雄低位弧线｜Hero low arc｜环绕｜开场抓眼球、突出人物和情绪｜摄影机贴着地面、微微仰拍，在迎面走来的人前方画出约 80° 的弧线，弧线中段人的步伐放慢一拍再恢复。
 - seedcam-act07-fightcoverage｜打斗分镜覆盖｜Fight coverage｜组合与一镜到底｜跟着动作走、有速度感｜一套四五个镜头讲清一场对打：先手持远景交代位置，再过肩看出拳，再特写关键一击，最后单人镜头拍倒下，全都在同一侧不越轴。
 - seedcam-act08-falldrop｜坠落镜头｜Fall drop｜升降｜揭晓、反转、跟着动作走、有速度感｜一个人被打倒后向后倒，摄影机落后一拍，跟着从 1.45 米快速降到离地 0.24 米，落在他头旁，随后焦点转到站着的那个人。
 - seedcam-ang01-extremewide｜大远景｜Extreme wide shot (EWS)｜景别｜交代环境和场面、开场抓眼球、结尾收住｜摄影机离得很远（约 40 米）固定不动，人只占画面高度的二十分之一，地点才是主角。
@@ -158,38 +186,72 @@
 - seedcam-ang13-profile｜侧面｜Profile｜角度机位｜突出人物和情绪｜摄影机在人的正侧面（90°）平视拍中近景，面朝的方向前留出空间。
 - seedcam-ang14-threequarter｜四分之三侧脸｜Three-quarter｜角度机位｜口播画面不呆板、突出人物和情绪｜摄影机在人脸斜前方约 40°，略高于眼睛，拍中近景。
 - seedcam-ang15-frombehind｜背影｜From behind｜角度机位｜开场抓眼球、镜头之间转场｜摄影机在人身后约 3 米平视拍中景，肩膀占画面下三分之一，和他一起面向前方。
+- seedcam-ang16-dutchlow｜低位荷兰角｜Dutch and low｜角度机位｜突出人物和情绪｜摄影机在人眼下方约 1.1 米，镜头顺时针歪了约 14°，用 20mm 广角拍中景，房间斜、人压过来。
 - seedcam-ang17-upsidedown｜倒置镜头｜Upside-down｜角度机位｜揭晓、反转｜摄影机整个翻转 180° 后固定，地平线在上方，中景里的人是倒着的。
-- seedcam-ang20-superwide｜超广角｜Ultra-wide lens｜镜头焦段与构图｜交代环境和场面｜用 14mm 超广角、约 1.4 米近距离拍中景：脸大、背景被拉开、边缘线条向外倾斜。
+- seedcam-ang20-superwide｜超广角｜Ultra-wide lens (14 mm)｜镜头焦段与构图｜交代环境和场面｜用 14mm 超广角、约 1.4 米近距离拍中景：脸大、背景被拉开、边缘线条向外倾斜。
+- seedcam-ang21-ultrawidecloseup｜超广角近脸｜Ultra wide close-up (10 mm)｜镜头焦段与构图｜突出人物和情绪｜用 10mm 超广角贴到约 0.5 米拍脸：鼻子很大、耳朵向两边缩小，变形夸张。
 - seedcam-ang22-fisheye｜鱼眼｜Fisheye lens｜镜头焦段与构图｜开场抓眼球、跟着动作走、有速度感｜用 8mm 鱼眼，约 1 米近距离拍中景：中心的人基本正常，边缘的直线向外弯成弧形。
+- seedcam-ang23-fisheyelow｜低位鱼眼滑板镜头｜Fisheye low (skate-cam)｜镜头焦段与构图｜开场抓眼球、跟着动作走、有速度感｜8mm 鱼眼放到比眼睛低约 0.9 米，在人身后约 2 米跟着走，带一点手持的抖，地面飞快掠过，地平线是弯的。
+- seedcam-ang24-peephole｜门镜视角｜Peephole｜镜头焦段与构图｜开场抓眼球｜用 5mm 鱼眼放在约 1.5 米高、从门内往外看，来访的人在 6 秒里从 8 米外走到 2 米，从小变大。
 - seedcam-ang25-securitycam｜监控镜头｜Security camera｜角度机位｜交代环境和场面｜摄影机装在房间角落约 3.6 米高，用 12mm 半鱼眼向下约 30° 拍，人穿过房间。
 - seedcam-ang26-longlens｜长焦压缩｜Telephoto (Long lens)｜镜头焦段与构图｜交代环境和场面｜用 135mm 长焦在约 14 米外拍中景：纵深被压扁，人和背后的树像贴在一起。
+- seedcam-ang27-telephotocloseup｜超长焦近景｜Telephoto close-up (200 mm)｜镜头焦段与构图｜突出人物和情绪｜用 200mm 在约 30 米外拍特写，背景被虚成一片色块。
 - seedcam-ang30-hiplevel｜腰部机位｜Hip level｜角度机位｜展示产品细节｜摄影机放在离地约 1 米处（比眼睛低 0.65 米），平拍中景，脸还要留在画面上三分之一。
 - seedcam-ang31-kneelevel｜膝盖机位｜Knee level｜角度机位｜交代环境和场面、突出人物和情绪｜摄影机离地约 0.5 米（比眼睛低 1.15 米），拍全身，视角低而贴近地面。
+- seedcam-ang32-groundlevelwalk｜地面行走｜Ground level walk｜角度机位｜跟着动作走、有速度感｜机位贴地，离地约 0.2 米，在人身后约 2.5 米跟着走，画面里只有鞋和小腿。
 - seedcam-ang33-shoulderlevel｜肩部机位｜Shoulder level｜角度机位｜突出人物和情绪、口播画面不呆板｜机位放在比眼睛低约 0.3 米的肩部高度，拍中景。
+- seedcam-ang34-highthreequarter｜高位四分之三｜High three-quarter｜角度机位｜突出人物和情绪｜机位在人斜前方 45 度、比眼睛高约 3 米，向下俯视约 35 度，拍全景。
+- seedcam-ang35-lowthreequarter｜低位四分之三｜Low three-quarter｜角度机位｜突出人物和情绪｜机位在人斜前方 45 度、比眼睛低约 1 米，向上仰视约 25 度，拍中景，背景是天空。
 - seedcam-ang36-overthehead｜头顶视角｜Over the head｜角度机位｜展示产品细节｜机位在人正后方、比眼睛高约 2.4 米，向下约 45 度，人的头和肩膀在画面下方，画面主体是他面前的东西。
 - seedcam-ang37-symmetrical｜对称构图｜Symmetrical shot｜镜头焦段与构图｜口播画面不呆板、开场抓眼球｜机位在场景正中轴线上，平视，人站在中线，左右两边的柱子等东西完全对称。
 - seedcam-ang38-framedshot｜框中框｜Frame within a frame｜镜头焦段与构图｜口播画面不呆板、交代环境和场面｜机位在约 10 米外平视，人站在两根柱子（或门框、窗洞）之间的空隙里，被它们框住。
 - seedcam-ang39-leadinglines｜引导线构图｜Leading lines｜镜头焦段与构图｜交代环境和场面｜镜头放低约 0.7 米，对着地面铺砖缝，线条全部向远处 16 米外的人汇聚。
+- seedcam-ang40-slightlowcloseup｜轻微仰拍近景｜Slight low-angle close-up｜角度机位｜口播画面不呆板、突出人物和情绪｜长焦近景，机位比眼睛低约 0.35 米，向上仰约 10 度拍脸。
+- seedcam-cam02-panwith｜跟摇｜Pan with｜摇（横摇、俯仰）｜交代环境和场面、跟着动作走、有速度感｜摄影机位置不动，只左右转动镜头，一直把走动的人保持在画面里。
+- seedcam-cam10-steadicamlead｜稳定器倒拍迎面｜Steadicam lead｜跟拍｜口播画面不呆板、跟着动作走、有速度感｜摄影机在人前方倒着退，和他同速，拍他迎面走来。
+- seedcam-cam11-trackingside｜侧向跟拍｜Tracking alongside｜跟拍｜口播画面不呆板、跟着动作走、有速度感｜摄影机在人侧面，和他同速平行移动，人稍微靠后。
 - seedcam-cam12-otspair｜过肩镜头｜Over-the-shoulder (OTS)｜角度机位｜突出人物和情绪｜摄影机在一人肩后约 3.5 米，越过他的肩膀拍对面的人；再切到对面，同样的位置反着拍。
+- seedcam-cam15-chasedrone｜航拍追拍｜Chase drone (ActiveTrack)｜航拍与FPV｜跟着动作走、有速度感、交代环境和场面｜无人机在目标身后约 20 米、高约 6 米处，同速追着飞，转弯时倾斜。
+- seedcam-cam21-panreveal｜摇镜揭示｜Pan reveal｜摇（横摇、俯仰）｜揭晓、反转｜机位固定，先对着空墙，然后约 3.5 秒横摇约 40 度，把画面转到人身上，再停成中景。
 - seedcam-cam26-dutchangle｜荷兰角（斜角镜头）｜Dutch angle｜角度机位｜突出人物和情绪｜三脚架固定，中景，整个画面倾斜约 14 度，地平线是斜的。
 - seedcam-cam27-dutchpush｜倾斜推近｜Dutch push-in｜推拉｜突出人物和情绪、揭晓、反转｜摄影机从中景往中近景慢推，同时画面倾斜角度一点点加大，从水平到约16度。
 - seedcam-cam29-lowanglehero｜低角度仰拍｜Low angle｜角度机位｜开场抓眼球、突出人物和情绪｜三脚架固定在低于人眼约1.1米的位置，镜头仰拍约25度，人物背后是天花板或天空。
 - seedcam-cam30-highangle｜高角度俯拍｜High angle｜角度机位｜突出人物和情绪｜摄影机固定在高于人眼约3米处，镜头向下约40度，全景，地面占满大半个画面。
-- seedcam-cam33-povwalk｜主观镜头（第一人称）｜POV shot｜第一人称与装机｜跟着动作走、有速度感、交代环境和场面｜镜头放在人物眼睛的高度，随步伐轻微上下起伏，略低于地平线，往前走，画面里看不到人物身体。
+- seedcam-cam32-runandgun｜边跑边拍｜Run and gun｜跟拍｜跟着动作走、有速度感｜摄影机在人物背后约3米，手持并带明显晃动，跟着人慢跑，主体始终在画面里。
+- seedcam-cam33-povwalk｜第一人称行走｜POV walk｜第一人称与装机｜跟着动作走、有速度感、交代环境和场面｜镜头放在人物眼睛的高度，随步伐轻微上下起伏，略低于地平线，往前走，画面里看不到人物身体。
+- seedcam-cam34-povlookaround｜第一人称环顾｜POV look around｜第一人称与装机｜交代环境和场面｜镜头站在原地不动，从左往右平摇约100度，像一个人在转头看，两头各停一下。
+- seedcam-cam35-otspushin｜过肩推近｜Over the shoulder push-in｜推拉｜突出人物和情绪｜摄影机站在听者的肩后，从约4.6米处向说话的人缓推约1.8米，肩膀从占画面三分之一增大到40%。
+- seedcam-cam36-twoshottruck｜双人平移｜Two-shot truck｜横移｜突出人物和情绪｜两人侧面相对，摄影机在约7.5米外平行横向滑动约4米，镜头方向保持平行不转。
+- seedcam-cam37-sliderportrait｜滑轨脸部慢移｜Slider on the face｜横移｜口播画面不呆板、突出人物和情绪｜85mm长焦拍中近景，沿滑轨横向缓慢移动约0.9米，镜头对准眼睛，背景在人脸后面慢慢错开。
+- seedcam-cam38-pushtocloseup｜推到特写｜Push to the close-up｜推拉｜结尾收住、突出人物和情绪、口播画面不呆板｜镜头从中近景缓慢向前推到特写，眼睛始终在画面上三分之一处，推到只剩脸。
+- seedcam-cam39-whiptilt｜甩摇上拉｜Whip tilt｜甩与急动｜镜头之间转场｜三脚架不动，镜头用约0.35秒从中景猛地向上甩到天空，画面糊掉，镜头在模糊中结束。
+- seedcam-cam41-droneorbithigh｜航拍环绕｜Drone orbit (Circle / POI)｜航拍与FPV｜开场抓眼球、交代环境和场面｜无人机在9米高空，以固定半径在场地上空环绕180度，用24mm拍全景，主体始终在画面中央。
 - seedcam-cam42-dronedive｜航拍俯冲｜Drone dive｜航拍与FPV｜开场抓眼球｜从25米高空、14米外向主体俯冲，6秒内降到3.4米处的中远景，焦距从24mm收紧到50mm，先快后缓。
 - seedcam-cam43-dronerevealoverterrace｜航拍越崖揭示｜Drone reveal｜航拍与FPV｜揭晓、反转、交代环境和场面｜镜头从高大物体后面的低处向上升，约8秒升到14米，越过边缘，眼前展开整片场地，视线始终落在人物上。
 - seedcam-cam44-droneriseup｜垂直升空｜Drone rise (Rocket)｜航拍与FPV｜结尾收住、交代环境和场面｜无人机从1米高垂直升到24米，全程向下看，主体居中，8秒。
+- seedcam-cam45-lowfollow｜低位跟拍｜Low follow｜跟拍｜跟着动作走、有速度感｜斯坦尼康低位模式，在人物背后3米、低于眼睛0.85米处，全景跟着人走，速度约1.3米/秒。
+- seedcam-cam47-handheldpushin｜手持推近｜Handheld push-in｜手持与稳定器｜揭晓、反转、突出人物和情绪｜手持镜头从中景往中近景推，约6秒，带轻微呼吸般的抖动，眼睛在画面上三分之一处。
+- seedcam-cam48-orbitwalk｜绕行走路的人｜Orbit a walker｜环绕｜跟着动作走、有速度感、突出人物和情绪｜人物往前走6米，镜头同时绕着他转约130度的弧线，7秒，背景跟着摆动。
+- seedcam-fam01-booth360｜360 派对旋转｜360 booth spin｜环绕｜开场抓眼球、跟着动作走、有速度感｜镜头装在转臂上，在手臂距离处水平绕人一圈多，起跳时整体变成慢动作，再绕回脸，在脸上慢下来。
 - seedcam-fam02-explosionwalk｜背对爆炸走来｜Walk away from the explosion｜组合与一镜到底｜开场抓眼球、突出人物和情绪｜镜头在正前方，随着人物走来向后拉；人物膝上到腰上，背后汽车爆炸，人物头也不回。
 - seedcam-fam03-trunkshot｜后备箱视角｜Trunk shot｜角度机位｜揭晓、反转｜镜头固定在后备箱箱底，仰拍约49度；箱盖打开，三个人俯身看向镜头，最后盖子关上黑场。
 - seedcam-fam04-leapoffaith｜信仰之跃｜Leap of faith｜组合与一镜到底｜跟着动作走、有速度感、揭晓、反转｜一镜到底：人物从高塔窗台跳下，镜头跟着坠落、俯冲、翻转180度，在倒置的全景里停一下，再推到只剩脸。
+- seedcam-fam05-bay360｜贝氏环绕｜Bay 360｜环绕｜开场抓眼球、突出人物和情绪｜低机位仰拍，绕着慢动作站起来的英雄们转约136度，从背面转到正面，背景是天空。
 - seedcam-fam06-peterpanflight｜彼得潘飞行｜Peter Pan flight｜组合与一镜到底｜跟着动作走、有速度感、交代环境和场面｜一镜到底16秒：人物在城市屋顶上方飞行，镜头一直绕着他转一圈半，从背后、侧面、正面到头顶都经过。
+- seedcam-obj01-pushinobject｜推近物体｜Push in on an object｜推拉｜展示产品细节｜镜头从看得出物体在哪的全景，缓慢推到物体占满画面的插入镜头，略微俯视，约5到7秒。
 - seedcam-obj05-trackingcarlow｜车辆低位跟拍｜Low tracking (vehicle)｜跟拍｜跟着动作走、有速度感｜镜头贴地约0.4米，与车辆等速并行，在车侧略靠前，路面飞速后退。
 - seedcam-obj07-rackfocus｜移焦｜Rack focus (Focus pull)｜焦点与景深｜揭晓、反转、展示产品细节｜镜头不动，只把焦点从近处的物体移到远处的物体，用0.6到1秒，在一个有理由的节拍上完成。
-- seedcam-obj09-throughdoorway｜穿门穿窗｜Fly-through (doorway / window)｜穿越｜镜头之间转场｜摄影机不停顿地向前穿过门框，门框从画面两边划过，进到室内，看到里面的人或空间。
+- seedcam-obj09-throughdoorway｜穿过门口｜Through a doorway｜穿越｜镜头之间转场｜摄影机不停顿地向前穿过门框，门框从画面两边划过，进到室内，看到里面的人或空间。
+- seedcam-obj12-flybypan｜掠过摇镜｜Flyby pan｜摇（横摇、俯仰）｜跟着动作走、有速度感｜机位不动，镜头跟着一个高速掠过近处的物体横摇，物体从近到远冲过画面后飞走。
+- seedcam-obj13-macroslider｜微距滑轨｜Macro slider｜横移｜展示产品细节｜镜头贴近小物件，沿滑轨极慢地横向平移，物体在画面里缓缓滑过约三分之一。
+- seedcam-obj14-flythroughwindow｜穿窗飞入｜Fly through a window｜穿越｜交代环境和场面、镜头之间转场｜一条不切镜头的航拍路径，从户外下降着穿过窗框进到室内，最后稳稳停在室内的主体上。
+- seedcam-obj15-topdownspiral｜俯拍螺旋下降｜Top-down spiral｜航拍与FPV｜揭晓、反转、交代环境和场面｜从正上方俯视，一边绕着目标旋转约 270 度一边下降到贴近地面，镜头从朝下抬到仰视，最后从底部仰望目标。
 - seedcam-one01-cranetofollowwhip｜升降转跟拍甩镜｜Crane to follow, whip reveal｜组合与一镜到底｜开场抓眼球、揭晓、反转｜一镜到底：摇臂从高处落到人物前面，换成稳定器倒退着跟拍她走，最后猛地甩向她走向的目的地。
 - seedcam-one02-dronedivechase｜航拍俯冲追拍｜Drone dive into a chase｜组合与一镜到底｜跟着动作走、有速度感、开场抓眼球｜一镜到底的航拍：先在高空看大地，然后俯冲下来贴在车后追着跑，最后拉高退远放它走。
 - seedcam-one03-interioroner｜室内一镜到底｜Interior oner｜组合与一镜到底｜交代环境和场面｜不切镜头地走完一个空间：先在她前面引导，绕到她右侧转 180 度到她背后，再跟拍穿过门，最后停在过肩位上看着另一个人。
 - seedcam-one04-orbitpushrack｜环绕推近移焦｜Orbit, push, rack｜组合与一镜到底｜突出人物和情绪｜一镜到底：先定一拍双人镜头，绕着两人转约 115 度，再从一人肩后推近到另一人，最后焦点从一人移到另一人。
+- seedcam-prd01-frozensplashorbit｜水花冻结环绕｜Frozen splash orbit｜环绕｜展示产品细节、开场抓眼球｜瓶子或罐子砸向湿桌子，水花瞬间冻结，镜头以产品自己的高度绕它转 270 度，然后时间恢复，停在正面。
+- seedcam-prd02-robotarmsnap｜机械臂三连拍｜Robot-arm snap｜组合与一镜到底｜展示产品细节｜镜头先定住一个宽景，一秒内横穿整个摄影棚，一下停在产品特写上，然后又两次快速换角度，每次都停死。
 - seedcam-prd03-explodedbuild｜爆炸拆解组装｜Exploded build｜组合与一镜到底｜展示产品细节｜产品被拆成五个零件悬在空中，探针镜头从零件中间的缝隙穿过，甩头回看，随后零件依次落下合成完整产品。
 - seedcam-prd04-probeflythrough｜探针穿越原料｜Probe fly-through｜穿越｜展示产品细节｜探针镜头贴着桌面低飞，S 形穿过产品的原料，像穿过一片风景，从拱门下穿过后找到产品，绕到它正面后退并停住。
 - seedcam-prd05-skylinedive｜天际线俯冲｜Skyline dive｜航拍与FPV｜开场抓眼球、交代环境和场面｜一条 FPV 穿越机的一镜到底：悬在高楼边缘俯视城市，沿楼面直扎下去，在街上拉平，拐弯飞进窗，在窗内急刹，停在桌上的产品前。

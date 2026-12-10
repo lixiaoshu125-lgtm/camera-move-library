@@ -177,7 +177,7 @@ def main():
         f"- 某一条的网页：{ONLINE}#卡号\n- 示例片：{ONLINE} 加条目里 example.video 的路径\n- 字段说明：https://github.com/lixiaoshu125-lgtm/camera-move-library/blob/main/data/SCHEMA.md\n\n"
         f"## 用法\n\n{guide}\n\n## 条目索引（卡号｜中文名｜英文名｜类型｜用途｜怎么动）\n\n{index}\n", encoding="utf-8")
     (ROOT / "site" / "redirect.json").write_text(json.dumps(redirect, ensure_ascii=False), encoding="utf-8")
-    print(f"共 {len(items)} 条（另有 {len(redirect)} 条并进主条目当拍法）")
+    print(f"共 {len(items)} 条（另有 {len(redirect)} 条重复的并进了留下的那条）")
     print("按来源：", dict(Counter(e["origin"] for e in items)))
     print("按类型：", dict(Counter(e["type"] for e in items).most_common()))
     print("示例：", dict(Counter((e.get('example') or {}).get('kind') for e in items)))

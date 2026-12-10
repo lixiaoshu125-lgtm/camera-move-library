@@ -150,7 +150,7 @@ function preview(e, big) {
   return `<div class="pv"><canvas width="${big ? 640 : 400}" height="${big ? 360 : 225}" data-rig="${esc(e.id)}"></canvas><span class="badge d">示意动画</span></div>`;
 }
 function card(e) {
-  return `<div class="card" data-id="${esc(e.id)}">${preview(e)}<div class="b"><div class="t">${esc(e.name_cn)}</div><div class="e">${esc(e.name_en)}</div><div class="s">${esc(e.summary)}</div><div class="tags"><span class="tag ty">${esc(e.type)}</span>${(e.variants || []).length ? `<span class="tag">含 ${e.variants.length} 种拍法</span>` : ''}${e.ad_count ? `<span class="tag">广告里 ${e.ad_count} 次</span>` : ''}${(e.user_notes || []).length ? '<span class="tag" style="color:var(--ok)">有用户意见</span>' : ''}</div><div class="cp"><button data-copy="${esc(e.prompt_cn)}" data-l="复制中文提示词">复制中文提示词</button><button data-copy="${esc(e.prompt_en)}" data-l="复制英文">复制英文</button></div></div></div>`;
+  return `<div class="card" data-id="${esc(e.id)}">${preview(e)}<div class="b"><div class="t">${esc(e.name_cn)}</div><div class="e">${esc(e.name_en)}</div><div class="s">${esc(e.summary)}</div><div class="tags"><span class="tag ty">${esc(e.type)}</span>${(e.variants || []).length ? `<span class="tag">并了 ${e.variants.length} 条重复的</span>` : ''}${e.ad_count ? `<span class="tag">广告里 ${e.ad_count} 次</span>` : ''}${(e.user_notes || []).length ? '<span class="tag" style="color:var(--ok)">有用户意见</span>' : ''}</div><div class="cp"><button data-copy="${esc(e.prompt_cn)}" data-l="复制中文提示词">复制中文提示词</button><button data-copy="${esc(e.prompt_en)}" data-l="复制英文">复制英文</button></div></div></div>`;
 }
 const io = new IntersectionObserver(es => es.forEach(x => {
   const cv = x.target; if (!x.isIntersecting || cv._m) return;
@@ -181,7 +181,7 @@ function open(id) {
   const clips = (e.ad_clips || []).map(c => `<li>${esc(c.subject)}｜${esc(c.desc)}｜${esc(c.brand)} ${esc(c.t)} ${c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">出处</a>` : ''}</li>`).join('');
   document.getElementById('box').innerHTML = `
   <div class="nav"><button data-step="-1">←</button><button data-step="1">→</button></div><button class="x">关闭</button>
-  <h2>${esc(e.name_cn)}</h2><div class="en">${esc(e.name_en)}　<span class="note">卡号 ${esc(e.id)}</span>${vars ? `　<a href="javascript:void(0)" onclick="document.getElementById('vh').scrollIntoView({behavior:'smooth'})">含 ${e.variants.length} 种拍法 ↓</a>` : ''}</div>
+  <h2>${esc(e.name_cn)}</h2><div class="en">${esc(e.name_en)}　<span class="note">卡号 ${esc(e.id)}</span>${vars ? `　<a href="javascript:void(0)" onclick="document.getElementById('vh').scrollIntoView({behavior:'smooth'})">并了 ${e.variants.length} 条同效果的 ↓</a>` : ''}</div>
   <div class="cols"><div>
     ${preview(e, true)}
     <p class="note" style="margin-top:6px">${esc(ex.note || '')} ${ex.url ? `<a href="${esc(ex.url)}" target="_blank" rel="noopener">看出处</a>` : ''}</p>
@@ -204,7 +204,7 @@ function open(id) {
     ${clips ? `<h4>真实广告里的片段（公司运镜库，只记出处）</h4><ul style="margin:0;padding-left:18px;font-size:12.5px">${clips}</ul>` : ''}
     <h4>来源</h4><p class="note">${(e.sources || []).map(s => s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>（${esc(s.date || '')}）` : esc(s.name)).join('；')}</p>
   </div></div>
-  ${vars ? `<h4 id="vh" style="margin-top:18px;font-size:14px">同一种运镜的 ${e.variants.length} 种拍法（效果相近，按你要拍的东西挑一个，直接复制它的提示词）</h4>${vars}` : ''}`;
+  ${vars ? `<h4 id="vh" style="margin-top:18px;font-size:14px">已并进这张卡的 ${e.variants.length} 条（画面效果一样，原来只是名字不同；它们的提示词写法留在这里备用）</h4>${vars}` : ''}`;
   const box = document.getElementById('box'); box.dataset.idx = idx;
   box.querySelectorAll('video').forEach(v => { if (v.closest('.var')) { v.addEventListener('mouseenter', () => { if (!v.src) v.src = v.dataset.src; v.play().catch(() => {}); }); v.addEventListener('click', () => { if (!v.src) v.src = v.dataset.src; }, {once: true}); return; } v.src = v.dataset.src; v.play().catch(() => {}); });
   wire(box); document.getElementById('dlg').classList.add('on'); location.hash = id;
