@@ -68,6 +68,9 @@ th{color:var(--dim);font-weight:600;white-space:nowrap}
 .want span:hover{border-color:var(--accent)}
 .want span.on{background:var(--accent);border-color:var(--accent);color:#fff}.want span.on i{color:#ffe3cc}
 .cp{display:flex;gap:6px;margin-top:8px}.cp button{padding:3px 9px;font-size:12px;flex:1}
+.var{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:6px 0;background:#fff}
+.var b{font-size:13.5px}.var .en{margin:0;font-size:12px}.var p{font-size:12.5px;margin:2px 0 6px}
+.var .pv{width:200px;float:right;margin:0 0 6px 10px;border-radius:6px}.var .cp{clear:both;margin-top:4px}.var .cp button{flex:none}
 aside h3 small{font-weight:400;color:var(--dim);display:block;font-size:11.5px}
 </style>
 </head>
@@ -118,7 +121,7 @@ const sel = Object.fromEntries(FACETS.map(f => [f[0], new Set()]));
 let query = '', shown = [];
 const LV = {基础: 0, 进阶: 1, 组合: 2, 转场: 3, 角度景别: 4};
 
-function hay(e) { return e._h || (e._h = [e.id, e.name_cn, e.name_en, (e.aliases || []).join(' '), e.summary, e.feel, e.pairs, e.pitfalls, e.ad_tip, e.ad_use, e.type, (e.content || []).join(' '), (e.genres || []).join(' '), e.prompt_en, e.prompt_cn, Object.values(e.model_notes || {}).join(' ')].join(' ').toLowerCase()); }
+function hay(e) { return e._h || (e._h = [e.id, e.name_cn, e.name_en, (e.aliases || []).join(' '), e.summary, e.feel, e.pairs, e.pitfalls, e.ad_tip, e.ad_use, e.type, (e.content || []).join(' '), (e.genres || []).join(' '), (e.intent || []).join(' '), (e.variants || []).map(v => v.summary).join(' '), e.prompt_en, e.prompt_cn, Object.values(e.model_notes || {}).join(' ')].join(' ').toLowerCase()); }
 function score(e, ws) {
   let s = 0; const n = (e.name_cn + ' ' + e.name_en + ' ' + (e.aliases || []).join(' ')).toLowerCase();
   for (const w of ws) { if (!hay(e).includes(w)) return 0; s += n.includes(w) ? 10 : 1; if (e.name_cn === w) s += 20; }
@@ -147,7 +150,7 @@ function preview(e, big) {
   return `<div class="pv"><canvas width="${big ? 640 : 400}" height="${big ? 360 : 225}" data-rig="${esc(e.id)}"></canvas><span class="badge d">示意动画</span></div>`;
 }
 function card(e) {
-  return `<div class="card" data-id="${esc(e.id)}">${preview(e)}<div class="b"><div class="t">${esc(e.name_cn)}</div><div class="e">${esc(e.name_en)}</div><div class="s">${esc(e.summary)}</div><div class="tags"><span class="tag ty">${esc(e.type)}</span>${e.ad_count ? `<span class="tag">广告里 ${e.ad_count} 次</span>` : ''}${(e.user_notes || []).length ? '<span class="tag" style="color:var(--ok)">有用户意见</span>' : ''}</div><div class="cp"><button data-copy="${esc(e.prompt_cn)}" data-l="复制中文提示词">复制中文提示词</button><button data-copy="${esc(e.prompt_en)}" data-l="复制英文">复制英文</button></div></div></div>`;
+  return `<div class="card" data-id="${esc(e.id)}">${preview(e)}<div class="b"><div class="t">${esc(e.name_cn)}</div><div class="e">${esc(e.name_en)}</div><div class="s">${esc(e.summary)}</div><div class="tags"><span class="tag ty">${esc(e.type)}</span>${(e.variants || []).length ? `<span class="tag">含 ${e.variants.length} 种拍法</span>` : ''}${e.ad_count ? `<span class="tag">广告里 ${e.ad_count} 次</span>` : ''}${(e.user_notes || []).length ? '<span class="tag" style="color:var(--ok)">有用户意见</span>' : ''}</div><div class="cp"><button data-copy="${esc(e.prompt_cn)}" data-l="复制中文提示词">复制中文提示词</button><button data-copy="${esc(e.prompt_en)}" data-l="复制英文">复制英文</button></div></div></div>`;
 }
 const io = new IntersectionObserver(es => es.forEach(x => {
   const cv = x.target; if (!x.isIntersecting || cv._m) return;
@@ -169,14 +172,16 @@ function render() {
 }
 function row(label, v) { return v ? `<h4>${label}</h4><p>${esc(v)}</p>` : ''; }
 function open(id) {
+  id = (META.redirect || {})[id] || id;
   const e = LIB.find(i => i.id === id); if (!e) return;
+  const vars = (e.variants || []).map(v => `<div class="var">${v.example ? `<div class="pv"><video muted loop playsinline controls preload="none" poster="${esc(v.example.poster)}" data-src="${esc(v.example.video)}"></video></div>` : ''}<b>${esc(v.name_cn)}</b><div class="en">${esc(v.name_en)}</div><p>${esc(v.summary)}${v.pitfalls ? `<br><span class="note">容易翻车：${esc(v.pitfalls)}</span>` : ''}</p><div class="cp"><button data-copy="${esc(v.prompt_cn)}" data-l="复制中文提示词">复制中文提示词</button><button data-copy="${esc(v.prompt_en)}" data-l="复制英文">复制英文</button></div></div>`).join('');
   const ex = e.example || {}, idx = shown.findIndex(i => i.id === id);
   const mn = Object.entries(e.model_notes || {}).map(([k, v]) => `<tr><th>${esc(MNAME[k] || k)}</th><td>${esc(v)}</td></tr>`).join('');
   const rel = (e.related || []).map(r => { const x = LIB.find(i => i.id === r); return x ? `<span data-go="${esc(r)}">${esc(x.name_cn)} →</span>` : ''; }).join('');
   const clips = (e.ad_clips || []).map(c => `<li>${esc(c.subject)}｜${esc(c.desc)}｜${esc(c.brand)} ${esc(c.t)} ${c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">出处</a>` : ''}</li>`).join('');
   document.getElementById('box').innerHTML = `
   <div class="nav"><button data-step="-1">←</button><button data-step="1">→</button></div><button class="x">关闭</button>
-  <h2>${esc(e.name_cn)}</h2><div class="en">${esc(e.name_en)}　<span class="note">卡号 ${esc(e.id)}</span></div>
+  <h2>${esc(e.name_cn)}</h2><div class="en">${esc(e.name_en)}　<span class="note">卡号 ${esc(e.id)}</span>${vars ? `　<a href="javascript:void(0)" onclick="document.getElementById('vh').scrollIntoView({behavior:'smooth'})">含 ${e.variants.length} 种拍法 ↓</a>` : ''}</div>
   <div class="cols"><div>
     ${preview(e, true)}
     <p class="note" style="margin-top:6px">${esc(ex.note || '')} ${ex.url ? `<a href="${esc(ex.url)}" target="_blank" rel="noopener">看出处</a>` : ''}</p>
@@ -198,9 +203,10 @@ function open(id) {
     ${rel ? `<h4>相近的运镜</h4><p class="rel">${rel}</p>` : ''}
     ${clips ? `<h4>真实广告里的片段（公司运镜库，只记出处）</h4><ul style="margin:0;padding-left:18px;font-size:12.5px">${clips}</ul>` : ''}
     <h4>来源</h4><p class="note">${(e.sources || []).map(s => s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>（${esc(s.date || '')}）` : esc(s.name)).join('；')}</p>
-  </div></div>`;
+  </div></div>
+  ${vars ? `<h4 id="vh" style="margin-top:18px;font-size:14px">同一种运镜的 ${e.variants.length} 种拍法（效果相近，按你要拍的东西挑一个，直接复制它的提示词）</h4>${vars}` : ''}`;
   const box = document.getElementById('box'); box.dataset.idx = idx;
-  box.querySelectorAll('video').forEach(v => { v.src = v.dataset.src; v.play().catch(() => {}); });
+  box.querySelectorAll('video').forEach(v => { if (v.closest('.var')) { v.addEventListener('mouseenter', () => { if (!v.src) v.src = v.dataset.src; v.play().catch(() => {}); }); v.addEventListener('click', () => { if (!v.src) v.src = v.dataset.src; }, {once: true}); return; } v.src = v.dataset.src; v.play().catch(() => {}); });
   wire(box); document.getElementById('dlg').classList.add('on'); location.hash = id;
 }
 function close() { document.getElementById('dlg').classList.remove('on'); document.getElementById('box').innerHTML = ''; history.replaceState(null, '', location.pathname); }

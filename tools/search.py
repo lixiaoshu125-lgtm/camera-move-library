@@ -38,13 +38,13 @@ def _hay(e):
     return " ".join(str(x) for x in (e["id"], e["name_cn"], e["name_en"], " ".join(e.get("aliases") or []), e.get("summary"),
                     e.get("feel"), e.get("pairs"), e.get("pitfalls"), e.get("ad_use"), e.get("ad_tip"), e.get("type"),
                     " ".join(e.get("content") or []), " ".join(e.get("genres") or []), " ".join(e.get("mood") or []), " ".join(e.get("intent") or []),
-                    e.get("prompt_en"), e.get("prompt_cn"), " ".join((e.get("model_notes") or {}).values()))).lower()
+                    e.get("prompt_en"), e.get("prompt_cn"), " ".join((e.get("model_notes") or {}).values()), " ".join(v["summary"] for v in e.get("variants") or []))).lower()
 
 
 def brief(e):
     ex = e.get("example") or {}
     return {"id": e["id"], "名字": e["name_cn"], "英文": e["name_en"], "类型": e["type"], "级别": e["level"],
-            "怎么动": e["summary"], "感觉": e["feel"], "适合拍": e.get("content"), "片种": e.get("genres"),
+            "怎么动": e["summary"], "感觉": e["feel"], **({"含几种拍法": [v["name_cn"] for v in e["variants"]]} if e.get("variants") else {}), "适合拍": e.get("content"), "片种": e.get("genres"),
             "用途": e.get("intent"), "怎么做": e.get("how"), "有专门写法的模型": e.get("native"), "示例": {"video": "有示例片", "link": "外链示例"}.get(ex.get("kind"), "只有示意动画"),
             **({"广告里出现次数": e["ad_count"]} if e.get("ad_count") is not None else {}),
             **({"有用户意见": len(e["user_notes"])} if e.get("user_notes") else {}),
@@ -82,6 +82,8 @@ def search(query="", type="", level="", content="", genre="", model="", mood="",
 
 def get(id):
     e = next((x for x in lib() if x["id"] == id), None)
+    if not e:  # 被并进主条目的旧卡号
+        e = next((x for x in lib() if any(v["id"] == id for v in x.get("variants") or [])), None)
     if not e:
         c = [x for x in lib() if id.lower() in x["id"].lower() or id in x["name_cn"] or id.lower() in x["name_en"].lower()
              or any(id.lower() == a.lower() for a in x.get("aliases") or [])]

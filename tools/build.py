@@ -103,9 +103,49 @@ def main():
                 old = e["model_notes"].get(k)
                 if not old: e["model_notes"][k] = v
                 elif v not in old: e["model_notes"][k] = v + "；" + old
+    # 合并：效果一样或很相近的并成一条（data/merge.json），被并的变成主条目的 variants（几种拍法），名字改成通用叫法
+    redirect = {}
+    for head, cfg in load("merge.json", {}).items():
+        if head.startswith("_"): continue
+        c = by.get(head)
+        if not c: problems.append(f"merge.json: 没有主条目 {head}"); continue
+        old = [c["name_cn"], c["name_en"]]
+        c["name_cn"] = cfg.get("name_cn", c["name_cn"]); c["name_en"] = cfg.get("name_en", c["name_en"])
+        al = old + list(c.get("aliases") or [])
+        c["variants"] = []
+        for m in cfg.get("merge", []):
+            v = by.get(m)
+            if not v or m in redirect: problems.append(f"merge.json: {head} 要并的 {m} 不存在或已被并"); continue
+            redirect[m] = head
+            vx = v.get("example") or {}
+            c["variants"].append({"id": m, "name_cn": v["name_cn"], "name_en": v["name_en"], "summary": v["summary"],
+                                  "feel": v.get("feel", ""), "pitfalls": v.get("pitfalls", ""), "numbers": v.get("numbers", ""),
+                                  "prompt_cn": v["prompt_cn"], "prompt_en": v["prompt_en"],
+                                  **({"example": vx} if vx.get("kind") == "video" else {})})
+            al += [v["name_cn"], v["name_en"]] + list(v.get("aliases") or [])
+            for k in ("content", "genres", "mood", "models"):
+                c[k] = list(dict.fromkeys((c.get(k) or []) + (v.get(k) or [])))
+            for k, t in (v.get("model_notes") or {}).items(): c["model_notes"].setdefault(k, t)
+            c["user_notes"] = list(dict.fromkeys(c["user_notes"] + [n for n in v["user_notes"] if not n.startswith("（记在「")]))
+            c["related"] = c["related"] + v["related"]
+            c["sources"] = c["sources"] + [s for s in v.get("sources") or [] if s not in c["sources"]]
+            if not c.get("ad_count") and v.get("ad_count"): c["ad_count"] = v["ad_count"]
+        # 主条目自己没有示例片、拍法里有，就拿第一条拍法的片子当主示例
+        if (c.get("example") or {}).get("kind") != "video":
+            for v in c["variants"]:
+                if v.get("example"):
+                    c["example"] = {**v["example"], "note": f"示例是其中一种拍法「{v['name_cn']}」的片子。" + (v["example"].get("note") or "")}; break
+        seen, out = {c["name_cn"].lower(), c["name_en"].lower()}, []
+        for a in al:
+            if a and a.lower() not in seen: seen.add(a.lower()); out.append(a)
+        c["aliases"] = out
+        if not c["variants"]: del c["variants"]
+    items = [e for e in items if e["id"] not in redirect]
+    ids = {e["id"] for e in items}
     intents = load("intents.json", {})
     for e in items:
-        e["related"] = [r for r in e["related"] if r in ids and r != e["id"]]
+        e["related"] = list(dict.fromkeys(redirect.get(r, r) for r in e["related"]))
+        e["related"] = [r for r in e["related"] if r in ids and r != e["id"]][:8]
         # 用途（给不懂运镜的人按目的挑）
         e["intent"] = [x for x in intents.get(e["id"], []) if x in INTENTS]
         if not e["intent"]: problems.append(f"{e['id']}: data/intents.json 里没有用途标签")
@@ -119,7 +159,7 @@ def main():
         if "code" in ms: how.append(HOWS[2] if video else HOWS[3])
         e["how"] = how
     (ROOT / "library.json").write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
-    meta = {"total": len(items), "types": TYPES, "content": CONTENT, "genres": GENRES, "moods": MOODS, "levels": LEVELS, "intents": INTENTS, "hows": HOWS,
+    meta = {"total": len(items), "types": TYPES, "content": CONTENT, "genres": GENRES, "moods": MOODS, "levels": LEVELS, "intents": INTENTS, "hows": HOWS, "redirect": redirect,
             "built": __import__("datetime").date.today().isoformat()}
     (ROOT / "site" / "library.js").write_text(
         "window.LIB=" + json.dumps(items, ensure_ascii=False) + ";\nwindow.MODELS=" + json.dumps(models, ensure_ascii=False)
@@ -136,7 +176,8 @@ def main():
         f"## 怎么读（AI 直接抓下面的地址）\n- 全部条目（JSON 数组，约 1 MB）：{ONLINE}library.json\n- 各视频模型官方怎么控制运镜（JSON）：{ONLINE}models.json\n"
         f"- 某一条的网页：{ONLINE}#卡号\n- 示例片：{ONLINE} 加条目里 example.video 的路径\n- 字段说明：https://github.com/lixiaoshu125-lgtm/camera-move-library/blob/main/data/SCHEMA.md\n\n"
         f"## 用法\n\n{guide}\n\n## 条目索引（卡号｜中文名｜英文名｜类型｜用途｜怎么动）\n\n{index}\n", encoding="utf-8")
-    print(f"共 {len(items)} 条")
+    (ROOT / "site" / "redirect.json").write_text(json.dumps(redirect, ensure_ascii=False), encoding="utf-8")
+    print(f"共 {len(items)} 条（另有 {len(redirect)} 条并进主条目当拍法）")
     print("按来源：", dict(Counter(e["origin"] for e in items)))
     print("按类型：", dict(Counter(e["type"] for e in items).most_common()))
     print("示例：", dict(Counter((e.get('example') or {}).get('kind') for e in items)))
