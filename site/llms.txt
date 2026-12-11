@@ -55,7 +55,7 @@
 - adcam-push-in｜推镜头｜Push in (Dolly in)｜推拉｜口播画面不呆板、突出人物和情绪、展示产品细节｜摄影机整体往前移动、靠近主体，景别从大变小。
 - adcam-pull-out｜拉镜头｜Pull out (Dolly out)｜推拉｜揭晓、反转、结尾收住｜摄影机整体往后退、远离主体，景别从小变大。
 - adcam-pan｜横摇（摇镜头）｜Pan｜摇（横摇、俯仰）｜交代环境和场面｜机位不动，机身在水平方向左右转，像人站着转头看。
-- adcam-tilt｜俯仰摇（上下摇）｜Tilt｜摇（横摇、俯仰）｜突出人物和情绪、交代环境和场面｜机位不动，机身上下转，像人抬头或低头看。
+- adcam-tilt｜俯仰摇（上下摇）｜Tilt｜摇（横摇、俯仰）｜突出人物和情绪、交代环境和场面、显得巨大（尺度感）｜机位不动，机身上下转，像人抬头或低头看。
 - adcam-truck｜横移｜Truck (Lateral tracking)｜横移｜展示产品细节、交代环境和场面｜摄影机整体平行地向左或向右移动，镜头朝向不变。
 - adcam-pedestal｜升降｜Pedestal (Boom up-down)｜升降｜交代环境和场面、结尾收住、开场抓眼球｜整台摄影机垂直上升或下降（摇臂、升降柱），常常同时调整俯仰角。
 - adcam-zoom｜变焦推拉｜Zoom in / Zoom out｜变焦｜展示产品细节｜摄影机不动，只改变焦距，整张画面等比放大或缩小。
@@ -66,22 +66,22 @@
 - adcam-handheld｜手持｜Handheld｜手持与稳定器｜口播画面不呆板、跟着动作走、有速度感｜摄影机拿在手里，画面有不规则的小幅晃动。
 - adcam-whip-pan｜甩镜｜Whip pan (Swish pan)｜甩与急动｜镜头之间转场、跟着动作走、有速度感｜极快地左右（或上下）摇，中间几帧几乎全是运动模糊。
 - adcam-roll｜滚转（旋转镜头）｜Roll (Barrel roll)｜旋转翻滚｜镜头之间转场｜镜头绕着自己的光轴转，画面整体顺时针或逆时针旋转。
-- adcam-drone｜航拍｜Aerial / Drone shot｜航拍与FPV｜开场抓眼球、交代环境和场面｜从高空用无人机或直升机拍，常常同时在向前飞、上升或环绕。
+- adcam-drone｜航拍｜Aerial / Drone shot｜航拍与FPV｜开场抓眼球、交代环境和场面、显得巨大（尺度感）｜从高空用无人机或直升机拍，常常同时在向前飞、上升或环绕。
 - adcam-fpv｜FPV 穿越机｜FPV drone (Fly-through)｜航拍与FPV｜跟着动作走、有速度感、交代环境和场面、开场抓眼球｜穿越机贴着地面和物体高速飞行，可以俯冲、翻转、穿过门窗缝隙。
 - adcam-dolly-zoom｜滑动变焦（希区柯克变焦）｜Dolly zoom (Vertigo effect)｜滑动变焦｜揭晓、反转、突出人物和情绪｜一边推（或拉）机位，一边反向变焦，主体大小不变，背景却在拉伸或压缩。
 - adcam-screen-zoom｜界面放大｜Screen zoom / Digital punch-in｜界面与代码运镜｜展示产品细节｜后期在录屏或界面截图上做缩放和平移，把观众视线带到某个按钮、某行字上。
 - cm-hf-super-dolly-in｜超级推近｜Super Dolly In｜推拉｜开场抓眼球、展示产品细节｜摄影机整个往前冲，起点是远景，一口气推到主体的近景或特写，比普通推镜头距离长、速度快。
-- cm-hf-super-dolly-out｜超级拉远｜Super Dolly Out｜推拉｜揭晓、反转、结尾收住｜摄影机从主体特写一路快速后退，退到能看见整个环境的远景。
+- cm-hf-super-dolly-out｜超级拉远｜Super Dolly Out｜推拉｜揭晓、反转、结尾收住、显得巨大（尺度感）｜摄影机从主体特写一路快速后退，退到能看见整个环境的远景。
 - cm-hf-double-dolly｜两段式推进｜Double Dolly｜推拉｜开场抓眼球、展示产品细节｜先推一段，停一下，再往前推第二段，比一次推到底多一个节拍。
 - cm-hf-yoyo-zoom｜悠悠球变焦｜YoYo Zoom｜变焦｜开场抓眼球、揭晓、反转｜画面快速放大到主体，立刻又退回原来的景别，像悠悠球一收一放。
-- cm-hf-crane-over-head｜越过头顶的摇臂｜Crane Over The Head｜升降｜揭晓、反转、开场抓眼球｜摄影机从人物身后升起，越过他的头顶往前，最后看到他正在看的东西。
+- cm-hf-crane-over-head｜越过头顶的摇臂｜Crane Over The Head｜升降｜揭晓、反转、开场抓眼球、显得巨大（尺度感）｜摄影机从人物身后升起，越过他的头顶往前，最后看到他正在看的东西。
 - cm-hf-wiggle｜轻晃｜Wiggle｜手持与稳定器｜口播画面不呆板｜摄影机围着主体做很小的、俏皮的左右晃动，不是手持那种杂乱抖，更有节奏。
 - cm-hf-through-object-in｜穿过物体推进｜Through Object In｜穿越｜镜头之间转场、开场抓眼球｜摄影机向前飞，穿过前景物体上的洞或缝隙，把后面的主体显出来。
 - cm-hf-through-object-out｜穿过物体退出｜Through Object Out｜穿越｜镜头之间转场、揭晓、反转｜摄影机倒着飞，从主体身边退出，穿过前景物体的洞，露出更大的场景。
 - cm-hf-head-tracking｜头部锁定跟拍｜Head Tracking｜跟拍｜跟着动作走、有速度感、突出人物和情绪｜摄影机一直盯着人的脸，不管他怎么走怎么转，脸在画面里的位置和大小基本不变。
 - cm-hf-eyes-in｜推进眼睛｜Eyes In｜推拉｜突出人物和情绪、镜头之间转场｜镜头向人脸推进，最后停在眼睛的极近特写上。
 - cm-hf-mouth-in｜推进嘴部｜Mouth In｜推拉｜突出人物和情绪、镜头之间转场｜镜头向人脸推进，停在嘴部特写：说话、咬东西、涂口红。
-- cm-dji-dronie｜后拉升空｜Aerial pull-back (Dronie)｜航拍与FPV｜交代环境和场面、结尾收住｜无人机锁定人物，先倒着飞、同时升高，镜头一直看着他，最后人越来越小、环境越来越大。
+- cm-dji-dronie｜后拉升空｜Aerial pull-back (Dronie)｜航拍与FPV｜交代环境和场面、结尾收住、显得巨大（尺度感）｜无人机锁定人物，先倒着飞、同时升高，镜头一直看着他，最后人越来越小、环境越来越大。
 - cm-dji-helix｜螺旋上升｜Helix (Orbit + rise)｜环绕｜交代环境和场面、开场抓眼球｜边绕主体转，边往上爬，轨迹是一条螺旋线，半径逐步变大。
 - cm-dji-boomerang｜回旋镖（Boomerang）｜DJI QuickShots Boomerang｜环绕｜交代环境和场面、开场抓眼球｜无人机绕主体飞一个椭圆，远端升高、近端降下，最后回到起点，像回旋镖。
 - cm-dji-asteroid｜小星球（小行星）｜Tiny planet (Asteroid)｜航拍与FPV｜镜头之间转场、开场抓眼球｜无人机倒飞升高到设定位置，拍一张全景，之后画面从地面特写‘翻’成一个小星球，再降回主体。
@@ -90,11 +90,11 @@
 - cm-dji-activetrack｜智能跟随（ActiveTrack）｜DJI FocusTrack ActiveTrack｜跟拍｜跟着动作走、有速度感｜无人机自己追着人、车、船飞，保持固定的距离和高度，可从后面、前面或侧面跟。
 - cm-osmo-fpv｜稳定器 FPV 模式｜DJI Osmo FPV mode｜手持与稳定器｜跟着动作走、有速度感｜稳定器三个轴都跟着手的动作转，手一斜画面就一斜，拍出像穿越机的飞行感。
 - cm-osmo-panorama｜全景拍摄｜DJI Osmo Panorama｜摇（横摇、俯仰）｜交代环境和场面｜镜头缓慢地水平摇过一个大场景，常拼成一张很宽的画面。
-- cm-low-angle-push｜低角度前推｜Low-angle push-in｜推拉｜突出人物和情绪、开场抓眼球｜手机或相机贴近地面，向前推近主体，镜头略微仰起。
-- cm-ground-glide｜贴地滑行｜Ground glide｜横移｜跟着动作走、有速度感、展示产品细节｜镜头贴地、侧着滑过，前景的地面纹理飞快掠过，主体在后。
+- cm-low-angle-push｜低角度前推｜Low-angle push-in｜推拉｜突出人物和情绪、开场抓眼球、显得巨大（尺度感）｜手机或相机贴近地面，向前推近主体，镜头略微仰起。
+- cm-ground-glide｜贴地滑行｜Ground glide｜横移｜跟着动作走、有速度感、展示产品细节、显得巨大（尺度感）｜镜头贴地、侧着滑过，前景的地面纹理飞快掠过，主体在后。
 - cm-orbit-pullback｜环绕拉远｜Orbit and pull back｜组合与一镜到底｜揭晓、反转、结尾收住｜镜头一边绕着主体转一小段，一边向后拉开，终点是更大的景别。
 - cm-overhead-spin-rise｜俯视旋转上升｜Overhead spin-rise｜旋转翻滚｜开场抓眼球、揭晓、反转｜镜头垂直向下看，一边升高一边绕光轴转，主体变小，地面图案转成几何画面。
-- cm-foreground-pass｜穿过前景｜Push through foreground｜穿越｜镜头之间转场、揭晓、反转｜镜头从一片前景（树叶、栏杆、人群）背后向前或侧向穿过去，主体随后清晰出现。
+- cm-foreground-pass｜穿过前景｜Push through foreground｜穿越｜镜头之间转场、揭晓、反转、显得巨大（尺度感）｜镜头从一片前景（树叶、栏杆、人群）背后向前或侧向穿过去，主体随后清晰出现。
 - cm-reflection-flip｜倒影翻转｜Reflection flip｜旋转翻滚｜镜头之间转场、揭晓、反转｜镜头先拍到水面或镜子里的倒影，再随着旋转翻转 180 度，倒影变成现实。
 - cm-low-angle-spin｜仰拍转圈｜Low-angle spin｜环绕｜突出人物和情绪、开场抓眼球｜镜头放得很低、向上看，围着主体绕一圈，天空和建筑在背景里转。
 - cm-ken-burns｜Ken Burns 推移｜Ken Burns effect｜界面与代码运镜｜口播画面不呆板、突出人物和情绪｜把一张静图在画面里缓慢放大并轻微平移，让图片看起来在动。
@@ -141,20 +141,20 @@
 - cm-fall-back｜后仰倒下｜Falling back / Fall-away tilt｜第一人称与装机｜揭晓、反转、突出人物和情绪｜第一人称视角，镜头向后、向上仰倒，视线从人物或前方一路掉到天空，像被击倒后仰面倒地。
 - cm-pull-focus-reveal｜焦外入场揭示｜Focus-pull reveal / Out-of-focus entrance｜焦点与景深｜揭晓、反转｜画面一开始全是虚焦，焦点缓缓拉到主体上，主体由模糊变清晰，仿佛浮现。
 - cm-split-diopter｜分屏屈光镜｜Split diopter｜焦点与景深｜突出人物和情绪、交代环境和场面｜在镜头前加半片近摄镜，让画面一侧近处主体、另一侧远处主体同时清晰，中间有一条模糊的过渡带。
-- cm-tilt-shift｜移轴微缩｜Tilt-shift / Miniature effect｜镜头焦段与构图｜交代环境和场面｜只保留画面一条带清晰，上下两头虚化，加上高俯视角和提高饱和，让真实城市像模型玩具。
+- cm-tilt-shift｜移轴微缩｜Tilt-shift / Miniature effect｜镜头焦段与构图｜交代环境和场面、显得小巧、像模型｜只保留画面一条带清晰，上下两头虚化，加上高俯视角和提高饱和，让真实城市像模型玩具。
 - cm-shutter-drag｜慢门拖影｜Shutter drag (Low shutter)｜速度与时间｜跟着动作走、有速度感｜用慢快门拍摄移动的人或灯光，主体留下一道长长的虚影，背景相对清晰（或反过来）。
 - cm-drunk-pov｜醉酒主观｜Drunk POV｜第一人称与装机｜突出人物和情绪｜第一人称，画面摇晃、重影、焦点飘忽，视线跟不上，走路歪斜。
 - cm-animal-pov｜动物主观｜Animal POV｜第一人称与装机｜突出人物和情绪、交代环境和场面｜视点降到动物的高度，贴地、快速、转向灵敏，常带有鱼眼或色彩变化。
 - cm-object-pov｜物体主观｜Object POV｜第一人称与装机｜展示产品细节、揭晓、反转｜视角挂在一个物体上（球、箭、子弹、快递包裹），随它的运动一起飞、滚、落。
 - cm-cross-axis｜越轴运动｜Crossing the 180° line with movement｜组合与一镜到底｜揭晓、反转｜用镜头移动本身把机位从对话轴线的一侧移到另一侧，不靠硬切，所以观众不会迷失。
 - cm-push-rise｜推升｜Push in + rise / Push and boom up｜组合与一镜到底｜开场抓眼球、揭晓、反转｜镜头一边向前推，一边抬高，视线从平视逐渐变成俯视，景别收紧的同时视角升高。
-- cm-pull-rise｜拉升｜Pull back + rise / Jib up and back｜组合与一镜到底｜结尾收住、交代环境和场面｜镜头向后拉的同时升高，主体越来越小，周围环境逐渐显露。
+- cm-pull-rise｜拉升｜Pull back + rise / Jib up and back｜组合与一镜到底｜结尾收住、交代环境和场面、显得巨大（尺度感）｜镜头向后拉的同时升高，主体越来越小，周围环境逐渐显露。
 - cm-pan-push｜摇推同步｜Pan + push in｜组合与一镜到底｜揭晓、反转、突出人物和情绪｜镜头一边向前推，一边往一侧摇，视线一路扫向新的目标并靠近。
 - cm-orbit-push｜环绕推近（螺旋推进）｜Orbit + push in (Corkscrew)｜组合与一镜到底｜开场抓眼球、突出人物和情绪｜镜头一边绕主体转，一边向主体靠近，景别在转的同时变小。
 - cm-follow-orbit｜跟拍转环绕｜Follow into orbit｜组合与一镜到底｜跟着动作走、有速度感、突出人物和情绪｜先从背后跟着走的人，随后绕到他侧面、再绕到正面，把背影转成正脸。
 - cm-crane-pan｜升降加摇｜Crane up + tilt/pan｜组合与一镜到底｜交代环境和场面、揭晓、反转｜镜头升起或降下的同时摇动镜头，使主体始终在画面里同一位置，或把视线从一处带到另一处。
 - cm-truck-pan｜横移盯主体｜Truck + pan to keep subject｜横移｜突出人物和情绪、展示产品细节｜镜头横向移动的同时机身朝主体摇动，主体在画面里不动，背景快速经过。
-- cm-foreground-truck｜前景掠过横移｜Truck past foreground｜横移｜展示产品细节、交代环境和场面｜镜头横向移动，近处的栏杆、树枝、柱子不断从画面前掠过，主体在背景里时隐时现。
+- cm-foreground-truck｜前景掠过横移｜Truck past foreground｜横移｜展示产品细节、交代环境和场面、显得巨大（尺度感）｜镜头横向移动，近处的栏杆、树枝、柱子不断从画面前掠过，主体在背景里时隐时现。
 - cm-compound-move｜综合运动镜头｜Compound camera movement｜组合与一镜到底｜开场抓眼球、展示产品细节｜一个镜头里把推、拉、摇、移、升降等几种运动接连或同时用，机位和镜头方向不断变化，直到把几处内容都交代完。
 - cm-whip-transition｜甩镜转场｜Whip pan transition｜转场式运镜｜镜头之间转场｜上一镜末尾向一侧猛甩、画面全是模糊条纹；下一镜从同一方向的模糊中甩出来、落定，两镜用甩的模糊接在一起。
 - cm-occlusion-transition｜遮挡转场｜Wipe transition (Occlusion)｜转场式运镜｜镜头之间转场｜人、车、柱子或其他物体从镜头前擦过，把整个画面挡住的瞬间切到下一个镜头，下一镜物体再移开，露出新场景。
@@ -176,10 +176,10 @@
 - seedcam-act03-crashzoomfight｜打斗急推甩镜｜Crash zoom and whip (fight)｜甩与急动｜跟着动作走、有速度感、揭晓、反转｜手持双人镜头里，拳头命中的瞬间镜头在 0.2 秒内猛推到拳头和头部，停约 1 秒，再随着人倒下快速甩下去，接一个低位广角。
 - seedcam-act04-sprintdollyzoom｜冲刺滑动变焦｜Sprint dolly zoom｜滑动变焦｜跟着动作走、有速度感｜摄影机退着领跑，一边后拉一边把焦段从广角拉到长焦，跑步的人景别不变，身后远处的大门却越来越大、越逼越近。
 - seedcam-act05-parkourtrack｜跑酷跟拍｜Parkour track｜跟拍｜跟着动作走、有速度感｜摄影机装在车上，在人侧面约 5 米处平行跟着跑，全景完整拍下他冲刺、爬上石块、跳下翻滚再继续跑，一镜到底。
-- seedcam-act06-herolowarc｜英雄低位弧线｜Hero low arc｜环绕｜开场抓眼球、突出人物和情绪｜摄影机贴着地面、微微仰拍，在迎面走来的人前方画出约 80° 的弧线，弧线中段人的步伐放慢一拍再恢复。
+- seedcam-act06-herolowarc｜英雄低位弧线｜Hero low arc｜环绕｜开场抓眼球、突出人物和情绪、显得巨大（尺度感）｜摄影机贴着地面、微微仰拍，在迎面走来的人前方画出约 80° 的弧线，弧线中段人的步伐放慢一拍再恢复。
 - seedcam-act07-fightcoverage｜打斗分镜覆盖｜Fight coverage｜组合与一镜到底｜跟着动作走、有速度感｜一套四五个镜头讲清一场对打：先手持远景交代位置，再过肩看出拳，再特写关键一击，最后单人镜头拍倒下，全都在同一侧不越轴。
 - seedcam-act08-falldrop｜坠落镜头｜Fall drop｜升降｜揭晓、反转、跟着动作走、有速度感｜一个人被打倒后向后倒，摄影机落后一拍，跟着从 1.45 米快速降到离地 0.24 米，落在他头旁，随后焦点转到站着的那个人。
-- seedcam-ang01-extremewide｜大远景｜Extreme wide shot (EWS)｜景别｜交代环境和场面、开场抓眼球、结尾收住｜摄影机离得很远（约 40 米）固定不动，人只占画面高度的二十分之一，地点才是主角。
+- seedcam-ang01-extremewide｜大远景｜Extreme wide shot (EWS)｜景别｜交代环境和场面、开场抓眼球、结尾收住、显得巨大（尺度感）｜摄影机离得很远（约 40 米）固定不动，人只占画面高度的二十分之一，地点才是主角。
 - seedcam-ang02-wide｜远景｜Wide shot (WS)｜景别｜交代环境和场面、口播画面不呆板｜整个人完整入镜，周围场景也在，镜头固定在平视高度。
 - seedcam-ang03-full｜全景（全身）｜Full shot (FS)｜景别｜突出人物和情绪、展示产品细节｜从头到脚拍全身，脚刚好留在画面下边缘之内，机位约 6 米。
 - seedcam-ang04-cowboy｜中全景（牛仔镜头）｜Cowboy shot (Medium wide)｜景别｜口播画面不呆板、展示产品细节｜画面下边缘落在大腿中部，手和脸都在画面里，机位约 4 米。
@@ -188,20 +188,20 @@
 - seedcam-ang07-closeup｜特写｜Close-up (CU)｜景别｜突出人物和情绪、结尾收住｜画面里只剩一张脸，机位约 2 米，浅景深，眼睛在画面上三分之一。
 - seedcam-ang08-extremecloseup｜大特写｜Extreme close-up (ECU)｜景别｜展示产品细节、突出人物和情绪｜只拍一个细节，比如两只眼睛，机位约 1 米，对焦范围极薄。
 - seedcam-ang10-eyelevel｜平视｜Eye level｜角度机位｜口播画面不呆板｜摄影机和人眼同高，画面水平，不仰不俯。
-- seedcam-ang11-birdseye｜顶视俯拍（上帝视角）｜Top-down (Bird's-eye view)｜角度机位｜展示产品细节、交代环境和场面｜摄影机在正上方约 14 米垂直向下拍，固定不动，人走过画面，像在看一张地图。
-- seedcam-ang12-wormseye｜贴地仰拍（虫视）｜Worm's-eye view｜角度机位｜突出人物和情绪、开场抓眼球｜摄影机贴在离地 12 厘米处，距脚下 2 米，向上仰约 40° 看着人的脸，人高高耸立。
+- seedcam-ang11-birdseye｜顶视俯拍（上帝视角）｜Top-down (Bird's-eye view)｜角度机位｜展示产品细节、交代环境和场面、显得小巧、像模型｜摄影机在正上方约 14 米垂直向下拍，固定不动，人走过画面，像在看一张地图。
+- seedcam-ang12-wormseye｜贴地仰拍（虫视）｜Worm's-eye view｜角度机位｜突出人物和情绪、开场抓眼球、显得巨大（尺度感）｜摄影机贴在离地 12 厘米处，距脚下 2 米，向上仰约 40° 看着人的脸，人高高耸立。
 - seedcam-ang13-profile｜侧面｜Profile｜角度机位｜突出人物和情绪｜摄影机在人的正侧面（90°）平视拍中近景，面朝的方向前留出空间。
 - seedcam-ang14-threequarter｜四分之三侧脸｜Three-quarter｜角度机位｜口播画面不呆板、突出人物和情绪｜摄影机在人脸斜前方约 40°，略高于眼睛，拍中近景。
 - seedcam-ang15-frombehind｜背影｜From behind｜角度机位｜开场抓眼球、镜头之间转场｜摄影机在人身后约 3 米平视拍中景，肩膀占画面下三分之一，和他一起面向前方。
 - seedcam-ang16-dutchlow｜低位荷兰角｜Dutch and low｜角度机位｜突出人物和情绪｜摄影机在人眼下方约 1.1 米，镜头顺时针歪了约 14°，用 20mm 广角拍中景，房间斜、人压过来。
 - seedcam-ang17-upsidedown｜倒置镜头｜Upside-down｜角度机位｜揭晓、反转｜摄影机整个翻转 180° 后固定，地平线在上方，中景里的人是倒着的。
-- seedcam-ang20-superwide｜超广角｜Ultra-wide lens (14 mm)｜镜头焦段与构图｜交代环境和场面｜用 14mm 超广角、约 1.4 米近距离拍中景：脸大、背景被拉开、边缘线条向外倾斜。
+- seedcam-ang20-superwide｜超广角｜Ultra-wide lens (14 mm)｜镜头焦段与构图｜交代环境和场面、显得巨大（尺度感）｜用 14mm 超广角、约 1.4 米近距离拍中景：脸大、背景被拉开、边缘线条向外倾斜。
 - seedcam-ang21-ultrawidecloseup｜超广角近脸｜Ultra wide close-up (10 mm)｜镜头焦段与构图｜突出人物和情绪｜用 10mm 超广角贴到约 0.5 米拍脸：鼻子很大、耳朵向两边缩小，变形夸张。
 - seedcam-ang22-fisheye｜鱼眼｜Fisheye lens｜镜头焦段与构图｜开场抓眼球、跟着动作走、有速度感｜用 8mm 鱼眼，约 1 米近距离拍中景：中心的人基本正常，边缘的直线向外弯成弧形。
 - seedcam-ang23-fisheyelow｜低位鱼眼滑板镜头｜Fisheye low (skate-cam)｜镜头焦段与构图｜开场抓眼球、跟着动作走、有速度感｜8mm 鱼眼放到比眼睛低约 0.9 米，在人身后约 2 米跟着走，带一点手持的抖，地面飞快掠过，地平线是弯的。
 - seedcam-ang24-peephole｜门镜视角｜Peephole｜镜头焦段与构图｜开场抓眼球｜用 5mm 鱼眼放在约 1.5 米高、从门内往外看，来访的人在 6 秒里从 8 米外走到 2 米，从小变大。
 - seedcam-ang25-securitycam｜监控镜头｜Security camera｜角度机位｜交代环境和场面｜摄影机装在房间角落约 3.6 米高，用 12mm 半鱼眼向下约 30° 拍，人穿过房间。
-- seedcam-ang26-longlens｜长焦压缩｜Telephoto (Long lens)｜镜头焦段与构图｜交代环境和场面｜用 135mm 长焦在约 14 米外拍中景：纵深被压扁，人和背后的树像贴在一起。
+- seedcam-ang26-longlens｜长焦压缩｜Telephoto (Long lens)｜镜头焦段与构图｜交代环境和场面、显得巨大（尺度感）｜用 135mm 长焦在约 14 米外拍中景：纵深被压扁，人和背后的树像贴在一起。
 - seedcam-ang27-telephotocloseup｜超长焦近景｜Telephoto close-up (200 mm)｜镜头焦段与构图｜突出人物和情绪｜用 200mm 在约 30 米外拍特写，背景被虚成一片色块。
 - seedcam-ang30-hiplevel｜腰部机位｜Hip level｜角度机位｜展示产品细节｜摄影机放在离地约 1 米处（比眼睛低 0.65 米），平拍中景，脸还要留在画面上三分之一。
 - seedcam-ang31-kneelevel｜膝盖机位｜Knee level｜角度机位｜交代环境和场面、突出人物和情绪｜摄影机离地约 0.5 米（比眼睛低 1.15 米），拍全身，视角低而贴近地面。
