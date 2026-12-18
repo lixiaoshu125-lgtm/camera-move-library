@@ -22,7 +22,7 @@
    drone      航拍拉远升起    from(4) to(14) height(1.6) height_to(9)
    turntable  产品转台        dist(4.5) —— 机位不动，主体自己转
    pov        第一人称        mode("walk" | "look")
-   所有预设通用：fov(40) height subject("still"|"walk"|"run"|"spin"|"car") shake(0–2) dur(4 秒) ease("inout"|"linear"|"in"|"out"|"snap")
+   所有预设通用：fov(40) height subject("still"|"walk"|"run"|"spin"|"settle"|"car") shake(0–2) dur(4 秒) ease("inout"|"linear"|"in"|"out"|"snap")
                cut(0–1：到这个时刻换场景，转场式运镜用)
    关键帧写法：{"keys":[{"t":0,"pos":[x,y,z],"look":[x,y,z],"fov":40,"roll":0},…], "rel":true(坐标跟着主体走), 其余通用参数同上}
 */
@@ -114,6 +114,7 @@
     if (m === 'run') return { x: lerp(-5, 5, t), rot: 90, face: 1 };
     if (m === 'car') return { x: lerp(-8, 8, t), rot: 90, car: 1 };
     if (m === 'spin') return { x: 0, rot: t * 360 };
+    if (m === 'settle') { const u = Math.min(1, t / 0.35); return { x: 0, rot: -75 * Math.pow(1 - u, 3) }; }  // 入场转正：前 35% 从侧面快速转到正面（先快后慢），之后停稳；配 ease:'linear'
     return { x: 0, rot: 0 };
   }
 
