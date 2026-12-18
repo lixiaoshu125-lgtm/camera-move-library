@@ -1,0 +1,139 @@
+[
+ {
+  "id": "cm-object-tether",
+  "name_cn": "物体牵引",
+  "name_en": "Object-led camera (tethered to a moving object)",
+  "aliases": [
+   "物体带路",
+   "跟着物体走",
+   "牵引镜头",
+   "跟着水滴落",
+   "跟着眼泪落",
+   "跟着触角升",
+   "顺着手臂飞",
+   "交棒",
+   "物体接力",
+   "object-led camera",
+   "follow the object",
+   "ride along with the object",
+   "match the falling drop",
+   "camera tethered to object"
+  ],
+  "type": "跟拍",
+  "level": "进阶",
+  "summary": "镜头贴着画面里一个正在动的小东西（水滴、触角、伸出的手）一起走，它始终在画面中间、大小不变；它碰到下一个东西时镜头停住，景别也换好了。有这个「碰到、停住、换景别」的终点才算这一种，一直跟着不停的是普通跟拍。",
+  "feel": "想要的效果是被它牵着走过去，景别跨度大也不觉得断。",
+  "content": [
+   "动画",
+   "奇幻科幻",
+   "产品特写",
+   "人物/时尚"
+  ],
+  "genres": [
+   "剧情短片",
+   "MV与时尚片",
+   "品牌片",
+   "产品广告"
+  ],
+  "mood": [
+   "沉浸代入",
+   "炫技眩晕"
+  ],
+  "pairs": "起点常是微距，停点交给下一个主体，再接拉远交代是谁、在哪；想用来串成不切的长镜头时，交接处可以配一个短音效（啪嗒、咔哒）。",
+  "pitfalls": "以下是我们的推断，没试过：①写成「镜头就是这个东西」会变成物体主观，看不见它本身。②不写碰到什么、停在什么景别，模型不知道停在哪。③东西又小又快容易跟丢或半路跳接；可以试东西画大、动作写慢。光写「不切换画面」不保险：博主全片写了禁止切镜，成片仍有十几处跳接。④要连着牵好几次时：博主在 0–7 秒一段提示词里连写了四次（露珠下坠、触角上升、拉远、沿手臂上升），成片只有触角那段是连续的，其余都有像是跳接的地方；拆成几个镜头各牵一次再接会不会更稳，没试过。⑤飘的东西（叶子、羽毛）写「轻轻飘落，镜头跟着缓缓下沉」，别写快速下坠。",
+  "spot": "同一个东西一直在画面中间、大小不变，背景在掠过；镜头停时它正好碰到下一个东西。",
+  "confuse": "普通跟拍（一直跟着人或动物走，没有碰到下一个东西就停、景别不变，用跟拍卡）；物体主观（镜头就是它，看不到它）；坠落镜头（跟着人倒地）；普通升降、仰摇（画面里没有被跟着的东西）；对象跟踪锁定（后期钉住主体）。",
+  "prompt_cn": "【物体】从【起点】慢慢【落下 / 升起 / 伸出】，镜头和它保持同样的距离一起走，它始终在画面正中、大小不变，背景往反方向掠过；它碰到【下一个主体】时镜头停住，停在【特写 / 近景】。整个过程不切换画面。",
+  "prompt_en": "[object] slowly [drops / rises / extends] from [start]; the camera moves with it at a fixed distance, keeping it centered and the same size while the background streams past the other way; when it touches [next subject], the camera stops on a [close-up / medium close-up]. One continuous move, no cuts.",
+  "numbers": "《请慢一点》里每段约 1–1.5 秒，起点微距，停点是特写；片子更长时每段该给几秒没有数据，宁可写慢，别硬拉长。",
+  "models": [
+   "kling"
+  ],
+  "model_notes": {},
+  "example": {
+   "kind": "diagram",
+   "note": "程序画的示意动画：演示了两次牵引连起来（先跟着往下落、停住，再被带着往上升）；实际一个镜头建议只做一段",
+   "url": ""
+  },
+  "rig": {
+   "keys": [
+    {
+     "t": 0,
+     "pos": [
+      0.35,
+      1.65,
+      0.9
+     ],
+     "look": [
+      0.35,
+      1.6,
+      0
+     ],
+     "fov": 30
+    },
+    {
+     "t": 0.4,
+     "pos": [
+      0.35,
+      0.35,
+      0.9
+     ],
+     "look": [
+      0.35,
+      0.3,
+      0
+     ],
+     "fov": 30
+    },
+    {
+     "t": 0.55,
+     "pos": [
+      0.35,
+      0.35,
+      0.9
+     ],
+     "look": [
+      0.35,
+      0.3,
+      0
+     ],
+     "fov": 30
+    },
+    {
+     "t": 1,
+     "pos": [
+      0.05,
+      1.55,
+      1.1
+     ],
+     "look": [
+      0,
+      1.55,
+      0
+     ],
+     "fov": 34
+    }
+   ],
+   "ease": "inout"
+  },
+  "sources": [
+   {
+    "name": "《请慢一点》（博主称用可灵 4.5 文生视频出的 45 秒二维手绘动画，提示词在博主的飞书分享文档里，2026-12-17 抓取时能打开）",
+    "url": "https://my.feishu.cn/wiki/AkCDwQQWaimr1rkp3ivcRSIpnLb",
+    "date": "2026-12-17"
+   }
+  ],
+  "user_notes": [],
+  "related": [
+   "cm-object-pov",
+   "seedcam-act08-falldrop",
+   "adcam-pedestal",
+   "seedcam-obj11-tiltuptall",
+   "cm-hf-super-dolly-out",
+   "cm-locked-on"
+  ],
+  "origin": "new",
+  "look": "一滴水往下掉，镜头陪它一起掉，它一直在画面正中。",
+  "ad_tip": "设想（没人试过）：产品片里让一滴液体、一颗糖、一片花瓣把镜头从包装带到产品特写；片例是二维动画，实拍里液体落下的形变怎么写没有依据。"
+ }
+]

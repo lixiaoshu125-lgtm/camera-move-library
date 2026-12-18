@@ -142,6 +142,21 @@ def main():
         if not c["variants"]: del c["variants"]
     items = [e for e in items if e["id"] not in redirect]
     ids = {e["id"] for e in items}
+    # 片例：别人出片验证过的用法（data/film_refs.json，按卡号挂；片子的共同信息在 _films 里）
+    fr = load("film_refs.json", {})
+    films = fr.get("_films", {})
+    for i, refs in fr.items():
+        if i.startswith("_"): continue
+        e = by.get(redirect.get(i, i))
+        if not e: problems.append(f"film_refs.json: 没有卡号 {i}"); continue
+        for r in refs:
+            f = films.get(r.get("film"))
+            if not f: problems.append(f"film_refs.json: {i} 的片子 {r.get('film')} 不在 _films 里"); continue
+            g = next((x for x in e.setdefault("film_refs", []) if x["film"] == r["film"]), None)
+            if not g:
+                g = {"film": r["film"], **{k: f[k] for k in ("name", "model", "style", "url") if k in f}, "refs": []}
+                e["film_refs"].append(g)
+            g["refs"].append({k: v for k, v in r.items() if k != "film"})
     intents = load("intents.json", {})
     for e in items:
         e["related"] = list(dict.fromkeys(redirect.get(r, r) for r in e["related"]))

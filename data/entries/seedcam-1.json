@@ -499,7 +499,9 @@
    }
   ],
   "user_notes": [],
-  "related": [],
+  "related": [
+   "cm-object-tether"
+  ],
   "origin": "seedcam",
   "ad_tip": "游戏预告或灾难感广告的坠落、转折一刻。",
   "avatar_how": "",

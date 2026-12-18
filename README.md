@@ -92,7 +92,8 @@ python -I -X utf8 C:\Users\langh\repos\camera-move-library\tools\search.py 推�
 3. `python -I -X utf8 tools/build.py`，看输出的「问题 0 条」（明细在 `data/build-problems.txt`）；刷新看板看一眼；`python -I -X utf8 tools/missing_examples.py` 更新缺示例清单；提交并推送（推到 main 后在线版自动更新）。
 4. 公司运镜库更新了：把新的 `data.json` 存进 `research/内部/`，改 `tools/convert_adcam.py` 里的文件名重跑。
 5. 用户对某种运镜提了意见：写进 `data/user_notes.json` 对应卡号下（带日期、原话、哪条片子；只针对一条结果的照原样记，不写成规则），重跑 build。
-6. 模型出了新版本或换了写法：改 `data/models.json`（带出处和日期）和 `data/model_map.json`。
+6. 看到别人的片子用了某种运镜（有成片、最好有公开提示词）：写进 `data/film_refs.json`（格式见 `data/SCHEMA.md`「片例」），写清第几秒、成片看到了什么、原提示词大意，没出来的照实写，标「自家没试过」。
+7. 模型出了新版本或换了写法：改 `data/models.json`（带出处和日期）和 `data/model_map.json`。
 
 ## 规矩
 

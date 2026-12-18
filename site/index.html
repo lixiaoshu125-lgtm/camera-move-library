@@ -121,7 +121,7 @@ const sel = Object.fromEntries(FACETS.map(f => [f[0], new Set()]));
 let query = '', shown = [];
 const LV = {基础: 0, 进阶: 1, 组合: 2, 转场: 3, 角度景别: 4};
 
-function hay(e) { return e._h || (e._h = [e.id, e.name_cn, e.name_en, (e.aliases || []).join(' '), e.summary, e.feel, e.pairs, e.pitfalls, e.ad_tip, e.ad_use, e.type, (e.content || []).join(' '), (e.genres || []).join(' '), (e.intent || []).join(' '), (e.variants || []).map(v => v.summary).join(' '), e.prompt_en, e.prompt_cn, Object.values(e.model_notes || {}).join(' ')].join(' ').toLowerCase()); }
+function hay(e) { return e._h || (e._h = [e.id, e.name_cn, e.name_en, (e.aliases || []).join(' '), e.summary, e.feel, e.pairs, e.pitfalls, e.ad_tip, e.ad_use, e.type, (e.content || []).join(' '), (e.genres || []).join(' '), (e.intent || []).join(' '), (e.variants || []).map(v => v.summary).join(' '), e.prompt_en, e.prompt_cn, Object.values(e.model_notes || {}).join(' '), (e.film_refs || []).map(f => [f.name, f.style, (f.refs || []).map(r => r.seen + ' ' + (r.prompt_gist || '')).join(' ')].join(' ')).join(' ')].join(' ').toLowerCase()); }
 function score(e, ws) {
   let s = 0; const n = (e.name_cn + ' ' + e.name_en + ' ' + (e.aliases || []).join(' ')).toLowerCase();
   for (const w of ws) { if (!hay(e).includes(w)) return 0; s += n.includes(w) ? 10 : 1; if (e.name_cn === w) s += 20; }
@@ -200,6 +200,7 @@ function open(id) {
     ${row('常见搭配', e.pairs)}${row('容易翻车的地方', e.pitfalls)}
     ${row('怎么认', e.spot)}${row('容易和什么混', e.confuse)}${row('镜头参数', e.numbers)}
     ${(e.user_notes || []).length ? '<h4>用户提过的意见 / 我们试出来的</h4>' + e.user_notes.map(n => `<div class="un">${esc(n)}</div>`).join('') : ''}
+    ${(e.film_refs || []).length ? '<h4>别人片子里的用法（来自别人出的片，我们自己没试过；每条写了成片做没做到）</h4>' + e.film_refs.map(f => `<div class="un" style="border-color:var(--accent)"><b>${esc(f.name)}</b>　${esc(f.model || '')}${f.url ? ` <a href="${esc(f.url)}" target="_blank" rel="noopener">出处</a>` : ''}${f.style ? `<br><span class="note">${esc(f.style)}</span>` : ''}${(f.refs || []).map(r => `<div style="margin:6px 0 0"><b>${esc(r.time || '')}</b>：${esc(r.seen || '')}${r.prompt_gist ? `<br><span class="note">原提示词大意：${esc(r.prompt_gist)}</span>` : ''}${r.how_to ? `<br><span class="note">要借时怎么写：${esc(r.how_to)}</span>` : ''}${r.status ? `<br><span class="note">${esc(r.status)}</span>` : ''}</div>`).join('')}</div>`).join('') : ''}
     ${rel ? `<h4>相近的运镜</h4><p class="rel">${rel}</p>` : ''}
     ${clips ? `<h4>真实广告里的片段（公司运镜库，只记出处）</h4><ul style="margin:0;padding-left:18px;font-size:12.5px">${clips}</ul>` : ''}
     <h4>来源</h4><p class="note">${(e.sources || []).map(s => s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>（${esc(s.date || '')}）` : esc(s.name)).join('；')}</p>
