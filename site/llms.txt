@@ -1,6 +1,6 @@
 # 运镜库（camera-move-library）
 
-235 种运镜（镜头怎么动）：每条有中英名、别名、怎么动、观众感觉、适用内容和片种、搭配、容易翻车的地方、中英提示词、用途（intent）、怎么做出来（how）、各模型的专门写法（model_notes）、示例、来源。运镜名是通用叫法，任何视频模型都能照提示词写，不限于列出来的模型。给写镜头表和写 AI 视频提示词用。更新于 2026-12-18。
+235 种运镜（镜头怎么动）：每条有中英名、别名、怎么动、观众感觉、适用内容和片种、搭配、容易翻车的地方、中英提示词、用途（intent）、怎么做出来（how）、各模型的专门写法（model_notes）、示例、来源。运镜名是通用叫法，任何视频模型都能照提示词写，不限于列出来的模型。给写镜头表和写 AI 视频提示词用。更新于 2026-12-21。
 
 ## 怎么读（AI 直接抓下面的地址）
 - 全部条目（JSON 数组，约 1 MB）：https://lixiaoshu125-lgtm.github.io/camera-move-library/library.json
@@ -247,7 +247,7 @@
 - seedcam-cam37-sliderportrait｜滑轨脸部慢移｜Slider on the face｜横移｜口播画面不呆板、突出人物和情绪｜85mm长焦拍中近景，沿滑轨横向缓慢移动约0.9米，镜头对准眼睛，背景在人脸后面慢慢错开。
 - seedcam-cam38-pushtocloseup｜推到特写｜Push to the close-up｜推拉｜结尾收住、突出人物和情绪、口播画面不呆板｜镜头从中近景缓慢向前推到特写，眼睛始终在画面上三分之一处，推到只剩脸。
 - seedcam-cam39-whiptilt｜甩摇上拉｜Whip tilt｜甩与急动｜镜头之间转场｜三脚架不动，镜头用约0.35秒从中景猛地向上甩到天空，画面糊掉，镜头在模糊中结束。
-- seedcam-cam40-reversedollyzoom｜反向滑动变焦｜Reverse dolly zoom｜滑动变焦｜突出人物和情绪、结尾收住｜人物保持中近景大小不变，镜头从90mm变到32mm，同时摄影机后拉配合，身后的空间被展开。
+- seedcam-cam40-reversedollyzoom｜反向滑动变焦｜Reverse dolly zoom｜滑动变焦｜突出人物和情绪、结尾收住｜人物保持中近景大小不变，镜头从90mm变到32mm（变广），同时摄影机向前推近配合，身后的空间被展开、被推远。
 - seedcam-cam41-droneorbithigh｜航拍环绕｜Drone orbit (Circle / POI)｜航拍与FPV｜开场抓眼球、交代环境和场面｜无人机在9米高空，以固定半径在场地上空环绕180度，用24mm拍全景，主体始终在画面中央。
 - seedcam-cam42-dronedive｜航拍俯冲｜Drone dive｜航拍与FPV｜开场抓眼球｜从25米高空、14米外向主体俯冲，6秒内降到3.4米处的中远景，焦距从24mm收紧到50mm，先快后缓。
 - seedcam-cam43-dronerevealoverterrace｜航拍越崖揭示｜Drone reveal｜航拍与FPV｜揭晓、反转、交代环境和场面｜镜头从高大物体后面的低处向上升，约8秒升到14米，越过边缘，眼前展开整片场地，视线始终落在人物上。

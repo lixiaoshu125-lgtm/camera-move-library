@@ -910,7 +910,7 @@
     ],
     "type": "滑动变焦",
     "level": "进阶",
-    "summary": "人物保持中近景大小不变，镜头从90mm变到32mm，同时摄影机后拉配合，身后的空间被展开。",
+    "summary": "人物保持中近景大小不变，镜头从90mm变到32mm（变广），同时摄影机向前推近配合，身后的空间被展开、被推远。",
     "feel": "人没变，世界在往外退，像在告别或松开。",
     "content": [
       "人物/时尚",
@@ -926,12 +926,12 @@
       "炫技眩晕"
     ],
     "pairs": "接人物主观反应或空镜；配音乐渐弱、环境音变空。",
-    "pitfalls": "人物大小变了就破功了，诀窍就是人保持不变。多数模型只会做普通拉远，要写明人物大小不变、背景展开。变焦和后拉必须同步，两件事写在一句里模型常只做一个。",
+    "pitfalls": "人物大小变了就破功了，诀窍就是人保持不变。多数模型只会做普通拉远，要写明人物大小不变、背景展开。变焦和推近必须同步，两件事写在一句里模型常只做一个。（这一处 2026-12-21 改过，没在视频模型上验证：原写「后拉 + 焦距变广」，两样都让人变小、保不住大小，改成「推近 + 焦距变广」。要背景压近、世界收拢的是另一种：后拉 + 焦距变长。示例片是原作者的三维预演，没按新写法重出。）",
     "spot": "人物大小不变，背景越来越宽、越来越远。",
     "confuse": "普通拉镜头（人物变小）；正向滑动变焦（背景压缩）。",
-    "prompt_cn": "【主体】保持中近景大小不变，镜头焦距由长到短，同时摄影机向后拉，两者同步，主体不变大小，身后的空间向外展开。",
-    "prompt_en": "Reverse dolly zoom on [subject]: hold a medium close-up size while the lens widens from 90 mm to 32 mm and the camera pulls back to match, so the subject stays the same size and the space behind them opens out.",
-    "numbers": "中近景保持不变，焦距从90mm变到32mm，摄影机后拉配合，约5秒。",
+    "prompt_cn": "【主体】保持中近景大小不变，镜头焦距由长到短（变广），同时摄影机向前推近，两者同步，主体不变大小，身后的空间向外展开、被推远。",
+    "prompt_en": "Reverse dolly zoom on [subject]: hold a medium close-up size while the lens widens from 90 mm to 32 mm and the camera dollies in toward them to match, so the subject stays the same size and the space behind them opens out and recedes.",
+    "numbers": "中近景保持不变，焦距从90mm变到32mm，摄影机推近配合（距离约缩到原来的 1/3），约5秒。",
     "models": [
       "seedance"
     ],
