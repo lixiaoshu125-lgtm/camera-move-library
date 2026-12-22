@@ -12,9 +12,11 @@ import argparse, json, re, sys
 from collections import Counter
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import sou  # noqa: E402  搜索词怎么配、搜不到怎么说（七个库共用的做法，2026-12-22）
+
 ROOT = Path(__file__).resolve().parents[1]
-BOARD = "http://127.0.0.1:8771/site/index.html"
-ONLINE = "https://lixiaoshu125-lgtm.github.io/camera-move-library/"  # 在线版，没开本机看板时发这个
+ONLINE = "https://lixiaoshu125-lgtm.github.io/camera-move-library/"  # 在线版，不用开本机服务，#卡号 直接跳到那张卡
 _lib = _models = None
 LV = {"基础": 0, "进阶": 1, "组合": 2, "转场": 3, "角度景别": 4}
 
@@ -48,36 +50,73 @@ def brief(e):
             "用途": e.get("intent"), "怎么做": e.get("how"), "有专门写法的模型": e.get("native"), "示例": {"video": "有示例片", "link": "外链示例"}.get(ex.get("kind"), "只有示意动画"),
             **({"广告里出现次数": e["ad_count"]} if e.get("ad_count") is not None else {}),
             **({"有用户意见": len(e["user_notes"])} if e.get("user_notes") else {}),
-            "看板": f"{BOARD}#{e['id']}", "在线看": f"{ONLINE}#{e['id']}"}
+            "在线看": f"{ONLINE}#{e['id']}"}
+
+
+def _short(e):  # 单个字只在这里找：名字、别名
+    return " ".join([e["name_cn"], e["name_en"], *(e.get("aliases") or [])])
+
+
+# 筛选：(参数, 字段, 怎么比)；in = 包含（老规矩，「推拉」能对上「推拉 / 变焦」）
+FILTERS = (("type", "type", "in"), ("level", "level", "eq"), ("content", "content", "in"), ("genre", "genres", "in"),
+           ("model", "native", "eq"), ("intent", "intent", "in"), ("mood", "mood", "eq"))
+
+
+def _ok(e, arg, v):
+    if arg == "model":
+        return v in (e.get("native") or []) or (v == "code" and "code" in (e.get("models") or []))  # 只留这个模型有专门叫法 / 按钮的
+    key, mode = next((k, m) for a, k, m in FILTERS if a == arg)
+    x = e.get(key)
+    xs = x if isinstance(x, list) else [x]
+    return any((v == str(y)) if mode == "eq" else (v in str(y)) for y in xs if y)
 
 
 def search(query="", type="", level="", content="", genre="", model="", mood="", has_video=None, limit=20, intent=""):
-    items = lib()
-    if type: items = [e for e in items if type in e["type"]]
-    if level: items = [e for e in items if e["level"] == level]
-    if content: items = [e for e in items if any(content in c for c in e.get("content") or [])]
-    if genre: items = [e for e in items if any(genre in g for g in e.get("genres") or [])]
-    if model: items = [e for e in items if model in (e.get("native") or []) or (model == "code" and "code" in (e.get("models") or []))]  # 只留这个模型有专门叫法 / 按钮的；别的模型照通用提示词也能做
-    if intent: items = [e for e in items if any(intent in x for x in e.get("intent") or [])]
-    if mood: items = [e for e in items if mood in (e.get("mood") or [])]
+    L = lib()
+    f = {"type": type, "level": level, "content": content, "genre": genre, "model": model, "intent": intent, "mood": mood}
+    f = {k: v for k, v in f.items() if v}
+    for arg, v in f.items():  # 筛选词填错：列出能填的
+        key, mode = next((k, m) for a, k, m in FILTERS if a == arg)
+        if not any(_ok(e, arg, v) for e in L):
+            bad = sou.check_filter(arg, v, L, lambda e, k=key: e.get(k), "eq") or {}
+            return {"共找到": 0, "列出": [], **bad}
+    ws = sou.words(query)
+    if not ws and not f and has_video is None:
+        return sou.nothing(ws, len(L))
+    items = [e for e in L if all(_ok(e, a, v) for a, v in f.items())]
     if has_video is not None:
         items = [e for e in items if ((e.get("example") or {}).get("kind") == "video") == bool(has_video)]
-    words = [w for w in re.split(r"[\s,，、;；/]+", (query or "").lower()) if w]
-    if words:
-        def sc(e):
-            h = _hay(e); n = (e["name_cn"] + " " + e["name_en"] + " " + " ".join(e.get("aliases") or [])).lower()
-            if not all(w in h for w in words): return 0
-            return sum(10 if w in n else 1 for w in words) + (2 if e.get("ad_count") else 0) + (1 if e["level"] == "基础" else 0)
-        ranked = sorted(((sc(e), e) for e in items), key=lambda x: -x[0])
-        hit = [e for s, e in ranked if s > 0]
-        if not hit:  # 全部命中的没有，就放宽成命中任意一个词
-            hit = [e for e in items if any(w in _hay(e) for w in words)]
-        items = hit
+        f["has_video"] = has_video
+    fdesc = "、".join(f"{k}={v}" for k, v in f.items())
+    info = {}
+    got, wh = {}, {}
+    if not items:
+        info["没找到"] = f"筛选条件（{fdesc}）叠在一起一条都没有；每个单独剩：" + "，".join(
+            f"{a}={v} {sum(1 for e in L if _ok(e, a, v))} 条" for a, v in f.items() if a != "has_video")
+    elif ws:
+        scope = len(items)
+        rows, per = sou.rank(items, ws, _hay, _short)
+        rows, all_hit = sou.pick(rows, ws)
+        n = lambda e: (e["name_cn"] + " " + e["name_en"] + " " + " ".join(e.get("aliases") or [])).lower()
+        core = lambda e: " ".join([e.get("summary") or "", e.get("feel") or "", " ".join(e.get("intent") or []), " ".join(e.get("content") or []), e.get("type") or ""]).lower()
+        sc = lambda e, g: len(g) * 100 + sum(10 if w in n(e) else 3 if w in core(e) else 1 for w in g) + (2 if e.get("ad_count") else 0) + (1 if e["level"] == "基础" else 0)
+        rows = sorted(rows, key=lambda r: -sc(*r))
+        wh = {e["id"]: sou.snip(_hay(e), g, [n(e), core(e)]) for e, g in rows}
+        items = [e for e, _ in rows]
+        got = {e["id"]: g for e, g in rows}
+        info.update(sou.notes(ws, per, all_hit, len(rows), scope, f"筛选（{fdesc}）留下的" if fdesc else "运镜库"))
+        if not rows:
+            info["没找到"] = "没有命中：运镜库里没有和这些词相关的运镜，不要硬套。" + ("（去掉筛选条件再搜试试）" if f else "库是按手法写的（推、拉、环绕……），按目的说的词可能对不上，换成手法词或用 intent 筛选。")
     else:
         items = sorted(items, key=lambda e: (LV.get(e["level"], 9), -(e.get("ad_count") or -1)))
+        info["说明"] = f"没填搜索词，下面是筛选条件（{fdesc}）留下的全部，基础的、广告里常用的排前面。"
     limit = max(1, min(int(limit or 20), 80))
-    return {"共找到": len(items), "列出": [brief(e) for e in items[:limit]],
-            "下一步": "挑中后用 get（--get 卡号 / get_move）取提示词、翻车点、模型写法；给用户看就发「看板」链接。"}
+    show = items[:limit]
+    out = {"共找到": len(items), "总数说明": sou.total_line(len(items), len(show)) if items else "0 条", **info,
+           "列出": [{**brief(e), **({"中了": got[e["id"]]} if info.get("注意") else {}), **({"在哪中的": wh[e["id"]]} if wh.get(e["id"]) else {})} for e in show]}
+    out["下一步"] = ("挑中后用 get（--get 卡号 / get_move）取提示词、翻车点、模型写法；给用户看就发「在线看」链接。" if items
+                  else "库里没有就照实告诉用户没有，别拿不相干的卡顶；list_facets 看有哪些分类。")
+    return out
 
 
 def get(id):
@@ -93,7 +132,6 @@ def get(id):
     out = {k: v for k, v in e.items() if k not in ("rig", "src_file")}
     by = {x["id"]: x for x in lib()}
     out["related"] = [f"{r} {by[r]['name_cn']}" for r in e.get("related") or [] if r in by]
-    out["看板"] = f"{BOARD}#{e['id']}"
     out["在线看"] = f"{ONLINE}#{e['id']}"
     out["用的规矩"] = ("1) 一个镜头只写一种主运镜，运镜单独一句，写明起止景别 / 幅度 / 速度和停在哪；"
                     "2) 先按这一刻的情绪选运镜，全片要有变化；3) 生成任何视频前先报哪几段、怎么做、多少钱，等用户明确同意；"
@@ -112,7 +150,7 @@ def facets():
             "按哪家模型有专门写法": Counter(m for e in L for m in e.get("native") or []).most_common(),
             "按情绪": Counter(m for e in L for m in e.get("mood") or []).most_common(),
             "按示例": Counter((e.get("example") or {}).get("kind") for e in L).most_common(),
-            "模型键": {m["key"]: m["name"] for m in models()}, "看板": BOARD}
+            "模型键": {m["key"]: m["name"] for m in models()}, "在线看": ONLINE}
 
 
 def model_info(key=""):
@@ -139,7 +177,7 @@ def main():
     else: r = search(" ".join(a.query), a.type, a.level, a.content, a.genre, a.model, a.mood, None, a.limit, a.intent)
     if a.json or not (isinstance(r, dict) and "列出" in r):
         print(json.dumps(r, ensure_ascii=False, indent=1)); return
-    print(f"共找到 {r['共找到']} 条")
+    print("；".join(f"{k}：{v}" for k, v in r.items() if k not in ("列出", "下一步", "共找到")))
     for b in r["列出"]:
         print(f"- {b['id']}｜{b['名字']}（{b['英文']}）｜{b['类型']}·{b['级别']}｜{b['示例']}\n    {b['怎么动']}")
 

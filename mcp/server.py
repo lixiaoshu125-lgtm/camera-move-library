@@ -17,7 +17,7 @@ INSTRUCTIONS = ("运镜库：写镜头表的「运镜」栏、写视频提示词
                 "生成任何视频前先报哪几段、怎么做、多少钱，等用户明确同意。")
 STR = {"type": "string"}
 TOOLS = [
-    {"name": "search_moves", "description": "搜运镜。query 是关键词（中文名、英文名、别名、用途、情绪，空格分开）；其余是筛选，都可不填。不填 query 时基础的、广告里最常用的排前面。",
+    {"name": "search_moves", "description": "搜运镜。query 是关键词（中文名、英文名、别名、用途、情绪，空格分开）；其余是筛选，都可不填。只填筛选不填 query 时基础的、广告里最常用的排前面；什么都不填不返回结果。单个字只在名字、别名里找；多个词没有全中时给部分命中的并标「中了」；筛选词填错会列出能填的词。",
      "inputSchema": {"type": "object", "properties": {
          "query": STR, "type": {**STR, "description": "运动类型，如 推拉、环绕、跟拍、升降、变焦、转场式运镜、界面与代码运镜、景别、角度机位（list_facets 看全部）"},
          "level": {**STR, "description": "基础 / 进阶 / 组合 / 转场 / 角度景别"},
