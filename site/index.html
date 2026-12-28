@@ -150,7 +150,7 @@ function preview(e, big) {
   return `<div class="pv"><canvas width="${big ? 640 : 400}" height="${big ? 360 : 225}" data-rig="${esc(e.id)}"></canvas><span class="badge d">示意动画</span></div>`;
 }
 function card(e) {
-  return `<div class="card" data-id="${esc(e.id)}">${preview(e)}<div class="b"><div class="t">${esc(e.name_cn)}</div><div class="e">${esc(e.name_en)}</div><div class="s">${esc(e.summary)}</div><div class="tags"><span class="tag ty">${esc(e.type)}</span>${(e.variants || []).length ? `<span class="tag">并了 ${e.variants.length} 条重复的</span>` : ''}${e.ad_count ? `<span class="tag">广告里 ${e.ad_count} 次</span>` : ''}${(e.user_notes || []).length ? '<span class="tag" style="color:var(--ok)">有用户意见</span>' : ''}</div><div class="cp"><button data-copy="${esc(e.prompt_cn)}" data-l="复制中文提示词">复制中文提示词</button><button data-copy="${esc(e.prompt_en)}" data-l="复制英文">复制英文</button></div></div></div>`;
+  return `<div class="card" data-id="${esc(e.id)}">${preview(e)}<div class="b"><div class="t">${esc(e.name_cn)}</div><div class="e">${esc(e.name_en)}</div><div class="s">${esc(e.summary)}</div><div class="tags"><span class="tag ty">${esc(e.type)}</span>${(e.variants || []).length ? `<span class="tag">并了 ${e.variants.length} 条重复的</span>` : ''}${e.ad_count ? `<span class="tag">广告里 ${e.ad_count} 次</span>` : ''}${(e.user_notes || []).length ? '<span class="tag" style="color:var(--ok)">有用户意见</span>' : ''}${(e.tested || []).length ? `<span class="tag" title="${esc(e.tested_brief)}">验过：${esc(e.tested_brief.split('：')[0].split('（')[0].slice(0, 12))}</span>` : ''}</div><div class="cp"><button data-copy="${esc(e.prompt_cn)}" data-l="复制中文提示词">复制中文提示词</button><button data-copy="${esc(e.prompt_en)}" data-l="复制英文">复制英文</button></div></div></div>`;
 }
 const io = new IntersectionObserver(es => es.forEach(x => {
   const cv = x.target; if (!x.isIntersecting || cv._m) return;
@@ -199,6 +199,8 @@ function open(id) {
     ${row('广告里拿来干什么', e.ad_use || e.ad_tip)}${row('数字人口播里怎么用', e.avatar_how)}
     ${row('常见搭配', e.pairs)}${row('容易翻车的地方', e.pitfalls)}
     ${row('怎么认', e.spot)}${row('容易和什么混', e.confuse)}${row('镜头参数', e.numbers)}
+    ${(e.take || []).length ? '<h4>拿走这个</h4>' + e.take.map(k => `<div class="un"><b>${esc(k['样'] || '')}</b>（${esc(k['给'] || '')}）${esc(k['文'] || '')}${k['出自'] ? `<br><span class="note">出自：${esc(k['出自'])}</span>` : ''}</div>`).join('') : ''}
+    <h4>验过没</h4>${(e.tested || []).length ? e.tested.map(k => `<div class="un"><b>${esc(k['考'])}</b><br>${esc(k['数'])}（${esc(k['谁判'])}判）</div>`).join('') : '<div class="note">没验过：没进过「有卡对没卡」的考试，自家片子里也没有用过的记录。</div>'}
     ${(e.user_notes || []).length ? '<h4>用户提过的意见 / 我们试出来的</h4>' + e.user_notes.map(n => `<div class="un">${esc(n)}</div>`).join('') : ''}
     ${(e.film_refs || []).length ? '<h4>别人片子里的用法（来自别人出的片，我们自己没试过；每条写了成片做没做到）</h4>' + e.film_refs.map(f => `<div class="un" style="border-color:var(--accent)"><b>${esc(f.name)}</b>　${esc(f.model || '')}${f.url ? ` <a href="${esc(f.url)}" target="_blank" rel="noopener">出处</a>` : ''}${f.style ? `<br><span class="note">${esc(f.style)}</span>` : ''}${(f.refs || []).map(r => `<div style="margin:6px 0 0"><b>${esc(r.time || '')}</b>：${esc(r.seen || '')}${r.prompt_gist ? `<br><span class="note">原提示词大意：${esc(r.prompt_gist)}</span>` : ''}${r.how_to ? `<br><span class="note">要借时怎么写：${esc(r.how_to)}</span>` : ''}${r.status ? `<br><span class="note">${esc(r.status)}</span>` : ''}</div>`).join('')}</div>`).join('') : ''}
     ${rel ? `<h4>相近的运镜</h4><p class="rel">${rel}</p>` : ''}

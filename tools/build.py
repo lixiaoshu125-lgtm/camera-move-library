@@ -1,6 +1,6 @@
 """合库：data/entries/*.json → library.json + site/library.js，并检查字段。
 用法：python -I -X utf8 tools/build.py
-还会合进：data/user_notes.json（用户意见，按卡号挂）、data/overrides.json（对某条的手工修正）、data/models.json（各模型运镜写法）。
+还会合进：data/user_notes.json（用户意见，按卡号挂）、data/overrides.json（对某条的手工修正）、data/tested.json（验过没 / 拿走这个 / 考出来的别用，按卡号挂）、data/models.json（各模型运镜写法）。
 """
 import json, re, sys
 from collections import Counter
@@ -33,6 +33,7 @@ def main():
     mkeys = {m["key"] for m in models} | {"code"}
     notes = load("user_notes.json", {})
     over = load("overrides.json", {})
+    tested = load("tested.json", {})
     skip = set(load("skip.json", []))
     items, seen, problems = [], {}, []
     for f in sorted((ROOT / "data" / "entries").glob("*.json")):
@@ -79,6 +80,9 @@ def main():
             e.setdefault("user_notes", []); e.setdefault("related", []); e.setdefault("mood", [])
             e.setdefault("model_notes", {}); e.setdefault("origin", "new")
             e["user_notes"] = list(dict.fromkeys(e["user_notes"] + notes.get(i, [])))
+            tk = tested.get(i, {})  # 验过没：没有记录的一律写「没验过」，不把「没人点」当成验过
+            e["take"] = tk.get("take", []); e["tested"] = tk.get("tested", []); e["tested_brief"] = tk.get("brief") or "没验过"
+            if tk.get("avoid") and tk["avoid"] not in e["pitfalls"]: e["pitfalls"] = e["pitfalls"].rstrip() + " " + tk["avoid"]
             e["src_file"] = f.name
             # Sora 2 的 API 调研时查到已于 2026-09-24 关停（见 data/models.json），条目上不再列它
             e["models"] = [m for m in e.get("models") or [] if m != "sora"]
@@ -184,13 +188,13 @@ def main():
     (ROOT / "site" / "models.json").write_text(json.dumps(models, ensure_ascii=False), encoding="utf-8")
     (ROOT / "site" / ".nojekyll").write_text("", encoding="utf-8")
     guide = (ROOT / "给AI用.md").read_text(encoding="utf-8")
-    index = "\n".join(f"- {e['id']}｜{e['name_cn']}｜{e['name_en']}｜{e['type']}｜{'、'.join(e['intent'])}｜{e['summary']}" for e in items)
+    index = "\n".join(f"- {e['id']}｜{e['name_cn']}｜{e['name_en']}｜{e['type']}｜{'、'.join(e['intent'])}｜{e['summary']}｜验过没：{e['tested_brief']}" for e in items)
     (ROOT / "site" / "llms.txt").write_text(
         f"# 运镜库（camera-move-library）\n\n{len(items)} 种运镜（镜头怎么动）：每条有中英名、别名、怎么动、观众感觉、适用内容和片种、搭配、容易翻车的地方、"
         f"中英提示词、用途（intent）、怎么做出来（how）、各模型的专门写法（model_notes）、示例、来源。运镜名是通用叫法，任何视频模型都能照提示词写，不限于列出来的模型。给写镜头表和写 AI 视频提示词用。更新于 {meta['built']}。\n\n"
         f"## 怎么读（AI 直接抓下面的地址）\n- 全部条目（JSON 数组，约 1 MB）：{ONLINE}library.json\n- 各视频模型官方怎么控制运镜（JSON）：{ONLINE}models.json\n"
         f"- 某一条的网页：{ONLINE}#卡号\n- 示例片：{ONLINE} 加条目里 example.video 的路径\n- 字段说明：https://github.com/lixiaoshu125-lgtm/camera-move-library/blob/main/data/SCHEMA.md\n\n"
-        f"## 用法\n\n{guide}\n\n## 条目索引（卡号｜中文名｜英文名｜类型｜用途｜怎么动）\n\n{index}\n", encoding="utf-8")
+        f"## 用法\n\n{guide}\n\n## 条目索引（卡号｜中文名｜英文名｜类型｜用途｜怎么动｜验过没）\n\n{index}\n", encoding="utf-8")
     (ROOT / "site" / "redirect.json").write_text(json.dumps(redirect, ensure_ascii=False), encoding="utf-8")
     print(f"共 {len(items)} 条（另有 {len(redirect)} 条重复的并进了留下的那条）")
     print("按来源：", dict(Counter(e["origin"] for e in items)))

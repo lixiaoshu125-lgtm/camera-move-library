@@ -50,6 +50,8 @@ def brief(e):
             "用途": e.get("intent"), "怎么做": e.get("how"), "有专门写法的模型": e.get("native"), "示例": {"video": "有示例片", "link": "外链示例"}.get(ex.get("kind"), "只有示意动画"),
             **({"广告里出现次数": e["ad_count"]} if e.get("ad_count") is not None else {}),
             **({"有用户意见": len(e["user_notes"])} if e.get("user_notes") else {}),
+            **({"别用": e["pitfalls"][e["pitfalls"].index("别用"):]} if "别用" in (e.get("pitfalls") or "") else {}),
+            **({"拿走这个": e["take"][0]["文"]} if e.get("take") else {}), "验过没": e.get("tested_brief") or "没验过",
             "在线看": f"{ONLINE}#{e['id']}"}
 
 
@@ -179,7 +181,7 @@ def main():
         print(json.dumps(r, ensure_ascii=False, indent=1)); return
     print("；".join(f"{k}：{v}" for k, v in r.items() if k not in ("列出", "下一步", "共找到")))
     for b in r["列出"]:
-        print(f"- {b['id']}｜{b['名字']}（{b['英文']}）｜{b['类型']}·{b['级别']}｜{b['示例']}\n    {b['怎么动']}")
+        print(f"- {b['id']}｜{b['名字']}（{b['英文']}）｜{b['类型']}·{b['级别']}｜{b['示例']}｜验过没：{b['验过没']}\n    {b['怎么动']}" + (f"\n    {b['别用']}" if b.get('别用') else '') + (f"\n    拿走这个：{b['拿走这个']}" if b.get('拿走这个') else ''))
 
 
 if __name__ == "__main__":
