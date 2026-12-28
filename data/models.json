@@ -203,8 +203,8 @@
     "official": true
    }
   ],
-  "checked": "2026-12-07",
-  "confidence": "中。官方运镜词、预设名（英文）、4.0 参考视频运镜都查到；camera_control 参数取值来自 Apifox 镜像且是 2024 年旧版，现行哪些模型支持没查到；界面中文预设名没查到官方原文；Kling 4.0 的 API 命名没查到"
+  "checked": "2026-12-27",
+  "confidence": "中。官方运镜词、预设名（英文）、4.0 参考视频运镜都查到；camera_control 参数取值来自 Apifox 镜像且是 2024 年旧版，现行哪些模型支持没查到；界面中文预设名没查到官方原文；Kling 4.0 的 API 命名没查到 ｜2026-12-27 再试：kling.ai/document-api 的 API 页还是脚本渲染，读不到正文，camera_control 的取值和适用模型仍只有第三方镜像；官方运镜指南页（6 种基础 + 4 种大师运镜）重读过，和这里写的一致。"
  },
  {
   "key": "seedance",
@@ -705,7 +705,7 @@
   "key": "pixverse",
   "name": "PixVerse",
   "vendor": "爱诗科技 AIsphere",
-  "latest_version": "PixVerse V6（官方博客 2026-03-30 发布）；官网模型页列出 V6、R2、C1 等，没找到更新的 V6.x",
+  "latest_version": "官方 API 文档（2026-12-27 读）的 model 可选 v7、v6-max、c1、v6、v5.6、v5.5、v5-fast、v5、v4.5、v4、v3.5，示例用 v7；更新日志写 2026-10-22 加 V6-max，V7 哪天发布日志里没写。此前记的是 PixVerse V6（官方博客 2026-03-30 发布）。",
   "control": [
    "提示词",
    "API参数 camera_movement（预设枚举）",
@@ -717,7 +717,7 @@
    {
     "name": "camera_movement",
     "values": "horizontal_left, horizontal_right, vertical_up, vertical_down, zoom_in, zoom_out, crane_up, quickly_zoom_in, quickly_zoom_out, smooth_zoom_in, camera_rotation, robo_arm, super_dolly_out, whip_pan, hitchcock, left_follow, right_follow, pan_left, pan_right, fix_bg",
-    "note": "这 20 个值出自 Magnific 对 PixVerse V6 API 的转载文档（第三方），PixVerse 自家 API 页（docs.platform.pixverse.ai）读取失败 404；Runware 记载 V4/V4.5 有 21 个（含 auto_camera），各版本不完全一样",
+    "note": "这 20 个值出自 Magnific 对 PixVerse V6 API 的转载文档（第三方），PixVerse 自家 API 页（docs.platform.pixverse.ai）读取失败 404；Runware 记载 V4/V4.5 有 21 个（含 auto_camera），各版本不完全一样 ｜2026-12-27 读到了 PixVerse 自家 API 文档（docs.platform.pixverse.ai，llms.txt 可读）：现在的文生视频、图生视频接口参数表里**没有 camera_movement**（只有 model、prompt、duration、quality、seed、img_id / img_url、generate_audio_switch、generate_multi_clip_switch 等），示例都是把运镜写进提示词（\"Slow camera push toward the coast.\"）。官方更新日志只有一句「2025-06-21 Released camera-control parameters」。所以这 20 个值仍然只有第三方出处，而且在新模型上还收不收这个参数没有官方说法，用之前先试一条。",
     "url": "https://docs.magnific.com/api-reference/image-to-video/pixverse-v6/create.md"
    },
    {
@@ -862,7 +862,7 @@
    }
   ],
   "prompt_pattern": "官方模型页：图生视频要写明镜头是推、摇、俯仰、跟还是环绕（State whether the camera pushes in, pans, tilts, tracks, or circles.）；例「The camera slowly pushes in from the left.」；提示词最多 5000 字符。API 里也可直接用 camera_movement 选预设",
-  "limits": "V6 时长 1–15 秒；分辨率 360P–1080P；camera_movement 不能和 effect 同用（第三方）；各版本预设数量不同（V4/4.5 21 个，V5.5 20 个，V6 20 个）。没查到官方说明：PixVerse 自家 API 页的 camera_movement 完整列表与对应模型版本、界面 Camera 预设的中英文名称（docs.pixverse.ai 的 Camera 用户指南页只返回 Notion 空壳）。",
+  "limits": "V6 时长 1–15 秒；分辨率 360P–1080P；camera_movement 不能和 effect 同用（第三方）；各版本预设数量不同（V4/4.5 21 个，V5.5 20 个，V6 20 个）。没查到官方说明：PixVerse 自家 API 页的 camera_movement 完整列表与对应模型版本、界面 Camera 预设的中英文名称（docs.pixverse.ai 的 Camera 用户指南页只返回 Notion 空壳）。 2026-12-27 补：官方 API 文档现行的文生 / 图生视频页没有 camera_movement 参数，V7 示例靠提示词写运镜。",
   "sources": [
    {
     "title": "PixVerse V6 模型页（官方）",
@@ -872,6 +872,16 @@
    {
     "title": "PixVerse 发布 V6（官方博客）",
     "url": "https://pixverse.ai/en/blog/pixverse-launches-v6-advancing-ai-video-generation",
+    "official": true
+   },
+   {
+    "title": "PixVerse Platform Docs：Image-to-Video / Text-to-Video 接口（2026-12-27 读，参数表里没有 camera_movement）",
+    "url": "https://docs.platform.pixverse.ai/image-to-video-13016633e0.md",
+    "official": true
+   },
+   {
+    "title": "PixVerse Platform Docs：Changelog（2025-06-21 Released camera-control parameters）",
+    "url": "https://docs.platform.pixverse.ai/changelog-2394996m0.md",
     "official": true
    },
    {
@@ -890,8 +900,8 @@
     "official": false
    }
   ],
-  "checked": "2026-12-07",
-  "confidence": "低到中。枚举值来自第三方转载（Magnific），PixVerse 官方 API 页和 Camera 指南页读不到；官方模型页只有运镜词汇和写法"
+  "checked": "2026-12-27",
+  "confidence": "低到中。2026-12-27 官方 API 文档读到了：现行接口参数表里没有 camera_movement，运镜示例都写在提示词里；20 个枚举值仍只有第三方转载（Magnific），在 V7 / V6-max 上是否有效没有官方说法；界面 Camera 预设的名字还是没读到（Camera 指南页是 Notion 空壳）。"
  },
  {
   "key": "hunyuan",
@@ -1459,9 +1469,9 @@
   "params": [
    {
     "name": "concepts",
-    "values": "数组，每项带 key，例如 dolly_zoom；可用列表 GET /generations/concepts/list",
-    "note": "旧 Dream Machine API（ray-2 / ray-flash-2）。",
-    "url": "https://docs.lumalabs.ai/docs/video-generation"
+    "values": "数组，每项带 key。官方更新日志列出的 34 个 key：truck_left, truck_right, pan_left, pan_right, tilt_up, tilt_down, roll_left, roll_right, pedestal_up, pedestal_down, crane_up, crane_down, push_in, pull_out, zoom_in, zoom_out, orbit_left, orbit_right, dolly_zoom, handheld, static, bolt_cam, aerial_drone, aerial, tiny_planet, elevator_doors, pov, selfie, over_the_shoulder, overhead, low_angle, high_angle, ground_level, eye_level；现行完整列表用 GET /generations/concepts/list 取（要 API key，没调）",
+    "note": "旧 Dream Machine API（ray-2 / ray-flash-2）。可以一次传多个叠加，官方例子：pull_out + tilt_down、orbit_right + handheld（2026-12-27 读官方更新日志 Camera Concepts）。",
+    "url": "https://docs.lumalabs.ai/changelog/concepts.md"
    },
    {
     "name": "camera motion 列表接口",
@@ -1604,6 +1614,11 @@
     "official": true
    },
    {
+    "title": "Luma API 更新日志：Camera Concepts（34 个 concept key、怎么叠加，2026-12-27 读）",
+    "url": "https://docs.lumalabs.ai/changelog/concepts.md",
+    "official": true
+   },
+   {
     "title": "Introducing Ray3.2 Model & API",
     "url": "https://lumalabs.ai/news/introducing-ray-3-2",
     "official": true
@@ -1619,8 +1634,8 @@
     "official": true
    }
   ],
-  "checked": "2026-12-07",
-  "confidence": "中。预设名均为官方页面所列，但属 Ray2 时代，Ray3.2 的运镜现状没查到；Ray3.14 / Ray3.2 时间点来自 Luma 官方新闻页及媒体报道。"
+  "checked": "2026-12-27",
+  "confidence": "中。2026-12-27 在官方 API 文档核到 concepts 的 34 个 key 和叠加用法，但官方 API 参考的 model 仍只有 ray-2 / ray-flash-2；Ray3.2 有没有同样的运镜概念、清单是否一样，还是没查到官方说明。Ray3.14 / Ray3.2 时间点来自 Luma 官方新闻页及媒体报道。"
  },
  {
   "key": "pika",
@@ -1631,7 +1646,7 @@
    "提示词",
    "关键帧（Pikaframes，2–5 张）",
    "Pikaffects 效果",
-   "（旧）-camera 参数，仅第三方 2023 年说法"
+   "（旧）-camera 参数：2023 年 Discord 时代的第三方说法，现在的官方接口里没有"
   ],
   "params": [
    {
@@ -1649,7 +1664,7 @@
    {
     "name": "-camera（第三方 / 旧 Discord 时代）",
     "values": "zoom in | zoom out；pan up/down/left/right（可组合两个不冲突方向）；rotate cw/ccw/acw；zoom、pan、rotate 一次只能用一种",
-    "note": "第三方转述，official:false；-motion 1–4 控制运动强度。没查到 Pika 现行官网对 -camera 的说明，不确认在 2.5 / H3 里是否还有效。",
+    "note": "第三方转述，official:false；-motion 1–4 控制运动强度。2026-12-27 查官方开发者站：Pika 2.5 文生 / 图生视频的参数只有 prompt、negative_prompt、image、resolution、duration_s、aspect_ratio、seed；Pika H3 Flex 只有 prompt、duration、aspect_ratio、resolution、seed、rewrite、image、last_frame_image 等，都没有运镜参数。所以现在的接口里运镜只能写进提示词；-camera 在网页或旧版里还管不管用，没查到官方说明。",
     "url": "https://www.kombitz.com/2023/09/28/pika-labs-text-to-video-optional-parameters-with-examples/"
    },
    {
@@ -1657,6 +1672,12 @@
     "values": "见 presets",
     "note": "字段：pikaffect（必填）、image、seed、prompt_override。",
     "url": "https://dev.pika.art/llms/pika/pikaffects/image-to-video"
+   },
+   {
+    "name": "Pika 2.5 文生 / 图生视频（官方规格，2026-12-27 读）",
+    "values": "prompt；negative_prompt；image（图生）；resolution 480p/720p/1080p；duration_s 5/10；aspect_ratio 5:2/16:9/4:3/1:1/4:5/9:16；seed",
+    "note": "没有运镜参数。",
+    "url": "https://dev.pika.art/llms/pika/pika-2.5/text-to-video"
    }
   ],
   "presets": [
@@ -1704,6 +1725,11 @@
     "official": true
    },
    {
+    "title": "Pika 2.5 text-to-video / image-to-video 规格（2026-12-27 读，确认没有运镜参数）",
+    "url": "https://dev.pika.art/llms/pika/pika-2.5/text-to-video",
+    "official": true
+   },
+   {
     "title": "Pikaffects image-to-video 规格",
     "url": "https://dev.pika.art/llms/pika/pikaffects/image-to-video",
     "official": true
@@ -1724,8 +1750,8 @@
     "official": false
    }
   ],
-  "checked": "2026-12-07",
-  "confidence": "低。没找到 Pika 官方对 -camera 或运镜词的说明；运镜参数只有 2023 年第三方来源；版本以开发者站目录为准但未标注 latest。"
+  "checked": "2026-12-27",
+  "confidence": "中低。2026-12-27 在官方开发者站核到：Pika 2.5 和 H3 Flex 的接口都没有运镜参数，运镜只能写提示词；官方没有运镜词表，只有示例提示词里的两句；旧的 -camera 参数只有 2023 年第三方来源；哪个算最新版目录里没标。"
  },
  {
   "key": "higgsfield",
@@ -2318,7 +2344,7 @@
   "latest_version": "LTX-2.5（API：ltx-2-5-fast / ltx-2-5-pro，文生/图生/音频生视频，最高 4K）；前代 LTX-2.3（ltx-2-3-fast / ltx-2-3-pro）；开源 LTX-2 19B 有官方运镜 LoRA。",
   "control": [
    "提示词",
-   "camera_motion 预设参数（第三方平台转述，官方 API 文档页没写）",
+   "camera_motion 预设参数（官方 API 参考，8 个值）",
    "官方运镜 LoRA（开源 LTX-2 19B）",
    "图生视频首帧",
    "Motion Control IC-LoRA（控制物体运动，不是运镜）",
@@ -2327,9 +2353,9 @@
   "params": [
    {
     "name": "camera_motion",
-    "values": "dolly_in | dolly_out | dolly_left | dolly_right | jib_up | jib_down | static | focus_shift（部分平台另有 none）",
-    "note": "来自第三方平台（Atlas Cloud、Runware、fal）对 LTX-2.3 / 2.5 的说明：static 锁定镜头，none 由提示词决定。官方 docs.ltx.io 的图生视频接口页没列出该字段，需要上官方接口参考核对，所以这条标第三方。",
-    "url": "https://runware.ai/docs/models/lightricks-ltx-2-5-pro/guides/camera-movement"
+    "values": "dolly_in | dolly_out | dolly_left | dolly_right | jib_up | jib_down | static | focus_shift",
+    "note": "官方 API 参考原文（2026-12-27 读）：camera_motion（enum，可选）\"Apply camera motion effects to the generated video.\"，允许值就是这 8 个，文生视频、图生视频两个接口都有；model 可选 ltx-2-3-fast / ltx-2-3-pro / ltx-2-5-fast / ltx-2-5-pro。官方没有 none 这个值（那是第三方平台自己加的），不传就由提示词决定。每个值具体怎么动，官方页没有逐个解释。",
+    "url": "https://docs.ltx.io/api-documentation/api-reference/async-video-generation/submit-image-to-video.md"
    },
    {
     "name": "官方运镜 LoRA（LTX-2 19B）",
@@ -2383,7 +2409,7 @@
    {
     "name_en": "Focus Shift",
     "name_cn": "焦点转移",
-    "note": "在不同主体之间移焦（仅第三方平台列出）"
+    "note": "在不同主体之间移焦（官方 API 的 camera_motion 有 focus_shift 这个值；这句解释是按名字写的，官方没给说明）"
    }
   ],
   "keywords": [
@@ -2432,6 +2458,11 @@
     "official": true
    },
    {
+    "title": "LTX API 参考：Generate video from image / from text（camera_motion 枚举，2026-12-27 读）",
+    "url": "https://docs.ltx.io/api-documentation/api-reference/async-video-generation/submit-image-to-video.md",
+    "official": true
+   },
+   {
     "title": "LTX API：image-to-video 接口参考",
     "url": "https://docs.ltx.io/api-documentation/api-reference/video-generation/image-to-video",
     "official": true
@@ -2452,7 +2483,7 @@
     "official": false
    }
   ],
-  "checked": "2026-12-07",
-  "confidence": "中。提示词指南和运镜 LoRA 是官方原文；camera_motion 参数值只有第三方平台来源，官方 API 参考页没写。"
+  "checked": "2026-12-27",
+  "confidence": "中高。提示词指南、运镜 LoRA 和 camera_motion 的 8 个值都是官方原文（camera_motion 2026-12-27 在官方 API 参考核到）；每个值的具体效果官方没逐个解释。"
  }
 ]

@@ -1,11 +1,11 @@
 {
- "_说明": "各模型官方的指令 / 预设 / 点名的运镜词，对到本库条目上（来自 data/models.json 的调研，2026-12-07）。键是卡号；build.py 把它并进这条和它在 twins.json 里的细分条目的 models、model_notes。把握低的来源（PixVerse 枚举、可灵 camera_control、LTX camera_motion 是第三方转述）在 models.json 里有标注。",
+ "_说明": "各模型官方的指令 / 预设 / 点名的运镜词，对到本库条目上（来自 data/models.json 的调研，2026-12-07）。键是卡号；build.py 把它并进这条和它在 twins.json 里的细分条目的 models、model_notes。把握低的来源（PixVerse 枚举、可灵 camera_control 是第三方转述）在 models.json 里有标注；LTX camera_motion 的 8 个值 2026-12-27 已在官方 API 参考核到。",
  "adcam-static": {
   "hailuo": "方括号指令 [Static shot]",
   "kling": "提示词写 static camera",
   "wan": "写「固定镜头 / 固定机位」（图生视频想不动必须写）",
   "luma": "开头写 still camera shot of …",
-  "ltx": "camera_motion 预设 Static（第三方平台转述）",
+  "ltx": "camera_motion 预设 static（官方 API 参考）",
   "hunyuan": "The camera remains static",
   "vidu": "static shot（固定）",
   "pixverse": "预设 fix_bg（固定背景）",
@@ -187,7 +187,7 @@
  },
  "seedcam-obj07-rackfocus": {
   "runway": "rack focus",
-  "ltx": "camera_motion 预设 Focus Shift（第三方平台转述）",
+  "ltx": "camera_motion 预设 focus_shift（官方 API 参考）",
   "seedance": "官方词表点名 rack focus"
  },
  "seedcam-one03-interioroner": {

@@ -65,7 +65,7 @@
    "kling": "提示词写 static camera",
    "wan": "写「固定镜头 / 固定机位」（图生视频想不动必须写）",
    "luma": "开头写 still camera shot of …",
-   "ltx": "camera_motion 预设 Static（第三方平台转述）",
+   "ltx": "camera_motion 预设 static（官方 API 参考）",
    "hunyuan": "The camera remains static",
    "vidu": "static shot（固定）",
    "pixverse": "预设 fix_bg（固定背景）",
@@ -20456,7 +20456,7 @@
   "look": "不动镜头只移焦点，把注意力从一处带到另一处。",
   "model_notes": {
    "runway": "rack focus",
-   "ltx": "camera_motion 预设 Focus Shift（第三方平台转述）",
+   "ltx": "camera_motion 预设 focus_shift（官方 API 参考）",
    "seedance": "官方词表点名 rack focus",
    "higgsfield": "预设名 Focus Change（官网只给了名字）"
   },
