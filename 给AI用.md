@@ -1,5 +1,7 @@
 # 给 AI 用：运镜库
 
+> **往后只收两种（2026-12-28 定）**：**经典**（值得借鉴的真广告、真片子）和**元素**（拆干净、换字换颜色就能和别的拼的零件）。旧的条目照用，不再大改；自家练手片的画面不再往里收。
+
 写给 Claude（或别的 AI 助手）。在线版 https://lixiaoshu125-lgtm.github.io/camera-move-library/ ，仓库 https://github.com/lixiaoshu125-lgtm/camera-move-library （本机 `C:\Users\langh\repos\camera-move-library`）。下面几种读法结果一样，哪种能用就用哪种：
 
 1. **直接抓在线文件**（任何能联网的 AI、任何账号都行）：`https://lixiaoshu125-lgtm.github.io/camera-move-library/llms.txt`（说明 + 全部条目的索引）、`https://lixiaoshu125-lgtm.github.io/camera-move-library/library.json`（全部条目）、`https://lixiaoshu125-lgtm.github.io/camera-move-library/models.json`（各模型运镜写法）。
