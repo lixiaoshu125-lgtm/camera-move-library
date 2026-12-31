@@ -3497,11 +3497,15 @@
    "光标跟拍",
    "Auto zoom follow cursor",
    "录屏跟随",
-   "鼠标跟随"
+   "鼠标跟随",
+   "跟着打字滑",
+   "输入框贴近跟字",
+   "打字跟拍",
+   "Follow the typing caret"
   ],
   "type": "界面与代码运镜",
   "level": "基础",
-  "summary": "录屏画面始终放大着，并跟着鼠标移动，指到哪画面就移到哪。",
+  "summary": "画面放大着，跟着鼠标或正在打的字移动，指到哪、打到哪，画面就移到哪。",
   "feel": "清楚、引导视线：‘看这里’。",
   "content": [
    "界面录屏"
@@ -3515,13 +3519,13 @@
    "稳定克制",
    "真实随性"
   ],
-  "pairs": "教程、功能演示；放大 120–160%。",
-  "pitfalls": "镜头移动要延迟一点（缓动），否则会抖；光标停住时画面也要停。",
+  "pairs": "教程、功能演示；放大 120–160%。拍打字时放得更大：先给整个输入框，一下贴到 3–4 倍跟着字往右滑，再退回整框，或接发送键特写。",
+  "pitfalls": "镜头移动要延迟一点（缓动），否则会抖；光标停住时画面也要停。拍打字时别从头贴到尾，贴脸那段 1 秒左右就够，前后要看得见整个框。",
   "spot": "放大画面，光标始终在画面中央偏一点。",
   "confuse": "界面放大；滚动穿行。",
   "prompt_cn": "把录屏放大到 140%，镜头缓动跟随光标位置，延迟约 0.3 秒，光标停下时画面平稳停住。",
   "prompt_en": "Zoom the screen recording to 140% and smoothly follow the cursor with a 0.3 second lag; the view settles when the cursor stops.",
-  "numbers": "放大 120–160%，缓动 0.2–0.4 秒。",
+  "numbers": "跟鼠标：放大 120–160%，缓动 0.2–0.4 秒。跟打字：放大 3–4 倍，推近约 0.2–0.7 秒，跟着滑约 0.6 秒。",
   "models": [
    "code"
   ],
@@ -3545,6 +3549,11 @@
     "name": "通用做法（未找到单一出处）",
     "url": "",
     "date": "2026-12-07"
+   },
+   {
+    "name": "Framer、OpenAI 官网演示片（抽帧看过）",
+    "url": "https://www.framer.com/ai/",
+    "date": "2026-12-31"
    }
   ],
   "user_notes": [],
@@ -3552,7 +3561,23 @@
    "adcam-screen-zoom",
    "cm-scroll-through"
   ],
-  "origin": "new"
+  "origin": "new",
+  "ad_clips": [
+   {
+    "subject": "界面录屏",
+    "desc": "黑底输入框，打到一半一下贴到约 4 倍，画面跟着光标往右滑约 0.6 秒，再退回整框",
+    "brand": "Framer",
+    "t": "0.4–2.8 秒",
+    "url": "https://framerusercontent.com/assets/ejDJI6YCqjhk88qIQ858e36L04E.mp4"
+   },
+   {
+    "subject": "界面录屏",
+    "desc": "白底输入框，前半句镜头不动，快打完时约 0.7 秒推近到 3 倍跟到句尾，再切发送键特写",
+    "brand": "OpenAI",
+    "t": "1.6–6.0 秒",
+    "url": "https://videos.ctfassets.net/kftzwdyauwt9/ZlMEcMywr12mpiqmcDHb3/c9a08e4cede72f46c3c17d360878d7e5/Canvas_Writing_V1.mp4"
+   }
+  ]
  },
  {
   "id": "cm-scroll-through",
