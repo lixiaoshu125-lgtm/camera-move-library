@@ -128,6 +128,7 @@ def main():
             c["variants"].append({"id": m, "name_cn": v["name_cn"], "name_en": v["name_en"], "summary": v["summary"],
                                   "feel": v.get("feel", ""), "pitfalls": v.get("pitfalls", ""), "numbers": v.get("numbers", ""),
                                   "prompt_cn": v["prompt_cn"], "prompt_en": v["prompt_en"],
+                                  **{k: v[k] for k in ("pairs", "ad_tip") if v.get(k)},
                                   **({"example": vx} if vx.get("kind") == "video" else {})})
             al += [v["name_cn"], v["name_en"]] + list(v.get("aliases") or [])
             for k in ("content", "genres", "mood", "models"):

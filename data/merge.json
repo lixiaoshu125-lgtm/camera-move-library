@@ -34,7 +34,8 @@
   "name_en": "Tilt",
   "merge": [
    "seedcam-cam19-tiltup",
-   "seedcam-cam20-tiltdown"
+   "seedcam-cam20-tiltdown",
+   "seedcam-obj11-tiltuptall"
   ]
  },
  "adcam-truck": {
@@ -336,6 +337,11 @@
   ],
   "name_cn": "航拍环绕",
   "name_en": "Drone orbit (Circle / POI)"
+ },
+ "seedcam-cam07-craneup": {
+  "merge": [
+   "seedcam-obj03-craneupstatue"
+  ]
  },
  "seedcam-cam15-chasedrone": {
   "name_cn": "航拍追拍",

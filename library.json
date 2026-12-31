@@ -206,6 +206,8 @@
     "numbers": "三脚架，24–35mm，平视，全景上至少停 3 秒。",
     "prompt_cn": "摄影机固定在三脚架上完全静止，平视，全景，【主体】在画面里走动，镜头不推拉、不摇、不晃。",
     "prompt_en": "Locked-off wide shot on a tripod, eye level; [subject] moves within the frame while the camera stays completely still, no push, pan or shake.",
+    "pairs": "后面常接缓推或推近，用动静对比；喜剧、人物进出画面都适合固定。",
+    "ad_tip": "数字人口播最稳的底；信息类广告的产品展示。",
     "example": {
      "kind": "video",
      "video": "media/seedcam-cam01-lockedoff.mp4",
@@ -453,6 +455,8 @@
     "numbers": "50mm，中景推到中近景，4–8 秒，约 0.15–0.4 米/秒，缓入缓出，头尾各停一拍。",
     "prompt_cn": "镜头缓慢向前推进，从中景推到胸口以上的近景后停住，背景透视随之自然变化，推进平稳。",
     "prompt_en": "Slow dolly in toward [subject], from a medium shot to a medium close-up, then hold; the camera physically moves forward with natural parallax in the background.",
+    "pairs": "常接特写或反应镜头；配浅景深、慢动作显得高级。",
+    "ad_tip": "数字人讲到关键卖点时缓推，强调重点。",
     "example": {
      "kind": "video",
      "video": "media/seedcam-cam03-pushin.mp4",
@@ -648,6 +652,8 @@
     "numbers": "60mm，特写到全景，5–8 秒，缓入缓出；特写太近（小于 1.5 米）脸会变形。",
     "prompt_cn": "镜头从【主体】面部特写缓慢后拉，景别从特写拉到全景，环境一层层进入画面，最后停在能看清他所处整个场景的全景。",
     "prompt_en": "Slow dolly out from a close-up of [subject]'s face to a wide shot, revealing the surroundings in layers, ending on a held wide that shows the full setting.",
+    "pairs": "常接定幅 logo 或远景留白；结尾拉出再落字卡最常见。",
+    "ad_tip": "广告收尾拉远出场景再落 logo；转折揭示。",
     "example": {
      "kind": "video",
      "video": "media/seedcam-cam04-pulloutreveal.mp4",
@@ -850,7 +856,13 @@
    "从上往下摇",
    "tilt down reveal",
    "pan down",
-   "俯角摇"
+   "俯角摇",
+   "上摇显高",
+   "Tilt up (height reveal)",
+   "仰摇显高",
+   "向上摇",
+   "摇上去",
+   "仰摇镜头"
   ],
   "type": "摇（左右、上下）",
   "level": "基础",
@@ -859,13 +871,16 @@
   "content": [
    "人物/时尚",
    "建筑空间",
-   "产品特写"
+   "产品特写",
+   "奇幻科幻"
   ],
   "genres": [
    "产品宣传片",
    "品牌片",
    "MV与时尚片",
-   "剧情短片"
+   "剧情短片",
+   "产品发布片",
+   "旅拍纪录"
   ],
   "mood": [
    "稳定克制",
@@ -960,12 +975,15 @@
     "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
     "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM20-TiltDown",
     "date": "2026-12-07"
+   },
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ11-TiltUpTall",
+    "date": "2026-12-07"
    }
   ],
   "user_notes": [],
-  "related": [
-   "seedcam-obj11-tiltuptall"
-  ],
+  "related": [],
   "origin": "adcam",
   "take": [],
   "tested": [
@@ -988,6 +1006,8 @@
     "numbers": "固定机位 2 米外，24mm，约 4 秒从靴子摇到眼睛，再停 2 秒。",
     "prompt_cn": "机位固定在低处，镜头从【主体】的靴子慢慢向上摇，扫过身体，最后停在脸上保持约两秒。",
     "prompt_en": "Fixed low camera position; slow tilt up from [subject]'s boots, along the body, ending on the face and holding there.",
+    "pairs": "之后停在脸上或接一个近景；鞋、服装、角色登场都适合。",
+    "ad_tip": "服装、鞋、人物登场广告。",
     "example": {
      "kind": "video",
      "video": "media/seedcam-cam19-tiltup.mp4",
@@ -1006,6 +1026,8 @@
     "numbers": "固定机位 3 米外，35mm，约 4 秒从眼睛摇到脚。",
     "prompt_cn": "机位固定，镜头从【主体】的脸缓慢向下摇，经过身体，最后停在他手里的【物品】上，匀速平稳。",
     "prompt_en": "Fixed camera position; slow tilt down from [subject]'s face along the body, ending on [object] in their hands, smooth and even.",
+    "pairs": "之后接他手里东西的特写；从人脸摇到产品很自然。",
+    "ad_tip": "从人脸摇到手中产品的过渡。",
     "example": {
      "kind": "video",
      "video": "media/seedcam-cam20-tiltdown.mp4",
@@ -1013,6 +1035,44 @@
      "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
      "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM20-TiltDown"
     }
+   },
+   {
+    "id": "seedcam-obj11-tiltuptall",
+    "name_cn": "上摇显高",
+    "name_en": "Tilt up (height reveal)",
+    "summary": "机位在底部不动，镜头从物体根部一路向上摇，约 45 度，最后停在顶端，显出它有多高。",
+    "feel": "它有多高：从底下一路往上看，越看越大。",
+    "pitfalls": "摇过了顶端，画面里只剩空天空，要写清落在顶端；速度太快会糊或抖，要慢而匀；模型常不知道摇多少，要写起止位置；每次只写一个运动。",
+    "numbers": "18mm，低机位贴近底部，向上摇约 45 度，用时 8–9 秒，缓入缓出（24 帧下慢到不抖）。",
+    "prompt_cn": "机位固定在【主体】底部附近，镜头缓慢匀速向上摇，从底部一路摇到顶端后停住，不摇出顶端进入空天空。",
+    "prompt_en": "A low static camera at the base of [subject] tilts up slowly and steadily from the bottom to the very top, then holds on the top without tilting into empty sky.",
+    "pairs": "起幅可以是底部近景，落幅是顶端，接一个全景或仰拍远景；广角、低机位效果更强。",
+    "ad_tip": "大楼、设备、机器人等产品的体量展示。",
+    "example": {
+     "kind": "video",
+     "video": "media/seedcam-obj11-tiltuptall.mp4",
+     "poster": "media/seedcam-obj11-tiltuptall.jpg",
+     "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+     "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ11-TiltUpTall"
+    }
+   }
+  ],
+  "film_refs": [
+   {
+    "film": "qingman",
+    "name": "《请慢一点》",
+    "model": "可灵 4.5 文生视频（博主自述）",
+    "style": "二维手绘动画。据博主说 45 秒只用一段提示词，没出分镜、没用参考图；提示词要求一镜到底，成片里仍有十几处像是跳接的地方（AI 看抽帧数的，没逐处人眼确认）。",
+    "url": "https://my.feishu.cn/wiki/AkCDwQQWaimr1rkp3ivcRSIpnLb",
+    "refs": [
+     {
+      "time": "约 19.0–21.75 秒",
+      "seen": "镜头在父亲脑后，接着仰望高楼和太阳、楼倾斜；之后像是跳接到夜空弯月，又跳接到白天的日月光环，最后父亲仰头张嘴。仰望有，但不是越过肩膀一下抬头，中间夹了两次跳接。",
+      "prompt_gist": "镜头越过父亲的肩膀猛地往上看天空，日月越转越快，变成两条光环。",
+      "how_to": "仰望这一下做出来了；天上的日月变化看起来是靠跳接接的（20.5–21.0、21.0–21.25 秒各一次），不像是在一个仰望镜头里连续变。",
+      "status": "博主出片部分做到（仰望有、日月变化靠跳接），自家没试过"
+     }
+    ]
    }
   ],
   "intent": [
@@ -1167,6 +1227,8 @@
     "numbers": "35mm，侧向平移10到12米，6到8秒，朝向平行；前景离镜头1到3米，主体在10米以外。",
     "prompt_cn": "镜头朝向保持平行，向侧面缓慢横移约10米，画面近处1到3米有【前景物体】从镜头前掠过，远处是【主体】，近快远慢，层次分明。",
     "prompt_en": "Slow lateral truck of about 10 to 12 m with the camera aim held parallel; foreground objects 1 to 3 m away sweep past the lens while [subject] sits 10 m or more behind, giving strong parallax.",
+    "pairs": "常用作场景开场；接主体特写；前景遮挡物起框景作用。",
+    "ad_tip": "产品场景的氛围展示，场景片开场。",
     "example": {
      "kind": "video",
      "video": "media/seedcam-obj04-truckpastparallax.mp4",
@@ -1344,6 +1406,8 @@
     "numbers": "50mm，中近景，6 秒从低于眼睛 0.6 米升到高于眼睛 0.9 米，距离不变。",
     "prompt_cn": "镜头保持与【主体】距离不变，垂直缓缓升高，从略低于眼睛升到略高于眼睛，中近景，匀速平稳，不推不拉。",
     "prompt_en": "Smooth vertical pedestal rise: the camera lifts from slightly below to slightly above [subject]'s eye level at a constant distance, medium close-up, no push or pull.",
+    "pairs": "口播开场可以用来找到视线高度再开讲；之后接固定中近景。",
+    "ad_tip": "数字人开场慢慢升到脸部高度，再开始说话。",
     "example": {
      "kind": "video",
      "video": "media/seedcam-cam22-pedestalup.mp4",
@@ -1362,6 +1426,8 @@
     "numbers": "50mm，中近景，6 秒从高于眼睛 0.9 米降到低于眼睛 0.6 米，距离不变。",
     "prompt_cn": "镜头保持与【主体】距离不变，垂直缓缓下降，从略高于眼睛降到略低于眼睛，中近景，匀速平稳。",
     "prompt_en": "Smooth vertical pedestal drop: the camera lowers from slightly above to slightly below [subject]'s eye level at a constant distance, medium close-up.",
+    "pairs": "后面接他的反应近景；产品从高处落到台面的展示也能用。",
+    "ad_tip": "展示产品从高处落到台面的过渡。",
     "example": {
      "kind": "video",
      "video": "media/seedcam-cam23-pedestaldown.mp4",
@@ -1537,6 +1603,8 @@
     "numbers": "三脚架，焦距 35→85mm，6 秒，中景到中近景，缓入缓出。",
     "prompt_cn": "摄影机固定在三脚架上不动，只用变焦镜头缓慢拉近，从中景慢慢变焦到中近景，匀速平稳，画面里除了镜头什么都不动。",
     "prompt_en": "Locked-off camera on a tripod; slow, steady zoom in on [subject] from a medium shot to a medium close-up, eased at both ends, nothing else in frame moves.",
+    "pairs": "常配固定机位，让画面里除了镜头什么都不动；之后接人物反应。",
+    "ad_tip": "数字人口播中段悄悄推近增加张力。",
     "example": {
      "kind": "video",
      "video": "media/seedcam-cam17-slowzoomin.mp4",
@@ -1555,6 +1623,8 @@
     "numbers": "三脚架，焦距 100→35mm，6 秒，近景到中景，缓入缓出。",
     "prompt_cn": "摄影机固定不动，只用变焦镜头缓慢拉远，从【主体】近景变焦到中景，缓入缓出，最后停在构图完整的画面。",
     "prompt_en": "Locked-off camera; slow zoom out on [subject] from a close-up to a medium shot, eased at both ends, ending on a held, well-composed frame.",
+    "pairs": "收尾时常接字卡、logo 或淡出；前面接近景。",
+    "ad_tip": "广告收尾拉出落字卡，或口播结束收镜。",
     "example": {
      "kind": "video",
      "video": "media/seedcam-cam18-slowzoomout.mp4",
@@ -1733,6 +1803,8 @@
     "numbers": "机位固定，焦距 24mm 推到 150mm，用时 0.3–0.4 秒，前后各定住一拍。",
     "prompt_cn": "镜头固定不动，先定住一个宽景，然后焦距在半秒内迅速推到【主体】的特写并定住，画面整体等比放大。",
     "prompt_en": "A fixed camera holds a wide shot, then snaps the zoom in about half a second tight onto [subject] and holds there; the frame magnifies evenly with no camera movement.",
+    "pairs": "前后各留一个定住的画面（先一个宽景，后一个定住的特写）；常配音效的重击或静音一拍。",
+    "ad_tip": "搞笑广告的包袱、卖点冲击。",
     "example": {
      "kind": "video",
      "video": "media/seedcam-obj10-crashzoom.mp4",
@@ -1913,6 +1985,8 @@
     "numbers": "35mm，中景，5–8 秒转 90–180 度（每秒不超过 30 度），缓入缓出，略带上升。",
     "prompt_cn": "镜头围绕【主体】缓慢环绕约 120 度，从正面绕到肩后，距离不变，略带上升，人始终在画面中央，最后停住。",
     "prompt_en": "Slow orbit around [subject] of about 120 degrees, from the front to behind the shoulder, distance constant with a slight rise, subject kept centred, ending on a hold.",
+    "pairs": "前后用固定或缓推；产品展台用环绕配干净背景和灯光。",
+    "ad_tip": "产品发布里主角或数字人环绕亮相；也可做产品展台。",
     "example": {
      "kind": "video",
      "video": "media/seedcam-cam06-orbit.mp4",
@@ -1931,6 +2005,8 @@
     "numbers": "35mm，全景，环绕180度，6到8秒，起止缓动，机位略高于车顶线；每秒别超过约30度。",
     "prompt_cn": "镜头围绕静止的【主体】缓慢环绕180度，全景，机位略高于其顶部，起止都有缓动，主体始终居中，背景自然变化。",
     "prompt_en": "Smooth hero orbit of 180 degrees around a stationary [product], full shot with the camera slightly above its top line, eased in and out, subject centred while the background shifts.",
+    "pairs": "先接全景再接局部细节；配音乐渐强；片尾可以停在正面。",
+    "ad_tip": "产品发布的主镜头，车、手机、手表都适合。",
     "example": {
      "kind": "video",
      "video": "media/seedcam-obj02-orbithero.mp4",
@@ -2103,7 +2179,8 @@
     "pitfalls": "模型会让背景一起转或让主体变形；要写‘背景不动、主体匀速转’。侧面和背面常是模型脑补的，细节不可靠。",
     "numbers": "一圈 4–8 秒，匀速。",
     "prompt_cn": "镜头固定不动，【主体】在原地像放在转盘上一样匀速缓慢自转一圈，背景保持不动，光线均匀。",
-    "prompt_en": "Locked-off camera; [subject] rotates slowly and evenly in place like on a turntable, one full turn, the background stays still, soft even lighting."
+    "prompt_en": "Locked-off camera; [subject] rotates slowly and evenly in place like on a turntable, one full turn, the background stays still, soft even lighting.",
+    "pairs": "背景用纯色或渐变；转完一圈停在正面，接 logo。"
    }
   ],
   "intent": [
@@ -2359,6 +2436,8 @@
     "numbers": "32mm，背后中景，距离 3–4 米，滞后约 0.5 秒。",
     "prompt_cn": "稳定器镜头在【主体】身后三到四米处，跟着他往前走，比他慢半拍，中景，保持距离，画面平稳流畅。",
     "prompt_en": "Steadicam follow shot, 3–4 m behind [subject] walking forward, slightly lagging half a beat behind, medium shot, steady and smooth, distance held constant.",
+    "pairs": "之后接他的脸或目的地；探店、参观类很适合。",
+    "ad_tip": "探店、参观类广告，数字人带观众走进场景。",
     "example": {
      "kind": "video",
      "video": "media/seedcam-cam09-steadicamfollow.mp4",
@@ -2574,6 +2653,8 @@
     "numbers": "40mm，中近景，以旋转抖动为主（0.3–3.5Hz 叠加），幅度要小。",
     "prompt_cn": "手持摄影，【主体】中近景，镜头有轻微、像呼吸一样的自然晃动，不是剧烈抖动，保持构图基本稳定。",
     "prompt_en": "Handheld medium close-up of [subject], with subtle natural camera shake like breathing, not violent, framing broadly stable.",
+    "pairs": "和稳定的固定镜头做对比，用在情绪最乱的一拍；UGC 风格广告常用。",
+    "ad_tip": "UGC 风格广告、真实感口播。",
     "example": {
      "kind": "video",
      "video": "media/seedcam-cam14-handheld.mp4",
@@ -2727,6 +2808,8 @@
     "numbers": "50mm，两个停稳画面中间 0.3–0.4 秒甩过，靠动态模糊连接。",
     "prompt_cn": "镜头先稳稳停在【主体A】，然后极快地向右甩摇，中间只有横向的动态模糊，落到【主体B】后立刻停稳，构图干净。",
     "prompt_en": "Camera holds on [subject A], then whip pans fast to the right with heavy horizontal motion blur and lands cleanly on [subject B], settling into a stable, well-composed frame.",
+    "pairs": "前一镜头收在甩的方向，后一镜头从甩的方向进，中间模糊能藏切点。",
+    "ad_tip": "广告的快速转场；两个场景之间硬接。",
     "example": {
      "kind": "video",
      "video": "media/seedcam-cam13-whippan.mp4",
@@ -2915,6 +2998,8 @@
     "numbers": "28mm，中景，绕光轴转整360度，约5秒，起止缓动，主体居中。",
     "prompt_cn": "镜头绕光轴缓慢匀速横滚整整360度，【主体】始终保持在画面中央，画面中的世界随之翻过来再转回原位。",
     "prompt_en": "The camera slowly rolls a full 360 degrees about its lens axis with an eased start and stop, keeping [subject] centred in frame while the whole world turns over and comes back upright.",
+    "pairs": "常用作转场，翻到倒置时切下一个场景；配风声、低频音效。",
+    "ad_tip": "炫技转场，创意广告、MV。",
     "example": {
      "kind": "video",
      "video": "media/seedcam-cam28-barrelroll.mp4",
@@ -2932,7 +3017,8 @@
     "pitfalls": "‘Vortex’这个叫法我没查到官方出处，没收进别名。模型里写 roll / barrel roll；转太快会让画面里的人变形。",
     "numbers": "每圈 2–6 秒。",
     "prompt_cn": "镜头围绕光轴匀速滚转 360 度，地平线不断翻转，【主体】位置保持不变。",
-    "prompt_en": "Rotate the camera continuously around its lens axis, one full 360-degree roll over about 3 seconds, [subject] stays centered while the horizon spins."
+    "prompt_en": "Rotate the camera continuously around its lens axis, one full 360-degree roll over about 3 seconds, [subject] stays centered while the horizon spins.",
+    "pairs": "配合走路或前推；常和节拍一起转。"
    }
   ],
   "intent": [
@@ -3200,6 +3286,8 @@
     "numbers": "16–20mm，身后 2–3 米、高度不到 1 米，蛇形走位，转弯时倾斜。",
     "prompt_cn": "FPV 穿越机镜头，在【主体】身后两三米、离地不到一米处贴身快速追拍，蛇形穿过障碍物，转弯时机身倾斜，超广角。",
     "prompt_en": "FPV drone shot chasing [subject] from 2–3 m behind and under a metre above the ground, weaving fast through obstacles, banking into turns, ultra-wide lens.",
+    "pairs": "一个动作段落里只用一小段，前后接稳定的全景。",
+    "ad_tip": "运动、汽车、游戏预告的速度镜头。",
     "example": {
      "kind": "video",
      "video": "media/seedcam-cam16-fpv.mp4",
@@ -3351,6 +3439,8 @@
     "numbers": "主体大小不变，焦距 32→90mm，机位按焦距成比例后退，用一次就够。",
     "prompt_cn": "希区柯克变焦：【主体】正对镜头站着保持画面大小不变，镜头向后退的同时焦距从广角变长焦，背景像是向人压过来、整个空间被压扁。",
     "prompt_en": "Dolly zoom on [subject] standing still facing the camera: the camera pulls back while the lens zooms in, so [subject] stays the same size in frame while the background seems to compress and lurch forward.",
+    "pairs": "前面铺垫安静固定镜头，后面接人物反应；一部片子里最多用一次。",
+    "ad_tip": "广告里的突然明白转折，只用 2–3 秒。",
     "example": {
      "kind": "video",
      "video": "media/seedcam-cam05-dollyzoom.mp4",
@@ -3369,6 +3459,8 @@
     "numbers": "",
     "prompt_cn": "主体层保持大小不变，背景层在 2 秒内从 100% 放大到 160%，同时加轻微透视拉伸，做出希区柯克变焦的感觉。",
     "prompt_en": "Keep the subject layer at constant size while the background layer scales from 100% to 160% over 2s with slight perspective stretch, a dolly-zoom (vertigo) effect.",
+    "pairs": "放在发布片的转折点，前后接固定镜头。",
+    "ad_tip": "想要眩晕、惊觉的瞬间时参考；用在发布片转折点，强调一个重大发现。",
     "example": {
      "kind": "video",
      "video": "media/hf-camera-dolly-zoom.mp4",
@@ -4829,7 +4921,8 @@
     "pitfalls": "模型常只升不退；要写‘后退+升高同时’。后退时远处地形是编出来的，细节会糊。",
     "numbers": "后退 30–100 米、升高 20–60 米，6–10 秒。",
     "prompt_cn": "无人机从【主体】上方缓缓向后拉升，高度逐渐升高，画面展开成周围山川或城市的全景。",
-    "prompt_en": "Aerial shot pulling back and rising from [subject], steadily revealing the surrounding landscape in a wide establishing view."
+    "prompt_en": "Aerial shot pulling back and rising from [subject], steadily revealing the surrounding landscape in a wide establishing view.",
+    "pairs": "常用作片尾；起点放个人或车，终点是壮阔全景。"
    }
   ],
   "intent": [
@@ -4960,6 +5053,8 @@
     "numbers": "28mm，中全景，7 秒转 120 度同时上升 3 米，视线始终对准眼睛。",
     "prompt_cn": "镜头围绕【主体】缓慢环绕约一百二十度，同时垂直升高约三米，两个动作同时开始同时结束，镜头始终对准他的眼睛，最后停在中全景。",
     "prompt_en": "Slow arc of about 120 degrees around [subject] while rising about 3 m, both moves starting and ending together, aim held on their eyes, ending on a held medium wide shot.",
+    "pairs": "放在大段落的结尾；之后接留白或淡出。",
+    "ad_tip": "品牌片收尾的升华镜头。",
     "example": {
      "kind": "video",
      "video": "media/seedcam-cam25-arcandrise.mp4",
@@ -6118,7 +6213,8 @@
     "pitfalls": "前景容易融成一团；写明前景是什么，并指定一边擦过。",
     "numbers": "",
     "prompt_cn": "镜头缓缓向前推进，从前景的树叶之间穿过，树叶在镜头边缘擦过，最后到达【主体】的中景。",
-    "prompt_en": "The camera pushes forward through foreground leaves brushing the edges of the lens, arriving at a medium shot of [subject]."
+    "prompt_en": "The camera pushes forward through foreground leaves brushing the edges of the lens, arriving at a medium shot of [subject].",
+    "pairs": "偷看；进入房间；林间发现。"
    }
   ],
   "intent": [
@@ -8031,7 +8127,7 @@
    "cm-object-pov",
    "seedcam-act08-falldrop",
    "adcam-pedestal",
-   "seedcam-obj11-tiltuptall",
+   "adcam-tilt",
    "cm-hf-super-dolly-out",
    "cm-locked-on"
   ],
@@ -8965,7 +9061,8 @@
     "pitfalls": "模型容易让车自己也动、背景不模糊；要写‘车在画面里位置不变、背景拖影’。",
     "numbers": "车速 60–120 km/h 的观感，快门略慢。",
     "prompt_cn": "摄影机像用吸盘固定在【汽车】侧面，车在画面中位置不变，路面和背景向后高速掠过并带有动态模糊。",
-    "prompt_en": "Camera rigidly mounted to the side of the [car] so the car stays fixed in frame while the road and scenery streak past with motion blur."
+    "prompt_en": "Camera rigidly mounted to the side of the [car] so the car stays fixed in frame while the road and scenery streak past with motion blur.",
+    "pairs": "和 Road Rush（低位贴地）切着用；配引擎声。"
    }
   ],
   "intent": [
@@ -9250,7 +9347,8 @@
     "pitfalls": "路径越复杂模型越容易漂；写‘一条连续的弧线’，别写太多动作。（Higgsfield 指南里的说法是围绕主体快速精确的移动。）",
     "numbers": "3–5 秒，弧线 90–150 度。",
     "prompt_cn": "摄影机像装在机械臂上，围绕【主体】沿一条流畅精确的弧线快速移动，速度先快后缓，主体始终居中。",
-    "prompt_en": "Motion-control robot-arm move: the camera sweeps around [subject] along one smooth, precise curve, fast then easing out, subject always centered."
+    "prompt_en": "Motion-control robot-arm move: the camera sweeps around [subject] along one smooth, precise curve, fast then easing out, subject always centered.",
+    "pairs": "配节奏鼓点；产品周围有光效、反射时最好看。"
    }
   ],
   "intent": [
@@ -9519,7 +9617,8 @@
     "pitfalls": "在视频模型里写‘延时摄影 + 缓慢左右摇’；机位是否真移动不一定。",
     "numbers": "间隔 1–3 秒一张。",
     "prompt_cn": "延时摄影：镜头在三脚架上缓慢水平摇动，云层快速流动，天色变化，人群变成流动的光影。",
-    "prompt_en": "Time-lapse with a slow pan: clouds race by, the sky changes colour and crowds blur into streams of light while the camera rotates slowly."
+    "prompt_en": "Time-lapse with a slow pan: clouds race by, the sky changes colour and crowds blur into streams of light while the camera rotates slowly.",
+    "pairs": "日落、城市夜景、会场；开场和转场都好用。"
    }
   ],
   "intent": [
@@ -10830,7 +10929,8 @@
     "pitfalls": "模型常把整个画面都糊掉；写清谁清晰、谁拖影。官网只列了名字，没有官方说明；写法按名字和常规拍法推，上线前请在 Higgsfield 里实测一遍。",
     "numbers": "快门约 1/4–1/15 秒的观感。",
     "prompt_cn": "慢快门拍摄效果：【主体】清晰，周围移动的灯光和人流拖出长长的运动残影。",
-    "prompt_en": "Slow shutter look: [subject] stays sharp while surrounding lights and moving people trail into long motion streaks."
+    "prompt_en": "Slow shutter look: [subject] stays sharp while surrounding lights and moving people trail into long motion streaks.",
+    "pairs": "城市夜景、舞蹈、车流；主体静止，周围拖影最好看。"
    }
   ],
   "intent": [
@@ -11595,7 +11695,8 @@
     "pitfalls": "模型常只绕不推，或推到变形；写明起止景别和绕行角度。",
     "numbers": "",
     "prompt_cn": "镜头绕【主体】盘旋约 120°，同时半径逐渐缩小，从全景螺旋推近到近景，最后停住。",
-    "prompt_en": "The camera spirals around [subject] by about 120 degrees while the radius shrinks, corkscrewing from a wide shot into a close-up, then holds."
+    "prompt_en": "The camera spirals around [subject] by about 120 degrees while the radius shrinks, corkscrewing from a wide shot into a close-up, then holds.",
+    "pairs": "开场或高潮；推到特写后定住。"
    }
   ],
   "intent": [
@@ -12303,6 +12404,8 @@
     "numbers": "35mm，镜头横向移动，遮挡物在镜头前 1–2 米，需短暂铺满整个画面。",
     "prompt_cn": "镜头向右缓慢横移，一块离镜头很近的【遮挡物】从前景划过，短暂铺满整个画面后移开，露出【主体】的新角度。",
     "prompt_en": "The camera slides laterally past [subject]; a foreground [object] very close to the lens sweeps across and fills the whole frame for a moment, then clears to reveal [subject] from a new angle.",
+    "pairs": "常和下一个镜头的起幅接上，用来做场景或时间的暗切；遮挡物一铺满就可以直接切镜头。",
+    "ad_tip": "产品揭幕、转场进入下一镜。",
     "example": {
      "kind": "video",
      "video": "media/seedcam-obj08-wipereveal.mp4",
@@ -15041,6 +15144,8 @@
     "numbers": "35mm，从10到15米垂直向下拍，约6秒缓慢旋转20到30度。",
     "prompt_cn": "镜头从高处垂直向下俯拍【场景】，像看地图一样，缓慢旋转20到30度，画面中看不到地平线。",
     "prompt_en": "Straight top-down god's-eye shot over [scene] from about 10 to 15 m, a slow rotation of 20 to 30 degrees over 6 seconds, no horizon visible, like looking at a map.",
+    "pairs": "用来说明布局、场景之间的转场；接地面中景；配旁白讲解。",
+    "ad_tip": "桌面产品平铺、食物摆盘、流程图式讲解。",
     "example": {
      "kind": "video",
      "video": "media/seedcam-obj06-topdown.mp4",
@@ -17226,7 +17331,11 @@
    "上升摇臂",
    "jib up",
    "boom up",
-   "rising shot"
+   "rising shot",
+   "摇臂沿高物上升",
+   "Crane up a monument",
+   "纪念碑升降上升",
+   "沿高物升起"
   ],
   "type": "升降",
   "level": "进阶",
@@ -17235,12 +17344,15 @@
   "content": [
    "风景城市",
    "建筑空间",
-   "人物/时尚"
+   "人物/时尚",
+   "汽车交通",
+   "奇幻科幻"
   ],
   "genres": [
    "品牌片",
    "产品发布片",
-   "剧情短片"
+   "剧情短片",
+   "产品宣传片"
   ],
   "mood": [
    "高级舒缓",
@@ -17278,6 +17390,11 @@
     "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
     "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM07-CraneUp",
     "date": "2026-12-07"
+   },
+   {
+    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
+    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ03-CraneUpStatue",
+    "date": "2026-12-07"
    }
   ],
   "user_notes": [],
@@ -17304,9 +17421,32 @@
   "tested": [],
   "tested_brief": "没验过",
   "src_file": "seedcam-2.json",
+  "variants": [
+   {
+    "id": "seedcam-obj03-craneupstatue",
+    "name_cn": "摇臂沿高物上升",
+    "name_en": "Crane up a monument",
+    "summary": "从高大物体的底部低位开始，向上升约6米，6到8秒，看到它的整体和它俯视的地方。",
+    "feel": "体量和敬畏：随着它一起升起，看它有多大，又在俯瞰着什么。",
+    "pitfalls": "别从高处开始，升起本身就是揭示。起点低角度有分量。模型常把升起做成仰摇，镜头没有真正升起，要写“整个摄影机垂直升起”。",
+    "numbers": "28mm，从底部低位开始，上升约6米，6到8秒。",
+    "prompt_cn": "镜头从【高大物体】底部的低位开始，缓慢垂直向上升起约6米，约7秒，沿着它向上看，直到看到它的全貌和周围环境。",
+    "prompt_en": "Slow crane up along [tall monument or structure], starting low at its base and rising about 6 m over 6 to 8 seconds so we see its full scale and what it overlooks.",
+    "pairs": "先接物体底部的近景，升到顶接全景；配音乐渐起。",
+    "ad_tip": "建筑、品牌 logo 墙、大型设备展示。",
+    "example": {
+     "kind": "video",
+     "video": "media/seedcam-obj03-craneupstatue.mp4",
+     "poster": "media/seedcam-obj03-craneupstatue.jpg",
+     "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
+     "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ03-CraneUpStatue"
+    }
+   }
+  ],
   "intent": [
    "结尾收住",
-   "交代环境和场面"
+   "交代环境和场面",
+   "展示产品细节"
   ],
   "native": [
    "hailuo",
@@ -18465,6 +18605,8 @@
     "numbers": "28mm，全身，高于眼睛约 3.5 米，向下约 40°。",
     "prompt_cn": "高机位俯视，28mm，摄影机比眼睛高约3.5米，向下约40度拍【主体】全身，镜头固定，人物显得渺小。",
     "prompt_en": "High-angle shot, 28mm from about 3.5 metres above eye level looking down about 40 degrees at [subject] in a full shot, locked-off, the figure small in frame.",
+    "pairs": "表现压力、孤独、失败；后面接一个平视或仰拍，翻转关系。",
+    "ad_tip": "表现压力或孤独的剧情广告。",
     "example": {
      "kind": "video",
      "video": "media/seedcam-ang18-twothirdshigh.mp4",
@@ -19618,7 +19760,8 @@
     "pitfalls": "模型常让主体偏出中心，或半圈后背景变形；写‘半径不变、主体居中’。",
     "numbers": "半径 10–40 米，绕一圈 15–30 秒。",
     "prompt_cn": "无人机以固定高度和距离绕着【主体】环绕飞行，镜头始终对准主体，背景平稳旋转。",
-    "prompt_en": "Circle: the drone orbits [subject] at a constant altitude and radius, camera locked on the subject, background sweeping smoothly."
+    "prompt_en": "Circle: the drone orbits [subject] at a constant altitude and radius, camera locked on the subject, background sweeping smoothly.",
+    "pairs": "建筑、雕塑、人站在高处。"
    },
    {
     "id": "cm-dji-poi",
@@ -19629,7 +19772,8 @@
     "pitfalls": "与 Circle 的区别：POI 可调半径和速度，且可以围着移动的东西转。",
     "numbers": "半径 5–50 米，速度可调。",
     "prompt_cn": "镜头以固定半径围绕【主体】匀速环绕，始终对准主体，速度平稳。",
-    "prompt_en": "Point of Interest orbit: the camera circles [subject] at a fixed radius and constant speed, always aimed at the subject."
+    "prompt_en": "Point of Interest orbit: the camera circles [subject] at a fixed radius and constant speed, always aimed at the subject.",
+    "pairs": "拍建筑、车、人在场地中央；第三方指南提到 POI 没有避障，要在开阔场地用。"
    }
   ],
   "intent": [
@@ -19964,7 +20108,8 @@
     "pitfalls": "模型常把‘垂直升起’做成斜向；要写‘镜头朝下’。上升越高，纹理越糊。",
     "numbers": "升高 30–100 米，镜头垂直向下。",
     "prompt_cn": "无人机带着朝下的镜头从【主体】正上方笔直升起，主体在画面中心越来越小，地面图案逐渐显现。",
-    "prompt_en": "Rocket: the drone rises straight up with the camera pointing down at [subject], who shrinks in the centre of the frame as the ground pattern emerges."
+    "prompt_en": "Rocket: the drone rises straight up with the camera pointing down at [subject], who shrinks in the centre of the frame as the ground pattern emerges.",
+    "pairs": "接俯拍全景；场馆、广场、山顶适合。"
    }
   ],
   "intent": [
@@ -20921,82 +21066,6 @@
   ]
  },
  {
-  "id": "seedcam-obj03-craneupstatue",
-  "name_cn": "摇臂沿高物上升",
-  "name_en": "Crane up a monument",
-  "aliases": [
-   "纪念碑升降上升",
-   "沿高物升起"
-  ],
-  "type": "升降",
-  "level": "基础",
-  "summary": "从高大物体的底部低位开始，向上升约6米，6到8秒，看到它的整体和它俯视的地方。",
-  "feel": "体量和敬畏：随着它一起升起，看它有多大，又在俯瞰着什么。",
-  "content": [
-   "建筑空间",
-   "汽车交通",
-   "奇幻科幻"
-  ],
-  "genres": [
-   "品牌片",
-   "产品发布片",
-   "产品宣传片"
-  ],
-  "mood": [
-   "高级舒缓",
-   "沉浸代入"
-  ],
-  "pairs": "先接物体底部的近景，升到顶接全景；配音乐渐起。",
-  "pitfalls": "别从高处开始，升起本身就是揭示。起点低角度有分量。模型常把升起做成仰摇，镜头没有真正升起，要写“整个摄影机垂直升起”。",
-  "spot": "视线随物体向上，物体越来越完整，透视向上收。",
-  "confuse": "仰摇（机位不动）；航拍垂直升起（俯视）。",
-  "prompt_cn": "镜头从【高大物体】底部的低位开始，缓慢垂直向上升起约6米，约7秒，沿着它向上看，直到看到它的全貌和周围环境。",
-  "prompt_en": "Slow crane up along [tall monument or structure], starting low at its base and rising about 6 m over 6 to 8 seconds so we see its full scale and what it overlooks.",
-  "numbers": "28mm，从底部低位开始，上升约6米，6到8秒。",
-  "models": [
-   "seedance",
-   "kling",
-   "veo",
-   "runway",
-   "hailuo",
-   "wan",
-   "luma"
-  ],
-  "example": {
-   "kind": "video",
-   "video": "media/seedcam-obj03-craneupstatue.mp4",
-   "poster": "media/seedcam-obj03-craneupstatue.jpg",
-   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
-   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ03-CraneUpStatue"
-  },
-  "sources": [
-   {
-    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
-    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ03-CraneUpStatue",
-    "date": "2026-12-07"
-   }
-  ],
-  "user_notes": [],
-  "related": [],
-  "origin": "seedcam",
-  "ad_tip": "建筑、品牌 logo 墙、大型设备展示。",
-  "avatar_how": "",
-  "look": "沿着高大物体升起，感受体量和敬畏。",
-  "model_notes": {},
-  "take": [],
-  "tested": [],
-  "tested_brief": "没验过",
-  "src_file": "seedcam-3.json",
-  "intent": [
-   "交代环境和场面",
-   "展示产品细节"
-  ],
-  "native": [],
-  "how": [
-   "写提示词，各家模型都能试"
-  ]
- },
- {
   "id": "seedcam-obj05-trackingcarlow",
   "name_cn": "车辆低位跟拍",
   "name_en": "Low tracking (vehicle)",
@@ -21099,7 +21168,8 @@
     "pitfalls": "贴地时模型会让路面纹理乱跳；写清‘路面连续、车道线向后拉长’。",
     "numbers": "机位离地 0.3–0.6 米。",
     "prompt_cn": "摄影机贴近路面高度，与【汽车】一起高速向前飞驰，路面标线向镜头后方飞快掠过，轻微抖动。",
-    "prompt_en": "Low tracking shot racing just above the road alongside [car], lane markings rushing past, slight vibration, high speed."
+    "prompt_en": "Low tracking shot racing just above the road alongside [car], lane markings rushing past, slight vibration, high speed.",
+    "pairs": "接车头特写或仪表盘；夜景加霓虹。"
    }
   ],
   "intent": [
@@ -21230,6 +21300,8 @@
     "numbers": "85mm，T1.4大光圈，固定双人镜头，近处的人清晰、远处的人虚，在3.2秒处用0.8秒移焦到远处的人。",
     "prompt_cn": "固定机位的双人镜头，【前景人物】近处清晰、【背景人物】远处模糊，约3秒后焦点用不到1秒平稳转到远处的人，镜头位置不变。",
     "prompt_en": "Locked-off two-shot with shallow depth of field: [near person] sharp and [far person] soft, then at about 3 seconds focus pulls smoothly to the far person in under a second; the camera does not move.",
+    "pairs": "接被聚焦者的特写或反应；配一句台词或停顿作为移焦的理由。",
+    "ad_tip": "对话式广告，数字人与用户之间切换焦点。",
     "example": {
      "kind": "video",
      "video": "media/seedcam-cam46-rackbetweenpeople.mp4",
@@ -21247,7 +21319,8 @@
     "pitfalls": "模型常把前后一起变糊或一起变清；写‘前景先清晰，再变虚，后景同时变清晰’。官网只列了名字，没有官方说明；写法按名字和常规拍法推，上线前请在 Higgsfield 里实测一遍。",
     "numbers": "1–2 秒完成换焦，大光圈。",
     "prompt_cn": "镜头固定，焦点从前景的【物体A】平滑转移到后景的【主体】，前景逐渐虚化，后景变清晰。",
-    "prompt_en": "Locked camera, rack focus from the foreground [object A] to the background [subject]; the foreground softens as the background sharpens."
+    "prompt_en": "Locked camera, rack focus from the foreground [object A] to the background [subject]; the foreground softens as the background sharpens.",
+    "pairs": "两个对象要有前后距离；换焦时配音效或台词。"
    }
   ],
   "intent": [
@@ -21342,120 +21415,6 @@
   ],
   "how": [
    "写提示词，各家模型都能试"
-  ]
- },
- {
-  "id": "seedcam-obj11-tiltuptall",
-  "name_cn": "上摇显高",
-  "name_en": "Tilt up (height reveal)",
-  "aliases": [
-   "仰摇显高",
-   "向上摇",
-   "摇上去",
-   "仰摇镜头"
-  ],
-  "type": "摇（左右、上下）",
-  "level": "基础",
-  "summary": "机位在底部不动，镜头从物体根部一路向上摇，约 45 度，最后停在顶端，显出它有多高。",
-  "feel": "它有多高：从底下一路往上看，越看越大。",
-  "content": [
-   "建筑空间",
-   "产品特写",
-   "奇幻科幻"
-  ],
-  "genres": [
-   "品牌片",
-   "产品发布片",
-   "旅拍纪录"
-  ],
-  "mood": [
-   "沉浸代入",
-   "高级舒缓"
-  ],
-  "pairs": "起幅可以是底部近景，落幅是顶端，接一个全景或仰拍远景；广角、低机位效果更强。",
-  "pitfalls": "摇过了顶端，画面里只剩空天空，要写清落在顶端；速度太快会糊或抖，要慢而匀；模型常不知道摇多少，要写起止位置；每次只写一个运动。",
-  "spot": "机位位置不变，只有镜头角度往上抬。",
-  "confuse": "升降镜头（机位本身上升）、仰拍（固定角度）。",
-  "prompt_cn": "机位固定在【主体】底部附近，镜头缓慢匀速向上摇，从底部一路摇到顶端后停住，不摇出顶端进入空天空。",
-  "prompt_en": "A low static camera at the base of [subject] tilts up slowly and steadily from the bottom to the very top, then holds on the top without tilting into empty sky.",
-  "numbers": "18mm，低机位贴近底部，向上摇约 45 度，用时 8–9 秒，缓入缓出（24 帧下慢到不抖）。",
-  "models": [
-   "seedance",
-   "kling",
-   "veo",
-   "runway",
-   "hailuo",
-   "wan",
-   "luma",
-   "hunyuan"
-  ],
-  "model_notes": {
-   "hailuo": "[Tilt up] / [Tilt down]",
-   "kling": "界面预设 Tilt；提示词 tilt up / tilt down",
-   "wan": "上摇 / 下摇",
-   "hunyuan": "The camera tilts up/down",
-   "runway": "tilt up/down",
-   "veo": "tilt"
-  },
-  "example": {
-   "kind": "video",
-   "video": "media/seedcam-obj11-tiltuptall.mp4",
-   "poster": "media/seedcam-obj11-tiltuptall.jpg",
-   "note": "Seedance 2.5 运镜库的三维预演片（胶囊人示意机位，MIT）",
-   "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ11-TiltUpTall"
-  },
-  "sources": [
-   {
-    "name": "Seedance 2.5 运镜库（sirioberati，MIT）",
-    "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ11-TiltUpTall",
-    "date": "2026-12-07"
-   }
-  ],
-  "user_notes": [],
-  "related": [
-   "adcam-tilt"
-  ],
-  "origin": "seedcam",
-  "ad_tip": "大楼、设备、机器人等产品的体量展示。",
-  "avatar_how": "",
-  "look": "从底部一路向上看，显出高度。",
-  "take": [],
-  "tested": [],
-  "tested_brief": "没验过",
-  "src_file": "seedcam-4.json",
-  "film_refs": [
-   {
-    "film": "qingman",
-    "name": "《请慢一点》",
-    "model": "可灵 4.5 文生视频（博主自述）",
-    "style": "二维手绘动画。据博主说 45 秒只用一段提示词，没出分镜、没用参考图；提示词要求一镜到底，成片里仍有十几处像是跳接的地方（AI 看抽帧数的，没逐处人眼确认）。",
-    "url": "https://my.feishu.cn/wiki/AkCDwQQWaimr1rkp3ivcRSIpnLb",
-    "refs": [
-     {
-      "time": "约 19.0–21.75 秒",
-      "seen": "镜头在父亲脑后，接着仰望高楼和太阳、楼倾斜；之后像是跳接到夜空弯月，又跳接到白天的日月光环，最后父亲仰头张嘴。仰望有，但不是越过肩膀一下抬头，中间夹了两次跳接。",
-      "prompt_gist": "镜头越过父亲的肩膀猛地往上看天空，日月越转越快，变成两条光环。",
-      "how_to": "仰望这一下做出来了；天上的日月变化看起来是靠跳接接的（20.5–21.0、21.0–21.25 秒各一次），不像是在一个仰望镜头里连续变。",
-      "status": "博主出片部分做到（仰望有、日月变化靠跳接），自家没试过"
-     }
-    ]
-   }
-  ],
-  "intent": [
-   "展示产品细节",
-   "交代环境和场面"
-  ],
-  "native": [
-   "hailuo",
-   "kling",
-   "wan",
-   "hunyuan",
-   "runway",
-   "veo"
-  ],
-  "how": [
-   "写提示词，各家模型都能试",
-   "有模型带现成按钮 / 预设"
   ]
  },
  {

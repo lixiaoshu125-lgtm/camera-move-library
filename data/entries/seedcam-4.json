@@ -202,9 +202,10 @@
  },
  {
   "id": "seedcam-obj11-tiltuptall",
-  "name_cn": "仰摇显高",
+  "name_cn": "上摇显高",
   "name_en": "Tilt up (height reveal)",
   "aliases": [
+   "仰摇显高",
    "仰摇",
    "上摇",
    "向上摇",

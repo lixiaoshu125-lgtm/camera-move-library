@@ -1,6 +1,6 @@
 # 运镜库（camera-move-library）
 
-235 种运镜（镜头怎么动）：每条有中英名、别名、怎么动、观众感觉、适用内容和片种、搭配、容易翻车的地方、中英提示词、用途（intent）、怎么做出来（how）、各模型的专门写法（model_notes）、示例、来源。运镜名是通用叫法，任何视频模型都能照提示词写，不限于列出来的模型。给写镜头表和写 AI 视频提示词用。更新于 2026-12-31。
+233 种运镜（镜头怎么动）：每条有中英名、别名、怎么动、观众感觉、适用内容和片种、搭配、容易翻车的地方、中英提示词、用途（intent）、怎么做出来（how）、各模型的专门写法（model_notes）、示例、来源。运镜名是通用叫法，任何视频模型都能照提示词写，不限于列出来的模型。给写镜头表和写 AI 视频提示词用。更新于 2026-12-31。
 
 ## 怎么读（AI 直接抓下面的地址）
 - 全部条目（JSON 数组，约 1 MB）：https://lixiaoshu125-lgtm.github.io/camera-move-library/library.json
@@ -234,7 +234,7 @@
 - seedcam-ang39-leadinglines｜引导线构图｜Leading lines｜镜头焦段与构图｜交代环境和场面｜镜头放低约 0.7 米，对着地面铺砖缝，线条全部向远处 16 米外的人汇聚。｜验过没：没验过
 - seedcam-ang40-slightlowcloseup｜轻微仰拍特写｜Slight low-angle close-up｜角度机位｜口播画面不呆板、突出人物和情绪｜长焦近景，机位比眼睛低约 0.35 米，向上仰约 10 度拍脸。｜验过没：没验过
 - seedcam-cam02-panwith｜跟摇｜Pan with｜摇（左右、上下）｜交代环境和场面、跟着动作走、有速度感｜摄影机位置不动，只左右转动镜头，一直把走动的人保持在画面里。｜验过没：没验过
-- seedcam-cam07-craneup｜摇臂上升｜Crane up｜升降｜结尾收住、交代环境和场面｜摄影机从人身边慢慢升高约 7 米，镜头同时低头，一直保持人在画面里。｜验过没：没验过
+- seedcam-cam07-craneup｜摇臂上升｜Crane up｜升降｜结尾收住、交代环境和场面、展示产品细节｜摄影机从人身边慢慢升高约 7 米，镜头同时低头，一直保持人在画面里。｜验过没：没验过
 - seedcam-cam08-cranedown｜摇臂下降（到达）｜Crane down (arrival)｜升降｜开场抓眼球、交代环境和场面｜摄影机从约 10 米高空降到眼睛高度，停在人面前。｜验过没：没验过
 - seedcam-cam10-steadicamlead｜迎面跟拍（倒退着拍）｜Steadicam lead｜跟拍｜口播画面不呆板、跟着动作走、有速度感｜摄影机在人前方倒着退，和他同速，拍他迎面走来。｜验过没：片子里用过，没因它被点过（2 镜）；没考过
 - seedcam-cam11-trackingside｜侧面跟拍（并排走）｜Tracking alongside｜跟拍｜口播画面不呆板、跟着动作走、有速度感｜摄影机在人侧面，和他同速平行移动，人稍微靠后。｜验过没：没验过
@@ -270,11 +270,9 @@
 - seedcam-fam05-bay360｜低机位环绕起身的人｜Low-angle orbit around rising heroes｜环绕｜开场抓眼球、突出人物和情绪｜低机位仰拍，绕着慢动作站起来的英雄们转约136度，从背面转到正面，背景是天空。｜验过没：没验过
 - seedcam-fam06-peterpanflight｜环绕飞行的人（一镜到底）｜Orbiting a flying character (oner)｜组合与一镜到底｜跟着动作走、有速度感、交代环境和场面｜一镜到底16秒：人物在城市屋顶上方飞行，镜头一直绕着他转一圈半，从背后、侧面、正面到头顶都经过。｜验过没：没验过
 - seedcam-obj01-pushinobject｜推近物体｜Push in on an object｜推拉｜展示产品细节｜镜头从看得出物体在哪的全景，缓慢推到物体占满画面的插入镜头，略微俯视，约5到7秒。｜验过没：没验过
-- seedcam-obj03-craneupstatue｜摇臂沿高物上升｜Crane up a monument｜升降｜交代环境和场面、展示产品细节｜从高大物体的底部低位开始，向上升约6米，6到8秒，看到它的整体和它俯视的地方。｜验过没：没验过
 - seedcam-obj05-trackingcarlow｜车辆低位跟拍｜Low tracking (vehicle)｜跟拍｜跟着动作走、有速度感｜镜头贴地约0.4米，与车辆等速并行，在车侧略靠前，路面飞速后退。｜验过没：没验过
 - seedcam-obj07-rackfocus｜移焦｜Rack focus (Focus pull)｜焦点与景深｜揭晓、反转、展示产品细节｜镜头不动，只把焦点从近处的物体移到远处的物体，用0.6到1秒，在一个有理由的节拍上完成。｜验过没：片子里用过，没因它被点过（1 镜）；没考过
 - seedcam-obj09-throughdoorway｜穿过门口｜Through a doorway｜穿越｜镜头之间转场｜摄影机不停顿地向前穿过门框，门框从画面两边划过，进到室内，看到里面的人或空间。｜验过没：没验过
-- seedcam-obj11-tiltuptall｜上摇显高｜Tilt up (height reveal)｜摇（左右、上下）｜展示产品细节、交代环境和场面｜机位在底部不动，镜头从物体根部一路向上摇，约 45 度，最后停在顶端，显出它有多高。｜验过没：没验过
 - seedcam-obj12-flybypan｜跟摇掠过的东西｜Flyby pan｜摇（左右、上下）｜跟着动作走、有速度感｜机位不动，镜头跟着一个高速掠过近处的物体转过去，物体从近到远冲过画面后飞走。｜验过没：没验过
 - seedcam-obj13-macroslider｜微距滑轨｜Macro slider｜横移｜展示产品细节｜镜头贴近小物件，沿滑轨极慢地横向平移，物体在画面里缓缓滑过约三分之一。｜验过没：没验过
 - seedcam-obj14-flythroughwindow｜穿窗飞入｜Fly through a window｜穿越｜交代环境和场面、镜头之间转场｜一条不切镜头的航拍路径，从户外下降着穿过窗框进到室内，最后稳稳停在室内的主体上。｜验过没：没验过
