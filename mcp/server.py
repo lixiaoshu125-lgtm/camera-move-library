@@ -22,7 +22,7 @@ TOOLS = [
          "query": STR, "type": {**STR, "description": "运动类型，如 推拉、环绕、跟拍、升降、变焦、转场式运镜、界面与代码运镜、景别、角度机位（list_facets 看全部）"},
          "level": {**STR, "description": "基础 / 进阶 / 组合 / 转场 / 角度景别"},
          "content": {**STR, "description": "适合拍什么，如 产品特写、口播真人、人物/时尚、界面录屏"},
-         "genre": {**STR, "description": "片种，如 产品广告、发布片、数字人口播、科普短视频"},
+         "genre": {**STR, "description": "片种，如 产品宣传片（宣传广告）、产品发布片、品牌片、数字人口播、解说片；旧叫法也认"},
          "model": {**STR, "description": "只留这个模型有专门叫法 / 按钮的条目，键如 seedance、kling、veo、hailuo、wan、runway、higgsfield、code（后期 / 代码做）。运镜名是通用的，不填也行：任何模型都能照通用提示词写"},
          "intent": {**STR, "description": "用途，如 开场抓眼球、展示产品细节、交代环境和场面、突出人物和情绪、跟着动作走、揭晓、转场、结尾收住、口播画面不呆板"},
          "mood": {**STR, "description": "稳定克制 / 高级舒缓 / 沉浸代入 / 紧张冲击 / 真实随性 / 炫技眩晕"},
@@ -45,8 +45,10 @@ def handle(req):
         return {"tools": TOOLS}
     if m == "tools/call":
         try:
-            r = CALL[p["name"]](**(p.get("arguments") or {}))
-            return {"content": [{"type": "text", "text": json.dumps(r, ensure_ascii=False, indent=1)}]}
+            a = p.get("arguments") or {}
+            r = CALL[p["name"]](**a)
+            if p["name"] == "search_moves": r = S.sou.finish(r, a.get("query", ""))
+            return {"content": [{"type": "text", "text": S.sou.dump(r)}]}
         except Exception as e:
             return {"content": [{"type": "text", "text": f"出错：{e!r}"}], "isError": True}
     if m == "ping":

@@ -14,6 +14,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import sou  # noqa: E402  搜索词怎么配、搜不到怎么说（七个库共用的做法，2026-12-22）
+sou.LIB = "运镜"
 
 ROOT = Path(__file__).resolve().parents[1]
 ONLINE = "https://lixiaoshu125-lgtm.github.io/camera-move-library/"  # 在线版，不用开本机服务，#卡号 直接跳到那张卡
@@ -77,6 +78,7 @@ def search(query="", type="", level="", content="", genre="", model="", mood="",
     L = lib()
     f = {"type": type, "level": level, "content": content, "genre": genre, "model": model, "intent": intent, "mood": mood}
     f = {k: v for k, v in f.items() if v}
+    if genre: f["genre"] = sou.fit(genre, L, lambda e: e.get("genres"))
     for arg, v in f.items():  # 筛选词填错：列出能填的
         key, mode = next((k, m) for a, k, m in FILTERS if a == arg)
         if not any(_ok(e, arg, v) for e in L):
@@ -101,7 +103,7 @@ def search(query="", type="", level="", content="", genre="", model="", mood="",
         rows, all_hit = sou.pick(rows, ws)
         n = lambda e: (e["name_cn"] + " " + e["name_en"] + " " + " ".join(e.get("aliases") or [])).lower()
         core = lambda e: " ".join([e.get("summary") or "", e.get("feel") or "", " ".join(e.get("intent") or []), " ".join(e.get("content") or []), e.get("type") or ""]).lower()
-        sc = lambda e, g: len(g) * 100 + sum(10 if w in n(e) else 3 if w in core(e) else 1 for w in g) + (2 if e.get("ad_count") else 0) + (1 if e["level"] == "基础" else 0)
+        sc = lambda e, g: len(g) * 100 + sum(10 if w in n(e) or sou.is_card(w, e) else 3 if w in core(e) else 1 for w in g) + (2 if e.get("ad_count") else 0) + (1 if e["level"] == "基础" else 0)
         rows = sorted(rows, key=lambda r: -sc(*r))
         wh = {e["id"]: sou.snip(_hay(e), g, [n(e), core(e)]) for e, g in rows}
         items = [e for e, _ in rows]

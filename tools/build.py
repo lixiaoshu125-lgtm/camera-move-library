@@ -6,12 +6,15 @@ import json, re, sys
 from collections import Counter
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import sou  # noqa: E402  总表：通用名、片种（原件在 repos\\ziyuanku-zongbiao，2026-12-31）
+
 ROOT = Path(__file__).resolve().parents[1]
 ONLINE = "https://lixiaoshu125-lgtm.github.io/camera-move-library/"  # 在线版（GitHub Pages）
-TYPES = ["固定", "推拉", "摇（横摇、俯仰）", "横移", "跟拍", "升降", "环绕", "变焦", "滑动变焦", "旋转翻滚", "甩与急动",
+TYPES = ["固定", "推拉", "摇（横摇、俯仰）", "横移", "跟拍", "升降", "环绕", "变焦", "希区柯克变焦", "旋转翻滚", "甩与急动",
          "手持与稳定器", "航拍与FPV", "穿越", "主体转动", "焦点与景深", "速度与时间", "第一人称与装机", "组合与一镜到底",
-         "转场式运镜", "界面与代码运镜", "景别", "角度机位", "镜头焦段与构图"]
-TYPE_FIX = {"摇": "摇（横摇、俯仰）", "摇(横摇、俯仰)": "摇（横摇、俯仰）", "航拍与 FPV": "航拍与FPV", "航拍": "航拍与FPV"}
+         "转场式运镜", "界面与代码运镜", "景别", "角度机位", "镜头焦段与构图", "分镜范例"]
+TYPE_FIX = {"滑动变焦": "希区柯克变焦", "摇": "摇（横摇、俯仰）", "摇(横摇、俯仰)": "摇（横摇、俯仰）", "航拍与 FPV": "航拍与FPV", "航拍": "航拍与FPV"}
 LEVELS = ["基础", "进阶", "组合", "转场", "角度景别"]
 CONTENT = ["人物/时尚", "产品特写", "美食饮品", "汽车交通", "风景城市", "建筑空间", "奇幻科幻", "动作运动", "动画", "界面录屏", "口播真人", "对话剧情"]
 GENRES = ["产品广告", "发布片", "数字人口播", "科普短视频", "品牌片", "剧情短片", "MV与时尚片", "旅拍纪录"]
@@ -177,8 +180,9 @@ def main():
         if any(k in BUTTON or "预设" in v for k, v in mn.items() if k != "code"): how.append(HOWS[1])
         if "code" in ms: how.append(HOWS[2] if video else HOWS[3])
         e["how"] = how
+    problems += sou.unify("运镜", items)
     (ROOT / "library.json").write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
-    meta = {"total": len(items), "types": TYPES, "content": CONTENT, "genres": GENRES, "moods": MOODS, "levels": LEVELS, "intents": INTENTS, "hows": HOWS, "redirect": redirect,
+    meta = {"total": len(items), "types": TYPES, "content": CONTENT, "genres": list(dict.fromkeys(map(sou.genre, GENRES))), "moods": MOODS, "levels": LEVELS, "intents": INTENTS, "hows": HOWS, "redirect": redirect,
             "built": __import__("datetime").date.today().isoformat()}
     (ROOT / "site" / "library.js").write_text(
         "window.LIB=" + json.dumps(items, ensure_ascii=False) + ";\nwindow.MODELS=" + json.dumps(models, ensure_ascii=False)
