@@ -915,7 +915,7 @@
   "pitfalls": "急推到很近的脸，长相容易走样；模型常做得不够快，后期在画面上做（0.2–0.3 秒放大加运动模糊）更准，要卡在鼓点上。",
   "spot": "几帧之内画面急剧放大，前后基本不动。",
   "confuse": "剪辑上的跳切放大（两帧之间直接切到更紧的景别，中间没有过渡）。",
-  "prompt_cn": "镜头突然快速冲向人物的脸，急推变焦，带运动模糊，制造冲击感。",
+  "prompt_cn": "镜头突然快速冲向人物的脸，急速变焦，带运动模糊，制造冲击感。",
   "prompt_en": "Sudden crash zoom rushing in on the face, very fast snap zoom with motion blur for dramatic impact.",
   "prompt_line": "sudden crash zoom rushing in on [subject], very fast with motion blur, then holds",
   "numbers": "",
@@ -2099,7 +2099,7 @@
   "pitfalls": "要有分层的前景和背景才看得出透视拉伸；平面界面上做出来只像普通缩放。",
   "spot": "主体大小不变，背景在变大或变小。",
   "confuse": "普通缩放。",
-  "prompt_cn": "主体层保持大小不变，背景层在 2 秒内从 100% 放大到 160%，同时加轻微透视拉伸，做出滑动变焦的感觉。",
+  "prompt_cn": "主体层保持大小不变，背景层在 2 秒内从 100% 放大到 160%，同时加轻微透视拉伸，做出希区柯克变焦的感觉。",
   "prompt_en": "Keep the subject layer at constant size while the background layer scales from 100% to 160% over 2s with slight perspective stretch, a dolly-zoom (vertigo) effect.",
   "numbers": "",
   "models": [

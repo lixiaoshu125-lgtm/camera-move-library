@@ -335,7 +335,7 @@
   "pairs": "人物转头 → 摇向目标 → 停住；常接人物反应特写。",
   "pitfalls": "模型会摇得比人物视线早或太快；写明先转头、镜头再摇，终点停在目标。",
   "spot": "镜头动作晚于人物眼神。",
-  "confuse": "跟摇（盯着移动主体）；摇镜揭示（不一定有人看）。",
+  "confuse": "跟摇（盯着移动主体）；左右摇揭示（不一定有人看）。",
   "prompt_cn": "【人物】转头看向右侧画外，镜头在半秒后缓慢向右摇去，停在【人物看到的物体】上，物体居中后定住。",
   "prompt_en": "[Character] turns their head to look off to the right; half a second later the camera pans slowly right to reveal [object they're looking at], settling it center frame and holding.",
   "models": [
@@ -520,7 +520,7 @@
   "pairs": "推向人物 → 摇到另一人；常用于会议室、对话。",
   "pitfalls": "模型容易两个动作混在一起，要写先后：先推到什么景别，停一拍，再摇。",
   "spot": "两段动作有先后。",
-  "confuse": "摇推同步（见 cm-pan-push）。",
+  "confuse": "边推近边摇（见 cm-pan-push）。",
   "prompt_cn": "镜头先缓缓推近【主体A】到中近景，停住一拍，然后原地向右摇到【主体B】。",
   "prompt_en": "The camera dollies in toward [subject A] to a medium close-up, holds a beat, then pans right to [subject B] without moving forward further.",
   "models": [
@@ -1807,7 +1807,7 @@
   "pairs": "开场或高潮；推到特写后定住。",
   "pitfalls": "模型常只绕不推，或推到变形；写明起止景别和绕行角度。",
   "spot": "路径是向内收缩的圈。",
-  "confuse": "环绕（半径不变）；俯拍螺旋下降（顶视）。",
+  "confuse": "环绕（半径不变）；顶拍螺旋下降（顶视）。",
   "prompt_cn": "镜头绕【主体】盘旋约 120°，同时半径逐渐缩小，从全景螺旋推近到近景，最后停住。",
   "prompt_en": "The camera spirals around [subject] by about 120 degrees while the radius shrinks, corkscrewing from a wide shot into a close-up, then holds.",
   "models": [

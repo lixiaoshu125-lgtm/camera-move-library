@@ -688,7 +688,7 @@
    "横摇",
    "摇镜"
   ],
-  "type": "摇（横摇、俯仰）",
+  "type": "摇（左右、上下）",
   "level": "基础",
   "summary": "机位不动，机身在水平方向左右转，像人站着转头看。",
   "feel": "观察、交代、平静。像人转头看——带观众从一处看到另一处，建立两个东西的关系；节奏平，适合交代场景和多个产品。",
@@ -852,7 +852,7 @@
    "pan down",
    "俯角摇"
   ],
-  "type": "摇（横摇、俯仰）",
+  "type": "摇（左右、上下）",
   "level": "基础",
   "summary": "机位不动，机身上下转，像人抬头或低头看。",
   "feel": "打量、仰望、显得高大。从下往上抬 = 上下打量一个人或产品，带一点崇拜感；向上抬到天空 / 建筑会显得宏大。",
@@ -1621,7 +1621,7 @@
   "pitfalls": "急推到很近的脸，长相容易走样；模型常做得不够快，后期在画面上做（0.2–0.3 秒放大加运动模糊）更准，要卡在鼓点上。",
   "spot": "几帧之内画面急剧放大，前后基本不动。",
   "confuse": "剪辑上的跳切放大（两帧之间直接切到更紧的景别，中间没有过渡）。",
-  "prompt_cn": "镜头突然快速冲向人物的脸，急推变焦，带运动模糊，制造冲击感。",
+  "prompt_cn": "镜头突然快速冲向人物的脸，急速变焦，带运动模糊，制造冲击感。",
   "prompt_en": "Sudden crash zoom rushing in on the face, very fast snap zoom with motion blur for dramatic impact.",
   "prompt_line": "sudden crash zoom rushing in on [subject], very fast with motion blur, then holds",
   "numbers": "",
@@ -2721,7 +2721,7 @@
     "id": "seedcam-cam13-whippan",
     "name_cn": "急速甩镜",
     "name_en": "Whip pan",
-    "summary": "摄影机从一个停稳的画面飞快横摇到另一个，约 0.3–0.4 秒，中间只剩动态模糊。",
+    "summary": "摄影机从一个停稳的画面飞快摇到另一个，约 0.3–0.4 秒，中间只剩动态模糊。",
     "feel": "注意力被突然拉走，或者一个念头突然跳到另一个。",
     "pitfalls": "落点没构好图就很难看；模型会把甩拍成慢摇，要写明很快、有动态模糊、落在哪里并停稳。",
     "numbers": "50mm，两个停稳画面中间 0.3–0.4 秒甩过，靠动态模糊连接。",
@@ -3080,9 +3080,10 @@
  },
  {
   "id": "adcam-fpv",
-  "name_cn": "FPV 穿越机",
+  "name_cn": "穿越机飞行（FPV）",
   "name_en": "FPV drone (Fly-through)",
   "aliases": [
+   "FPV 穿越机",
    "FPV 穿梭",
    "FPV drone / Fly-through",
    "穿越机",
@@ -3348,7 +3349,7 @@
     "feel": "地面在脚下晃：眩晕、恐惧、突然明白了什么。",
     "pitfalls": "镜头和位移的速度配不上，人会变大变小，看着像穿帮；模型常只做推或只做变焦，多出几条挑；时间控制在 2–3 秒。",
     "numbers": "主体大小不变，焦距 32→90mm，机位按焦距成比例后退，用一次就够。",
-    "prompt_cn": "滑动变焦：【主体】正对镜头站着保持画面大小不变，镜头向后退的同时焦距从广角变长焦，背景像是向人压过来、整个空间被压扁。",
+    "prompt_cn": "希区柯克变焦：【主体】正对镜头站着保持画面大小不变，镜头向后退的同时焦距从广角变长焦，背景像是向人压过来、整个空间被压扁。",
     "prompt_en": "Dolly zoom on [subject] standing still facing the camera: the camera pulls back while the lens zooms in, so [subject] stays the same size in frame while the background seems to compress and lurch forward.",
     "example": {
      "kind": "video",
@@ -3366,7 +3367,7 @@
     "feel": "眩晕、突然意识到什么。",
     "pitfalls": "要有分层的前景和背景才看得出透视拉伸；平面界面上做出来只像普通缩放。",
     "numbers": "",
-    "prompt_cn": "主体层保持大小不变，背景层在 2 秒内从 100% 放大到 160%，同时加轻微透视拉伸，做出滑动变焦的感觉。",
+    "prompt_cn": "主体层保持大小不变，背景层在 2 秒内从 100% 放大到 160%，同时加轻微透视拉伸，做出希区柯克变焦的感觉。",
     "prompt_en": "Keep the subject layer at constant size while the background layer scales from 100% to 160% over 2s with slight perspective stretch, a dolly-zoom (vertigo) effect.",
     "example": {
      "kind": "video",
@@ -3548,10 +3549,10 @@
  },
  {
   "id": "cm-hf-super-dolly-in",
-  "name_cn": "超级推近",
+  "name_cn": "大幅推近（远景到特写）",
   "name_en": "Super Dolly In",
   "aliases": [
-   "Super Dolly In",
+   "超级推近",
    "长推",
    "大推进",
    "一推到底",
@@ -3578,7 +3579,7 @@
   "pairs": "推到位后接产品 logo 或定帧；前面放一个远景交代环境，节奏更足。",
   "pitfalls": "普通 dolly in 在模型里只推一小段；要写明‘从远景开始、推到特写、中间不停’。推得太快主体容易变形，结尾要写‘停住’。",
   "spot": "起点能看见整个环境，终点占满画面，中间持续加速或匀速不停顿。",
-  "confuse": "Dolly In（慢、短）；急推变焦（画面等比放大，没有视差）。",
+  "confuse": "Dolly In（慢、短）；急速变焦（画面等比放大，没有视差）。",
   "prompt_cn": "镜头从远景快速、不停顿地向【主体】冲过去，最后停在近景特写，沿途背景快速掠过并有透视变化。",
   "prompt_en": "Fast, long dolly in from a wide establishing shot all the way to a tight close-up of [subject], the camera physically travelling forward with strong parallax, then hold.",
   "numbers": "远景到近景，2–4 秒，终点停住 0.5 秒。",
@@ -3643,10 +3644,10 @@
  },
  {
   "id": "cm-hf-super-dolly-out",
-  "name_cn": "超级拉远",
+  "name_cn": "大幅拉远（特写到远景）",
   "name_en": "Super Dolly Out",
   "aliases": [
-   "Super Dolly Out",
+   "超级拉远",
    "长拉",
    "大拉远",
    "特写拉到远景"
@@ -3767,10 +3768,10 @@
  },
  {
   "id": "cm-hf-double-dolly",
-  "name_cn": "两段式推进",
+  "name_cn": "两段式推近",
   "name_en": "Double Dolly",
   "aliases": [
-   "Double Dolly",
+   "两段式推进",
    "二段推",
    "推-停-再推",
    "分两步推近"
@@ -3907,7 +3908,7 @@
  },
  {
   "id": "cm-hf-yoyo-zoom",
-  "name_cn": "快推再弹回",
+  "name_cn": "急速变焦再弹回",
   "name_en": "Zoom in and snap back (Yo-yo zoom)",
   "aliases": [
    "悠悠球变焦",
@@ -4254,10 +4255,10 @@
  },
  {
   "id": "cm-hf-through-object-in",
-  "name_cn": "穿过物体推进",
+  "name_cn": "穿过物体推近",
   "name_en": "Through Object In",
   "aliases": [
-   "Through Object In",
+   "穿过物体推进",
    "穿过前景推进",
    "钻进去",
    "穿洞推近"
@@ -4345,10 +4346,10 @@
  },
  {
   "id": "cm-hf-through-object-out",
-  "name_cn": "穿过物体退出",
+  "name_cn": "穿过物体拉远",
   "name_en": "Through Object Out",
   "aliases": [
-   "Through Object Out",
+   "穿过物体退出",
    "从里往外穿出",
    "倒着钻出来",
    "穿洞拉远"
@@ -4465,7 +4466,7 @@
   "pairs": "边走边讲的口播；背景变化大时更出效果。",
   "pitfalls": "脸被锁定后背景容易糊成一团或变形；步子别太大。",
   "spot": "脸不动，背景在脸后面不停变。",
-  "confuse": "胸挂镜头（机位绑身体）；稳定器倒拍迎面。",
+  "confuse": "胸挂镜头（机位绑身体）；迎面跟拍。",
   "prompt_cn": "摄影机紧紧锁定【主体】的头部，无论其走动或转身，脸在画面中的位置和大小保持不变，背景随之流动。",
   "prompt_en": "Camera locks onto [subject]'s head, keeping the face at the same position and size in frame while they move; the background flows behind.",
   "numbers": "近景到特写，脸占画面 1/3–1/2。",
@@ -4528,10 +4529,10 @@
  },
  {
   "id": "cm-hf-eyes-in",
-  "name_cn": "推进眼睛",
+  "name_cn": "推近到眼睛",
   "name_en": "Eyes In",
   "aliases": [
-   "Eyes In",
+   "推进眼睛",
    "推到眼睛",
    "眼部特写推进"
   ],
@@ -4630,10 +4631,10 @@
  },
  {
   "id": "cm-hf-mouth-in",
-  "name_cn": "推进嘴部",
+  "name_cn": "推近到嘴部",
   "name_en": "Mouth In",
   "aliases": [
-   "Mouth In",
+   "推进嘴部",
    "推到嘴",
    "嘴部特写推进"
   ],
@@ -4713,9 +4714,10 @@
  },
  {
   "id": "cm-dji-dronie",
-  "name_cn": "后拉升空",
+  "name_cn": "拉远升空（无人机）",
   "name_en": "Aerial pull-back (Dronie)",
   "aliases": [
+   "后拉升空",
    "渐远（Dronie）",
    "DJI QuickShots Dronie",
    "Dronie",
@@ -4846,9 +4848,10 @@
  },
  {
   "id": "cm-dji-helix",
-  "name_cn": "螺旋上升",
+  "name_cn": "环绕上升（螺旋）",
   "name_en": "Helix (Orbit + rise)",
   "aliases": [
+   "螺旋上升",
    "螺旋上升（Helix）",
    "DJI QuickShots Helix",
    "Helix",
@@ -4997,9 +5000,11 @@
  },
  {
   "id": "cm-dji-boomerang",
-  "name_cn": "回旋镖（Boomerang）",
-  "name_en": "DJI QuickShots Boomerang",
+  "name_cn": "椭圆环绕（回旋镖）",
+  "name_en": "Elliptical orbit (Boomerang)",
   "aliases": [
+   "回旋镖（Boomerang）",
+   "DJI QuickShots Boomerang",
    "Boomerang",
    "回旋镖",
    "彗星",
@@ -5084,14 +5089,14 @@
  },
  {
   "id": "cm-dji-asteroid",
-  "name_cn": "小星球（小行星）",
+  "name_cn": "小星球",
   "name_en": "Tiny planet (Asteroid)",
   "aliases": [
+   "小星球（小行星）",
    "小行星（Asteroid）",
    "DJI QuickShots Asteroid",
    "Asteroid",
    "小行星",
-   "小星球",
    "全景拉升",
    "一键短片 小行星"
   ],
@@ -5115,7 +5120,7 @@
   "pairs": "成片多靠后期拼接；开头先给主体，翻成小星球，再回到主体。",
   "pitfalls": "这是机内拼接出来的，不是一镜到底；文字做不出来，用后期做‘小行星投影’。",
   "spot": "地面变成圆球，天空绕在外面。",
-  "confuse": "滑动变焦；Rocket。",
+  "confuse": "希区柯克变焦；Rocket。",
   "prompt_cn": "画面从【主体】的地面视角开始，向后升高拉远，过渡成球形的‘小行星’全景，再回到主体。",
   "prompt_en": "Asteroid: starting at [subject] on the ground, pull back and up, morph into a spherical 'little planet' panorama, then return to the subject.",
   "numbers": "机内先拍一组照片再拼接全景，耗时约一分钟。",
@@ -5314,7 +5319,7 @@
  },
  {
   "id": "cm-dji-spotlight",
-  "name_cn": "飞着锁定主体",
+  "name_cn": "无人机锁定主体",
   "name_en": "Subject-locked drone move",
   "aliases": [
    "聚焦（Spotlight）",
@@ -5324,7 +5329,7 @@
    "FocusTrack Spotlight",
    "机身不动盯着拍"
   ],
-  "type": "摇（横摇、俯仰）",
+  "type": "摇（左右、上下）",
   "level": "基础",
   "summary": "人手动控制无人机飞，云台自动转动锁住主体，不论怎么飞主体始终在画面里。",
   "feel": "像‘镜头盯着人’：稳、跟得上。",
@@ -5492,7 +5497,7 @@
  },
  {
   "id": "cm-osmo-fpv",
-  "name_cn": "稳定器三轴跟手（像穿越机）",
+  "name_cn": "稳定器 FPV 模式（像穿越机）",
   "name_en": "Gimbal FPV mode",
   "aliases": [
    "稳定器 FPV 模式",
@@ -5522,7 +5527,7 @@
   "pairs": "走过建筑、雕像、街道；配快速音乐。",
   "pitfalls": "模型用 FPV drone 描述；要写‘像手持在空中滑行、地平线跟着倾斜’。官方说法是三个轴都跟随机身。",
   "spot": "画面会倾斜、起伏，节奏比普通跟随更活。",
-  "confuse": "FPV 穿越机（库里已有，真无人机）；手持。",
+  "confuse": "穿越机飞行（库里已有，真无人机）；手持。",
   "prompt_cn": "镜头像 FPV 一样在【主体】周围倾斜滑行，地平线随运动轻微倾斜，速度流畅。",
   "prompt_en": "FPV-style gimbal move: the camera glides and banks around [subject], horizon tilting with the motion, smooth and fast.",
   "numbers": "一般 3–6 秒一个动作。",
@@ -5572,7 +5577,7 @@
  },
  {
   "id": "cm-osmo-panorama",
-  "name_cn": "全景接片",
+  "name_cn": "全景慢摇",
   "name_en": "Panorama sweep",
   "aliases": [
    "全景拍摄",
@@ -5580,7 +5585,7 @@
    "Panorama",
    "180° 全景"
   ],
-  "type": "摇（横摇、俯仰）",
+  "type": "摇（左右、上下）",
   "level": "基础",
   "summary": "镜头缓慢地水平摇过一个大场景，常拼成一张很宽的画面。",
   "feel": "展开：从左看到右，场景好大。",
@@ -5599,7 +5604,7 @@
   "pairs": "场馆、风景介绍；用作开场。",
   "pitfalls": "全景是静态拼接；视频里就写‘缓慢水平摇’。",
   "spot": "画面横向展开，没有主体运动。",
-  "confuse": "横摇（基础）。",
+  "confuse": "左右摇（基础）。",
   "prompt_cn": "镜头保持水平，用 10 秒从左向右匀速平摇过整个场景，地平线保持水平。",
   "prompt_en": "Slow level pan from left to right across the whole scene over ten seconds, horizon kept flat.",
   "numbers": "10–20 秒摇完。",
@@ -5653,7 +5658,7 @@
  },
  {
   "id": "cm-low-angle-push",
-  "name_cn": "低角度前推",
+  "name_cn": "贴地推近（略仰）",
   "name_en": "Low-angle push-in",
   "aliases": [
    "低角度前推",
@@ -5682,7 +5687,7 @@
   "pairs": "配英雄出场的背影或脚步；接中近景。",
   "pitfalls": "模型会把‘低角度’弄成视角不变；要写‘镜头离地 20 厘米’。",
   "spot": "地面占画面下半，主体是仰视。",
-  "confuse": "低角度英雄镜头（库里已有，不强调推）；贴地仰拍。",
+  "confuse": "低角度英雄镜头（库里已有，不强调推）；虫视。",
   "prompt_cn": "镜头离地 20 厘米，轻微仰起，缓慢向【主体】前推，地面纹理从镜头下掠过。",
   "prompt_en": "Camera 20 cm above the ground, tilted slightly up, slowly pushing toward [subject] with the ground texture sliding past below.",
   "numbers": "机位 0.2–0.4 米，3–5 秒。",
@@ -5910,7 +5915,7 @@
  },
  {
   "id": "cm-overhead-spin-rise",
-  "name_cn": "俯视旋转上升",
+  "name_cn": "顶拍旋转上升",
   "name_en": "Overhead spin-rise",
   "aliases": [
    "俯视旋转上升",
@@ -5939,7 +5944,7 @@
   "pairs": "舞蹈、人群、地面图案、桌面产品的俯拍。",
   "pitfalls": "旋转速度别超过每秒 30 度；模型会让主体在图中漂移。",
   "spot": "镜头方向不变，地面在转。",
-  "confuse": "头顶升起（库里已有，不转）；俯拍螺旋下降。",
+  "confuse": "升高到正上方俯看（库里已有，不转）；顶拍螺旋下降。",
   "prompt_cn": "镜头垂直向下俯拍【主体】，同时缓慢升高并绕光轴旋转，画面形成旋转的几何图案。",
   "prompt_en": "Straight top-down view of [subject], slowly rising while rotating around the lens axis, creating a spinning geometric pattern.",
   "numbers": "升高 3–6 米，转 90–180 度。",
@@ -6208,7 +6213,7 @@
  },
  {
   "id": "cm-low-angle-spin",
-  "name_cn": "仰拍转圈",
+  "name_cn": "仰拍环绕",
   "name_en": "Low-angle spin",
   "aliases": [
    "仰拍转圈",
@@ -6293,9 +6298,10 @@
  },
  {
   "id": "cm-ken-burns",
-  "name_cn": "Ken Burns 推移",
+  "name_cn": "静图缓推（Ken Burns）",
   "name_en": "Ken Burns effect",
   "aliases": [
+   "Ken Burns 推移",
    "Ken Burns",
    "静图推移",
    "照片慢推",
@@ -6323,7 +6329,7 @@
   "pairs": "配旁白；每张图 3–6 秒，方向交替。",
   "pitfalls": "一直朝同一个方向缓推很快腻；图像分辨率要比画面大 20% 以上，否则糊。",
   "spot": "图没有视差，整张一起动。",
-  "confuse": "缓慢数字推近；2.5D 视差。",
+  "confuse": "缓慢数字放大；2.5D 视差。",
   "prompt_cn": "用图片在 5 秒内从 100% 缓慢放大到 115%，中心略偏向主体，ease-in-out；相邻两张换方向。",
   "prompt_en": "Scale the still from 100% to 115% over 5 seconds, slightly offset toward the subject, ease-in-out; alternate direction between consecutive images.",
   "numbers": "5 秒，缩放 100%→110–120%。",
@@ -7383,7 +7389,7 @@
   "pairs": "每句或每个观点切一次，放大与不放大交替。",
   "pitfalls": "每次放大比例要一致；缩放中心对准人脸，不要把头顶切掉。",
   "spot": "切点处画面突然变大或变小，没有过渡。",
-  "confuse": "缓慢数字推近；关键词急推。",
+  "confuse": "缓慢数字放大；关键词急速变焦。",
   "prompt_cn": "在每个切点把画面直接放大到 115%（中心对准人脸），下一切点回到 100%，交替进行，不加过渡动画。",
   "prompt_en": "At each jump cut, scale the frame straight to 115% centered on the face, then back to 100% at the next cut, alternating with no transition animation.",
   "numbers": "110–125%，每 3–6 秒一次。",
@@ -7523,7 +7529,7 @@
  },
  {
   "id": "cm-keyword-snap-zoom",
-  "name_cn": "关键词急推",
+  "name_cn": "关键词急速变焦",
   "name_en": "Keyword snap zoom",
   "aliases": [
    "关键词急推",
@@ -7550,7 +7556,7 @@
   "pairs": "配音效‘咚’；和字幕突出同步；一段口播最多 2–3 次。",
   "pitfalls": "每个词都推就失效；速度要比跳切放大更快。",
   "spot": "放大动作在 0.15 秒内完成。",
-  "confuse": "急推变焦（库里已有，是镜头里变焦）。",
+  "confuse": "急速变焦（库里已有，是镜头里变焦）。",
   "prompt_cn": "在关键词出口时，0.15 秒内把画面从 100% 放大到 120%，ease-out，保持 1 秒后缓慢回到 100%，同时字幕高亮。",
   "prompt_en": "On the keyword, scale from 100% to 120% in 0.15 seconds with ease-out, hold for a second, then ease back to 100% while the caption highlights.",
   "numbers": "放大 115–125%，0.15 秒。",
@@ -7763,7 +7769,7 @@
   "pairs": "人口播时展示资料，再换回人；动画 0.5 秒。",
   "pitfalls": "小窗放大时要保持比例；两路画面的边缘要圆角一致。",
   "spot": "小窗变大和大窗变小同时发生。",
-  "confuse": "分屏滑入；缓慢数字推近。",
+  "confuse": "分屏滑入；缓慢数字放大。",
   "prompt_cn": "在 0.5 秒内把右下角的资料小窗放大到铺满画面，同时把口播画面缩到右下角小窗，ease-in-out，圆角保持一致。",
   "prompt_en": "In 0.5 seconds, scale the bottom-right inset up to full screen while shrinking the talking-head to the bottom-right inset, ease-in-out, consistent rounded corners.",
   "numbers": "0.4–0.6 秒。",
@@ -8289,15 +8295,16 @@
  },
  {
   "id": "cm-pan-360",
-  "name_cn": "360° 摇",
+  "name_cn": "360 度摇",
   "name_en": "360° pan / Full-circle pan",
   "aliases": [
+   "360° 摇",
    "360 摇",
    "一圈环摇",
    "full pan",
    "环视一圈"
   ],
-  "type": "摇（横摇、俯仰）",
+  "type": "摇（左右、上下）",
   "level": "进阶",
   "summary": "机位原地不动，镜头水平转满一整圈，把四周的东西依次扫一遍，回到起点。",
   "feel": "把空间交代完，或表现被包围、迷失。",
@@ -8437,15 +8444,16 @@
  },
  {
   "id": "cm-reactive-pan",
-  "name_cn": "视线摇（反应式摇）",
+  "name_cn": "跟着视线摇",
   "name_en": "Reactive pan / Eyeline pan",
   "aliases": [
+   "视线摇（反应式摇）",
    "跟视线摇",
    "reaction pan",
    "look pan",
    "循视摇"
   ],
-  "type": "摇（横摇、俯仰）",
+  "type": "摇（左右、上下）",
   "level": "进阶",
   "summary": "人物先看向画外某处，镜头随后（略晚半拍）摇过去，显示他看到的东西。",
   "feel": "观众被带着看，悬念后揭示。",
@@ -8463,7 +8471,7 @@
   "pairs": "人物转头 → 摇向目标 → 停住；常接人物反应特写。",
   "pitfalls": "模型会摇得比人物视线早或太快；写明先转头、镜头再摇，终点停在目标。",
   "spot": "镜头动作晚于人物眼神。",
-  "confuse": "跟摇（盯着移动主体）；摇镜揭示（不一定有人看）。",
+  "confuse": "跟摇（盯着移动主体）；左右摇揭示（不一定有人看）。",
   "prompt_cn": "【人物】转头看向右侧画外，镜头在半秒后缓慢向右摇去，停在【人物看到的物体】上，物体居中后定住。",
   "prompt_en": "[Character] turns their head to look off to the right; half a second later the camera pans slowly right to reveal [object they're looking at], settling it center frame and holding.",
   "models": [
@@ -8523,7 +8531,7 @@
    "pan-pan",
    "两段摇"
   ],
-  "type": "摇（横摇、俯仰）",
+  "type": "摇（左右、上下）",
   "level": "进阶",
   "summary": "第一段摇镜在一处停住，稍停后继续摇向另一处，把几个点串起来。",
   "feel": "像视线挨个点名，交代人物或事物的空间关系。",
@@ -8670,7 +8678,7 @@
   "pairs": "推向人物 → 摇到另一人；常用于会议室、对话。",
   "pitfalls": "模型容易两个动作混在一起，要写先后：先推到什么景别，停一拍，再摇。",
   "spot": "两段动作有先后。",
-  "confuse": "摇推同步（见 cm-pan-push）。",
+  "confuse": "边推近边摇（见 cm-pan-push）。",
   "prompt_cn": "镜头先缓缓推近【主体A】到中近景，停住一拍，然后原地向右摇到【主体B】。",
   "prompt_en": "The camera dollies in toward [subject A] to a medium close-up, holds a beat, then pans right to [subject B] without moving forward further.",
   "models": [
@@ -8973,9 +8981,10 @@
  },
  {
   "id": "cm-russian-arm",
-  "name_cn": "跟车臂",
+  "name_cn": "车载摇臂",
   "name_en": "Russian Arm / Camera car crane",
   "aliases": [
+   "跟车臂",
    "Russian arm",
    "车臂",
    "跟车摇臂",
@@ -9129,9 +9138,10 @@
  },
  {
   "id": "cm-motion-control",
-  "name_cn": "机械臂运镜",
+  "name_cn": "机械臂镜头",
   "name_en": "Motion control (Robot arm / Bolt)",
   "aliases": [
+   "机械臂运镜",
    "运动控制机械臂",
    "Motion control / Bolt",
    "motion control",
@@ -9506,7 +9516,7 @@
     "name_en": "DJI Motionlapse",
     "summary": "定好起点和终点，稳定器自己慢慢转或移，同时延时拍摄，成片里云、人、光快进，镜头缓缓转动。",
     "feel": "时间飞快流逝而画面稳稳地转。",
-    "pitfalls": "在视频模型里写‘延时摄影 + 缓慢横摇’；机位是否真移动不一定。",
+    "pitfalls": "在视频模型里写‘延时摄影 + 缓慢左右摇’；机位是否真移动不一定。",
     "numbers": "间隔 1–3 秒一张。",
     "prompt_cn": "延时摄影：镜头在三脚架上缓慢水平摇动，云层快速流动，天色变化，人群变成流动的光影。",
     "prompt_en": "Time-lapse with a slow pan: clouds race by, the sky changes colour and crowds blur into streams of light while the camera rotates slowly."
@@ -9962,13 +9972,13 @@
  },
  {
   "id": "cm-impact-shake",
-  "name_cn": "冲击震动",
+  "name_cn": "冲击抖动",
   "name_en": "Camera shake / Impact shake",
   "aliases": [
+   "冲击震动",
    "camera shake",
    "震屏",
    "爆炸震动",
-   "冲击抖动",
    "earthquake shake"
   ],
   "type": "手持与稳定器",
@@ -10479,9 +10489,10 @@
  },
  {
   "id": "cm-pull-focus-reveal",
-  "name_cn": "焦外入场揭示",
+  "name_cn": "移焦揭示（由虚到实）",
   "name_en": "Focus-pull reveal / Out-of-focus entrance",
   "aliases": [
+   "焦外入场揭示",
    "拉焦揭示",
    "focus pull reveal",
    "焦外到焦内",
@@ -11222,9 +11233,10 @@
  },
  {
   "id": "cm-push-rise",
-  "name_cn": "推升",
+  "name_cn": "边推近边升",
   "name_en": "Push in + rise / Push and boom up",
   "aliases": [
+   "推升",
    "推+升",
    "推进升起",
    "dolly in and crane up",
@@ -11302,11 +11314,11 @@
  },
  {
   "id": "cm-pull-rise",
-  "name_cn": "拉升",
+  "name_cn": "边拉远边升",
   "name_en": "Pull back + rise / Jib up and back",
   "aliases": [
-   "拉+升",
    "拉升",
+   "拉+升",
    "jib up pull back",
    "crane out"
   ],
@@ -11389,9 +11401,10 @@
  },
  {
   "id": "cm-pan-push",
-  "name_cn": "摇推同步",
+  "name_cn": "边推近边摇",
   "name_en": "Pan + push in",
   "aliases": [
+   "摇推同步",
    "摇+推",
    "边摇边推",
    "pan and dolly in",
@@ -11490,9 +11503,10 @@
  },
  {
   "id": "cm-orbit-push",
-  "name_cn": "环绕推近（螺旋推进）",
+  "name_cn": "环绕推近",
   "name_en": "Orbit + push in (Corkscrew)",
   "aliases": [
+   "环绕推近（螺旋推进）",
    "环绕加推",
    "Orbit + push in",
    "环绕+推",
@@ -12090,7 +12104,7 @@
  },
  {
   "id": "cm-whip-transition",
-  "name_cn": "甩镜转场",
+  "name_cn": "甩镜转场（拍出来）",
   "name_en": "Whip pan transition",
   "aliases": [
    "甩镜转场",
@@ -12567,7 +12581,7 @@
  },
  {
   "id": "cm-spin-transition",
-  "name_cn": "旋转转场",
+  "name_cn": "旋转转场（拍出来）",
   "name_en": "Spin / Roll transition",
   "aliases": [
    "旋转转场",
@@ -12897,9 +12911,10 @@
  },
  {
   "id": "cm-zoom-transition",
-  "name_cn": "急推接急拉",
+  "name_cn": "急速变焦转场（推近接拉远）",
   "name_en": "Zoom in / zoom out transition",
   "aliases": [
+   "急推接急拉",
    "zoom 转场",
    "急推急拉转场",
    "zoom transition",
@@ -13459,7 +13474,7 @@
   "pairs": "停稳以后接：光在不动的产品上走（轮廓光先亮再整体亮、高光沿侧棱变宽、条状反光在玻璃面上滑），或极慢推拉。我们那条片开场这一镜同时做了：由暗变亮、产品下沉、产品名大字从产品背后升起（遮罩直接用渲染的透明通道）。原片里同一个套路在 59.55 秒里出现了 8 处，开场那一镜在片尾还倒放用了一次。",
   "pitfalls": "都是我们真踩过的，只来自 1 条参考片 + 我们 1 条片：①拆片时没看出来在转。上一次拆这条参考片，这些转体一处都没记到，把「后仰」记成「下沉」、「转正」记成「往后拉」，交给 AI 看整条片也漏了一半。原因是动作只占一镜开头的半秒，每 0.25 秒抽一帧看不出来，要把每个镜头开头半秒逐帧看。②拿静图加代码缩放平移假装转：用户说「硬件翻转效果很差」（2026-12-17，1 条）。③三维渲出来的产品和片里别的镜头不是同一只：整条 1080p 渲了 5 次，前 4 次被检查打回，依次是盖子形状不对且比落版那只小、屏上数字字体和静图不同、屏太靠下被画面下沿切掉一半、侧面那镜屏一直贴着画面边缘；最后一版又被指出杯身偏亮偏银、屏偏大、数字偏白。④构图把屏切掉（上面第 3、4 次）。渲之前先拿片里别的镜头的静图对一遍造型、颜色、屏的大小和位置。⑤还没做到的：原片开场是后仰翻（绕横轴），我们做的是水平转出（绕竖轴）；原片 0.45 秒那种快转我们没放进成片；原片侧面那一镜其实是产品不动、光在走，我们做成了产品在转。⑥图转三维接口试过 2 个便宜的，各 1 次：形状能出，产品身上的字糊掉。⑦视频模型做这个动作没人试过，下面的提示词只是起点。",
   "spot": "把镜头开头半秒逐帧看：产品的朝向在变（屏、镜头模组、logo 从侧面转到正面，或顶面的椭圆透视在变），背景是纯黑不动；半秒到一秒后产品完全不动，只有高光在走或画面极慢地放大。",
-  "confuse": "转台展示（匀速慢转一整圈，不停）；产品旋转展示（先高速转好几圈再刹停，这张是不到一圈、一下转到位）；环绕（镜头绕着转，背景会动）；下沉、往后拉（只看抽帧容易把后仰翻、转正错记成这两种）。",
+  "confuse": "转台展示（匀速慢转一整圈，不停）；转台展示（先高速转好几圈再刹停，这张是不到一圈、一下转到位）；环绕（镜头绕着转，背景会动）；下沉、往后拉（只看抽帧容易把后仰翻、转正错记成这两种）。",
   "prompt_cn": "纯黑背景，镜头固定不动。【产品】一开始侧对镜头、几乎全暗，只有一圈轮廓光；它在约 1 秒内绕【竖轴 / 横轴】快速转到【正面 / 前三分之四角度】，先快后慢，转到位后完全停稳；转的同时灯光由暗变亮。停稳后产品不再动，镜头只极慢地向前推，一道条状高光在表面缓缓滑过。背景始终纯黑、不动。",
   "prompt_en": "Pure black background, locked-off camera. [product] starts turned away and almost dark, lit only by a thin rim light; within about one second it rotates quickly around its [vertical / horizontal] axis to face [front / three-quarter front], fast at first then easing out, and comes to a complete stop; the lighting ramps from dark to bright during the turn. After it settles the product stays perfectly still, the camera only creeps forward very slowly, and a strip highlight glides across the surface. The background stays pure black and static.",
   "numbers": "参考片（iPhone 17 Pro 发布片，59.55 秒、34 镜，逐帧量的）7 行转体：1.0–2.0 秒 整机（开场）后仰翻 50–60°，约 1 秒；6.7–7.15 秒 内部骨架绕竖轴转正约 80°，0.45 秒；9.0–9.5 秒 整机绕长轴滚 15–20°，0.5 秒；13.4–13.6 秒 芯片翻正 15–20°，0.2 秒；37.1–37.9 秒 整机（自拍那台）转正 60–70°，0.8 秒；45.13–46.6 秒 整机，开场那一镜倒放，1.5 秒；47.4–48.0 秒 三台并排里左右两台各转约 70°，0.6 秒。我们做成的两镜（Heatstone 保温杯片，10.8 秒精剪）：开场 0–3 秒，杯子绕竖轴从 −75° 转到正面，1.6 秒转完，缓入缓出，同时由暗变亮、下沉 190px；侧面微距 4.73–6.7 秒，屏从杯子左边缘转进画面 40°，1.9 秒，同时 1.0→1.05 慢推。",
@@ -13735,9 +13750,10 @@
  },
  {
   "id": "seedcam-act03-crashzoomfight",
-  "name_cn": "打斗急推甩镜",
+  "name_cn": "打斗急速变焦加甩镜",
   "name_en": "Crash zoom and whip (fight)",
   "aliases": [
+   "打斗急推甩镜",
    "急甩",
    "快速变焦+甩摇",
    "打斗镜头"
@@ -13834,7 +13850,7 @@
    "紧张冲击",
    "炫技眩晕"
   ],
-  "pairs": "背景要有远处的大形状（门、柱廊）；前面用普通跑步镜头铺垫，滑动变焦放在高潮处。",
+  "pairs": "背景要有远处的大形状（门、柱廊）；前面用普通跑步镜头铺垫，希区柯克变焦放在高潮处。",
   "pitfalls": "镜头移动和焦段变化没配好，人的大小会跟着变；背景没有线条和远处的东西，就看不出空间被拉扯。AI 模型常见问题：只做了推或只做了变焦，没有「人不变、背景变」的效果，要写清人的景别始终不变。",
   "spot": "人在画面里大小不变，远处背景却在放大、逼近，透视被压缩。",
   "confuse": "普通推镜头（人也在变大）；单纯变焦（没有摄影机移动）。",
@@ -13963,9 +13979,10 @@
  },
  {
   "id": "seedcam-act06-herolowarc",
-  "name_cn": "英雄低位弧线",
+  "name_cn": "低机位弧形环绕",
   "name_en": "Hero low arc",
   "aliases": [
+   "英雄低位弧线",
    "低角度弧线",
    "英雄镜头",
    "low angle arc",
@@ -14143,7 +14160,7 @@
   "mood": [
    "紧张冲击"
   ],
-  "pairs": "前面接命中一拳的镜头，后面用焦点转移到站着的人；配地面撞击音效。",
+  "pairs": "前面接命中一拳的镜头，后面用移焦到站着的人；配地面撞击音效。",
   "pitfalls": "摄影机比人先掉就像预告，镜头要永远落后一拍跟随。AI 模型常见问题：摄影机没降到地面、人倒下和镜头不同步，要写清先后。",
   "spot": "摄影机下降的速度像自由落体，跟在身体后面，最后很低、仰视站着的人。",
   "confuse": "普通下降（升降）；低角度静止镜头。",
@@ -15618,7 +15635,7 @@
  },
  {
   "id": "seedcam-ang21-ultrawidecloseup",
-  "name_cn": "超广角近脸",
+  "name_cn": "超广角特写",
   "name_en": "Ultra wide close-up (10 mm)",
   "aliases": [
    "超广角近脸",
@@ -15816,7 +15833,7 @@
   "pairs": "街头潮牌、运动鞋广告；接个平视的鞋或脸做收尾。",
   "pitfalls": "别把地平线拉直，要让它弯。AI 模型常见问题：跟拍时画面像只是变形没有飞快的地面感，写清地面快速掠过、轻微手抖。",
   "spot": "地面占画面下半部并向镜头滑来，人在上方，地平线向下鼓。",
-  "confuse": "普通鱼眼（机位在平视高度）；贴地仰拍（镜头不动）。",
+  "confuse": "普通鱼眼（机位在平视高度）；虫视（镜头不动）。",
   "prompt_cn": "低位鱼眼跟拍，8mm 鱼眼，镜头比眼睛低约0.9米，在【主体】身后约2米跟着他走，带轻微手抖，地面飞快掠过，地平线弯曲。",
   "prompt_en": "Low fisheye follow shot, 8mm fisheye about 0.9 metres below eye level, following [subject] from about 2 metres behind with slight handheld shake, the ground rushing past and the horizon bowed.",
   "numbers": "8mm 鱼眼，低于眼睛约 0.9 米，在人身后约 2 米跟着走，轻微手抖。",
@@ -16107,7 +16124,7 @@
  },
  {
   "id": "seedcam-ang27-telephotocloseup",
-  "name_cn": "超长焦近景",
+  "name_cn": "超长焦特写",
   "name_en": "Telephoto close-up (200 mm)",
   "aliases": [
    "超长焦近景",
@@ -16299,7 +16316,7 @@
   "pairs": "儿童、宠物视角；人悄悄走过、人比房间大时都可用。",
   "pitfalls": "太低就丢了脸，头要留在画面里。AI 模型常见问题：把机位拍成贴地仰拍，写「离地约0.5米、头仍入画」。",
   "spot": "地面占画面下半部，人的腿占画面一半。",
-  "confuse": "贴地仰拍（0.12 米，向上仰很大）；腰部机位。",
+  "confuse": "虫视（0.12 米，向上仰很大）；腰部机位。",
   "prompt_cn": "膝盖机位，28mm，全身，镜头离地约0.5米、比眼睛低约1.15米，视角低而贴近地面，【主体】的头仍在画面内，镜头固定。",
   "prompt_en": "Knee-level shot, 28mm full shot with the camera about 0.5 metres off the ground, 1.15 metres below eye level, [subject]'s head kept in frame, locked-off.",
   "numbers": "28mm，全身，离地约 0.5 米（低于眼睛 1.15 米）。",
@@ -16378,7 +16395,7 @@
   "pairs": "后面接脸或接他到达的地方来揭示；鞋类广告可接鞋底特写。",
   "pitfalls": "紧接着就切脸，悬念就泄了，要多吊一会儿；AI 模型容易把镜头抬高露出上半身，要写明只拍到小腿以下。",
   "spot": "画面下三分之一贴着地面，只有脚和腿。",
-  "confuse": "低角度仰拍（镜头在低处但会拍到全身）。",
+  "confuse": "仰拍（镜头在低处但会拍到全身）。",
   "prompt_cn": "镜头贴近地面，在【主体】身后约两米半处跟着他走，画面只拍到鞋和小腿，不露脸，广角，镜头高度始终贴地。",
   "prompt_en": "The camera sits very low, just above the ground, following [subject] from about 2.5 m behind as they walk; the frame shows only shoes and lower legs, no face, wide-angle lens, camera height stays at ground level.",
   "numbers": "24mm，镜头离地 0.2 米，在身后 2.5 米跟走，只拍鞋和腿。",
@@ -16641,7 +16658,7 @@
   "pairs": "背景有天际线、楼或天空时最出效果；后面可接缓推近景。",
   "pitfalls": "下巴把眼睛挡住，表情就丢了；仰角过大会变成怪异的大下巴，要写明只仰约 25 度。",
   "spot": "人物后面是天空，不是天花板或墙。",
-  "confuse": "轻微仰拍近景（更近、仰得更轻）。",
+  "confuse": "轻微仰拍特写（更近、仰得更轻）。",
   "prompt_cn": "中景，镜头在【主体】斜前方 45 度、比眼睛低约一米处向上仰视约 25 度，背景是天空，眼睛清晰可见，镜头固定。",
   "prompt_en": "Medium shot of [subject] from a low three-quarter angle: camera about 1 m below eye level, 45 degrees to one side, tilted up about 25 degrees with the sky behind, eyes clearly visible, locked-off.",
   "numbers": "24mm，中景，机位低于眼睛 1 米、侧 45 度，仰视约 25 度。",
@@ -17013,7 +17030,7 @@
  },
  {
   "id": "seedcam-ang40-slightlowcloseup",
-  "name_cn": "轻微仰拍近景",
+  "name_cn": "轻微仰拍特写",
   "name_en": "Slight low-angle close-up",
   "aliases": [
    "轻微仰拍近景",
@@ -17103,7 +17120,7 @@
    "panning shot",
    "摇镜头跟人"
   ],
-  "type": "摇（横摇、俯仰）",
+  "type": "摇（左右、上下）",
   "level": "基础",
   "summary": "摄影机位置不动，只左右转动镜头，一直把走动的人保持在画面里。",
   "feel": "像站在原地转头去看一个人走过。",
@@ -17127,7 +17144,7 @@
   "confuse": "横移跟拍（摄影机跟着人走动，有视差）。",
   "prompt_cn": "摄影机固定在原地，随着【主体】从画面一侧走到另一侧，镜头平稳向左横摇，始终把他保持在画面中间偏下的位置。",
   "prompt_en": "Camera stays fixed in one spot and pans smoothly to follow [subject] as they walk across the frame, keeping them centred; no camera translation.",
-  "numbers": "固定机位，50mm，横摇速度跟着人走，背景不能抖。",
+  "numbers": "固定机位，50mm，摇的速度跟着人走，背景不能抖。",
   "models": [
    "seedance",
    "kling",
@@ -17163,7 +17180,7 @@
   "origin": "seedcam",
   "ad_tip": "人物走动介绍场景，如门店导览。",
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
-  "look": "镜头像转头一样跟着人横摇。",
+  "look": "镜头像转头一样跟着人摇。",
   "model_notes": {
    "hailuo": "[Pan left] / [Pan right]",
    "kling": "界面预设 Pan；提示词 pan left / pan right；旧 API camera_control 的 pan 字段",
@@ -17201,14 +17218,12 @@
  },
  {
   "id": "seedcam-cam07-craneup",
-  "name_cn": "升降机上升",
+  "name_cn": "摇臂上升",
   "name_en": "Crane up",
   "aliases": [
    "升降机上升",
-   "摇臂上升",
    "升镜头",
    "上升摇臂",
-   "crane up",
    "jib up",
    "boom up",
    "rising shot"
@@ -17312,9 +17327,10 @@
  },
  {
   "id": "seedcam-cam08-cranedown",
-  "name_cn": "升降机下降（到达）",
+  "name_cn": "摇臂下降（到达）",
   "name_en": "Crane down (arrival)",
   "aliases": [
+   "升降机下降（到达）",
    "升降机下降",
    "摇臂下降",
    "降镜头",
@@ -17423,14 +17439,13 @@
  },
  {
   "id": "seedcam-cam10-steadicamlead",
-  "name_cn": "稳定器倒拍迎面",
+  "name_cn": "迎面跟拍（倒退着拍）",
   "name_en": "Steadicam lead",
   "aliases": [
    "稳定器倒拍迎面",
    "倒退跟拍",
    "迎面跟拍",
    "倒走跟拍",
-   "steadicam lead",
    "walking backwards tracking",
    "walk and talk shot",
    "lead shot"
@@ -17453,7 +17468,7 @@
    "沉浸代入",
    "真实随性"
   ],
-  "pairs": "后面接他停下的近景或他看的东西；也可接侧向跟拍换角度。",
+  "pairs": "后面接他停下的近景或他看的东西；也可接侧面跟拍换角度。",
   "pitfalls": "他前方没有视线要看的东西，会显得空；模型易让人一路走出画面，要写明镜头同速后退、人始终在中间。",
   "spot": "人脸一直正对镜头，背景向后流走，人的大小不变。",
   "confuse": "背后跟拍（在人身后）。",
@@ -17562,14 +17577,13 @@
  },
  {
   "id": "seedcam-cam11-trackingside",
-  "name_cn": "侧向跟拍",
+  "name_cn": "侧面跟拍（并排走）",
   "name_en": "Tracking alongside",
   "aliases": [
    "侧向跟拍",
    "平行跟拍",
    "侧面跟拍",
    "横移跟拍",
-   "tracking alongside",
    "side tracking shot",
    "lateral tracking",
    "parallel tracking"
@@ -17595,7 +17609,7 @@
   "pairs": "后面接他转头看镜头，或接迎面跟拍；配前景遮挡物经过能显出速度。",
   "pitfalls": "没有留出他前方的空白，会显得压抑；模型会让人慢慢滑出画面，要写明人在画面里位置不变。",
   "spot": "人的位置不变，背景在向后流动，前景的东西会一晃而过。",
-  "confuse": "横摇（机位不动，只转镜头）。",
+  "confuse": "左右摇（机位不动，只转镜头）。",
   "prompt_cn": "摄影机在【主体】侧面与他同速平行移动，中景，人在画面中位置不变并留出前方空白，背景和前景从身后流过。",
   "prompt_en": "Tracking shot alongside [subject], camera moving sideways at matched speed in medium side-on view, subject holds one position in frame with lead room ahead, background and foreground streaming past.",
   "numbers": "50mm，侧面中景，速度与人一致，镜头比人略超前约半米。",
@@ -17779,9 +17793,10 @@
  },
  {
   "id": "seedcam-cam15-chasedrone",
-  "name_cn": "航拍追拍",
+  "name_cn": "航拍跟拍",
   "name_en": "Chase drone",
   "aliases": [
+   "航拍追拍",
    "追拍航拍",
    "无人机追拍",
    "航拍跟随",
@@ -17888,20 +17903,19 @@
  },
  {
   "id": "seedcam-cam21-panreveal",
-  "name_cn": "摇镜揭示",
+  "name_cn": "左右摇揭示",
   "name_en": "Pan reveal",
   "aliases": [
    "摇镜揭示",
    "摇镜头揭示",
    "横摇揭示",
-   "pan reveal",
    "reveal pan",
    "pan to reveal",
    "horizontal reveal"
   ],
-  "type": "摇（横摇、俯仰）",
+  "type": "摇（左右、上下）",
   "level": "基础",
-  "summary": "机位固定，先对着空墙，然后约 3.5 秒横摇约 40 度，把画面转到人身上，再停成中景。",
+  "summary": "机位固定，先对着空墙，然后约 3.5 秒向一侧摇约 40 度，把画面转到人身上，再停成中景。",
   "feel": "先看别处，一转才发现人在那里，有被揭开的感觉。",
   "content": [
    "人物/时尚",
@@ -18203,9 +18217,10 @@
  },
  {
   "id": "seedcam-cam27-dutchpush",
-  "name_cn": "倾斜推近",
+  "name_cn": "荷兰角推近",
   "name_en": "Dutch push-in",
   "aliases": [
+   "倾斜推近",
    "荷兰角推进",
    "斜角推近",
    "倾斜推镜",
@@ -18469,14 +18484,13 @@
  },
  {
   "id": "seedcam-cam31-overheadrise",
-  "name_cn": "头顶升起",
+  "name_cn": "升高到正上方俯看",
   "name_en": "Overhead rise",
   "aliases": [
-   "垂直升起俯拍",
    "头顶升起",
+   "垂直升起俯拍",
    "升起俯拍",
    "升降拍摄",
-   "overhead rise",
    "crane up to top-down",
    "rising top shot",
    "pedestal rise"
@@ -18769,7 +18783,7 @@
   "pairs": "常接他看到的东西的特写；配环境声，空间展示、门店、地产常用。",
   "pitfalls": "转头是转、停、再转，不是一路甩过去。不写停顿，模型会匀速摇到底。摇的角度别太大，否则空间变形。",
   "spot": "摇的过程中位置不变，两头有停顿。",
-  "confuse": "匀速横摇（没有停顿）；360环绕（会动位置）。",
+  "confuse": "匀速左右摇（没有停顿）；360环绕（会动位置）。",
   "prompt_cn": "第一人称视角，镜头站在原地不动，自左向右平摇约100度环顾【场景】，两端各略停顿，不移动位置。",
   "prompt_en": "First-person look-around from a fixed spot: the camera pans about 100 degrees from left to right at eye height over [scene], with a brief pause at each end and no change in position.",
   "numbers": "24mm，眼睛高度，左右转头约100度，约6秒，两头各停一小下。",
@@ -18943,14 +18957,13 @@
  },
  {
   "id": "seedcam-cam36-twoshottruck",
-  "name_cn": "双人平移",
+  "name_cn": "双人横移",
   "name_en": "Two-shot truck",
   "aliases": [
-   "双人横移",
+   "双人平移",
    "侧面平移",
    "双人跟移",
    "两人横移",
-   "two-shot truck",
    "lateral dolly",
    "profile two-shot slide",
    "sideways track"
@@ -19286,14 +19299,14 @@
  },
  {
   "id": "seedcam-cam39-whiptilt",
-  "name_cn": "甩摇上拉",
+  "name_cn": "向上甩镜",
   "name_en": "Whip tilt",
   "aliases": [
+   "甩摇上拉",
    "甩镜上摇",
    "急速上摇",
    "快速仰摇",
    "甩摇转场",
-   "whip tilt",
    "whip tilt up",
    "fast tilt up",
    "swish tilt"
@@ -19390,7 +19403,7 @@
  },
  {
   "id": "seedcam-cam40-reversedollyzoom",
-  "name_cn": "希区柯克变焦（反向）",
+  "name_cn": "希区柯克变焦（背景推远）",
   "name_en": "Reverse dolly zoom",
   "aliases": [
    "反向滑动变焦",
@@ -19421,7 +19434,7 @@
   "pairs": "接人物主观反应或空镜；配音乐渐弱、环境音变空。",
   "pitfalls": "人物大小变了就破功了，诀窍就是人保持不变。多数模型只会做普通拉远，要写明人物大小不变、背景展开。变焦和推近必须同步，两件事写在一句里模型常只做一个。（这一处 2026-12-21 改过，没在视频模型上验证：原写「后拉 + 焦距变广」，两样都让人变小、保不住大小，改成「推近 + 焦距变广」。要背景压近、世界收拢的是另一种：后拉 + 焦距变长。示例片是原作者的三维预演，没按新写法重出。）",
   "spot": "人物大小不变，背景越来越宽、越来越远。",
-  "confuse": "普通拉镜头（人物变小）；正向滑动变焦（背景压缩）。",
+  "confuse": "普通拉镜头（人物变小）；正向希区柯克变焦（背景压缩）。",
   "prompt_cn": "【主体】保持中近景大小不变，镜头焦距由长到短（变广），同时摄影机向前推近，两者同步，主体不变大小，身后的空间向外展开、被推远。",
   "prompt_en": "Reverse dolly zoom on [subject]: hold a medium close-up size while the lens widens from 90 mm to 32 mm and the camera dollies in toward them to match, so the subject stays the same size and the space behind them opens out and recedes.",
   "numbers": "中近景保持不变，焦距从90mm变到32mm，摄影机推近配合（距离约缩到原来的 1/3），约5秒。",
@@ -19749,14 +19762,13 @@
  },
  {
   "id": "seedcam-cam43-dronerevealoverterrace",
-  "name_cn": "航拍越崖揭示",
+  "name_cn": "航拍越过遮挡揭示",
   "name_en": "Drone reveal",
   "aliases": [
    "航拍越崖揭示",
    "航拍揭示",
    "越过边缘揭示",
    "升起揭示全貌",
-   "drone reveal",
    "rise-over reveal",
    "aerial reveal",
    "reveal over the edge"
@@ -19874,7 +19886,7 @@
   "pairs": "常放在广告收尾，拉到全景后落logo；配音乐渐弱。",
   "pitfalls": "升的时候别往旁边飘，要写“垂直上升”。没写向下看，模型可能平视着升。主体要始终居中，否则越升越偏。",
   "spot": "画面里地面图案越来越大地铺开，主体越缩越小。",
-  "confuse": "头顶升起（中途转成俯视）；摇臂上升（视角平视）。",
+  "confuse": "升高到正上方俯看（中途转成俯视）；摇臂上升（视角平视）。",
   "prompt_cn": "航拍镜头从低位垂直向上缓慢升起，全程向下俯视，【主体】始终居中，约8秒升到高空，水平位置不飘移。",
   "prompt_en": "Aerial vertical rise: the camera climbs straight up from about 1 m to 24 m over 8 seconds while looking down, [subject] kept centred, with no sideways drift.",
   "numbers": "24mm，从1米垂直升到24米，约8秒，向下看，主体居中。",
@@ -20202,14 +20214,13 @@
  },
  {
   "id": "seedcam-cam48-orbitwalk",
-  "name_cn": "绕行走路的人",
+  "name_cn": "环绕走路的人",
   "name_en": "Orbit a walker",
   "aliases": [
    "绕行走路的人",
    "边走边环绕",
    "走位环绕",
    "绕走弧线",
-   "orbit a walker",
    "arc around walking subject",
    "orbiting walk",
    "walk and orbit"
@@ -20312,9 +20323,10 @@
  },
  {
   "id": "seedcam-fam01-booth360",
-  "name_cn": "360 派对旋转",
+  "name_cn": "360 度转臂环绕",
   "name_en": "360 booth spin",
   "aliases": [
+   "360 派对旋转",
    "360派对旋转",
    "360度环绕机",
    "360自拍机",
@@ -20743,7 +20755,7 @@
   "pairs": "整段不切，最后两秒留给脸；配大气的音乐。适合旅行、出行、梦想类广告。",
   "pitfalls": "飞行者如果悬停，屋顶不再掠过，就像吊威亚。别为了停在某个角度而停下环绕，角度是经过的，不是切换的。多段走位非常复杂，只写文字模型做不到。",
   "spot": "镜头跟着飞行者，绕着他一路转，屋顶在身下流过，地平线随转弯略倾斜。",
-  "confuse": "无人机环绕；绕行走路的人。",
+  "confuse": "无人机环绕；环绕走路的人。",
   "prompt_cn": "一镜到底的跟拍：【主体】在城市屋顶上方飞行，镜头一直伴随并绕着他转约一圈半，依次经过背后、侧面、正面和头顶，屋顶在下方不断掠过，最后两秒在他前方低位停在脸上。",
   "prompt_en": "One continuous take: [subject] flies over a city's rooftops while the camera travels with them and keeps orbiting about one and a half turns, passing behind, beside, in front and above, the roofs always streaming past, ending low and ahead on their face.",
   "numbers": "24mm，16秒真实速度一镜到底。飞行者飞243米，速度13.7到17.2米/秒：高度从26.5米升到38米，在两座塔之间（离塔5.5米和6.8米）穿过，绕钟楼以24米半径倾斜45度转弯，降到27.5米（离屋顶4.4米）再升。镜头随他飞行，共绕他转531度（一圈半），最快每秒51度：开头在背后4.3米追，3秒时侧面，5秒时在前方3.2米看脸，7.3秒时在6米外64度俯视，9到10秒时在转弯外侧8.5到9米、钟面入镜，13秒又到侧面，最后1.5秒在前方3.5米低位。地平线只随倾斜转弯倾斜，最多11度。",
@@ -20910,9 +20922,10 @@
  },
  {
   "id": "seedcam-obj03-craneupstatue",
-  "name_cn": "纪念碑升降上升",
+  "name_cn": "摇臂沿高物上升",
   "name_en": "Crane up a monument",
   "aliases": [
+   "纪念碑升降上升",
    "沿高物升起"
   ],
   "type": "升降",
@@ -21142,11 +21155,11 @@
    "稳定克制",
    "沉浸代入"
   ],
-  "pairs": "用来把线索接到人身上，或者揭示谁在后面；配一句台词作转焦的理由。",
+  "pairs": "用来把线索接到人身上，或者揭示谁在后面；配一句台词作移焦的理由。",
   "pitfalls": "景深太深时（广角、小光圈）移焦看不出变化，要用长焦、大光圈。模型常把移焦做成切镜头或推近，要写“镜头不动”。",
   "spot": "画面里近处清晰远处模糊，然后换过来。",
   "confuse": "推镜头；两个镜头剪接。",
-  "prompt_cn": "固定机位，镜头低位，前景的【物体A】清晰、远处的【物体B】虚化，停一下后用不到一秒平稳转焦到物体B，镜头本身不动。",
+  "prompt_cn": "固定机位，镜头低位，前景的【物体A】清晰、远处的【物体B】虚化，停一下后用不到一秒平稳移焦到物体B，镜头本身不动。",
   "prompt_en": "Locked-off shot with shallow depth of field: [near object] sharp and [far object] soft, then rack focus smoothly to the far object in under a second; the camera does not move.",
   "numbers": "50mm，T1.4，镜头在近处物体和远处物体之间的低位，停一下后在有理由的时刻用0.6到1秒移焦。",
   "models": [
@@ -21214,7 +21227,7 @@
     "summary": "镜头固定不动，两人一前一后，焦点从近处的人在约0.8秒内转到远处的人。",
     "feel": "一下子看懂：现在谁在听，谁才是重点。",
     "pitfalls": "只动焦点，别动镜头。景深要浅，否则看不出变化。模型常把移焦做成推近或切镜头，要写“机位不动、前清后糊变成前糊后清”。时间点写清，否则一直糊。",
-    "numbers": "85mm，T1.4大光圈，固定双人镜头，近处的人清晰、远处的人虚，在3.2秒处用0.8秒转焦到远处的人。",
+    "numbers": "85mm，T1.4大光圈，固定双人镜头，近处的人清晰、远处的人虚，在3.2秒处用0.8秒移焦到远处的人。",
     "prompt_cn": "固定机位的双人镜头，【前景人物】近处清晰、【背景人物】远处模糊，约3秒后焦点用不到1秒平稳转到远处的人，镜头位置不变。",
     "prompt_en": "Locked-off two-shot with shallow depth of field: [near person] sharp and [far person] soft, then at about 3 seconds focus pulls smoothly to the far person in under a second; the camera does not move.",
     "example": {
@@ -21333,14 +21346,15 @@
  },
  {
   "id": "seedcam-obj11-tiltuptall",
-  "name_cn": "仰摇显高",
+  "name_cn": "上摇显高",
   "name_en": "Tilt up (height reveal)",
   "aliases": [
+   "仰摇显高",
    "向上摇",
    "摇上去",
    "仰摇镜头"
   ],
-  "type": "摇（横摇、俯仰）",
+  "type": "摇（左右、上下）",
   "level": "基础",
   "summary": "机位在底部不动，镜头从物体根部一路向上摇，约 45 度，最后停在顶端，显出它有多高。",
   "feel": "它有多高：从底下一路往上看，越看越大。",
@@ -21446,21 +21460,21 @@
  },
  {
   "id": "seedcam-obj12-flybypan",
-  "name_cn": "掠过摇镜",
+  "name_cn": "跟摇掠过的东西",
   "name_en": "Flyby pan",
   "aliases": [
+   "掠过摇镜",
    "飞掠摇镜",
    "呼啸而过",
    "摇跟",
    "摇拍",
-   "flyby pan",
    "fly-by pan",
    "pass-by pan",
    "whoosh pan"
   ],
-  "type": "摇（横摇、俯仰）",
+  "type": "摇（左右、上下）",
   "level": "进阶",
-  "summary": "机位不动，镜头跟着一个高速掠过近处的物体横摇，物体从近到远冲过画面后飞走。",
+  "summary": "机位不动，镜头跟着一个高速掠过近处的物体转过去，物体从近到远冲过画面后飞走。",
   "feel": "它呼啸而过：有速度，有体量，差一点撞上。",
   "content": [
    "汽车交通",
@@ -21586,7 +21600,7 @@
   "pairs": "常接人物伸手打开或拿起的镜头；前景、背景有虚化的东西，滑动才有层次。",
   "pitfalls": "前后景都空着，滑轨就变成普通摇镜，要写清前景和背景有虚化物体；模型常拍得太快，要写“极慢”；微距景深很浅，焦点要写在物体上。",
   "spot": "前景、背景的虚化物体划过画面的速度不同（有视差）。",
-  "confuse": "横摇（机位不动，只转角度，没有视差）。",
+  "confuse": "左右摇（机位不动，只转角度，没有视差）。",
   "prompt_cn": "镜头贴近【主体】，沿水平方向极缓慢地横向滑动，保持镜头朝向不变，【主体】在画面里缓缓移过三分之一，前景和背景有虚化的物体。",
   "prompt_en": "A macro slider shot creeps very slowly sideways past [subject], with the lens aim held parallel, so it drifts across about a third of the frame; soft foreground and background objects slide past at different speeds.",
   "numbers": "100mm 微距，光圈 T2，滑动 0.72 米用时 7 秒（约 0.08 米/秒），镜头离物体顶面 0.25 米、离物体 4.2 米。",
@@ -21746,13 +21760,13 @@
  },
  {
   "id": "seedcam-obj15-topdownspiral",
-  "name_cn": "俯拍螺旋下降",
+  "name_cn": "顶拍螺旋下降",
   "name_en": "Top-down spiral",
   "aliases": [
+   "俯拍螺旋下降",
    "螺旋下降",
    "俯冲螺旋",
    "俯拍环绕下降",
-   "top-down spiral",
    "spiral descent",
    "helix drop",
    "corkscrew descent",
@@ -21983,9 +21997,10 @@
  },
  {
   "id": "seedcam-one02-dronedivechase",
-  "name_cn": "航拍俯冲追拍",
+  "name_cn": "航拍俯冲跟拍（一镜到底）",
   "name_en": "Drone dive into a chase",
   "aliases": [
+   "航拍俯冲追拍",
    "航拍俯冲接追车",
    "无人机俯冲追拍",
    "drone dive chase",
@@ -22452,9 +22467,10 @@
  },
  {
   "id": "seedcam-prd04-probeflythrough",
-  "name_cn": "探针穿越原料",
+  "name_cn": "探针镜头穿过原料",
   "name_en": "Probe fly-through",
   "aliases": [
+   "探针穿越原料",
    "微距探针",
    "探针镜头穿越",
    "原料风景",
@@ -22543,7 +22559,7 @@
   ],
   "type": "航拍与FPV",
   "level": "组合",
-  "summary": "一条 FPV 穿越机的一镜到底：悬在高楼边缘俯视城市，沿楼面直扎下去，在街上拉平，拐弯飞进窗，在窗内急刹，停在桌上的产品前。",
+  "summary": "一条 穿越机飞行的一镜到底：悬在高楼边缘俯视城市，沿楼面直扎下去，在街上拉平，拐弯飞进窗，在窗内急刹，停在桌上的产品前。",
   "feel": "整座城市一口气收窄成桌上的一个东西：产品就是终点。",
   "content": [
    "风景城市",

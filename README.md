@@ -16,11 +16,11 @@
 | 条数 | 157 | 272（+115），去掉重复后 233 |
 | 每条的内容 | 中文名、一句画面描述、广告里怎么用；提示词只有公司运镜库那 19 条有 | 每条都有中英提示词、别名、翻车点、搭配、怎么认、适配模型 |
 | 转场式运镜 | 1 条 | 16 条（甩镜转场、遮挡转场、推入黑、匹配运动、穿越屏幕、穿入眼睛、伪一镜到底…） |
-| 界面 / 代码 / 口播后期运镜 | 2 条 | 17 条 + 口播后期 6 条（Ken Burns、2.5D 视差、跟随光标、便当格拉远、跳切放大、关键词急推…） |
+| 界面 / 代码 / 口播后期运镜 | 2 条 | 17 条 + 口播后期 6 条（Ken Burns、2.5D 视差、跟随光标、便当格拉远、跳切放大、关键词急速变焦…） |
 | 速度与时间 | 1 条 | 10 条（升格、降格、变速、定格、延时、移动延时、慢门拖影…） |
 | 工具自带预设 | 只在公司运镜库的对照表里 | Higgsfield 18 条单独成条；海螺 15 条方括号指令、可灵 / PixVerse / Luma / LTX 预设对到对应条目的「各模型写法」 |
 | 无人机 / 稳定器 / 手机招式 | 航拍几条 | 加 DJI 一键短片 6 种、MasterShots、聚焦 / 兴趣点环绕 / 智能跟随、Osmo 旋转拍摄等 21 条 |
-| 组合运镜、影视标准术语查漏 | — | 推升、拉升、摇推、环绕加推、对冲运动、跟车臂、索道、机械臂、主观镜头变体等约 30 条 |
+| 组合运镜、影视标准术语查漏 | — | 边推近边升、边拉远边升、边推近边摇、环绕推近、对冲运动、车载摇臂、索道、机械臂、主观镜头变体等约 30 条 |
 | 模型写法 | 没有 | 16 家，带出处和日期 |
 | 用户意见 | 散在 ai-film 技能里 | 按运镜挂到条目上（推镜头、希区柯克变焦、手持、甩镜、固定、跟拍等 11 类，连带细分条目共 42 张卡上能看到） |
 | 示意 | 只有示例片 | 界面 / 代码 / 口播后期等 19 条有我们用代码做的示例片（2026-12-08，不花钱，`tools/render_own_previews.py`）；还没示例片的 96 条有程序画的线框示意动画（机位怎么走 + 俯视路线） |
@@ -33,7 +33,7 @@
 |---|---|---|
 | [Seedance 2.5 运镜库](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5)（sirioberati，MIT） | 137 | 每条有三维预演片当示例；经风格图鉴搬来 |
 | [公司广告运镜库](https://vivago-camera-moves.vercel.app/)（Vivago，内部） | 19 | 广告里最常用的 19 种 + Higgsfield 预设对照；示例借用上面同种运镜的预演片 |
-| [HyperFrames 官方模板库](https://github.com/heygen-com/hyperframes)（Apache-2.0） | 1 | 代码版滑动变焦 |
+| [HyperFrames 官方模板库](https://github.com/heygen-com/hyperframes)（Apache-2.0） | 1 | 代码版希区柯克变焦 |
 | StudioBinder、No Film School、Wikipedia（Cinematic techniques）、Epidemic Sound、Wolfcrow | 58 条里的一部分 | 影视标准术语、组合运镜、转场式运镜；查不到单一出处的标了「通用影视术语」 |
 | Higgsfield Camera Controls / Cinema Studio 官网 | 18 | 只有预设名是官方的，说明是按名字和常规拍法写的，条目里注明了 |
 | DJI Osmo 官方 FAQ、DroneXL / Heliguy / Digital Camera World 的 DJI 评测 | 14 | 一键短片等；DJI 官网功能页没抓到，出处是第三方评测 |

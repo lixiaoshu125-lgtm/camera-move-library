@@ -31,7 +31,7 @@
   "pairs": "后面接脸或接他到达的地方来揭示；鞋类广告可接鞋底特写。",
   "pitfalls": "紧接着就切脸，悬念就泄了，要多吊一会儿；AI 模型容易把镜头抬高露出上半身，要写明只拍到小腿以下。",
   "spot": "画面下三分之一贴着地面，只有脚和腿。",
-  "confuse": "低角度仰拍（镜头在低处但会拍到全身）。",
+  "confuse": "仰拍（镜头在低处但会拍到全身）。",
   "prompt_cn": "镜头贴近地面，在【主体】身后约两米半处跟着他走，画面只拍到鞋和小腿，不露脸，广角，镜头高度始终贴地。",
   "prompt_en": "The camera sits very low, just above the ground, following [subject] from about 2.5 m behind as they walk; the frame shows only shoes and lower legs, no face, wide-angle lens, camera height stays at ground level.",
   "numbers": "24mm，镜头离地 0.2 米，在身后 2.5 米跟走，只拍鞋和腿。",
@@ -236,7 +236,7 @@
   "pairs": "背景有天际线、楼或天空时最出效果；后面可接缓推近景。",
   "pitfalls": "下巴把眼睛挡住，表情就丢了；仰角过大会变成怪异的大下巴，要写明只仰约 25 度。",
   "spot": "人物后面是天空，不是天花板或墙。",
-  "confuse": "轻微仰拍近景（更近、仰得更轻）。",
+  "confuse": "轻微仰拍特写（更近、仰得更轻）。",
   "prompt_cn": "中景，镜头在【主体】斜前方 45 度、比眼睛低约一米处向上仰视约 25 度，背景是天空，眼睛清晰可见，镜头固定。",
   "prompt_en": "Medium shot of [subject] from a low three-quarter angle: camera about 1 m below eye level, 45 degrees to one side, tilted up about 25 degrees with the sky behind, eyes clearly visible, locked-off.",
   "numbers": "24mm，中景，机位低于眼睛 1 米、侧 45 度，仰视约 25 度。",
@@ -722,7 +722,7 @@
   "confuse": "横移跟拍（摄影机跟着人走动，有视差）。",
   "prompt_cn": "摄影机固定在原地，随着【主体】从画面一侧走到另一侧，镜头平稳向左横摇，始终把他保持在画面中间偏下的位置。",
   "prompt_en": "Camera stays fixed in one spot and pans smoothly to follow [subject] as they walk across the frame, keeping them centred; no camera translation.",
-  "numbers": "固定机位，50mm，横摇速度跟着人走，背景不能抖。",
+  "numbers": "固定机位，50mm，摇的速度跟着人走，背景不能抖。",
   "models": [
    "seedance",
    "kling",
@@ -752,7 +752,7 @@
   "origin": "seedcam",
   "ad_tip": "人物走动介绍场景，如门店导览。",
   "avatar_how": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
-  "look": "镜头像转头一样跟着人横摇。"
+  "look": "镜头像转头一样跟着人摇。"
  },
  {
   "id": "seedcam-cam03-pushin",
@@ -930,7 +930,7 @@
   "pitfalls": "镜头和位移的速度配不上，人会变大变小，看着像穿帮；模型常只做推或只做变焦，多出几条挑；时间控制在 2–3 秒。",
   "spot": "人的大小不变，只有背景在膨胀或收缩。",
   "confuse": "普通推拉（人也会变大变小）。",
-  "prompt_cn": "滑动变焦：【主体】正对镜头站着保持画面大小不变，镜头向后退的同时焦距从广角变长焦，背景像是向人压过来、整个空间被压扁。",
+  "prompt_cn": "希区柯克变焦：【主体】正对镜头站着保持画面大小不变，镜头向后退的同时焦距从广角变长焦，背景像是向人压过来、整个空间被压扁。",
   "prompt_en": "Dolly zoom on [subject] standing still facing the camera: the camera pulls back while the lens zooms in, so [subject] stays the same size in frame while the background seems to compress and lurch forward.",
   "numbers": "主体大小不变，焦距 32→90mm，机位按焦距成比例后退，用一次就够。",
   "models": [
@@ -1205,7 +1205,7 @@
   "pairs": "之后接他的脸或目的地；探店、参观类很适合。",
   "pitfalls": "一直拍后脑勺太久会闷，要切脸或终点；模型容易把人拍成侧面或让镜头追上他，要写明在身后、保持距离。",
   "spot": "人始终在画面中间，背景向后流走，有轻微起伏感。",
-  "confuse": "侧向跟拍（在人侧面）；迎面跟拍（在人前面）。",
+  "confuse": "侧面跟拍（在人侧面）；迎面跟拍（在人前面）。",
   "prompt_cn": "稳定器镜头在【主体】身后三到四米处，跟着他往前走，比他慢半拍，中景，保持距离，画面平稳流畅。",
   "prompt_en": "Steadicam follow shot, 3–4 m behind [subject] walking forward, slightly lagging half a beat behind, medium shot, steady and smooth, distance held constant.",
   "numbers": "32mm，背后中景，距离 3–4 米，滞后约 0.5 秒。",
@@ -1272,7 +1272,7 @@
    "沉浸代入",
    "真实随性"
   ],
-  "pairs": "后面接他停下的近景或他看的东西；也可接侧向跟拍换角度。",
+  "pairs": "后面接他停下的近景或他看的东西；也可接侧面跟拍换角度。",
   "pitfalls": "他前方没有视线要看的东西，会显得空；模型易让人一路走出画面，要写明镜头同速后退、人始终在中间。",
   "spot": "人脸一直正对镜头，背景向后流走，人的大小不变。",
   "confuse": "背后跟拍（在人身后）。",
@@ -1345,7 +1345,7 @@
   "pairs": "后面接他转头看镜头，或接迎面跟拍；配前景遮挡物经过能显出速度。",
   "pitfalls": "没有留出他前方的空白，会显得压抑；模型会让人慢慢滑出画面，要写明人在画面里位置不变。",
   "spot": "人的位置不变，背景在向后流动，前景的东西会一晃而过。",
-  "confuse": "横摇（机位不动，只转镜头）。",
+  "confuse": "左右摇（机位不动，只转镜头）。",
   "prompt_cn": "摄影机在【主体】侧面与他同速平行移动，中景，人在画面中位置不变并留出前方空白，背景和前景从身后流过。",
   "prompt_en": "Tracking shot alongside [subject], camera moving sideways at matched speed in medium side-on view, subject holds one position in frame with lead room ahead, background and foreground streaming past.",
   "numbers": "50mm，侧面中景，速度与人一致，镜头比人略超前约半米。",
@@ -1461,7 +1461,7 @@
   ],
   "type": "甩与急动",
   "level": "转场",
-  "summary": "摄影机从一个停稳的画面飞快横摇到另一个，约 0.3–0.4 秒，中间只剩动态模糊。",
+  "summary": "摄影机从一个停稳的画面飞快摇到另一个，约 0.3–0.4 秒，中间只剩动态模糊。",
   "feel": "注意力被突然拉走，或者一个念头突然跳到另一个。",
   "content": [
    "对话剧情",
@@ -1480,7 +1480,7 @@
   "pairs": "前一镜头收在甩的方向，后一镜头从甩的方向进，中间模糊能藏切点。",
   "pitfalls": "落点没构好图就很难看；模型会把甩拍成慢摇，要写明很快、有动态模糊、落在哪里并停稳。",
   "spot": "甩的过程中画面几乎只有横向拉丝的模糊条。",
-  "confuse": "横摇（速度慢，画面清楚）。",
+  "confuse": "左右摇（速度慢，画面清楚）。",
   "prompt_cn": "镜头先稳稳停在【主体A】，然后极快地向右甩摇，中间只有横向的动态模糊，落到【主体B】后立刻停稳，构图干净。",
   "prompt_en": "Camera holds on [subject A], then whip pans fast to the right with heavy horizontal motion blur and lands cleanly on [subject B], settling into a stable, well-composed frame.",
   "numbers": "50mm，两个停稳画面中间 0.3–0.4 秒甩过，靠动态模糊连接。",
@@ -2018,7 +2018,7 @@
   ],
   "type": "摇（横摇、俯仰）",
   "level": "基础",
-  "summary": "机位固定，先对着空墙，然后约 3.5 秒横摇约 40 度，把画面转到人身上，再停成中景。",
+  "summary": "机位固定，先对着空墙，然后约 3.5 秒向一侧摇约 40 度，把画面转到人身上，再停成中景。",
   "feel": "先看别处，一转才发现人在那里，有被揭开的感觉。",
   "content": [
    "人物/时尚",
